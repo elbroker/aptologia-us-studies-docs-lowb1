@@ -1,0 +1,102 @@
+---
+title: "Commute Time in Kirtland, OH: 3.2% Travel an Hour or More"
+description: "In Kirtland, OH, 3.2% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%). It also stands out on “60–89”: 1.1%…"
+---
+
+# Commute Time in Kirtland, OH: 3.2% Travel an Hour or More
+
+In Kirtland, OH, 3.2% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%). It also stands out on “60–89”: 1.1%…
+
+## Commute Time in Kirtland, OH
+
+In Kirtland, OH, 3.2% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%).
+
+It also stands out on “60–89”: 1.1%, against 5.8% nationwide.
+
+Kirtland has the 205th lowest share of 626 Ohio cities and towns.
+
+## How it compares
+
+Kirtland 3.2% Lake County 2.9% Ohio 5.1% United States 8.6%
+
+## The full picture in Kirtland
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 14.8% 10–19 24.6% 20–29 25.3% 30–44 26.0% 45–59 6.1% 60–89 1.1% 90 or more 2.1% Group Workers Share Ohio U.S.
+
+Under 10 minutes 367 14.8% 14.7% 12.7%
+
+10–19 610 24.6% 31.0% 28.7%
+
+20–29 628 25.3% 24.4% 21.3%
+
+30–44 645 26.0% 19.1% 20.8%
+
+45–59 150 6.1% 5.7% 8.0%
+
+60–89 28 1.1% 3.2% 5.8%
+
+90 or more 51 2.1% 1.8% 2.7%
+
+## Where Kirtland falls among Ohio cities and towns
+
+Each bar counts Ohio cities and towns. The purple bar is where Kirtland falls. The ends group the lowest and highest 1%.
+
+## Kirtland's statistical twins
+
+We compared Kirtland with 683 other Ohio cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Boston Heights.
+
+City or town Residents Share of commuters traveling an hour or more
+
+Kirtland 6,911 3.2%
+
+Boston Heights 1,381 1.4%
+
+Walton Hills 2,010 1.6%
+
+Silver Lake 2,515 7.8%
+
+Independence 7,534 2.0%
+
+Strongsville 45,983 4.4%
+
+## What else is unusual about Kirtland
+
+Measure Kirtland Against U.S. cities and towns
+
+Share of households that moved in since 2020 8.9% lower than about 98%
+
+Share of homes with nine or more rooms 35.9% higher than about 96%
+
+## Highest and lowest in Lake County
+
+City or town Share of commuters traveling an hour or more
+
+North Madison 5.1%
+
+Perry 5.1%
+
+Madison 3.7%
+
+Eastlake 3.6%
+
+Wickliffe 3.2%
+
+Mentor-on-the-Lake 2.0%
+
+Painesville 1.4%
+
+Fairport Harbor 1.3%
+
+Willowick 1.2%
+
+Willoughby Hills 0.8%
+
+13 cities and towns in Lake County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/kirtland-oh](https://www.aptologia.com/us/studies/commute-time/kirtland-oh)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
