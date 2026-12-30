@@ -1,0 +1,92 @@
+---
+title: "Commute Time in ZIP Code 30124 (Cave Spring, GA): 13.3% Travel an Hour or More"
+description: "In ZIP Code 30124 (Cave Spring, GA), 13.3% of commuters travel an hour or more each way. That is 4.7 percentage points above the U.S. share (8.6%). It"
+---
+
+# Commute Time in ZIP Code 30124 (Cave Spring, GA): 13.3% Travel an Hour or More
+
+In ZIP Code 30124 (Cave Spring, GA), 13.3% of commuters travel an hour or more each way. That is 4.7 percentage points above the U.S. share (8.6%). It is t
+
+In ZIP Code 30124 (Cave Spring, GA), 13.3% of commuters travel an hour or more each way. That is 4.7 percentage points above the U.S. share (8.6%). It is the…
+
+## Commute Time in ZIP Code 30124 (Cave Spring, GA)
+
+In ZIP Code 30124 (Cave Spring, GA), 13.3% of commuters travel an hour or more each way. That is 4.7 percentage points above the U.S. share (8.6%).
+
+It is the highest of the 7 ZIP codes measured in Floyd County.
+
+It also stands out on “10–19”: 11.3%, against 28.7% nationwide.
+
+ZIP 30124 has the 157th highest share of 597 Georgia ZIP codes.
+
+## How it compares
+
+ZIP 30124 13.3% Floyd County 6.5% Georgia 10.0% United States 8.6%
+
+## The full picture in ZIP 30124
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 12.8% 10–19 11.3% 20–29 25.0% 30–44 32.3% 45–59 5.3% 60–89 6.4% 90 or more 6.9% Group Workers Share Georgia U.S.
+
+Under 10 minutes 145 12.8% 10.2% 12.7%
+
+10–19 128 11.3% 27.1% 28.7%
+
+20–29 284 25.0% 20.7% 21.3%
+
+30–44 366 32.3% 22.2% 20.8%
+
+45–59 60 5.3% 9.8% 8.0%
+
+60–89 73 6.4% 7.1% 5.8%
+
+90 or more 78 6.9% 2.9% 2.7%
+
+## Where ZIP 30124 falls among Georgia ZIP codes
+
+Each bar counts Georgia ZIP codes. The purple bar is where ZIP 30124 falls. The ends group the lowest and highest 1%.
+
+## ZIP 30124's statistical twins
+
+We compared ZIP 30124 with 624 other Georgia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 30230.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 30124 2,588 13.3%
+
+ZIP 30230 8,778 11.7%
+
+ZIP 30108 6,751 8.5%
+
+ZIP 30286 24,726 14.3%
+
+ZIP 30217 9,309 10.6%
+
+ZIP 30577 22,964 8.7%
+
+## Highest and lowest in Floyd County
+
+ZIP code Share of commuters traveling an hour or more
+
+ZIP 30124 13.3%
+
+ZIP 30105 10.3%
+
+ZIP 30161 7.9%
+
+ZIP 30165 5.9%
+
+ZIP 30173 5.4%
+
+ZIP 30147 3.9%
+
+ZIP 30149 0.9%
+
+7 ZIP codes in Floyd County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/30124](https://www.aptologia.com/us/studies/commute-time/30124)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
