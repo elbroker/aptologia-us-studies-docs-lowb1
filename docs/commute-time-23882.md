@@ -1,0 +1,92 @@
+---
+title: "Commute Time in ZIP Code 23882 (Stony Creek, VA): 5.4% Travel an Hour or More"
+description: "In ZIP Code 23882 (Stony Creek, VA), 5.4% of commuters travel an hour or more each way. That is 3.1 percentage points below the U.S. share (8.6%). It "
+---
+
+# Commute Time in ZIP Code 23882 (Stony Creek, VA): 5.4% Travel an Hour or More
+
+In ZIP Code 23882 (Stony Creek, VA), 5.4% of commuters travel an hour or more each way. That is 3.1 percentage points below the U.S. share (8.6%). It also…
+
+## Commute Time in ZIP Code 23882 (Stony Creek, VA)
+
+In ZIP Code 23882 (Stony Creek, VA), 5.4% of commuters travel an hour or more each way. That is 3.1 percentage points below the U.S. share (8.6%).
+
+It also stands out on “20–29”: 25.5%, against 21.3% nationwide.
+
+ZIP 23882 has the 209th lowest share of 596 Virginia ZIP codes.
+
+## How it compares
+
+ZIP 23882 5.4% Sussex County 15.2% Virginia 8.9% United States 8.6%
+
+## The full picture in ZIP 23882
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 9.9% 10–19 24.7% 20–29 25.5% 30–44 23.3% 45–59 11.2% 60–89 4.4% 90 or more 1.0% Group Workers Share Virginia U.S.
+
+Under 10 minutes 80 9.9% 10.5% 12.7%
+
+10–19 200 24.7% 27.9% 28.7%
+
+20–29 207 25.5% 22.1% 21.3%
+
+30–44 189 23.3% 21.9% 20.8%
+
+45–59 91 11.2% 8.7% 8.0%
+
+60–89 36 4.4% 6.2% 5.8%
+
+90 or more 8 1.0% 2.6% 2.7%
+
+## Where ZIP 23882 falls among Virginia ZIP codes
+
+Each bar counts Virginia ZIP codes. The purple bar is where ZIP 23882 falls. The ends group the lowest and highest 1%.
+
+## ZIP 23882's statistical twins
+
+We compared ZIP 23882 with 648 other Virginia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 24271.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 23882 1,848 5.4%
+
+ZIP 24271 2,525 12.6%
+
+ZIP 24084 10,604 5.7%
+
+ZIP 22827 10,529 3.8%
+
+ZIP 23936 7,334 19.4%
+
+ZIP 22815 8,465 4.7%
+
+## What else is unusual about ZIP 23882
+
+Measure ZIP 23882 Against U.S. ZIP codes
+
+Median rent $633 lower than about 99%
+
+Share of workers in education and health care 13.4% lower than about 96%
+
+Share of one-person households 43.2% higher than about 95%
+
+## Highest and lowest in Sussex County
+
+ZIP code Share of commuters traveling an hour or more
+
+ZIP 23888 23.7%
+
+ZIP 23867 21.0%
+
+ZIP 23890 10.5%
+
+ZIP 23882 5.4%
+
+4 ZIP codes in Sussex County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/23882](https://www.aptologia.com/us/studies/commute-time/23882)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

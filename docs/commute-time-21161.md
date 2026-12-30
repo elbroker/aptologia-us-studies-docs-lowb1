@@ -1,0 +1,114 @@
+---
+title: "Commute Time in ZIP Code 21161 (White Hall, MD): 25.6% Travel an Hour or More"
+description: "In ZIP Code 21161 (White Hall, MD), 25.6% of commuters travel an hour or more each way. That is 3 times the U.S. share (8.6%). It also stands out on “"
+---
+
+# Commute Time in ZIP Code 21161 (White Hall, MD): 25.6% Travel an Hour or More
+
+In ZIP Code 21161 (White Hall, MD), 25.6% of commuters travel an hour or more each way. That is 3 times the U.S. share (8.6%). It also stands out on “60–89
+
+In ZIP Code 21161 (White Hall, MD), 25.6% of commuters travel an hour or more each way. That is 3 times the U.S. share (8.6%). It also stands out on “60–89”…
+
+## Commute Time in ZIP Code 21161 (White Hall, MD)
+
+In ZIP Code 21161 (White Hall, MD), 25.6% of commuters travel an hour or more each way. That is 3 times the U.S. share (8.6%).
+
+It also stands out on “60–89”: 20.0%, against 5.8% nationwide.
+
+It is higher than in about 98% of U.S. ZIP codes.
+
+It is the highest of the 18 ZIP codes measured in Harford County.
+
+ZIP 21161 has the 29th highest share of 333 Maryland ZIP codes.
+
+## How it compares
+
+ZIP 21161 25.6% Harford County 11.9% Maryland 12.7% United States 8.6%
+
+## The full picture in ZIP 21161
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 1.9% 10–19 17.7% 20–29 18.1% 30–44 23.8% 45–59 13.0% 60–89 20.0% 90 or more 5.6% Group Workers Share Maryland U.S.
+
+Under 10 minutes 42 1.9% 8.2% 12.7%
+
+10–19 401 17.7% 22.9% 28.7%
+
+20–29 409 18.1% 20.2% 21.3%
+
+30–44 539 23.8% 24.5% 20.8%
+
+45–59 294 13.0% 11.5% 8.0%
+
+60–89 453 20.0% 9.1% 5.8%
+
+90 or more 126 5.6% 3.6% 2.7%
+
+## Where ZIP 21161 falls among Maryland ZIP codes
+
+Each bar counts Maryland ZIP codes. The purple bar is where ZIP 21161 falls. The ends group the lowest and highest 1%.
+
+## ZIP 21161's statistical twins
+
+We compared ZIP 21161 with 348 other Maryland ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 21048.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 21161 5,221 25.6%
+
+ZIP 21048 10,481 20.7%
+
+ZIP 21085 17,307 14.2%
+
+ZIP 21047 13,852 21.8%
+
+ZIP 21050 17,466 13.8%
+
+ZIP 21028 3,103 12.3%
+
+## What else is unusual about ZIP 21161
+
+Measure ZIP 21161 Against U.S. ZIP codes
+
+Median rent $2,676 higher than about 98%
+
+Share of residents without health insurance 0.8% lower than about 97%
+
+Share of homes with nine or more rooms 30.3% higher than about 96%
+
+Share of one-person households 15.5% lower than about 94%
+
+Share of households that rent 8.7% lower than about 94%
+
+## Highest and lowest in Harford County
+
+ZIP code Share of commuters traveling an hour or more
+
+ZIP 21161 25.6%
+
+ZIP 21084 22.5%
+
+ZIP 21047 21.8%
+
+ZIP 21160 21.2%
+
+ZIP 21034 19.7%
+
+ZIP 21001 9.5%
+
+ZIP 21040 9.0%
+
+ZIP 21017 8.7%
+
+ZIP 21009 7.8%
+
+ZIP 21005 1.7%
+
+18 ZIP codes in Harford County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/21161](https://www.aptologia.com/us/studies/commute-time/21161)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

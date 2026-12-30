@@ -1,0 +1,112 @@
+---
+title: "Commute Time in ZIP Code 13618 (Cape Vincent, NY): 2.9% Travel an Hour or More"
+description: "In ZIP Code 13618 (Cape Vincent, NY), 2.9% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%). It also stands "
+---
+
+# Commute Time in ZIP Code 13618 (Cape Vincent, NY): 2.9% Travel an Hour or More
+
+In ZIP Code 13618 (Cape Vincent, NY), 2.9% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%). It also stands out o
+
+In ZIP Code 13618 (Cape Vincent, NY), 2.9% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%). It also stands out on…
+
+## Commute Time in ZIP Code 13618 (Cape Vincent, NY)
+
+In ZIP Code 13618 (Cape Vincent, NY), 2.9% of commuters travel an hour or more each way. That is less than half the U.S. share (8.6%).
+
+It also stands out on “60–89”: 1.1%, against 5.8% nationwide.
+
+ZIP 13618 has the 167th lowest share of 1,209 New York ZIP codes.
+
+## How it compares
+
+ZIP 13618 2.9% Jefferson County 4.0% New York 16.8% United States 8.6%
+
+## The full picture in ZIP 13618
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 17.0% 10–19 35.4% 20–29 16.0% 30–44 19.4% 45–59 9.4% 60–89 1.1% 90 or more 1.8% Group Workers Share New York U.S.
+
+Under 10 minutes 106 17.0% 10.2% 12.7%
+
+10–19 221 35.4% 22.3% 28.7%
+
+20–29 100 16.0% 18.0% 21.3%
+
+30–44 121 19.4% 22.0% 20.8%
+
+45–59 59 9.4% 10.6% 8.0%
+
+60–89 7 1.1% 11.5% 5.8%
+
+90 or more 11 1.8% 5.3% 2.7%
+
+## Where ZIP 13618 falls among New York ZIP codes
+
+Each bar counts New York ZIP codes. The purple bar is where ZIP 13618 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 1,273 New York ZIP codes with 1,000 or more residents, those with a higher share of homeowners spending 30% or more on housing tend to have a higher share of commuters traveling an hour or more (correlation 0.58). ZIP 13618's share of homeowners spending 30% or more on housing is 25.1%. Going by that alone, you would expect its share of commuters traveling an hour or more to be about 11.9%. It is 2.9%.
+
+↑ Share of commuters traveling an hour or more (0.0% to 39.4%) Share of homeowners spending 30% or more on housing (7.9% to 49.1%) → Each dot is one of the New York ZIP codes; 255 of 1,273 are drawn. The purple dot is ZIP 13618. Two things moving together does not mean one causes the other.
+
+## ZIP 13618's statistical twins
+
+We compared ZIP 13618 with 1,295 other New York ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 12932.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 13618 1,771 2.9%
+
+ZIP 12932 1,278 2.0%
+
+ZIP 12122 3,596 8.4%
+
+ZIP 12106 1,864 4.5%
+
+ZIP 14731 1,226 3.4%
+
+ZIP 12729 1,203 9.1%
+
+## What else is unusual about ZIP 13618
+
+Measure ZIP 13618 Against U.S. ZIP codes
+
+Median age 56.6 years higher than about 96%
+
+Share of adults who are veterans 13.9% higher than about 96%
+
+Share of vacant homes kept for seasonal use 90.3% higher than about 95%
+
+## Highest and lowest in Jefferson County
+
+ZIP code Share of commuters traveling an hour or more
+
+ZIP 13634 10.8%
+
+ZIP 13608 9.1%
+
+ZIP 13661 8.2%
+
+ZIP 13685 7.1%
+
+ZIP 13622 6.1%
+
+ZIP 13606 1.8%
+
+ZIP 13607 1.5%
+
+ZIP 13603 1.1%
+
+ZIP 13602 0.0%
+
+ZIP 13616 0.0%
+
+21 ZIP codes in Jefferson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/13618](https://www.aptologia.com/us/studies/commute-time/13618)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
