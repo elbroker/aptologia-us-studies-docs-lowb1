@@ -1,0 +1,90 @@
+---
+title: "Commute Time in Atoka, TN: 7.2% Travel an Hour or More"
+description: "In Atoka, TN, 7.2% of commuters travel an hour or more each way. That is 1.4 percentage points below the U.S. share (8.6%). It also stands out on “45–"
+---
+
+# Commute Time in Atoka, TN: 7.2% Travel an Hour or More
+
+In Atoka, TN, 7.2% of commuters travel an hour or more each way. That is 1.4 percentage points below the U.S. share (8.6%). It also stands out on “45–59”…
+
+## Commute Time in Atoka, TN
+
+In Atoka, TN, 7.2% of commuters travel an hour or more each way. That is 1.4 percentage points below the U.S. share (8.6%).
+
+It also stands out on “45–59”: 33.9%, against 8.0% nationwide.
+
+Atoka has the 130th highest share of 270 Tennessee cities and towns.
+
+## How it compares
+
+Atoka 7.2% Tipton County 10.7% Tennessee 7.1% United States 8.6%
+
+## The full picture in Atoka
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 6.2% 10–19 11.2% 20–29 17.8% 30–44 23.8% 45–59 33.9% 60–89 5.4% 90 or more 1.7% Group Workers Share Tennessee U.S.
+
+Under 10 minutes 263 6.2% 12.0% 12.7%
+
+10–19 473 11.2% 28.9% 28.7%
+
+20–29 754 17.8% 22.6% 21.3%
+
+30–44 1,010 23.8% 21.3% 20.8%
+
+45–59 1,437 33.9% 8.1% 8.0%
+
+60–89 231 5.4% 5.1% 5.8%
+
+90 or more 73 1.7% 2.0% 2.7%
+
+## Where Atoka falls among Tennessee cities and towns
+
+Each bar counts Tennessee cities and towns. The purple bar is where Atoka falls. The ends group the lowest and highest 1%.
+
+## Atoka's statistical twins
+
+We compared Atoka with 304 other Tennessee cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Bartlett.
+
+City or town Residents Share of commuters traveling an hour or more
+
+Atoka 10,385 7.2%
+
+Bartlett 56,876 2.8%
+
+Munford 6,588 8.8%
+
+Middle Valley 12,187 1.4%
+
+Seymour 16,216 3.6%
+
+Brighton 2,889 10.1%
+
+## What else is unusual about Atoka
+
+Measure Atoka Against U.S. cities and towns
+
+Share of renters spending 30% or more on rent 25.3% lower than about 99%
+
+Share of adults who are veterans 15.7% higher than about 97%
+
+## Highest and lowest in Tipton County
+
+City or town Share of commuters traveling an hour or more
+
+Brighton 10.1%
+
+Munford 8.8%
+
+Covington 7.8%
+
+Atoka 7.2%
+
+4 cities and towns in Tipton County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/atoka-tn](https://www.aptologia.com/us/studies/commute-time/atoka-tn)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

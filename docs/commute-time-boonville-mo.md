@@ -1,0 +1,76 @@
+---
+title: "Commute Time in Boonville, MO: 6.9% Travel an Hour or More"
+description: "In Boonville, MO, 6.9% of commuters travel an hour or more each way. That is 1.7 percentage points below the U.S. share (8.6%). It also stands out on "
+---
+
+# Commute Time in Boonville, MO: 6.9% Travel an Hour or More
+
+In Boonville, MO, 6.9% of commuters travel an hour or more each way. That is 1.7 percentage points below the U.S. share (8.6%). It also stands out on “Unde
+
+In Boonville, MO, 6.9% of commuters travel an hour or more each way. That is 1.7 percentage points below the U.S. share (8.6%). It also stands out on “Under…
+
+## Commute Time in Boonville, MO
+
+In Boonville, MO, 6.9% of commuters travel an hour or more each way. That is 1.7 percentage points below the U.S. share (8.6%).
+
+It also stands out on “Under 10 minutes”: 30.6%, against 12.7% nationwide.
+
+Boonville has the 84th highest share of 334 Missouri cities and towns.
+
+## How it compares
+
+Boonville 6.9% Cooper County 8.3% Missouri 5.4% United States 8.6%
+
+## The full picture in Boonville
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 30.6% 10–19 16.8% 20–29 15.3% 30–44 25.3% 45–59 5.1% 60–89 2.9% 90 or more 4.0% Group Workers Share Missouri U.S.
+
+Under 10 minutes 915 30.6% 15.5% 12.7%
+
+10–19 503 16.8% 30.9% 28.7%
+
+20–29 457 15.3% 22.6% 21.3%
+
+30–44 756 25.3% 19.5% 20.8%
+
+45–59 153 5.1% 6.2% 8.0%
+
+60–89 87 2.9% 3.5% 5.8%
+
+90 or more 119 4.0% 1.9% 2.7%
+
+## Where Boonville falls among Missouri cities and towns
+
+Each bar counts Missouri cities and towns. The purple bar is where Boonville falls. The ends group the lowest and highest 1%.
+
+## Boonville's statistical twins
+
+We compared Boonville with 374 other Missouri cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Mexico.
+
+City or town Residents Share of commuters traveling an hour or more
+
+Boonville 7,689 6.9%
+
+Mexico 11,477 3.0%
+
+Gallatin 1,740 10.8%
+
+Ironton 1,692 5.6%
+
+Richmond 5,959 9.5%
+
+Monroe City 3,028 1.9%
+
+## What else is unusual about Boonville
+
+Measure Boonville Against U.S. cities and towns
+
+Share of remote workers aged 25 to 44 11.0% lower than about 99%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/boonville-mo](https://www.aptologia.com/us/studies/commute-time/boonville-mo)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

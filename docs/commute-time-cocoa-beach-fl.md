@@ -1,0 +1,110 @@
+---
+title: "Commute Time in Cocoa Beach, FL: 7.5% Travel an Hour or More"
+description: "In Cocoa Beach, FL, 7.5% of commuters travel an hour or more each way. That is 1.1 percentage points below the U.S. share (8.6%). It also stands out o"
+---
+
+# Commute Time in Cocoa Beach, FL: 7.5% Travel an Hour or More
+
+In Cocoa Beach, FL, 7.5% of commuters travel an hour or more each way. That is 1.1 percentage points below the U.S. share (8.6%). It also stands out on…
+
+## Commute Time in Cocoa Beach, FL
+
+In Cocoa Beach, FL, 7.5% of commuters travel an hour or more each way. That is 1.1 percentage points below the U.S. share (8.6%).
+
+It also stands out on “45–59”: 3.1%, against 8.0% nationwide.
+
+Cocoa Beach has the 347th lowest share of 719 Florida cities and towns.
+
+## How it compares
+
+Cocoa Beach 7.5% Brevard County 6.3% Florida 8.7% United States 8.6%
+
+## The full picture in Cocoa Beach
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 16.2% 10–19 25.4% 20–29 27.3% 30–44 20.6% 45–59 3.1% 60–89 4.4% 90 or more 3.0% Group Workers Share Florida U.S.
+
+Under 10 minutes 564 16.2% 8.9% 12.7%
+
+10–19 881 25.4% 26.0% 28.7%
+
+20–29 947 27.3% 22.4% 21.3%
+
+30–44 714 20.6% 24.6% 20.8%
+
+45–59 108 3.1% 9.4% 8.0%
+
+60–89 154 4.4% 6.2% 5.8%
+
+90 or more 105 3.0% 2.5% 2.7%
+
+## Where Cocoa Beach falls among Florida cities and towns
+
+Each bar counts Florida cities and towns. The purple bar is where Cocoa Beach falls. The ends group the lowest and highest 1%.
+
+## Cocoa Beach's statistical twins
+
+We compared Cocoa Beach with 779 other Florida cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Lower Grand Lagoon.
+
+City or town Residents Share of commuters traveling an hour or more
+
+Cocoa Beach 11,377 7.5%
+
+Lower Grand Lagoon 4,287 7.5%
+
+North Palm Beach 13,238 3.4%
+
+Gulfport 11,734 2.3%
+
+New Smyrna Beach 31,974 12.8%
+
+Dunedin 36,062 5.6%
+
+## What else is unusual about Cocoa Beach
+
+Measure Cocoa Beach Against U.S. cities and towns
+
+Share of homes in buildings with 10 or more units 51.3% higher than about 99%
+
+Median age 59.2 years higher than about 97%
+
+Share of residents who came from another state 7.7% higher than about 97%
+
+Share of remote workers aged 25 to 44 21.8% lower than about 97%
+
+Share of homes heated with electricity 92.0% higher than about 96%
+
+Share of adults who are veterans 13.8% higher than about 95%
+
+## Highest and lowest in Brevard County
+
+City or town Share of commuters traveling an hour or more
+
+Sharpes 18.6%
+
+Grant-Valkaria 12.1%
+
+Satellite Beach 10.9%
+
+June Park 9.9%
+
+Indian Harbour Beach 9.1%
+
+Viera East 4.3%
+
+Rockledge 3.1%
+
+Mims 2.8%
+
+Indialantic 2.7%
+
+South Patrick Shores 0.4%
+
+27 cities and towns in Brevard County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/cocoa-beach-fl](https://www.aptologia.com/us/studies/commute-time/cocoa-beach-fl)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
