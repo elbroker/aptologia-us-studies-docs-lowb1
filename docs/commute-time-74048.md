@@ -1,0 +1,82 @@
+---
+title: "Commute Time in ZIP Code 74048 (Nowata, OK): 14.3% Travel an Hour or More"
+description: "In ZIP Code 74048 (Nowata, OK), 14.3% of commuters travel an hour or more each way. That is 5.8 percentage points above the U.S. share (8.6%). It also"
+---
+
+# Commute Time in ZIP Code 74048 (Nowata, OK): 14.3% Travel an Hour or More
+
+In ZIP Code 74048 (Nowata, OK), 14.3% of commuters travel an hour or more each way. That is 5.8 percentage points above the U.S. share (8.6%). It also stan
+
+In ZIP Code 74048 (Nowata, OK), 14.3% of commuters travel an hour or more each way. That is 5.8 percentage points above the U.S. share (8.6%). It also stands…
+
+## Commute Time in ZIP Code 74048 (Nowata, OK)
+
+In ZIP Code 74048 (Nowata, OK), 14.3% of commuters travel an hour or more each way. That is 5.8 percentage points above the U.S. share (8.6%).
+
+It also stands out on “Under 10 minutes”: 24.8%, against 12.7% nationwide.
+
+ZIP 74048 has the 21st highest share of 353 Oklahoma ZIP codes.
+
+## How it compares
+
+ZIP 74048 14.3% Nowata County 12.9% Oklahoma 5.0% United States 8.6%
+
+## The full picture in ZIP 74048
+
+The dark line marks the U.S. share.
+
+Under 10 minutes 24.8% 10–19 17.7% 20–29 10.6% 30–44 19.6% 45–59 12.9% 60–89 13.5% 90 or more 0.9% Group Workers Share Oklahoma U.S.
+
+Under 10 minutes 489 24.8% 17.5% 12.7%
+
+10–19 350 17.7% 32.7% 28.7%
+
+20–29 210 10.6% 21.9% 21.3%
+
+30–44 388 19.6% 17.5% 20.8%
+
+45–59 255 12.9% 5.4% 8.0%
+
+60–89 266 13.5% 3.1% 5.8%
+
+90 or more 17 0.9% 1.9% 2.7%
+
+## Where ZIP 74048 falls among Oklahoma ZIP codes
+
+Each bar counts Oklahoma ZIP codes. The purple bar is where ZIP 74048 falls. The ends group the lowest and highest 1%.
+
+## ZIP 74048 breaks a Oklahoma pattern
+
+Across 393 Oklahoma ZIP codes with 1,000 or more residents, those with a higher share of homeowners with no mortgage tend to have a higher share of commuters traveling an hour or more (correlation 0.42). ZIP 74048's share of homeowners with no mortgage is 51.3%. Going by that alone, you would expect its share of commuters traveling an hour or more to be about 6.5%. It is 14.3%, much higher than expected.
+
+↑ Share of commuters traveling an hour or more (0.6% to 19.6%) Share of homeowners with no mortgage (26.5% to 81.6%) → Each dot is one of the Oklahoma ZIP codes; 197 of 393 are drawn. The purple dot is ZIP 74048. Two things moving together does not mean one causes the other.
+
+## ZIP 74048's statistical twins
+
+We compared ZIP 74048 with 399 other Oklahoma ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 74864.
+
+ZIP code Residents Share of commuters traveling an hour or more
+
+ZIP 74048 5,559 14.3%
+
+ZIP 74864 4,833 12.7%
+
+ZIP 74301 11,244 8.2%
+
+ZIP 74873 10,924 6.6%
+
+ZIP 74352 5,862 10.2%
+
+ZIP 74437 8,937 10.8%
+
+## What else is unusual about ZIP 74048
+
+Measure ZIP 74048 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 32.8% lower than about 95%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/commute-time/74048](https://www.aptologia.com/us/studies/commute-time/74048)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
