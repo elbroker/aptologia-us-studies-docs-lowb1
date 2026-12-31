@@ -1,0 +1,102 @@
+---
+title: "Computers and Smartphones at Home in Montura, FL: 16.2% Only Have a Smartphone"
+description: "In Montura, FL, 16.2% of households have a smartphone as their only computer. That is 6.7 percentage points above the U.S. share (9.5%). It also stand"
+---
+
+# Computers and Smartphones at Home in Montura, FL: 16.2% Only Have a Smartphone
+
+In Montura, FL, 16.2% of households have a smartphone as their only computer. That is 6.7 percentage points above the U.S. share (9.5%). It also stands out
+
+## Computers and Smartphones at Home in Montura, FL
+
+In Montura, FL, 16.2% of households have a smartphone as their only computer. That is 6.7 percentage points above the U.S. share (9.5%).
+
+It also stands out on “Tablet”: 39.7%, against 64.2% nationwide.
+
+Montura has the 115th highest share of 746 Florida cities and towns.
+
+## How it compares
+
+Montura 16.2% Hendry County 18.8% Florida 8.9% United States 9.5%
+
+## The full picture in Montura
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Desktop or laptop 66.3% Smartphone 83.4% Tablet 39.7% Other computer 0.0% No computer at all 4.5% Group Households Share Florida U.S.
+
+Desktop or laptop 948 66.3% 81.9% 80.3%
+
+Smartphone 1,193 83.4% 92.1% 91.0%
+
+Tablet 568 39.7% 65.1% 64.2%
+
+Other computer 0 0.0% 2.8% 2.6%
+
+No computer at all 64 4.5% 3.4% 4.5%
+
+## Where Montura falls among Florida cities and towns
+
+Each bar counts Florida cities and towns. The purple bar is where Montura falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 778 Florida cities and towns with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a lower share of households with only a smartphone (correlation -0.62). Montura's share of adults with a bachelor's degree is 4.5%. Going by that alone, you would expect its share of households with only a smartphone to be about 17.2%. It is 16.2%, close to what you would expect.
+
+↑ Share of households with only a smartphone (0.0% to 33.0%) Share of adults with a bachelor's degree (4.2% to 72.4%) → Each dot is one of the Florida cities and towns; 260 of 778 are drawn. The purple dot is Montura. Two things moving together does not mean one causes the other.
+
+## Montura's statistical twins
+
+We compared Montura with 779 other Florida cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Alturas.
+
+City or town Residents Share of households with only a smartphone
+
+Montura 4,121 16.2%
+
+Alturas 4,581 15.8%
+
+Lake Panasoffkee 4,768 21.9%
+
+Center Hill 1,304 9.8%
+
+Lake Alfred 7,277 11.5%
+
+Interlachen 1,923 12.1%
+
+## What else is unusual about Montura
+
+Measure Montura Against U.S. cities and towns
+
+Share of renters spending 30% or more on rent 90.6% higher than about 99%
+
+Share of remote workers aged 25 to 44 81.9% higher than about 99%
+
+Share of adults with a bachelor's degree 4.5% lower than about 99%
+
+Share of workers in education and health care 10.1% lower than about 98%
+
+Median household income $34,617 lower than about 97%
+
+Share of homeowners with no mortgage 64.7% higher than about 95%
+
+## Highest and lowest in Hendry County
+
+City or town Share of households with only a smartphone
+
+LaBelle 16.7%
+
+Clewiston 16.4%
+
+Montura 16.2%
+
+Fort Denaud 10.5%
+
+Harlem 6.7%
+
+5 cities and towns in Hendry County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/computers-and-smartphones/montura-fl](https://www.aptologia.com/us/studies/computers-and-smartphones/montura-fl)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
