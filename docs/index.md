@@ -36001,3 +36001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Employment and Unemployment in ZIP Code 71220 (Bastrop, LA): 8.7% Unemployed](employment-status-71220.md) — source: <https://www.aptologia.com/us/studies/employment-status/71220>
 - [Employment and Unemployment in ZIP Code 71222 (Bernice, LA): 3.5% Unemployed](employment-status-71222.md) — source: <https://www.aptologia.com/us/studies/employment-status/71222>
 - [Employment and Unemployment in ZIP Code 71225 (Calhoun, LA): 7.7% Unemployed](employment-status-71225.md) — source: <https://www.aptologia.com/us/studies/employment-status/71225>
+- [Employment and Unemployment in ZIP Code 71251 (Jonesboro, LA)](employment-status-71251.md) — source: <https://www.aptologia.com/us/studies/employment-status/71251>
+- [Employment and Unemployment in ZIP Code 71254 (Lake Providence, LA)](employment-status-71254.md) — source: <https://www.aptologia.com/us/studies/employment-status/71254>
+- [Employment and Unemployment in ZIP Code 71260 (Marion, LA): 6.1% Unemployed](employment-status-71260.md) — source: <https://www.aptologia.com/us/studies/employment-status/71260>
+- [Employment and Unemployment in ZIP Code 71261 (Mer Rouge, LA)](employment-status-71261.md) — source: <https://www.aptologia.com/us/studies/employment-status/71261>
+- [Employment and Unemployment in ZIP Code 71264 (Oak Ridge, LA)](employment-status-71264.md) — source: <https://www.aptologia.com/us/studies/employment-status/71264>
+- [Employment and Unemployment in ZIP Code 71266 (Pioneer, LA): 9.6% Unemployed](employment-status-71266.md) — source: <https://www.aptologia.com/us/studies/employment-status/71266>
+- [Employment and Unemployment in ZIP Code 71280 (Sterlington, LA)](employment-status-71280.md) — source: <https://www.aptologia.com/us/studies/employment-status/71280>
+- [Employment and Unemployment in ZIP Code 71301 (Alexandria, LA)](employment-status-71301.md) — source: <https://www.aptologia.com/us/studies/employment-status/71301>
+- [Employment and Unemployment in ZIP Code 71327 (Cottonport, LA)](employment-status-71327.md) — source: <https://www.aptologia.com/us/studies/employment-status/71327>
+- [Employment and Unemployment in ZIP Code 71328 (Deville, LA): 5.5% Unemployed](employment-status-71328.md) — source: <https://www.aptologia.com/us/studies/employment-status/71328>
+- [Employment and Unemployment in ZIP Code 71331 (Effie, LA): 14.8% Unemployed](employment-status-71331.md) — source: <https://www.aptologia.com/us/studies/employment-status/71331>
+- [Employment and Unemployment in ZIP Code 71334 (Ferriday, LA): 16.3% Unemployed](employment-status-71334.md) — source: <https://www.aptologia.com/us/studies/employment-status/71334>
+- [Employment and Unemployment in ZIP Code 71336 (Gilbert, LA): 4.8% Unemployed](employment-status-71336.md) — source: <https://www.aptologia.com/us/studies/employment-status/71336>
+- [Employment and Unemployment in ZIP Code 71346 (Lecompte, LA): 2.1% Unemployed](employment-status-71346.md) — source: <https://www.aptologia.com/us/studies/employment-status/71346>
+- [Employment and Unemployment in ZIP Code 71351 (Marksville, LA)](employment-status-71351.md) — source: <https://www.aptologia.com/us/studies/employment-status/71351>
+- [Employment and Unemployment in ZIP Code 71367 (Saint Landry, LA)](employment-status-71367.md) — source: <https://www.aptologia.com/us/studies/employment-status/71367>
+- [Employment and Unemployment in ZIP Code 71368 (Sicily Island, LA)](employment-status-71368.md) — source: <https://www.aptologia.com/us/studies/employment-status/71368>
+- [Employment and Unemployment in ZIP Code 71369 (Simmesport, LA)](employment-status-71369.md) — source: <https://www.aptologia.com/us/studies/employment-status/71369>
+- [Employment and Unemployment in ZIP Code 71373 (Vidalia, LA): 5.5% Unemployed](employment-status-71373.md) — source: <https://www.aptologia.com/us/studies/employment-status/71373>
+- [Employment and Unemployment in ZIP Code 71378 (Wisner, LA): 13.1% Unemployed](employment-status-71378.md) — source: <https://www.aptologia.com/us/studies/employment-status/71378>
+- [Employment and Unemployment in ZIP Code 71407 (Bentley, LA): 0.0% Unemployed](employment-status-71407.md) — source: <https://www.aptologia.com/us/studies/employment-status/71407>
+- [Employment and Unemployment in ZIP Code 71409 (Boyce, LA): 4.0% Unemployed](employment-status-71409.md) — source: <https://www.aptologia.com/us/studies/employment-status/71409>
+- [Employment and Unemployment in ZIP Code 71411 (Campti, LA): 6.4% Unemployed](employment-status-71411.md) — source: <https://www.aptologia.com/us/studies/employment-status/71411>
+- [Employment and Unemployment in ZIP Code 71417 (Colfax, LA): 3.6% Unemployed](employment-status-71417.md) — source: <https://www.aptologia.com/us/studies/employment-status/71417>
+- [Employment and Unemployment in ZIP Code 71419 (Converse, LA): 14.1% Unemployed](employment-status-71419.md) — source: <https://www.aptologia.com/us/studies/employment-status/71419>
+- [Employment and Unemployment in ZIP Code 71429 (Florien, LA): 7.4% Unemployed](employment-status-71429.md) — source: <https://www.aptologia.com/us/studies/employment-status/71429>
+- [Employment and Unemployment in ZIP Code 71430 (Forest Hill, LA)](employment-status-71430.md) — source: <https://www.aptologia.com/us/studies/employment-status/71430>
+- [Employment and Unemployment in ZIP Code 71432 (Georgetown, LA)](employment-status-71432.md) — source: <https://www.aptologia.com/us/studies/employment-status/71432>
+- [Employment and Unemployment in ZIP Code 71438 (Hineston, LA): 0.0% Unemployed](employment-status-71438.md) — source: <https://www.aptologia.com/us/studies/employment-status/71438>
+- [Employment and Unemployment in ZIP Code 71449 (Many, LA): 5.1% Unemployed](employment-status-71449.md) — source: <https://www.aptologia.com/us/studies/employment-status/71449>
+- [Employment and Unemployment in ZIP Code 71465 (Olla, LA): 5.1% Unemployed](employment-status-71465.md) — source: <https://www.aptologia.com/us/studies/employment-status/71465>
+- [Employment and Unemployment in ZIP Code 71467 (Pollock, LA): 3.5% Unemployed](employment-status-71467.md) — source: <https://www.aptologia.com/us/studies/employment-status/71467>
+- [Employment and Unemployment in ZIP Code 71483 (Winnfield, LA): 6.4% Unemployed](employment-status-71483.md) — source: <https://www.aptologia.com/us/studies/employment-status/71483>
+- [Employment and Unemployment in ZIP Code 71486 (Zwolle, LA): 6.9% Unemployed](employment-status-71486.md) — source: <https://www.aptologia.com/us/studies/employment-status/71486>
+- [Employment and Unemployment in ZIP Code 71643 (Gould, AR): 10.2% Unemployed](employment-status-71643.md) — source: <https://www.aptologia.com/us/studies/employment-status/71643>
+- [Employment and Unemployment in ZIP Code 71652 (Kingsland, AR): 1.0% Unemployed](employment-status-71652.md) — source: <https://www.aptologia.com/us/studies/employment-status/71652>
+- [Employment and Unemployment in ZIP Code 71667 (Star City, AR): 1.8% Unemployed](employment-status-71667.md) — source: <https://www.aptologia.com/us/studies/employment-status/71667>
+- [Employment and Unemployment in ZIP Code 71670 (Tillar, AR): 11.6% Unemployed](employment-status-71670.md) — source: <https://www.aptologia.com/us/studies/employment-status/71670>
+- [Employment and Unemployment in ZIP Code 71671 (Warren, AR): 6.8% Unemployed](employment-status-71671.md) — source: <https://www.aptologia.com/us/studies/employment-status/71671>
+- [Employment and Unemployment in ZIP Code 71720 (Bearden, AR): 2.1% Unemployed](employment-status-71720.md) — source: <https://www.aptologia.com/us/studies/employment-status/71720>
+- [Employment and Unemployment in ZIP Code 71730 (El Dorado, AR): 5.6% Unemployed](employment-status-71730.md) — source: <https://www.aptologia.com/us/studies/employment-status/71730>
+- [Employment and Unemployment in ZIP Code 71742 (Fordyce, AR): 11.0% Unemployed](employment-status-71742.md) — source: <https://www.aptologia.com/us/studies/employment-status/71742>
+- [Employment and Unemployment in ZIP Code 71743 (Gurdon, AR): 3.4% Unemployed](employment-status-71743.md) — source: <https://www.aptologia.com/us/studies/employment-status/71743>
+- [Employment and Unemployment in ZIP Code 71764 (Stephens, AR): 3.0% Unemployed](employment-status-71764.md) — source: <https://www.aptologia.com/us/studies/employment-status/71764>
+- [Employment and Unemployment in ZIP Code 71765 (Strong, AR): 2.3% Unemployed](employment-status-71765.md) — source: <https://www.aptologia.com/us/studies/employment-status/71765>
+- [Employment and Unemployment in ZIP Code 71770 (Waldo, AR): 4.7% Unemployed](employment-status-71770.md) — source: <https://www.aptologia.com/us/studies/employment-status/71770>
+- [Employment and Unemployment in ZIP Code 71832 (De Queen, AR): 4.0% Unemployed](employment-status-71832.md) — source: <https://www.aptologia.com/us/studies/employment-status/71832>
+- [Employment and Unemployment in ZIP Code 71833 (Dierks, AR): 8.7% Unemployed](employment-status-71833.md) — source: <https://www.aptologia.com/us/studies/employment-status/71833>
+- [Employment and Unemployment in ZIP Code 71834 (Doddridge, AR): 5.2% Unemployed](employment-status-71834.md) — source: <https://www.aptologia.com/us/studies/employment-status/71834>
+- [Employment and Unemployment in ZIP Code 71851 (Mineral Springs, AR)](employment-status-71851.md) — source: <https://www.aptologia.com/us/studies/employment-status/71851>
+- [Employment and Unemployment in ZIP Code 71852 (Nashville, AR): 5.5% Unemployed](employment-status-71852.md) — source: <https://www.aptologia.com/us/studies/employment-status/71852>
+- [Employment and Unemployment in ZIP Code 71861 (Taylor, AR): 3.3% Unemployed](employment-status-71861.md) — source: <https://www.aptologia.com/us/studies/employment-status/71861>
+- [Employment and Unemployment in ZIP Code 71941 (Donaldson, AR): 2.1% Unemployed](employment-status-71941.md) — source: <https://www.aptologia.com/us/studies/employment-status/71941>
+- [Employment and Unemployment in ZIP Code 71943 (Glenwood, AR): 3.3% Unemployed](employment-status-71943.md) — source: <https://www.aptologia.com/us/studies/employment-status/71943>
+- [Employment and Unemployment in ZIP Code 71945 (Hatfield, AR): 7.7% Unemployed](employment-status-71945.md) — source: <https://www.aptologia.com/us/studies/employment-status/71945>
+- [Employment and Unemployment in ZIP Code 71956 (Mountain Pine, AR)](employment-status-71956.md) — source: <https://www.aptologia.com/us/studies/employment-status/71956>
+- [Employment and Unemployment in ZIP Code 71957 (Mount Ida, AR): 2.8% Unemployed](employment-status-71957.md) — source: <https://www.aptologia.com/us/studies/employment-status/71957>
+- [Employment and Unemployment in ZIP Code 71958 (Murfreesboro, AR)](employment-status-71958.md) — source: <https://www.aptologia.com/us/studies/employment-status/71958>
+- [Employment and Unemployment in ZIP Code 71961 (Oden, AR): 2.4% Unemployed](employment-status-71961.md) — source: <https://www.aptologia.com/us/studies/employment-status/71961>
+- [Employment and Unemployment in ZIP Code 72004 (Altheimer, AR): 8.2% Unemployed](employment-status-72004.md) — source: <https://www.aptologia.com/us/studies/employment-status/72004>
+- [Employment and Unemployment in ZIP Code 72016 (Bigelow, AR): 5.5% Unemployed](employment-status-72016.md) — source: <https://www.aptologia.com/us/studies/employment-status/72016>
+- [Employment and Unemployment in ZIP Code 72021 (Brinkley, AR): 13.0% Unemployed](employment-status-72021.md) — source: <https://www.aptologia.com/us/studies/employment-status/72021>
+- [Employment and Unemployment in ZIP Code 72022 (Bryant, AR): 3.0% Unemployed](employment-status-72022.md) — source: <https://www.aptologia.com/us/studies/employment-status/72022>
+- [Employment and Unemployment in ZIP Code 72027 (Center Ridge, AR)](employment-status-72027.md) — source: <https://www.aptologia.com/us/studies/employment-status/72027>
+- [Employment and Unemployment in ZIP Code 72042 (De Witt, AR): 7.3% Unemployed](employment-status-72042.md) — source: <https://www.aptologia.com/us/studies/employment-status/72042>
+- [Employment and Unemployment in ZIP Code 72058 (Greenbrier, AR)](employment-status-72058.md) — source: <https://www.aptologia.com/us/studies/employment-status/72058>
+- [Employment and Unemployment in ZIP Code 72063 (Hattieville, AR)](employment-status-72063.md) — source: <https://www.aptologia.com/us/studies/employment-status/72063>
+- [Employment and Unemployment in ZIP Code 72064 (Hazen, AR): 2.8% Unemployed](employment-status-72064.md) — source: <https://www.aptologia.com/us/studies/employment-status/72064>
+- [Employment and Unemployment in ZIP Code 72068 (Higginson, AR): 1.3% Unemployed](employment-status-72068.md) — source: <https://www.aptologia.com/us/studies/employment-status/72068>
+- [Employment and Unemployment in ZIP Code 72070 (Houston, AR): 6.4% Unemployed](employment-status-72070.md) — source: <https://www.aptologia.com/us/studies/employment-status/72070>
+- [Employment and Unemployment in ZIP Code 72101 (Mc Crory, AR): 3.5% Unemployed](employment-status-72101.md) — source: <https://www.aptologia.com/us/studies/employment-status/72101>
+- [Employment and Unemployment in ZIP Code 72110 (Morrilton, AR): 7.3% Unemployed](employment-status-72110.md) — source: <https://www.aptologia.com/us/studies/employment-status/72110>
+- [Employment and Unemployment in ZIP Code 72112 (Newport, AR): 9.3% Unemployed](employment-status-72112.md) — source: <https://www.aptologia.com/us/studies/employment-status/72112>
+- [Employment and Unemployment in ZIP Code 72114 (North Little Rock, AR)](employment-status-72114.md) — source: <https://www.aptologia.com/us/studies/employment-status/72114>
+- [Employment and Unemployment in ZIP Code 72118 (North Little Rock, AR)](employment-status-72118.md) — source: <https://www.aptologia.com/us/studies/employment-status/72118>
+- [Employment and Unemployment in ZIP Code 72122 (Paron, AR): 5.0% Unemployed](employment-status-72122.md) — source: <https://www.aptologia.com/us/studies/employment-status/72122>
+- [Employment and Unemployment in ZIP Code 72128 (Poyen, AR): 6.0% Unemployed](employment-status-72128.md) — source: <https://www.aptologia.com/us/studies/employment-status/72128>
+- [Employment and Unemployment in ZIP Code 72129 (Prattsville, AR)](employment-status-72129.md) — source: <https://www.aptologia.com/us/studies/employment-status/72129>
+- [Employment and Unemployment in ZIP Code 72135 (Roland, AR): 5.3% Unemployed](employment-status-72135.md) — source: <https://www.aptologia.com/us/studies/employment-status/72135>
+- [Employment and Unemployment in ZIP Code 72137 (Rose Bud, AR): 7.6% Unemployed](employment-status-72137.md) — source: <https://www.aptologia.com/us/studies/employment-status/72137>
+- [Employment and Unemployment in ZIP Code 72167 (Traskwood, AR): 5.1% Unemployed](employment-status-72167.md) — source: <https://www.aptologia.com/us/studies/employment-status/72167>
+- [Employment and Unemployment in ZIP Code 72168 (Tucker, AR): 13.8% Unemployed](employment-status-72168.md) — source: <https://www.aptologia.com/us/studies/employment-status/72168>
+- [Employment and Unemployment in ZIP Code 72176 (Ward, AR): 2.2% Unemployed](employment-status-72176.md) — source: <https://www.aptologia.com/us/studies/employment-status/72176>
+- [Employment and Unemployment in ZIP Code 72204 (Little Rock, AR)](employment-status-72204.md) — source: <https://www.aptologia.com/us/studies/employment-status/72204>
+- [Employment and Unemployment in ZIP Code 72210 (Little Rock, AR)](employment-status-72210.md) — source: <https://www.aptologia.com/us/studies/employment-status/72210>
+- [Employment and Unemployment in ZIP Code 72223 (Little Rock, AR)](employment-status-72223.md) — source: <https://www.aptologia.com/us/studies/employment-status/72223>
+- [Employment and Unemployment in ZIP Code 72331 (Earle, AR): 13.4% Unemployed](employment-status-72331.md) — source: <https://www.aptologia.com/us/studies/employment-status/72331>
+- [Employment and Unemployment in ZIP Code 72342 (Helena, AR): 18.1% Unemployed](employment-status-72342.md) — source: <https://www.aptologia.com/us/studies/employment-status/72342>
+- [Employment and Unemployment in ZIP Code 72360 (Marianna, AR): 23.3% Unemployed](employment-status-72360.md) — source: <https://www.aptologia.com/us/studies/employment-status/72360>
+- [Employment and Unemployment in ZIP Code 72365 (Marked Tree, AR)](employment-status-72365.md) — source: <https://www.aptologia.com/us/studies/employment-status/72365>
+- [Employment and Unemployment in ZIP Code 72366 (Marvell, AR): 18.6% Unemployed](employment-status-72366.md) — source: <https://www.aptologia.com/us/studies/employment-status/72366>
+- [Employment and Unemployment in ZIP Code 72370 (Osceola, AR): 11.0% Unemployed](employment-status-72370.md) — source: <https://www.aptologia.com/us/studies/employment-status/72370>
+- [Employment and Unemployment in ZIP Code 72372 (Palestine, AR): 6.0% Unemployed](employment-status-72372.md) — source: <https://www.aptologia.com/us/studies/employment-status/72372>
+- [Employment and Unemployment in ZIP Code 72386 (Tyronza, AR): 3.2% Unemployed](employment-status-72386.md) — source: <https://www.aptologia.com/us/studies/employment-status/72386>
+- [Employment and Unemployment in ZIP Code 72396 (Wynne, AR): 11.2% Unemployed](employment-status-72396.md) — source: <https://www.aptologia.com/us/studies/employment-status/72396>
+- [Employment and Unemployment in ZIP Code 72411 (Bay, AR): 1.7% Unemployed](employment-status-72411.md) — source: <https://www.aptologia.com/us/studies/employment-status/72411>
+- [Employment and Unemployment in ZIP Code 72415 (Black Rock, AR)](employment-status-72415.md) — source: <https://www.aptologia.com/us/studies/employment-status/72415>
+- [Employment and Unemployment in ZIP Code 72430 (Greenway, AR): 1.9% Unemployed](employment-status-72430.md) — source: <https://www.aptologia.com/us/studies/employment-status/72430>
+- [Employment and Unemployment in ZIP Code 72436 (Lafe, AR): 1.8% Unemployed](employment-status-72436.md) — source: <https://www.aptologia.com/us/studies/employment-status/72436>
+- [Employment and Unemployment in ZIP Code 72438 (Leachville, AR)](employment-status-72438.md) — source: <https://www.aptologia.com/us/studies/employment-status/72438>
+- [Employment and Unemployment in ZIP Code 72447 (Monette, AR): 6.8% Unemployed](employment-status-72447.md) — source: <https://www.aptologia.com/us/studies/employment-status/72447>
+- [Employment and Unemployment in ZIP Code 72467 (State University, AR)](employment-status-72467.md) — source: <https://www.aptologia.com/us/studies/employment-status/72467>
+- [Employment and Unemployment in ZIP Code 72471 (Swifton, AR): 12.3% Unemployed](employment-status-72471.md) — source: <https://www.aptologia.com/us/studies/employment-status/72471>
+- [Employment and Unemployment in ZIP Code 72479 (Weiner, AR): 2.1% Unemployed](employment-status-72479.md) — source: <https://www.aptologia.com/us/studies/employment-status/72479>
+- [Employment and Unemployment in ZIP Code 72513 (Ash Flat, AR): 2.3% Unemployed](employment-status-72513.md) — source: <https://www.aptologia.com/us/studies/employment-status/72513>
+- [Employment and Unemployment in ZIP Code 72521 (Cave City, AR): 3.6% Unemployed](employment-status-72521.md) — source: <https://www.aptologia.com/us/studies/employment-status/72521>
+- [Employment and Unemployment in ZIP Code 72534 (Floral, AR): 5.7% Unemployed](employment-status-72534.md) — source: <https://www.aptologia.com/us/studies/employment-status/72534>
+- [Employment and Unemployment in ZIP Code 72538 (Gepp, AR): 0.0% Unemployed](employment-status-72538.md) — source: <https://www.aptologia.com/us/studies/employment-status/72538>
+- [Employment and Unemployment in ZIP Code 72543 (Heber Springs, AR)](employment-status-72543.md) — source: <https://www.aptologia.com/us/studies/employment-status/72543>
+- [Employment and Unemployment in ZIP Code 72544 (Henderson, AR): 3.6% Unemployed](employment-status-72544.md) — source: <https://www.aptologia.com/us/studies/employment-status/72544>
+- [Employment and Unemployment in ZIP Code 72554 (Mammoth Spring, AR)](employment-status-72554.md) — source: <https://www.aptologia.com/us/studies/employment-status/72554>
+- [Employment and Unemployment in ZIP Code 72565 (Oxford, AR): 15.9% Unemployed](employment-status-72565.md) — source: <https://www.aptologia.com/us/studies/employment-status/72565>
+- [Employment and Unemployment in ZIP Code 72566 (Pineville, AR): 6.0% Unemployed](employment-status-72566.md) — source: <https://www.aptologia.com/us/studies/employment-status/72566>
+- [Employment and Unemployment in ZIP Code 72568 (Pleasant Plains, AR)](employment-status-72568.md) — source: <https://www.aptologia.com/us/studies/employment-status/72568>
+- [Employment and Unemployment in ZIP Code 72581 (Tumbling Shoals, AR)](employment-status-72581.md) — source: <https://www.aptologia.com/us/studies/employment-status/72581>
+- [Employment and Unemployment in ZIP Code 72583 (Viola, AR): 4.2% Unemployed](employment-status-72583.md) — source: <https://www.aptologia.com/us/studies/employment-status/72583>
+- [Employment and Unemployment in ZIP Code 72611 (Alpena, AR): 5.1% Unemployed](employment-status-72611.md) — source: <https://www.aptologia.com/us/studies/employment-status/72611>
+- [Employment and Unemployment in ZIP Code 72619 (Bull Shoals, AR)](employment-status-72619.md) — source: <https://www.aptologia.com/us/studies/employment-status/72619>
+- [Employment and Unemployment in ZIP Code 72626 (Cotter, AR): 1.0% Unemployed](employment-status-72626.md) — source: <https://www.aptologia.com/us/studies/employment-status/72626>
+- [Employment and Unemployment in ZIP Code 72628 (Deer, AR): 0.0% Unemployed](employment-status-72628.md) — source: <https://www.aptologia.com/us/studies/employment-status/72628>
+- [Employment and Unemployment in ZIP Code 72631 (Eureka Springs, AR)](employment-status-72631.md) — source: <https://www.aptologia.com/us/studies/employment-status/72631>
+- [Employment and Unemployment in ZIP Code 72634 (Flippin, AR): 4.3% Unemployed](employment-status-72634.md) — source: <https://www.aptologia.com/us/studies/employment-status/72634>
+- [Employment and Unemployment in ZIP Code 72645 (Leslie, AR): 4.3% Unemployed](employment-status-72645.md) — source: <https://www.aptologia.com/us/studies/employment-status/72645>
+- [Employment and Unemployment in ZIP Code 72650 (Marshall, AR): 3.9% Unemployed](employment-status-72650.md) — source: <https://www.aptologia.com/us/studies/employment-status/72650>
+- [Employment and Unemployment in ZIP Code 72658 (Norfork, AR): 4.1% Unemployed](employment-status-72658.md) — source: <https://www.aptologia.com/us/studies/employment-status/72658>
+- [Employment and Unemployment in ZIP Code 72668 (Peel, AR): 0.0% Unemployed](employment-status-72668.md) — source: <https://www.aptologia.com/us/studies/employment-status/72668>
+- [Employment and Unemployment in ZIP Code 72677 (Summit, AR): 2.1% Unemployed](employment-status-72677.md) — source: <https://www.aptologia.com/us/studies/employment-status/72677>
+- [Employment and Unemployment in ZIP Code 72717 (Canehill, AR): 2.5% Unemployed](employment-status-72717.md) — source: <https://www.aptologia.com/us/studies/employment-status/72717>
+- [Employment and Unemployment in ZIP Code 72721 (Combs, AR): 0.0% Unemployed](employment-status-72721.md) — source: <https://www.aptologia.com/us/studies/employment-status/72721>
+- [Employment and Unemployment in ZIP Code 72722 (Decatur, AR): 5.5% Unemployed](employment-status-72722.md) — source: <https://www.aptologia.com/us/studies/employment-status/72722>
+- [Employment and Unemployment in ZIP Code 72730 (Farmington, AR)](employment-status-72730.md) — source: <https://www.aptologia.com/us/studies/employment-status/72730>
+- [Employment and Unemployment in ZIP Code 72732 (Garfield, AR): 3.4% Unemployed](employment-status-72732.md) — source: <https://www.aptologia.com/us/studies/employment-status/72732>
+- [Employment and Unemployment in ZIP Code 72738 (Hindsville, AR)](employment-status-72738.md) — source: <https://www.aptologia.com/us/studies/employment-status/72738>
+- [Employment and Unemployment in ZIP Code 72740 (Huntsville, AR)](employment-status-72740.md) — source: <https://www.aptologia.com/us/studies/employment-status/72740>
+- [Employment and Unemployment in ZIP Code 72751 (Pea Ridge, AR): 1.4% Unemployed](employment-status-72751.md) — source: <https://www.aptologia.com/us/studies/employment-status/72751>
+- [Employment and Unemployment in ZIP Code 72753 (Prairie Grove, AR)](employment-status-72753.md) — source: <https://www.aptologia.com/us/studies/employment-status/72753>
+- [Employment and Unemployment in ZIP Code 72756 (Rogers, AR): 3.8% Unemployed](employment-status-72756.md) — source: <https://www.aptologia.com/us/studies/employment-status/72756>
+- [Employment and Unemployment in ZIP Code 72769 (Summers, AR): 1.6% Unemployed](employment-status-72769.md) — source: <https://www.aptologia.com/us/studies/employment-status/72769>
+- [Employment and Unemployment in ZIP Code 72821 (Altus, AR): 6.2% Unemployed](employment-status-72821.md) — source: <https://www.aptologia.com/us/studies/employment-status/72821>
+- [Employment and Unemployment in ZIP Code 72840 (Hartman, AR): 5.0% Unemployed](employment-status-72840.md) — source: <https://www.aptologia.com/us/studies/employment-status/72840>
+- [Employment and Unemployment in ZIP Code 72842 (Havana, AR): 0.5% Unemployed](employment-status-72842.md) — source: <https://www.aptologia.com/us/studies/employment-status/72842>
+- [Employment and Unemployment in ZIP Code 72843 (Hector, AR): 3.0% Unemployed](employment-status-72843.md) — source: <https://www.aptologia.com/us/studies/employment-status/72843>
+- [Employment and Unemployment in ZIP Code 72845 (Knoxville, AR): 2.0% Unemployed](employment-status-72845.md) — source: <https://www.aptologia.com/us/studies/employment-status/72845>
+- [Employment and Unemployment in ZIP Code 72846 (Lamar, AR): 0.6% Unemployed](employment-status-72846.md) — source: <https://www.aptologia.com/us/studies/employment-status/72846>
+- [Employment and Unemployment in ZIP Code 72851 (New Blaine, AR)](employment-status-72851.md) — source: <https://www.aptologia.com/us/studies/employment-status/72851>
+- [Employment and Unemployment in ZIP Code 72904 (Fort Smith, AR)](employment-status-72904.md) — source: <https://www.aptologia.com/us/studies/employment-status/72904>
+- [Employment and Unemployment in ZIP Code 72921 (Alma, AR): 4.7% Unemployed](employment-status-72921.md) — source: <https://www.aptologia.com/us/studies/employment-status/72921>
+- [Employment and Unemployment in ZIP Code 72927 (Booneville, AR)](employment-status-72927.md) — source: <https://www.aptologia.com/us/studies/employment-status/72927>
+- [Employment and Unemployment in ZIP Code 72944 (Mansfield, AR): 5.6% Unemployed](employment-status-72944.md) — source: <https://www.aptologia.com/us/studies/employment-status/72944>
+- [Employment and Unemployment in ZIP Code 72956 (Van Buren, AR): 4.6% Unemployed](employment-status-72956.md) — source: <https://www.aptologia.com/us/studies/employment-status/72956>
+- [Employment and Unemployment in ZIP Code 72958 (Waldron, AR): 7.2% Unemployed](employment-status-72958.md) — source: <https://www.aptologia.com/us/studies/employment-status/72958>
+- [Employment and Unemployment in ZIP Code 73002 (Alex, OK): 9.3% Unemployed](employment-status-73002.md) — source: <https://www.aptologia.com/us/studies/employment-status/73002>
+- [Employment and Unemployment in ZIP Code 73003 (Edmond, OK): 3.4% Unemployed](employment-status-73003.md) — source: <https://www.aptologia.com/us/studies/employment-status/73003>
+- [Employment and Unemployment in ZIP Code 73005 (Anadarko, OK): 6.5% Unemployed](employment-status-73005.md) — source: <https://www.aptologia.com/us/studies/employment-status/73005>
+- [Employment and Unemployment in ZIP Code 73009 (Binger, OK): 10.6% Unemployed](employment-status-73009.md) — source: <https://www.aptologia.com/us/studies/employment-status/73009>
+- [Employment and Unemployment in ZIP Code 73010 (Blanchard, OK): 7.6% Unemployed](employment-status-73010.md) — source: <https://www.aptologia.com/us/studies/employment-status/73010>
+- [Employment and Unemployment in ZIP Code 73015 (Carnegie, OK): 6.0% Unemployed](employment-status-73015.md) — source: <https://www.aptologia.com/us/studies/employment-status/73015>
+- [Employment and Unemployment in ZIP Code 73016 (Cashion, OK): 2.2% Unemployed](employment-status-73016.md) — source: <https://www.aptologia.com/us/studies/employment-status/73016>
+- [Employment and Unemployment in ZIP Code 73017 (Cement, OK): 6.2% Unemployed](employment-status-73017.md) — source: <https://www.aptologia.com/us/studies/employment-status/73017>
+- [Employment and Unemployment in ZIP Code 73028 (Crescent, OK): 6.5% Unemployed](employment-status-73028.md) — source: <https://www.aptologia.com/us/studies/employment-status/73028>
+- [Employment and Unemployment in ZIP Code 73034 (Edmond, OK): 3.3% Unemployed](employment-status-73034.md) — source: <https://www.aptologia.com/us/studies/employment-status/73034>
+- [Employment and Unemployment in ZIP Code 73038 (Fort Cobb, OK): 2.6% Unemployed](employment-status-73038.md) — source: <https://www.aptologia.com/us/studies/employment-status/73038>
+- [Employment and Unemployment in ZIP Code 73040 (Geary, OK): 9.2% Unemployed](employment-status-73040.md) — source: <https://www.aptologia.com/us/studies/employment-status/73040>
+- [Employment and Unemployment in ZIP Code 73042 (Gracemont, OK)](employment-status-73042.md) — source: <https://www.aptologia.com/us/studies/employment-status/73042>
+- [Employment and Unemployment in ZIP Code 73045 (Harrah, OK): 1.9% Unemployed](employment-status-73045.md) — source: <https://www.aptologia.com/us/studies/employment-status/73045>
+- [Employment and Unemployment in ZIP Code 73048 (Hydro, OK): 5.3% Unemployed](employment-status-73048.md) — source: <https://www.aptologia.com/us/studies/employment-status/73048>
+- [Employment and Unemployment in ZIP Code 73050 (Langston, OK): 13.7% Unemployed](employment-status-73050.md) — source: <https://www.aptologia.com/us/studies/employment-status/73050>
+- [Employment and Unemployment in ZIP Code 73053 (Lookeba, OK): 4.3% Unemployed](employment-status-73053.md) — source: <https://www.aptologia.com/us/studies/employment-status/73053>
+- [Employment and Unemployment in ZIP Code 73054 (Luther, OK): 1.9% Unemployed](employment-status-73054.md) — source: <https://www.aptologia.com/us/studies/employment-status/73054>
+- [Employment and Unemployment in ZIP Code 73059 (Minco, OK): 4.9% Unemployed](employment-status-73059.md) — source: <https://www.aptologia.com/us/studies/employment-status/73059>
+- [Employment and Unemployment in ZIP Code 73061 (Morrison, OK): 1.5% Unemployed](employment-status-73061.md) — source: <https://www.aptologia.com/us/studies/employment-status/73061>
+- [Employment and Unemployment in ZIP Code 73062 (Mountain View, OK)](employment-status-73062.md) — source: <https://www.aptologia.com/us/studies/employment-status/73062>
+- [Employment and Unemployment in ZIP Code 73063 (Mulhall, OK): 1.2% Unemployed](employment-status-73063.md) — source: <https://www.aptologia.com/us/studies/employment-status/73063>
+- [Employment and Unemployment in ZIP Code 73069 (Norman, OK): 3.6% Unemployed](employment-status-73069.md) — source: <https://www.aptologia.com/us/studies/employment-status/73069>
+- [Employment and Unemployment in ZIP Code 73075 (Pauls Valley, OK)](employment-status-73075.md) — source: <https://www.aptologia.com/us/studies/employment-status/73075>
+- [Employment and Unemployment in ZIP Code 73077 (Perry, OK): 1.1% Unemployed](employment-status-73077.md) — source: <https://www.aptologia.com/us/studies/employment-status/73077>
+- [Employment and Unemployment in ZIP Code 73086 (Sulphur, OK): 1.6% Unemployed](employment-status-73086.md) — source: <https://www.aptologia.com/us/studies/employment-status/73086>
+- [Employment and Unemployment in ZIP Code 73095 (Wayne, OK): 3.0% Unemployed](employment-status-73095.md) — source: <https://www.aptologia.com/us/studies/employment-status/73095>
+- [Employment and Unemployment in ZIP Code 73096 (Weatherford, OK)](employment-status-73096.md) — source: <https://www.aptologia.com/us/studies/employment-status/73096>
+- [Employment and Unemployment in ZIP Code 73102 (Oklahoma City, OK)](employment-status-73102.md) — source: <https://www.aptologia.com/us/studies/employment-status/73102>
+- [Employment and Unemployment in ZIP Code 73110 (Oklahoma City, OK)](employment-status-73110.md) — source: <https://www.aptologia.com/us/studies/employment-status/73110>
+- [Employment and Unemployment in ZIP Code 73111 (Oklahoma City, OK)](employment-status-73111.md) — source: <https://www.aptologia.com/us/studies/employment-status/73111>
+- [Employment and Unemployment in ZIP Code 73114 (Oklahoma City, OK)](employment-status-73114.md) — source: <https://www.aptologia.com/us/studies/employment-status/73114>
+- [Employment and Unemployment in ZIP Code 73118 (Oklahoma City, OK)](employment-status-73118.md) — source: <https://www.aptologia.com/us/studies/employment-status/73118>
+- [Employment and Unemployment in ZIP Code 73134 (Oklahoma City, OK)](employment-status-73134.md) — source: <https://www.aptologia.com/us/studies/employment-status/73134>
+- [Employment and Unemployment in ZIP Code 73160 (Oklahoma City, OK)](employment-status-73160.md) — source: <https://www.aptologia.com/us/studies/employment-status/73160>
+- [Employment and Unemployment in ZIP Code 73169 (Oklahoma City, OK)](employment-status-73169.md) — source: <https://www.aptologia.com/us/studies/employment-status/73169>
+- [Employment and Unemployment in ZIP Code 73173 (Oklahoma City, OK)](employment-status-73173.md) — source: <https://www.aptologia.com/us/studies/employment-status/73173>
+- [Employment and Unemployment in ZIP Code 73438 (Healdton, OK): 6.5% Unemployed](employment-status-73438.md) — source: <https://www.aptologia.com/us/studies/employment-status/73438>
+- [Employment and Unemployment in ZIP Code 73443 (Lone Grove, OK)](employment-status-73443.md) — source: <https://www.aptologia.com/us/studies/employment-status/73443>
+- [Employment and Unemployment in ZIP Code 73446 (Madill, OK): 4.8% Unemployed](employment-status-73446.md) — source: <https://www.aptologia.com/us/studies/employment-status/73446>
+- [Employment and Unemployment in ZIP Code 73447 (Mannsville, OK)](employment-status-73447.md) — source: <https://www.aptologia.com/us/studies/employment-status/73447>
+- [Employment and Unemployment in ZIP Code 73448 (Marietta, OK): 3.6% Unemployed](employment-status-73448.md) — source: <https://www.aptologia.com/us/studies/employment-status/73448>
+- [Employment and Unemployment in ZIP Code 73449 (Mead, OK): 12.3% Unemployed](employment-status-73449.md) — source: <https://www.aptologia.com/us/studies/employment-status/73449>
+- [Employment and Unemployment in ZIP Code 73456 (Ringling, OK): 4.7% Unemployed](employment-status-73456.md) — source: <https://www.aptologia.com/us/studies/employment-status/73456>
+- [Employment and Unemployment in ZIP Code 73458 (Springer, OK): 5.7% Unemployed](employment-status-73458.md) — source: <https://www.aptologia.com/us/studies/employment-status/73458>
+- [Employment and Unemployment in ZIP Code 73481 (Ratliff City, OK)](employment-status-73481.md) — source: <https://www.aptologia.com/us/studies/employment-status/73481>
+- [Employment and Unemployment in ZIP Code 73503 (Fort Sill, OK): 6.2% Unemployed](employment-status-73503.md) — source: <https://www.aptologia.com/us/studies/employment-status/73503>
+- [Employment and Unemployment in ZIP Code 73521 (Altus, OK): 6.1% Unemployed](employment-status-73521.md) — source: <https://www.aptologia.com/us/studies/employment-status/73521>
+- [Employment and Unemployment in ZIP Code 73542 (Frederick, OK): 6.7% Unemployed](employment-status-73542.md) — source: <https://www.aptologia.com/us/studies/employment-status/73542>
+- [Employment and Unemployment in ZIP Code 73554 (Mangum, OK): 9.9% Unemployed](employment-status-73554.md) — source: <https://www.aptologia.com/us/studies/employment-status/73554>
+- [Employment and Unemployment in ZIP Code 73565 (Ryan, OK): 4.8% Unemployed](employment-status-73565.md) — source: <https://www.aptologia.com/us/studies/employment-status/73565>
+- [Employment and Unemployment in ZIP Code 73566 (Snyder, OK): 2.0% Unemployed](employment-status-73566.md) — source: <https://www.aptologia.com/us/studies/employment-status/73566>
+- [Employment and Unemployment in ZIP Code 73570 (Tipton, OK): 3.2% Unemployed](employment-status-73570.md) — source: <https://www.aptologia.com/us/studies/employment-status/73570>
+- [Employment and Unemployment in ZIP Code 73573 (Waurika, OK): 5.3% Unemployed](employment-status-73573.md) — source: <https://www.aptologia.com/us/studies/employment-status/73573>
+- [Employment and Unemployment in ZIP Code 73639 (Custer City, OK)](employment-status-73639.md) — source: <https://www.aptologia.com/us/studies/employment-status/73639>
+- [Employment and Unemployment in ZIP Code 73644 (Elk City, OK): 6.8% Unemployed](employment-status-73644.md) — source: <https://www.aptologia.com/us/studies/employment-status/73644>
+- [Employment and Unemployment in ZIP Code 73654 (Leedey, OK): 4.4% Unemployed](employment-status-73654.md) — source: <https://www.aptologia.com/us/studies/employment-status/73654>
+- [Employment and Unemployment in ZIP Code 73661 (Rocky, OK): 8.0% Unemployed](employment-status-73661.md) — source: <https://www.aptologia.com/us/studies/employment-status/73661>
+- [Employment and Unemployment in ZIP Code 73663 (Seiling, OK): 0.0% Unemployed](employment-status-73663.md) — source: <https://www.aptologia.com/us/studies/employment-status/73663>
+- [Employment and Unemployment in ZIP Code 73717 (Alva, OK): 4.8% Unemployed](employment-status-73717.md) — source: <https://www.aptologia.com/us/studies/employment-status/73717>
+- [Employment and Unemployment in ZIP Code 73728 (Cherokee, OK): 5.0% Unemployed](employment-status-73728.md) — source: <https://www.aptologia.com/us/studies/employment-status/73728>
+- [Employment and Unemployment in ZIP Code 73737 (Fairview, OK): 3.6% Unemployed](employment-status-73737.md) — source: <https://www.aptologia.com/us/studies/employment-status/73737>
+- [Employment and Unemployment in ZIP Code 73762 (Okarche, OK): 1.9% Unemployed](employment-status-73762.md) — source: <https://www.aptologia.com/us/studies/employment-status/73762>
+- [Employment and Unemployment in ZIP Code 73773 (Waukomis, OK): 2.6% Unemployed](employment-status-73773.md) — source: <https://www.aptologia.com/us/studies/employment-status/73773>
+- [Employment and Unemployment in ZIP Code 73832 (Arnett, OK): 8.7% Unemployed](employment-status-73832.md) — source: <https://www.aptologia.com/us/studies/employment-status/73832>
+- [Employment and Unemployment in ZIP Code 73843 (Gage, OK): 1.0% Unemployed](employment-status-73843.md) — source: <https://www.aptologia.com/us/studies/employment-status/73843>
+- [Employment and Unemployment in ZIP Code 73852 (Mooreland, OK): 0.3% Unemployed](employment-status-73852.md) — source: <https://www.aptologia.com/us/studies/employment-status/73852>
+- [Employment and Unemployment in ZIP Code 73859 (Vici, OK): 2.1% Unemployed](employment-status-73859.md) — source: <https://www.aptologia.com/us/studies/employment-status/73859>
+- [Employment and Unemployment in ZIP Code 73932 (Beaver, OK): 0.7% Unemployed](employment-status-73932.md) — source: <https://www.aptologia.com/us/studies/employment-status/73932>
+- [Employment and Unemployment in ZIP Code 73938 (Forgan, OK): 2.7% Unemployed](employment-status-73938.md) — source: <https://www.aptologia.com/us/studies/employment-status/73938>
+- [Employment and Unemployment in ZIP Code 73949 (Texhoma, OK): 1.9% Unemployed](employment-status-73949.md) — source: <https://www.aptologia.com/us/studies/employment-status/73949>
+- [Employment and Unemployment in ZIP Code 73951 (Tyrone, OK): 12.2% Unemployed](employment-status-73951.md) — source: <https://www.aptologia.com/us/studies/employment-status/73951>
+- [Employment and Unemployment in ZIP Code 74002 (Barnsdall, OK): 6.5% Unemployed](employment-status-74002.md) — source: <https://www.aptologia.com/us/studies/employment-status/74002>
+- [Employment and Unemployment in ZIP Code 74003 (Bartlesville, OK)](employment-status-74003.md) — source: <https://www.aptologia.com/us/studies/employment-status/74003>
+- [Employment and Unemployment in ZIP Code 74016 (Chelsea, OK): 10.3% Unemployed](employment-status-74016.md) — source: <https://www.aptologia.com/us/studies/employment-status/74016>
+- [Employment and Unemployment in ZIP Code 74020 (Cleveland, OK): 3.3% Unemployed](employment-status-74020.md) — source: <https://www.aptologia.com/us/studies/employment-status/74020>
+- [Employment and Unemployment in ZIP Code 74021 (Collinsville, OK)](employment-status-74021.md) — source: <https://www.aptologia.com/us/studies/employment-status/74021>
+- [Employment and Unemployment in ZIP Code 74027 (Delaware, OK): 4.3% Unemployed](employment-status-74027.md) — source: <https://www.aptologia.com/us/studies/employment-status/74027>
+- [Employment and Unemployment in ZIP Code 74028 (Depew, OK): 2.5% Unemployed](employment-status-74028.md) — source: <https://www.aptologia.com/us/studies/employment-status/74028>
+- [Employment and Unemployment in ZIP Code 74033 (Glenpool, OK): 2.8% Unemployed](employment-status-74033.md) — source: <https://www.aptologia.com/us/studies/employment-status/74033>
+- [Employment and Unemployment in ZIP Code 74035 (Hominy, OK): 8.4% Unemployed](employment-status-74035.md) — source: <https://www.aptologia.com/us/studies/employment-status/74035>
+- [Employment and Unemployment in ZIP Code 74047 (Mounds, OK): 6.4% Unemployed](employment-status-74047.md) — source: <https://www.aptologia.com/us/studies/employment-status/74047>
+- [Employment and Unemployment in ZIP Code 74053 (Oologah, OK): 6.5% Unemployed](employment-status-74053.md) — source: <https://www.aptologia.com/us/studies/employment-status/74053>
+- [Employment and Unemployment in ZIP Code 74054 (Osage, OK): 6.9% Unemployed](employment-status-74054.md) — source: <https://www.aptologia.com/us/studies/employment-status/74054>
+- [Employment and Unemployment in ZIP Code 74056 (Pawhuska, OK): 3.2% Unemployed](employment-status-74056.md) — source: <https://www.aptologia.com/us/studies/employment-status/74056>
+- [Employment and Unemployment in ZIP Code 74059 (Perkins, OK): 2.6% Unemployed](employment-status-74059.md) — source: <https://www.aptologia.com/us/studies/employment-status/74059>
+- [Employment and Unemployment in ZIP Code 74061 (Ramona, OK): 7.7% Unemployed](employment-status-74061.md) — source: <https://www.aptologia.com/us/studies/employment-status/74061>
+- [Employment and Unemployment in ZIP Code 74062 (Ripley, OK): 5.7% Unemployed](employment-status-74062.md) — source: <https://www.aptologia.com/us/studies/employment-status/74062>
+- [Employment and Unemployment in ZIP Code 74066 (Sapulpa, OK): 3.3% Unemployed](employment-status-74066.md) — source: <https://www.aptologia.com/us/studies/employment-status/74066>
+- [Employment and Unemployment in ZIP Code 74070 (Skiatook, OK): 4.6% Unemployed](employment-status-74070.md) — source: <https://www.aptologia.com/us/studies/employment-status/74070>
+- [Employment and Unemployment in ZIP Code 74072 (S Coffeyville, OK)](employment-status-74072.md) — source: <https://www.aptologia.com/us/studies/employment-status/74072>
+- [Employment and Unemployment in ZIP Code 74073 (Sperry, OK): 5.9% Unemployed](employment-status-74073.md) — source: <https://www.aptologia.com/us/studies/employment-status/74073>
+- [Employment and Unemployment in ZIP Code 74075 (Stillwater, OK)](employment-status-74075.md) — source: <https://www.aptologia.com/us/studies/employment-status/74075>
+- [Employment and Unemployment in ZIP Code 74083 (Wann, OK): 2.8% Unemployed](employment-status-74083.md) — source: <https://www.aptologia.com/us/studies/employment-status/74083>
+- [Employment and Unemployment in ZIP Code 74085 (Yale, OK): 3.7% Unemployed](employment-status-74085.md) — source: <https://www.aptologia.com/us/studies/employment-status/74085>
+- [Employment and Unemployment in ZIP Code 74107 (Tulsa, OK): 7.9% Unemployed](employment-status-74107.md) — source: <https://www.aptologia.com/us/studies/employment-status/74107>
+- [Employment and Unemployment in ZIP Code 74112 (Tulsa, OK): 5.4% Unemployed](employment-status-74112.md) — source: <https://www.aptologia.com/us/studies/employment-status/74112>
+- [Employment and Unemployment in ZIP Code 74114 (Tulsa, OK): 4.1% Unemployed](employment-status-74114.md) — source: <https://www.aptologia.com/us/studies/employment-status/74114>
+- [Employment and Unemployment in ZIP Code 74116 (Tulsa, OK): 10.4% Unemployed](employment-status-74116.md) — source: <https://www.aptologia.com/us/studies/employment-status/74116>
+- [Employment and Unemployment in ZIP Code 74120 (Tulsa, OK): 4.0% Unemployed](employment-status-74120.md) — source: <https://www.aptologia.com/us/studies/employment-status/74120>
+- [Employment and Unemployment in ZIP Code 74127 (Tulsa, OK): 7.0% Unemployed](employment-status-74127.md) — source: <https://www.aptologia.com/us/studies/employment-status/74127>
+- [Employment and Unemployment in ZIP Code 74128 (Tulsa, OK): 6.7% Unemployed](employment-status-74128.md) — source: <https://www.aptologia.com/us/studies/employment-status/74128>
+- [Employment and Unemployment in ZIP Code 74130 (Tulsa, OK): 10.9% Unemployed](employment-status-74130.md) — source: <https://www.aptologia.com/us/studies/employment-status/74130>
+- [Employment and Unemployment in ZIP Code 74145 (Tulsa, OK): 5.1% Unemployed](employment-status-74145.md) — source: <https://www.aptologia.com/us/studies/employment-status/74145>
+- [Employment and Unemployment in ZIP Code 74331 (Afton, OK): 4.4% Unemployed](employment-status-74331.md) — source: <https://www.aptologia.com/us/studies/employment-status/74331>
+- [Employment and Unemployment in ZIP Code 74332 (Big Cabin, OK): 6.5% Unemployed](employment-status-74332.md) — source: <https://www.aptologia.com/us/studies/employment-status/74332>
+- [Employment and Unemployment in ZIP Code 74339 (Commerce, OK): 2.9% Unemployed](employment-status-74339.md) — source: <https://www.aptologia.com/us/studies/employment-status/74339>
+- [Employment and Unemployment in ZIP Code 74347 (Kansas, OK): 1.7% Unemployed](employment-status-74347.md) — source: <https://www.aptologia.com/us/studies/employment-status/74347>
+- [Employment and Unemployment in ZIP Code 74352 (Locust Grove, OK)](employment-status-74352.md) — source: <https://www.aptologia.com/us/studies/employment-status/74352>
+- [Employment and Unemployment in ZIP Code 74354 (Miami, OK): 2.6% Unemployed](employment-status-74354.md) — source: <https://www.aptologia.com/us/studies/employment-status/74354>
+- [Employment and Unemployment in ZIP Code 74361 (Pryor, OK): 7.2% Unemployed](employment-status-74361.md) — source: <https://www.aptologia.com/us/studies/employment-status/74361>
+- [Employment and Unemployment in ZIP Code 74364 (Rose, OK): 4.2% Unemployed](employment-status-74364.md) — source: <https://www.aptologia.com/us/studies/employment-status/74364>
+- [Employment and Unemployment in ZIP Code 74421 (Beggs, OK): 5.7% Unemployed](employment-status-74421.md) — source: <https://www.aptologia.com/us/studies/employment-status/74421>
+- [Employment and Unemployment in ZIP Code 74423 (Braggs, OK): 1.8% Unemployed](employment-status-74423.md) — source: <https://www.aptologia.com/us/studies/employment-status/74423>
+- [Employment and Unemployment in ZIP Code 74425 (Canadian, OK): 0.6% Unemployed](employment-status-74425.md) — source: <https://www.aptologia.com/us/studies/employment-status/74425>
+- [Employment and Unemployment in ZIP Code 74428 (Council Hill, OK)](employment-status-74428.md) — source: <https://www.aptologia.com/us/studies/employment-status/74428>
+- [Employment and Unemployment in ZIP Code 74429 (Coweta, OK): 4.5% Unemployed](employment-status-74429.md) — source: <https://www.aptologia.com/us/studies/employment-status/74429>
+- [Employment and Unemployment in ZIP Code 74431 (Dewar, OK): 11.4% Unemployed](employment-status-74431.md) — source: <https://www.aptologia.com/us/studies/employment-status/74431>
+- [Employment and Unemployment in ZIP Code 74435 (Gore, OK): 8.8% Unemployed](employment-status-74435.md) — source: <https://www.aptologia.com/us/studies/employment-status/74435>
+- [Employment and Unemployment in ZIP Code 74437 (Henryetta, OK): 8.1% Unemployed](employment-status-74437.md) — source: <https://www.aptologia.com/us/studies/employment-status/74437>
+- [Employment and Unemployment in ZIP Code 74445 (Morris, OK): 4.8% Unemployed](employment-status-74445.md) — source: <https://www.aptologia.com/us/studies/employment-status/74445>
+- [Employment and Unemployment in ZIP Code 74450 (Oktaha, OK): 6.3% Unemployed](employment-status-74450.md) — source: <https://www.aptologia.com/us/studies/employment-status/74450>
+- [Employment and Unemployment in ZIP Code 74454 (Porter, OK): 4.8% Unemployed](employment-status-74454.md) — source: <https://www.aptologia.com/us/studies/employment-status/74454>
+- [Employment and Unemployment in ZIP Code 74463 (Taft, OK): 2.7% Unemployed](employment-status-74463.md) — source: <https://www.aptologia.com/us/studies/employment-status/74463>
+- [Employment and Unemployment in ZIP Code 74469 (Warner, OK): 5.8% Unemployed](employment-status-74469.md) — source: <https://www.aptologia.com/us/studies/employment-status/74469>
+- [Employment and Unemployment in ZIP Code 74501 (Mcalester, OK): 6.0% Unemployed](employment-status-74501.md) — source: <https://www.aptologia.com/us/studies/employment-status/74501>
+- [Employment and Unemployment in ZIP Code 74523 (Antlers, OK): 5.4% Unemployed](employment-status-74523.md) — source: <https://www.aptologia.com/us/studies/employment-status/74523>
+- [Employment and Unemployment in ZIP Code 74536 (Clayton, OK): 7.1% Unemployed](employment-status-74536.md) — source: <https://www.aptologia.com/us/studies/employment-status/74536>
+- [Employment and Unemployment in ZIP Code 74562 (Rattan, OK): 2.0% Unemployed](employment-status-74562.md) — source: <https://www.aptologia.com/us/studies/employment-status/74562>
+- [Employment and Unemployment in ZIP Code 74570 (Stuart, OK): 3.9% Unemployed](employment-status-74570.md) — source: <https://www.aptologia.com/us/studies/employment-status/74570>
+- [Employment and Unemployment in ZIP Code 74571 (Talihina, OK): 6.5% Unemployed](employment-status-74571.md) — source: <https://www.aptologia.com/us/studies/employment-status/74571>
+- [Employment and Unemployment in ZIP Code 74572 (Tupelo, OK): 3.6% Unemployed](employment-status-74572.md) — source: <https://www.aptologia.com/us/studies/employment-status/74572>
+- [Employment and Unemployment in ZIP Code 74604 (Ponca City, OK)](employment-status-74604.md) — source: <https://www.aptologia.com/us/studies/employment-status/74604>
+- [Employment and Unemployment in ZIP Code 74631 (Blackwell, OK): 5.5% Unemployed](employment-status-74631.md) — source: <https://www.aptologia.com/us/studies/employment-status/74631>
+- [Employment and Unemployment in ZIP Code 74647 (Newkirk, OK): 3.3% Unemployed](employment-status-74647.md) — source: <https://www.aptologia.com/us/studies/employment-status/74647>
+- [Employment and Unemployment in ZIP Code 74759 (Soper, OK): 5.4% Unemployed](employment-status-74759.md) — source: <https://www.aptologia.com/us/studies/employment-status/74759>
+- [Employment and Unemployment in ZIP Code 74832 (Carney, OK): 3.3% Unemployed](employment-status-74832.md) — source: <https://www.aptologia.com/us/studies/employment-status/74832>
+- [Employment and Unemployment in ZIP Code 74834 (Chandler, OK): 2.3% Unemployed](employment-status-74834.md) — source: <https://www.aptologia.com/us/studies/employment-status/74834>
+- [Employment and Unemployment in ZIP Code 74854 (Maud, OK): 1.8% Unemployed](employment-status-74854.md) — source: <https://www.aptologia.com/us/studies/employment-status/74854>
+- [Employment and Unemployment in ZIP Code 74881 (Wellston, OK): 3.7% Unemployed](employment-status-74881.md) — source: <https://www.aptologia.com/us/studies/employment-status/74881>
+- [Employment and Unemployment in ZIP Code 74901 (Arkoma, OK): 7.8% Unemployed](employment-status-74901.md) — source: <https://www.aptologia.com/us/studies/employment-status/74901>
+- [Employment and Unemployment in ZIP Code 74932 (Cameron, OK): 3.8% Unemployed](employment-status-74932.md) — source: <https://www.aptologia.com/us/studies/employment-status/74932>
+- [Employment and Unemployment in ZIP Code 74936 (Gans, OK): 6.2% Unemployed](employment-status-74936.md) — source: <https://www.aptologia.com/us/studies/employment-status/74936>
+- [Employment and Unemployment in ZIP Code 74941 (Keota, OK): 7.0% Unemployed](employment-status-74941.md) — source: <https://www.aptologia.com/us/studies/employment-status/74941>
+- [Employment and Unemployment in ZIP Code 74948 (Muldrow, OK): 3.6% Unemployed](employment-status-74948.md) — source: <https://www.aptologia.com/us/studies/employment-status/74948>
+- [Employment and Unemployment in ZIP Code 74951 (Panama, OK): 5.7% Unemployed](employment-status-74951.md) — source: <https://www.aptologia.com/us/studies/employment-status/74951>
+- [Employment and Unemployment in ZIP Code 74956 (Shady Point, OK)](employment-status-74956.md) — source: <https://www.aptologia.com/us/studies/employment-status/74956>
+- [Employment and Unemployment in ZIP Code 74957 (Smithville, OK)](employment-status-74957.md) — source: <https://www.aptologia.com/us/studies/employment-status/74957>
+- [Employment and Unemployment in ZIP Code 74959 (Spiro, OK): 4.2% Unemployed](employment-status-74959.md) — source: <https://www.aptologia.com/us/studies/employment-status/74959>
+- [Employment and Unemployment in ZIP Code 74960 (Stilwell, OK): 6.1% Unemployed](employment-status-74960.md) — source: <https://www.aptologia.com/us/studies/employment-status/74960>
+- [Employment and Unemployment in ZIP Code 75009 (Celina, TX): 3.5% Unemployed](employment-status-75009.md) — source: <https://www.aptologia.com/us/studies/employment-status/75009>
+- [Employment and Unemployment in ZIP Code 75013 (Allen, TX): 3.7% Unemployed](employment-status-75013.md) — source: <https://www.aptologia.com/us/studies/employment-status/75013>
+- [Employment and Unemployment in ZIP Code 75019 (Coppell, TX): 2.6% Unemployed](employment-status-75019.md) — source: <https://www.aptologia.com/us/studies/employment-status/75019>
+- [Employment and Unemployment in ZIP Code 75020 (Denison, TX): 4.8% Unemployed](employment-status-75020.md) — source: <https://www.aptologia.com/us/studies/employment-status/75020>
+- [Employment and Unemployment in ZIP Code 75028 (Flower Mound, TX)](employment-status-75028.md) — source: <https://www.aptologia.com/us/studies/employment-status/75028>
+- [Employment and Unemployment in ZIP Code 75033 (Frisco, TX): 4.9% Unemployed](employment-status-75033.md) — source: <https://www.aptologia.com/us/studies/employment-status/75033>
+- [Employment and Unemployment in ZIP Code 75034 (Frisco, TX): 5.0% Unemployed](employment-status-75034.md) — source: <https://www.aptologia.com/us/studies/employment-status/75034>
+- [Employment and Unemployment in ZIP Code 75038 (Irving, TX): 4.0% Unemployed](employment-status-75038.md) — source: <https://www.aptologia.com/us/studies/employment-status/75038>
+- [Employment and Unemployment in ZIP Code 75048 (Sachse, TX): 5.4% Unemployed](employment-status-75048.md) — source: <https://www.aptologia.com/us/studies/employment-status/75048>
+- [Employment and Unemployment in ZIP Code 75050 (Grand Prairie, TX)](employment-status-75050.md) — source: <https://www.aptologia.com/us/studies/employment-status/75050>
+- [Employment and Unemployment in ZIP Code 75052 (Grand Prairie, TX)](employment-status-75052.md) — source: <https://www.aptologia.com/us/studies/employment-status/75052>
+- [Employment and Unemployment in ZIP Code 75062 (Irving, TX): 3.5% Unemployed](employment-status-75062.md) — source: <https://www.aptologia.com/us/studies/employment-status/75062>
+- [Employment and Unemployment in ZIP Code 75065 (Lake Dallas, TX)](employment-status-75065.md) — source: <https://www.aptologia.com/us/studies/employment-status/75065>
+- [Employment and Unemployment in ZIP Code 75069 (Mckinney, TX): 3.4% Unemployed](employment-status-75069.md) — source: <https://www.aptologia.com/us/studies/employment-status/75069>
+- [Employment and Unemployment in ZIP Code 75072 (Mckinney, TX): 3.8% Unemployed](employment-status-75072.md) — source: <https://www.aptologia.com/us/studies/employment-status/75072>
+- [Employment and Unemployment in ZIP Code 75076 (Pottsboro, TX): 5.5% Unemployed](employment-status-75076.md) — source: <https://www.aptologia.com/us/studies/employment-status/75076>
+- [Employment and Unemployment in ZIP Code 75092 (Sherman, TX): 2.6% Unemployed](employment-status-75092.md) — source: <https://www.aptologia.com/us/studies/employment-status/75092>
+- [Employment and Unemployment in ZIP Code 75098 (Wylie, TX): 3.9% Unemployed](employment-status-75098.md) — source: <https://www.aptologia.com/us/studies/employment-status/75098>
+- [Employment and Unemployment in ZIP Code 75101 (Bardwell, TX): 9.5% Unemployed](employment-status-75101.md) — source: <https://www.aptologia.com/us/studies/employment-status/75101>
+- [Employment and Unemployment in ZIP Code 75103 (Canton, TX): 1.4% Unemployed](employment-status-75103.md) — source: <https://www.aptologia.com/us/studies/employment-status/75103>
+- [Employment and Unemployment in ZIP Code 75104 (Cedar Hill, TX)](employment-status-75104.md) — source: <https://www.aptologia.com/us/studies/employment-status/75104>
+- [Employment and Unemployment in ZIP Code 75116 (Duncanville, TX)](employment-status-75116.md) — source: <https://www.aptologia.com/us/studies/employment-status/75116>
+- [Employment and Unemployment in ZIP Code 75125 (Ferris, TX): 3.7% Unemployed](employment-status-75125.md) — source: <https://www.aptologia.com/us/studies/employment-status/75125>
+- [Employment and Unemployment in ZIP Code 75127 (Fruitvale, TX): 2.0% Unemployed](employment-status-75127.md) — source: <https://www.aptologia.com/us/studies/employment-status/75127>
+- [Employment and Unemployment in ZIP Code 75141 (Hutchins, TX): 2.5% Unemployed](employment-status-75141.md) — source: <https://www.aptologia.com/us/studies/employment-status/75141>
+- [Employment and Unemployment in ZIP Code 75147 (Mabank, TX): 3.8% Unemployed](employment-status-75147.md) — source: <https://www.aptologia.com/us/studies/employment-status/75147>
+- [Employment and Unemployment in ZIP Code 75149 (Mesquite, TX): 5.9% Unemployed](employment-status-75149.md) — source: <https://www.aptologia.com/us/studies/employment-status/75149>
+- [Employment and Unemployment in ZIP Code 75152 (Palmer, TX): 5.2% Unemployed](employment-status-75152.md) — source: <https://www.aptologia.com/us/studies/employment-status/75152>
+- [Employment and Unemployment in ZIP Code 75155 (Rice, TX): 0.8% Unemployed](employment-status-75155.md) — source: <https://www.aptologia.com/us/studies/employment-status/75155>
+- [Employment and Unemployment in ZIP Code 75159 (Seagoville, TX)](employment-status-75159.md) — source: <https://www.aptologia.com/us/studies/employment-status/75159>
+- [Employment and Unemployment in ZIP Code 75161 (Terrell, TX): 5.4% Unemployed](employment-status-75161.md) — source: <https://www.aptologia.com/us/studies/employment-status/75161>
+- [Employment and Unemployment in ZIP Code 75164 (Josephine, TX): 0.0% Unemployed](employment-status-75164.md) — source: <https://www.aptologia.com/us/studies/employment-status/75164>
+- [Employment and Unemployment in ZIP Code 75169 (Wills Point, TX)](employment-status-75169.md) — source: <https://www.aptologia.com/us/studies/employment-status/75169>
+- [Employment and Unemployment in ZIP Code 75181 (Mesquite, TX): 3.8% Unemployed](employment-status-75181.md) — source: <https://www.aptologia.com/us/studies/employment-status/75181>
+- [Employment and Unemployment in ZIP Code 75201 (Dallas, TX): 3.7% Unemployed](employment-status-75201.md) — source: <https://www.aptologia.com/us/studies/employment-status/75201>
+- [Employment and Unemployment in ZIP Code 75202 (Dallas, TX): 0.4% Unemployed](employment-status-75202.md) — source: <https://www.aptologia.com/us/studies/employment-status/75202>
+- [Employment and Unemployment in ZIP Code 75204 (Dallas, TX): 4.3% Unemployed](employment-status-75204.md) — source: <https://www.aptologia.com/us/studies/employment-status/75204>
+- [Employment and Unemployment in ZIP Code 75205 (Dallas, TX): 4.2% Unemployed](employment-status-75205.md) — source: <https://www.aptologia.com/us/studies/employment-status/75205>
+- [Employment and Unemployment in ZIP Code 75206 (Dallas, TX): 2.8% Unemployed](employment-status-75206.md) — source: <https://www.aptologia.com/us/studies/employment-status/75206>
+- [Employment and Unemployment in ZIP Code 75210 (Dallas, TX): 5.3% Unemployed](employment-status-75210.md) — source: <https://www.aptologia.com/us/studies/employment-status/75210>
+- [Employment and Unemployment in ZIP Code 75211 (Dallas, TX): 8.3% Unemployed](employment-status-75211.md) — source: <https://www.aptologia.com/us/studies/employment-status/75211>
+- [Employment and Unemployment in ZIP Code 75212 (Dallas, TX): 6.4% Unemployed](employment-status-75212.md) — source: <https://www.aptologia.com/us/studies/employment-status/75212>
+- [Employment and Unemployment in ZIP Code 75215 (Dallas, TX): 8.6% Unemployed](employment-status-75215.md) — source: <https://www.aptologia.com/us/studies/employment-status/75215>
+- [Employment and Unemployment in ZIP Code 75217 (Dallas, TX): 3.7% Unemployed](employment-status-75217.md) — source: <https://www.aptologia.com/us/studies/employment-status/75217>
+- [Employment and Unemployment in ZIP Code 75218 (Dallas, TX): 2.3% Unemployed](employment-status-75218.md) — source: <https://www.aptologia.com/us/studies/employment-status/75218>
+- [Employment and Unemployment in ZIP Code 75219 (Dallas, TX): 3.9% Unemployed](employment-status-75219.md) — source: <https://www.aptologia.com/us/studies/employment-status/75219>
+- [Employment and Unemployment in ZIP Code 75223 (Dallas, TX): 6.9% Unemployed](employment-status-75223.md) — source: <https://www.aptologia.com/us/studies/employment-status/75223>
+- [Employment and Unemployment in ZIP Code 75228 (Dallas, TX): 6.0% Unemployed](employment-status-75228.md) — source: <https://www.aptologia.com/us/studies/employment-status/75228>
+- [Employment and Unemployment in ZIP Code 75232 (Dallas, TX): 4.4% Unemployed](employment-status-75232.md) — source: <https://www.aptologia.com/us/studies/employment-status/75232>
+- [Employment and Unemployment in ZIP Code 75235 (Dallas, TX): 5.5% Unemployed](employment-status-75235.md) — source: <https://www.aptologia.com/us/studies/employment-status/75235>
+- [Employment and Unemployment in ZIP Code 75244 (Dallas, TX): 4.3% Unemployed](employment-status-75244.md) — source: <https://www.aptologia.com/us/studies/employment-status/75244>
+- [Employment and Unemployment in ZIP Code 75252 (Dallas, TX): 4.7% Unemployed](employment-status-75252.md) — source: <https://www.aptologia.com/us/studies/employment-status/75252>
+- [Employment and Unemployment in ZIP Code 75253 (Dallas, TX): 3.2% Unemployed](employment-status-75253.md) — source: <https://www.aptologia.com/us/studies/employment-status/75253>
+- [Employment and Unemployment in ZIP Code 75402 (Greenville, TX)](employment-status-75402.md) — source: <https://www.aptologia.com/us/studies/employment-status/75402>
+- [Employment and Unemployment in ZIP Code 75410 (Alba, TX): 3.6% Unemployed](employment-status-75410.md) — source: <https://www.aptologia.com/us/studies/employment-status/75410>
+- [Employment and Unemployment in ZIP Code 75418 (Bonham, TX): 6.2% Unemployed](employment-status-75418.md) — source: <https://www.aptologia.com/us/studies/employment-status/75418>
+- [Employment and Unemployment in ZIP Code 75422 (Campbell, TX): 6.8% Unemployed](employment-status-75422.md) — source: <https://www.aptologia.com/us/studies/employment-status/75422>
+- [Employment and Unemployment in ZIP Code 75431 (Como, TX): 1.3% Unemployed](employment-status-75431.md) — source: <https://www.aptologia.com/us/studies/employment-status/75431>
+- [Employment and Unemployment in ZIP Code 75436 (Detroit, TX): 8.4% Unemployed](employment-status-75436.md) — source: <https://www.aptologia.com/us/studies/employment-status/75436>
+- [Employment and Unemployment in ZIP Code 75438 (Dodd City, TX): 0.3% Unemployed](employment-status-75438.md) — source: <https://www.aptologia.com/us/studies/employment-status/75438>
+- [Employment and Unemployment in ZIP Code 75447 (Ivanhoe, TX): 4.0% Unemployed](employment-status-75447.md) — source: <https://www.aptologia.com/us/studies/employment-status/75447>
+- [Employment and Unemployment in ZIP Code 75449 (Ladonia, TX): 15.5% Unemployed](employment-status-75449.md) — source: <https://www.aptologia.com/us/studies/employment-status/75449>
+- [Employment and Unemployment in ZIP Code 75453 (Lone Oak, TX): 3.2% Unemployed](employment-status-75453.md) — source: <https://www.aptologia.com/us/studies/employment-status/75453>
+- [Employment and Unemployment in ZIP Code 75454 (Melissa, TX): 4.0% Unemployed](employment-status-75454.md) — source: <https://www.aptologia.com/us/studies/employment-status/75454>
+- [Employment and Unemployment in ZIP Code 75459 (Howe, TX): 1.8% Unemployed](employment-status-75459.md) — source: <https://www.aptologia.com/us/studies/employment-status/75459>
+- [Employment and Unemployment in ZIP Code 75472 (Point, TX): 2.4% Unemployed](employment-status-75472.md) — source: <https://www.aptologia.com/us/studies/employment-status/75472>
+- [Employment and Unemployment in ZIP Code 75476 (Ravenna, TX): 8.2% Unemployed](employment-status-75476.md) — source: <https://www.aptologia.com/us/studies/employment-status/75476>
+- [Employment and Unemployment in ZIP Code 75487 (Talco, TX): 4.0% Unemployed](employment-status-75487.md) — source: <https://www.aptologia.com/us/studies/employment-status/75487>
+- [Employment and Unemployment in ZIP Code 75489 (Tom Bean, TX): 2.4% Unemployed](employment-status-75489.md) — source: <https://www.aptologia.com/us/studies/employment-status/75489>
+- [Employment and Unemployment in ZIP Code 75491 (Whitewright, TX)](employment-status-75491.md) — source: <https://www.aptologia.com/us/studies/employment-status/75491>
+- [Employment and Unemployment in ZIP Code 75494 (Winnsboro, TX): 3.5% Unemployed](employment-status-75494.md) — source: <https://www.aptologia.com/us/studies/employment-status/75494>
+- [Employment and Unemployment in ZIP Code 75495 (Van Alstyne, TX)](employment-status-75495.md) — source: <https://www.aptologia.com/us/studies/employment-status/75495>
+- [Employment and Unemployment in ZIP Code 75496 (Wolfe City, TX)](employment-status-75496.md) — source: <https://www.aptologia.com/us/studies/employment-status/75496>
+- [Employment and Unemployment in ZIP Code 75501 (Texarkana, TX): 4.6% Unemployed](employment-status-75501.md) — source: <https://www.aptologia.com/us/studies/employment-status/75501>
+- [Employment and Unemployment in ZIP Code 75555 (Bivins, TX): 13.2% Unemployed](employment-status-75555.md) — source: <https://www.aptologia.com/us/studies/employment-status/75555>
+- [Employment and Unemployment in ZIP Code 75556 (Bloomburg, TX)](employment-status-75556.md) — source: <https://www.aptologia.com/us/studies/employment-status/75556>
+- [Employment and Unemployment in ZIP Code 75559 (De Kalb, TX): 3.0% Unemployed](employment-status-75559.md) — source: <https://www.aptologia.com/us/studies/employment-status/75559>
+- [Employment and Unemployment in ZIP Code 75566 (Marietta, TX): 4.8% Unemployed](employment-status-75566.md) — source: <https://www.aptologia.com/us/studies/employment-status/75566>
+- [Employment and Unemployment in ZIP Code 75568 (Naples, TX): 9.0% Unemployed](employment-status-75568.md) — source: <https://www.aptologia.com/us/studies/employment-status/75568>
+- [Employment and Unemployment in ZIP Code 75570 (New Boston, TX)](employment-status-75570.md) — source: <https://www.aptologia.com/us/studies/employment-status/75570>
+- [Employment and Unemployment in ZIP Code 75574 (Simms, TX): 2.8% Unemployed](employment-status-75574.md) — source: <https://www.aptologia.com/us/studies/employment-status/75574>
+- [Employment and Unemployment in ZIP Code 75604 (Longview, TX): 3.1% Unemployed](employment-status-75604.md) — source: <https://www.aptologia.com/us/studies/employment-status/75604>
+- [Employment and Unemployment in ZIP Code 75631 (Beckville, TX): 0.0% Unemployed](employment-status-75631.md) — source: <https://www.aptologia.com/us/studies/employment-status/75631>
+- [Employment and Unemployment in ZIP Code 75633 (Carthage, TX): 3.0% Unemployed](employment-status-75633.md) — source: <https://www.aptologia.com/us/studies/employment-status/75633>
+- [Employment and Unemployment in ZIP Code 75640 (Diana, TX): 3.9% Unemployed](employment-status-75640.md) — source: <https://www.aptologia.com/us/studies/employment-status/75640>
+- [Employment and Unemployment in ZIP Code 75644 (Gilmer, TX): 11.3% Unemployed](employment-status-75644.md) — source: <https://www.aptologia.com/us/studies/employment-status/75644>
+- [Employment and Unemployment in ZIP Code 75645 (Gilmer, TX): 4.3% Unemployed](employment-status-75645.md) — source: <https://www.aptologia.com/us/studies/employment-status/75645>
+- [Employment and Unemployment in ZIP Code 75667 (Laneville, TX): 9.7% Unemployed](employment-status-75667.md) — source: <https://www.aptologia.com/us/studies/employment-status/75667>
+- [Employment and Unemployment in ZIP Code 75668 (Lone Star, TX)](employment-status-75668.md) — source: <https://www.aptologia.com/us/studies/employment-status/75668>
+- [Employment and Unemployment in ZIP Code 75681 (Mount Enterprise, TX)](employment-status-75681.md) — source: <https://www.aptologia.com/us/studies/employment-status/75681>
+- [Employment and Unemployment in ZIP Code 75684 (Overton, TX): 7.1% Unemployed](employment-status-75684.md) — source: <https://www.aptologia.com/us/studies/employment-status/75684>
+- [Employment and Unemployment in ZIP Code 75686 (Pittsburg, TX): 5.6% Unemployed](employment-status-75686.md) — source: <https://www.aptologia.com/us/studies/employment-status/75686>
+- [Employment and Unemployment in ZIP Code 75701 (Tyler, TX): 4.0% Unemployed](employment-status-75701.md) — source: <https://www.aptologia.com/us/studies/employment-status/75701>
+- [Employment and Unemployment in ZIP Code 75706 (Tyler, TX): 1.5% Unemployed](employment-status-75706.md) — source: <https://www.aptologia.com/us/studies/employment-status/75706>
+- [Employment and Unemployment in ZIP Code 75750 (Arp, TX): 9.0% Unemployed](employment-status-75750.md) — source: <https://www.aptologia.com/us/studies/employment-status/75750>
+- [Employment and Unemployment in ZIP Code 75760 (Cushing, TX): 2.2% Unemployed](employment-status-75760.md) — source: <https://www.aptologia.com/us/studies/employment-status/75760>
+- [Employment and Unemployment in ZIP Code 75762 (Flint, TX): 3.9% Unemployed](employment-status-75762.md) — source: <https://www.aptologia.com/us/studies/employment-status/75762>
+- [Employment and Unemployment in ZIP Code 75783 (Quitman, TX): 4.9% Unemployed](employment-status-75783.md) — source: <https://www.aptologia.com/us/studies/employment-status/75783>
+- [Employment and Unemployment in ZIP Code 75801 (Palestine, TX): 7.4% Unemployed](employment-status-75801.md) — source: <https://www.aptologia.com/us/studies/employment-status/75801>
+- [Employment and Unemployment in ZIP Code 75831 (Buffalo, TX): 3.9% Unemployed](employment-status-75831.md) — source: <https://www.aptologia.com/us/studies/employment-status/75831>
+- [Employment and Unemployment in ZIP Code 75835 (Crockett, TX): 8.3% Unemployed](employment-status-75835.md) — source: <https://www.aptologia.com/us/studies/employment-status/75835>
+- [Employment and Unemployment in ZIP Code 75839 (Elkhart, TX): 7.4% Unemployed](employment-status-75839.md) — source: <https://www.aptologia.com/us/studies/employment-status/75839>
+- [Employment and Unemployment in ZIP Code 75845 (Groveton, TX): 9.7% Unemployed](employment-status-75845.md) — source: <https://www.aptologia.com/us/studies/employment-status/75845>
+- [Employment and Unemployment in ZIP Code 75850 (Leona, TX): 0.0% Unemployed](employment-status-75850.md) — source: <https://www.aptologia.com/us/studies/employment-status/75850>
+- [Employment and Unemployment in ZIP Code 75859 (Streetman, TX): 0.2% Unemployed](employment-status-75859.md) — source: <https://www.aptologia.com/us/studies/employment-status/75859>
+- [Employment and Unemployment in ZIP Code 75926 (Apple Springs, TX)](employment-status-75926.md) — source: <https://www.aptologia.com/us/studies/employment-status/75926>
+- [Employment and Unemployment in ZIP Code 75928 (Bon Wier, TX): 31.0% Unemployed](employment-status-75928.md) — source: <https://www.aptologia.com/us/studies/employment-status/75928>
+- [Employment and Unemployment in ZIP Code 75930 (Bronson, TX): 4.2% Unemployed](employment-status-75930.md) — source: <https://www.aptologia.com/us/studies/employment-status/75930>
+- [Employment and Unemployment in ZIP Code 75936 (Chester, TX): 8.2% Unemployed](employment-status-75936.md) — source: <https://www.aptologia.com/us/studies/employment-status/75936>
+- [Employment and Unemployment in ZIP Code 75937 (Chireno, TX): 9.6% Unemployed](employment-status-75937.md) — source: <https://www.aptologia.com/us/studies/employment-status/75937>
+- [Employment and Unemployment in ZIP Code 75949 (Huntington, TX)](employment-status-75949.md) — source: <https://www.aptologia.com/us/studies/employment-status/75949>
+- [Employment and Unemployment in ZIP Code 75951 (Jasper, TX): 13.7% Unemployed](employment-status-75951.md) — source: <https://www.aptologia.com/us/studies/employment-status/75951>
+- [Employment and Unemployment in ZIP Code 75960 (Moscow, TX): 1.3% Unemployed](employment-status-75960.md) — source: <https://www.aptologia.com/us/studies/employment-status/75960>
+- [Employment and Unemployment in ZIP Code 75961 (Nacogdoches, TX)](employment-status-75961.md) — source: <https://www.aptologia.com/us/studies/employment-status/75961>
+- [Employment and Unemployment in ZIP Code 75968 (Pineland, TX): 2.3% Unemployed](employment-status-75968.md) — source: <https://www.aptologia.com/us/studies/employment-status/75968>
+- [Employment and Unemployment in ZIP Code 75974 (Tenaha, TX): 0.8% Unemployed](employment-status-75974.md) — source: <https://www.aptologia.com/us/studies/employment-status/75974>
+- [Employment and Unemployment in ZIP Code 75980 (Zavalla, TX): 14.3% Unemployed](employment-status-75980.md) — source: <https://www.aptologia.com/us/studies/employment-status/75980>
+- [Employment and Unemployment in ZIP Code 76006 (Arlington, TX): 4.4% Unemployed](employment-status-76006.md) — source: <https://www.aptologia.com/us/studies/employment-status/76006>
+- [Employment and Unemployment in ZIP Code 76010 (Arlington, TX): 6.3% Unemployed](employment-status-76010.md) — source: <https://www.aptologia.com/us/studies/employment-status/76010>
+- [Employment and Unemployment in ZIP Code 76012 (Arlington, TX): 3.8% Unemployed](employment-status-76012.md) — source: <https://www.aptologia.com/us/studies/employment-status/76012>
+- [Employment and Unemployment in ZIP Code 76016 (Arlington, TX): 6.8% Unemployed](employment-status-76016.md) — source: <https://www.aptologia.com/us/studies/employment-status/76016>
+- [Employment and Unemployment in ZIP Code 76031 (Cleburne, TX): 3.6% Unemployed](employment-status-76031.md) — source: <https://www.aptologia.com/us/studies/employment-status/76031>
+- [Employment and Unemployment in ZIP Code 76034 (Colleyville, TX)](employment-status-76034.md) — source: <https://www.aptologia.com/us/studies/employment-status/76034>
+- [Employment and Unemployment in ZIP Code 76043 (Glen Rose, TX): 3.9% Unemployed](employment-status-76043.md) — source: <https://www.aptologia.com/us/studies/employment-status/76043>
+- [Employment and Unemployment in ZIP Code 76044 (Godley, TX): 4.5% Unemployed](employment-status-76044.md) — source: <https://www.aptologia.com/us/studies/employment-status/76044>
+- [Employment and Unemployment in ZIP Code 76051 (Grapevine, TX): 4.7% Unemployed](employment-status-76051.md) — source: <https://www.aptologia.com/us/studies/employment-status/76051>
+- [Employment and Unemployment in ZIP Code 76055 (Itasca, TX): 2.0% Unemployed](employment-status-76055.md) — source: <https://www.aptologia.com/us/studies/employment-status/76055>
+- [Employment and Unemployment in ZIP Code 76058 (Joshua, TX): 4.8% Unemployed](employment-status-76058.md) — source: <https://www.aptologia.com/us/studies/employment-status/76058>
+- [Employment and Unemployment in ZIP Code 76060 (Kennedale, TX): 2.0% Unemployed](employment-status-76060.md) — source: <https://www.aptologia.com/us/studies/employment-status/76060>
+- [Employment and Unemployment in ZIP Code 76063 (Mansfield, TX): 3.9% Unemployed](employment-status-76063.md) — source: <https://www.aptologia.com/us/studies/employment-status/76063>
+- [Employment and Unemployment in ZIP Code 76065 (Midlothian, TX)](employment-status-76065.md) — source: <https://www.aptologia.com/us/studies/employment-status/76065>
+- [Employment and Unemployment in ZIP Code 76066 (Millsap, TX): 6.8% Unemployed](employment-status-76066.md) — source: <https://www.aptologia.com/us/studies/employment-status/76066>
+- [Employment and Unemployment in ZIP Code 76071 (Newark, TX): 11.9% Unemployed](employment-status-76071.md) — source: <https://www.aptologia.com/us/studies/employment-status/76071>
+- [Employment and Unemployment in ZIP Code 76078 (Rhome, TX): 4.1% Unemployed](employment-status-76078.md) — source: <https://www.aptologia.com/us/studies/employment-status/76078>
+- [Employment and Unemployment in ZIP Code 76093 (Rio Vista, TX)](employment-status-76093.md) — source: <https://www.aptologia.com/us/studies/employment-status/76093>
+- [Employment and Unemployment in ZIP Code 76103 (Fort Worth, TX)](employment-status-76103.md) — source: <https://www.aptologia.com/us/studies/employment-status/76103>
+- [Employment and Unemployment in ZIP Code 76105 (Fort Worth, TX)](employment-status-76105.md) — source: <https://www.aptologia.com/us/studies/employment-status/76105>
+- [Employment and Unemployment in ZIP Code 76106 (Fort Worth, TX)](employment-status-76106.md) — source: <https://www.aptologia.com/us/studies/employment-status/76106>
+- [Employment and Unemployment in ZIP Code 76107 (Fort Worth, TX)](employment-status-76107.md) — source: <https://www.aptologia.com/us/studies/employment-status/76107>
+- [Employment and Unemployment in ZIP Code 76109 (Fort Worth, TX)](employment-status-76109.md) — source: <https://www.aptologia.com/us/studies/employment-status/76109>
+- [Employment and Unemployment in ZIP Code 76111 (Fort Worth, TX)](employment-status-76111.md) — source: <https://www.aptologia.com/us/studies/employment-status/76111>
+- [Employment and Unemployment in ZIP Code 76114 (Fort Worth, TX)](employment-status-76114.md) — source: <https://www.aptologia.com/us/studies/employment-status/76114>
+- [Employment and Unemployment in ZIP Code 76116 (Fort Worth, TX)](employment-status-76116.md) — source: <https://www.aptologia.com/us/studies/employment-status/76116>
+- [Employment and Unemployment in ZIP Code 76117 (Haltom City, TX)](employment-status-76117.md) — source: <https://www.aptologia.com/us/studies/employment-status/76117>
+- [Employment and Unemployment in ZIP Code 76119 (Fort Worth, TX)](employment-status-76119.md) — source: <https://www.aptologia.com/us/studies/employment-status/76119>
+- [Employment and Unemployment in ZIP Code 76133 (Fort Worth, TX)](employment-status-76133.md) — source: <https://www.aptologia.com/us/studies/employment-status/76133>
+- [Employment and Unemployment in ZIP Code 76164 (Fort Worth, TX)](employment-status-76164.md) — source: <https://www.aptologia.com/us/studies/employment-status/76164>
+- [Employment and Unemployment in ZIP Code 76177 (Fort Worth, TX)](employment-status-76177.md) — source: <https://www.aptologia.com/us/studies/employment-status/76177>
+- [Employment and Unemployment in ZIP Code 76180 (North Richland Hills, TX)](employment-status-76180.md) — source: <https://www.aptologia.com/us/studies/employment-status/76180>
+- [Employment and Unemployment in ZIP Code 76182 (North Richland Hills, TX)](employment-status-76182.md) — source: <https://www.aptologia.com/us/studies/employment-status/76182>
+- [Employment and Unemployment in ZIP Code 76207 (Denton, TX): 5.0% Unemployed](employment-status-76207.md) — source: <https://www.aptologia.com/us/studies/employment-status/76207>
+- [Employment and Unemployment in ZIP Code 76226 (Argyle, TX): 3.1% Unemployed](employment-status-76226.md) — source: <https://www.aptologia.com/us/studies/employment-status/76226>
+- [Employment and Unemployment in ZIP Code 76228 (Bellevue, TX): 2.8% Unemployed](employment-status-76228.md) — source: <https://www.aptologia.com/us/studies/employment-status/76228>
+- [Employment and Unemployment in ZIP Code 76230 (Bowie, TX): 4.3% Unemployed](employment-status-76230.md) — source: <https://www.aptologia.com/us/studies/employment-status/76230>
+- [Employment and Unemployment in ZIP Code 76240 (Gainesville, TX)](employment-status-76240.md) — source: <https://www.aptologia.com/us/studies/employment-status/76240>
+- [Employment and Unemployment in ZIP Code 76245 (Gordonville, TX)](employment-status-76245.md) — source: <https://www.aptologia.com/us/studies/employment-status/76245>
+- [Employment and Unemployment in ZIP Code 76252 (Muenster, TX): 4.2% Unemployed](employment-status-76252.md) — source: <https://www.aptologia.com/us/studies/employment-status/76252>
+- [Employment and Unemployment in ZIP Code 76255 (Nocona, TX): 14.3% Unemployed](employment-status-76255.md) — source: <https://www.aptologia.com/us/studies/employment-status/76255>
+- [Employment and Unemployment in ZIP Code 76265 (Saint Jo, TX): 0.3% Unemployed](employment-status-76265.md) — source: <https://www.aptologia.com/us/studies/employment-status/76265>
+- [Employment and Unemployment in ZIP Code 76273 (Whitesboro, TX)](employment-status-76273.md) — source: <https://www.aptologia.com/us/studies/employment-status/76273>
+- [Employment and Unemployment in ZIP Code 76310 (Wichita Falls, TX)](employment-status-76310.md) — source: <https://www.aptologia.com/us/studies/employment-status/76310>
+- [Employment and Unemployment in ZIP Code 76367 (Iowa Park, TX): 2.9% Unemployed](employment-status-76367.md) — source: <https://www.aptologia.com/us/studies/employment-status/76367>
+- [Employment and Unemployment in ZIP Code 76380 (Seymour, TX): 4.4% Unemployed](employment-status-76380.md) — source: <https://www.aptologia.com/us/studies/employment-status/76380>
+- [Employment and Unemployment in ZIP Code 76384 (Vernon, TX): 9.6% Unemployed](employment-status-76384.md) — source: <https://www.aptologia.com/us/studies/employment-status/76384>
+- [Employment and Unemployment in ZIP Code 76389 (Windthorst, TX)](employment-status-76389.md) — source: <https://www.aptologia.com/us/studies/employment-status/76389>
+- [Employment and Unemployment in ZIP Code 76442 (Comanche, TX): 5.5% Unemployed](employment-status-76442.md) — source: <https://www.aptologia.com/us/studies/employment-status/76442>
+- [Employment and Unemployment in ZIP Code 76444 (De Leon, TX): 6.0% Unemployed](employment-status-76444.md) — source: <https://www.aptologia.com/us/studies/employment-status/76444>
+- [Employment and Unemployment in ZIP Code 76448 (Eastland, TX): 5.7% Unemployed](employment-status-76448.md) — source: <https://www.aptologia.com/us/studies/employment-status/76448>
+- [Employment and Unemployment in ZIP Code 76484 (Palo Pinto, TX)](employment-status-76484.md) — source: <https://www.aptologia.com/us/studies/employment-status/76484>
+- [Employment and Unemployment in ZIP Code 76502 (Temple, TX): 5.5% Unemployed](employment-status-76502.md) — source: <https://www.aptologia.com/us/studies/employment-status/76502>
+- [Employment and Unemployment in ZIP Code 76504 (Temple, TX): 7.8% Unemployed](employment-status-76504.md) — source: <https://www.aptologia.com/us/studies/employment-status/76504>
+- [Employment and Unemployment in ZIP Code 76518 (Buckholts, TX): 3.7% Unemployed](employment-status-76518.md) — source: <https://www.aptologia.com/us/studies/employment-status/76518>
+- [Employment and Unemployment in ZIP Code 76524 (Eddy, TX): 1.1% Unemployed](employment-status-76524.md) — source: <https://www.aptologia.com/us/studies/employment-status/76524>
+- [Employment and Unemployment in ZIP Code 76525 (Evant, TX): 3.4% Unemployed](employment-status-76525.md) — source: <https://www.aptologia.com/us/studies/employment-status/76525>
+- [Employment and Unemployment in ZIP Code 76527 (Florence, TX): 3.5% Unemployed](employment-status-76527.md) — source: <https://www.aptologia.com/us/studies/employment-status/76527>
+- [Employment and Unemployment in ZIP Code 76538 (Jonesboro, TX): 0.3% Unemployed](employment-status-76538.md) — source: <https://www.aptologia.com/us/studies/employment-status/76538>
+- [Employment and Unemployment in ZIP Code 76539 (Kempner, TX): 5.3% Unemployed](employment-status-76539.md) — source: <https://www.aptologia.com/us/studies/employment-status/76539>
+- [Employment and Unemployment in ZIP Code 76542 (Killeen, TX): 9.0% Unemployed](employment-status-76542.md) — source: <https://www.aptologia.com/us/studies/employment-status/76542>
+- [Employment and Unemployment in ZIP Code 76544 (Fort Hood, TX)](employment-status-76544.md) — source: <https://www.aptologia.com/us/studies/employment-status/76544>
+- [Employment and Unemployment in ZIP Code 76548 (Harker Heights, TX)](employment-status-76548.md) — source: <https://www.aptologia.com/us/studies/employment-status/76548>
+- [Employment and Unemployment in ZIP Code 76549 (Killeen, TX): 8.8% Unemployed](employment-status-76549.md) — source: <https://www.aptologia.com/us/studies/employment-status/76549>
+- [Employment and Unemployment in ZIP Code 76554 (Little River Academy, TX)](employment-status-76554.md) — source: <https://www.aptologia.com/us/studies/employment-status/76554>
+- [Employment and Unemployment in ZIP Code 76556 (Milano, TX): 2.6% Unemployed](employment-status-76556.md) — source: <https://www.aptologia.com/us/studies/employment-status/76556>
+- [Employment and Unemployment in ZIP Code 76569 (Rogers, TX): 1.7% Unemployed](employment-status-76569.md) — source: <https://www.aptologia.com/us/studies/employment-status/76569>
+- [Employment and Unemployment in ZIP Code 76634 (Clifton, TX): 2.9% Unemployed](employment-status-76634.md) — source: <https://www.aptologia.com/us/studies/employment-status/76634>
+- [Employment and Unemployment in ZIP Code 76635 (Coolidge, TX): 1.8% Unemployed](employment-status-76635.md) — source: <https://www.aptologia.com/us/studies/employment-status/76635>
+- [Employment and Unemployment in ZIP Code 76636 (Covington, TX): 5.2% Unemployed](employment-status-76636.md) — source: <https://www.aptologia.com/us/studies/employment-status/76636>
+- [Employment and Unemployment in ZIP Code 76638 (Crawford, TX): 2.5% Unemployed](employment-status-76638.md) — source: <https://www.aptologia.com/us/studies/employment-status/76638>
+- [Employment and Unemployment in ZIP Code 76639 (Dawson, TX): 2.4% Unemployed](employment-status-76639.md) — source: <https://www.aptologia.com/us/studies/employment-status/76639>
+- [Employment and Unemployment in ZIP Code 76641 (Frost, TX): 1.3% Unemployed](employment-status-76641.md) — source: <https://www.aptologia.com/us/studies/employment-status/76641>
+- [Employment and Unemployment in ZIP Code 76642 (Groesbeck, TX): 4.3% Unemployed](employment-status-76642.md) — source: <https://www.aptologia.com/us/studies/employment-status/76642>
+- [Employment and Unemployment in ZIP Code 76649 (Iredell, TX): 3.6% Unemployed](employment-status-76649.md) — source: <https://www.aptologia.com/us/studies/employment-status/76649>
+- [Employment and Unemployment in ZIP Code 76652 (Kopperl, TX): 5.7% Unemployed](employment-status-76652.md) — source: <https://www.aptologia.com/us/studies/employment-status/76652>
+- [Employment and Unemployment in ZIP Code 76655 (Lorena, TX): 4.1% Unemployed](employment-status-76655.md) — source: <https://www.aptologia.com/us/studies/employment-status/76655>
+- [Employment and Unemployment in ZIP Code 76656 (Lott, TX): 1.4% Unemployed](employment-status-76656.md) — source: <https://www.aptologia.com/us/studies/employment-status/76656>
+- [Employment and Unemployment in ZIP Code 76661 (Marlin, TX): 12.9% Unemployed](employment-status-76661.md) — source: <https://www.aptologia.com/us/studies/employment-status/76661>
+- [Employment and Unemployment in ZIP Code 76679 (Purdon, TX): 1.1% Unemployed](employment-status-76679.md) — source: <https://www.aptologia.com/us/studies/employment-status/76679>
+- [Employment and Unemployment in ZIP Code 76682 (Riesel, TX): 3.4% Unemployed](employment-status-76682.md) — source: <https://www.aptologia.com/us/studies/employment-status/76682>
+- [Employment and Unemployment in ZIP Code 76687 (Thornton, TX): 6.0% Unemployed](employment-status-76687.md) — source: <https://www.aptologia.com/us/studies/employment-status/76687>
+- [Employment and Unemployment in ZIP Code 76710 (Waco, TX): 4.1% Unemployed](employment-status-76710.md) — source: <https://www.aptologia.com/us/studies/employment-status/76710>
+- [Employment and Unemployment in ZIP Code 76712 (Woodway, TX): 3.1% Unemployed](employment-status-76712.md) — source: <https://www.aptologia.com/us/studies/employment-status/76712>
+- [Employment and Unemployment in ZIP Code 76798 (Waco, TX): 0.0% Unemployed](employment-status-76798.md) — source: <https://www.aptologia.com/us/studies/employment-status/76798>
+- [Employment and Unemployment in ZIP Code 76821 (Ballinger, TX): 7.8% Unemployed](employment-status-76821.md) — source: <https://www.aptologia.com/us/studies/employment-status/76821>
+- [Employment and Unemployment in ZIP Code 76823 (Bangs, TX): 8.1% Unemployed](employment-status-76823.md) — source: <https://www.aptologia.com/us/studies/employment-status/76823>
+- [Employment and Unemployment in ZIP Code 76827 (Brookesmith, TX)](employment-status-76827.md) — source: <https://www.aptologia.com/us/studies/employment-status/76827>
+- [Employment and Unemployment in ZIP Code 76859 (Menard, TX): 5.8% Unemployed](employment-status-76859.md) — source: <https://www.aptologia.com/us/studies/employment-status/76859>
+- [Employment and Unemployment in ZIP Code 76871 (Richland Springs, TX)](employment-status-76871.md) — source: <https://www.aptologia.com/us/studies/employment-status/76871>
+- [Employment and Unemployment in ZIP Code 76872 (Rochelle, TX): 6.2% Unemployed](employment-status-76872.md) — source: <https://www.aptologia.com/us/studies/employment-status/76872>
+- [Employment and Unemployment in ZIP Code 76878 (Santa Anna, TX)](employment-status-76878.md) — source: <https://www.aptologia.com/us/studies/employment-status/76878>
+- [Employment and Unemployment in ZIP Code 76890 (Zephyr, TX): 4.2% Unemployed](employment-status-76890.md) — source: <https://www.aptologia.com/us/studies/employment-status/76890>
+- [Employment and Unemployment in ZIP Code 76901 (San Angelo, TX)](employment-status-76901.md) — source: <https://www.aptologia.com/us/studies/employment-status/76901>
+- [Employment and Unemployment in ZIP Code 76904 (San Angelo, TX)](employment-status-76904.md) — source: <https://www.aptologia.com/us/studies/employment-status/76904>
+- [Employment and Unemployment in ZIP Code 76935 (Christoval, TX)](employment-status-76935.md) — source: <https://www.aptologia.com/us/studies/employment-status/76935>
+- [Employment and Unemployment in ZIP Code 77002 (Houston, TX): 2.3% Unemployed](employment-status-77002.md) — source: <https://www.aptologia.com/us/studies/employment-status/77002>
+- [Employment and Unemployment in ZIP Code 77003 (Houston, TX): 7.1% Unemployed](employment-status-77003.md) — source: <https://www.aptologia.com/us/studies/employment-status/77003>
+- [Employment and Unemployment in ZIP Code 77010 (Houston, TX): 0.0% Unemployed](employment-status-77010.md) — source: <https://www.aptologia.com/us/studies/employment-status/77010>
+- [Employment and Unemployment in ZIP Code 77011 (Houston, TX): 9.6% Unemployed](employment-status-77011.md) — source: <https://www.aptologia.com/us/studies/employment-status/77011>
+- [Employment and Unemployment in ZIP Code 77013 (Houston, TX): 11.5% Unemployed](employment-status-77013.md) — source: <https://www.aptologia.com/us/studies/employment-status/77013>
+- [Employment and Unemployment in ZIP Code 77015 (Houston, TX): 7.2% Unemployed](employment-status-77015.md) — source: <https://www.aptologia.com/us/studies/employment-status/77015>
+- [Employment and Unemployment in ZIP Code 77017 (Houston, TX): 8.5% Unemployed](employment-status-77017.md) — source: <https://www.aptologia.com/us/studies/employment-status/77017>
+- [Employment and Unemployment in ZIP Code 77020 (Houston, TX): 10.8% Unemployed](employment-status-77020.md) — source: <https://www.aptologia.com/us/studies/employment-status/77020>
+- [Employment and Unemployment in ZIP Code 77024 (Houston, TX): 3.5% Unemployed](employment-status-77024.md) — source: <https://www.aptologia.com/us/studies/employment-status/77024>
+- [Employment and Unemployment in ZIP Code 77032 (Houston, TX): 9.4% Unemployed](employment-status-77032.md) — source: <https://www.aptologia.com/us/studies/employment-status/77032>
+- [Employment and Unemployment in ZIP Code 77033 (Houston, TX): 14.7% Unemployed](employment-status-77033.md) — source: <https://www.aptologia.com/us/studies/employment-status/77033>
+- [Employment and Unemployment in ZIP Code 77034 (Houston, TX): 7.3% Unemployed](employment-status-77034.md) — source: <https://www.aptologia.com/us/studies/employment-status/77034>
+- [Employment and Unemployment in ZIP Code 77040 (Houston, TX): 6.6% Unemployed](employment-status-77040.md) — source: <https://www.aptologia.com/us/studies/employment-status/77040>
+- [Employment and Unemployment in ZIP Code 77043 (Houston, TX): 5.5% Unemployed](employment-status-77043.md) — source: <https://www.aptologia.com/us/studies/employment-status/77043>
+- [Employment and Unemployment in ZIP Code 77049 (Houston, TX): 8.4% Unemployed](employment-status-77049.md) — source: <https://www.aptologia.com/us/studies/employment-status/77049>
+- [Employment and Unemployment in ZIP Code 77055 (Houston, TX): 5.8% Unemployed](employment-status-77055.md) — source: <https://www.aptologia.com/us/studies/employment-status/77055>
+- [Employment and Unemployment in ZIP Code 77056 (Houston, TX): 5.4% Unemployed](employment-status-77056.md) — source: <https://www.aptologia.com/us/studies/employment-status/77056>
+- [Employment and Unemployment in ZIP Code 77057 (Houston, TX): 5.7% Unemployed](employment-status-77057.md) — source: <https://www.aptologia.com/us/studies/employment-status/77057>
+- [Employment and Unemployment in ZIP Code 77060 (Houston, TX): 8.8% Unemployed](employment-status-77060.md) — source: <https://www.aptologia.com/us/studies/employment-status/77060>
+- [Employment and Unemployment in ZIP Code 77061 (Houston, TX): 6.0% Unemployed](employment-status-77061.md) — source: <https://www.aptologia.com/us/studies/employment-status/77061>
+- [Employment and Unemployment in ZIP Code 77062 (Houston, TX): 4.5% Unemployed](employment-status-77062.md) — source: <https://www.aptologia.com/us/studies/employment-status/77062>
+- [Employment and Unemployment in ZIP Code 77064 (Houston, TX): 5.7% Unemployed](employment-status-77064.md) — source: <https://www.aptologia.com/us/studies/employment-status/77064>
+- [Employment and Unemployment in ZIP Code 77067 (Houston, TX): 6.1% Unemployed](employment-status-77067.md) — source: <https://www.aptologia.com/us/studies/employment-status/77067>
+- [Employment and Unemployment in ZIP Code 77074 (Houston, TX): 4.8% Unemployed](employment-status-77074.md) — source: <https://www.aptologia.com/us/studies/employment-status/77074>
+- [Employment and Unemployment in ZIP Code 77077 (Houston, TX): 7.0% Unemployed](employment-status-77077.md) — source: <https://www.aptologia.com/us/studies/employment-status/77077>
+- [Employment and Unemployment in ZIP Code 77080 (Houston, TX): 6.2% Unemployed](employment-status-77080.md) — source: <https://www.aptologia.com/us/studies/employment-status/77080>
+- [Employment and Unemployment in ZIP Code 77081 (Houston, TX): 5.2% Unemployed](employment-status-77081.md) — source: <https://www.aptologia.com/us/studies/employment-status/77081>
+- [Employment and Unemployment in ZIP Code 77084 (Houston, TX): 6.3% Unemployed](employment-status-77084.md) — source: <https://www.aptologia.com/us/studies/employment-status/77084>
+- [Employment and Unemployment in ZIP Code 77085 (Houston, TX): 6.1% Unemployed](employment-status-77085.md) — source: <https://www.aptologia.com/us/studies/employment-status/77085>
+- [Employment and Unemployment in ZIP Code 77087 (Houston, TX): 10.5% Unemployed](employment-status-77087.md) — source: <https://www.aptologia.com/us/studies/employment-status/77087>
+- [Employment and Unemployment in ZIP Code 77093 (Houston, TX): 5.9% Unemployed](employment-status-77093.md) — source: <https://www.aptologia.com/us/studies/employment-status/77093>
+- [Employment and Unemployment in ZIP Code 77301 (Conroe, TX): 4.5% Unemployed](employment-status-77301.md) — source: <https://www.aptologia.com/us/studies/employment-status/77301>
+- [Employment and Unemployment in ZIP Code 77316 (Montgomery, TX)](employment-status-77316.md) — source: <https://www.aptologia.com/us/studies/employment-status/77316>
+- [Employment and Unemployment in ZIP Code 77327 (Cleveland, TX): 5.4% Unemployed](employment-status-77327.md) — source: <https://www.aptologia.com/us/studies/employment-status/77327>
+- [Employment and Unemployment in ZIP Code 77331 (Coldspring, TX)](employment-status-77331.md) — source: <https://www.aptologia.com/us/studies/employment-status/77331>
+- [Employment and Unemployment in ZIP Code 77338 (Humble, TX): 6.3% Unemployed](employment-status-77338.md) — source: <https://www.aptologia.com/us/studies/employment-status/77338>
+- [Employment and Unemployment in ZIP Code 77339 (Kingwood, TX): 5.6% Unemployed](employment-status-77339.md) — source: <https://www.aptologia.com/us/studies/employment-status/77339>
+- [Employment and Unemployment in ZIP Code 77354 (Magnolia, TX): 4.2% Unemployed](employment-status-77354.md) — source: <https://www.aptologia.com/us/studies/employment-status/77354>
+- [Employment and Unemployment in ZIP Code 77355 (Magnolia, TX): 6.1% Unemployed](employment-status-77355.md) — source: <https://www.aptologia.com/us/studies/employment-status/77355>
+- [Employment and Unemployment in ZIP Code 77359 (Oakhurst, TX): 0.0% Unemployed](employment-status-77359.md) — source: <https://www.aptologia.com/us/studies/employment-status/77359>
+- [Employment and Unemployment in ZIP Code 77362 (Pinehurst, TX): 4.0% Unemployed](employment-status-77362.md) — source: <https://www.aptologia.com/us/studies/employment-status/77362>
+- [Employment and Unemployment in ZIP Code 77363 (Plantersville, TX)](employment-status-77363.md) — source: <https://www.aptologia.com/us/studies/employment-status/77363>
+- [Employment and Unemployment in ZIP Code 77364 (Pointblank, TX)](employment-status-77364.md) — source: <https://www.aptologia.com/us/studies/employment-status/77364>
+- [Employment and Unemployment in ZIP Code 77371 (Shepherd, TX): 9.0% Unemployed](employment-status-77371.md) — source: <https://www.aptologia.com/us/studies/employment-status/77371>
+- [Employment and Unemployment in ZIP Code 77372 (Splendora, TX): 4.7% Unemployed](employment-status-77372.md) — source: <https://www.aptologia.com/us/studies/employment-status/77372>
+- [Employment and Unemployment in ZIP Code 77376 (Votaw, TX): 8.0% Unemployed](employment-status-77376.md) — source: <https://www.aptologia.com/us/studies/employment-status/77376>
+- [Employment and Unemployment in ZIP Code 77377 (Tomball, TX): 4.8% Unemployed](employment-status-77377.md) — source: <https://www.aptologia.com/us/studies/employment-status/77377>
+- [Employment and Unemployment in ZIP Code 77380 (Spring, TX): 4.1% Unemployed](employment-status-77380.md) — source: <https://www.aptologia.com/us/studies/employment-status/77380>
+- [Employment and Unemployment in ZIP Code 77381 (Spring, TX): 4.7% Unemployed](employment-status-77381.md) — source: <https://www.aptologia.com/us/studies/employment-status/77381>
+- [Employment and Unemployment in ZIP Code 77389 (Spring, TX): 5.0% Unemployed](employment-status-77389.md) — source: <https://www.aptologia.com/us/studies/employment-status/77389>
+- [Employment and Unemployment in ZIP Code 77401 (Bellaire, TX): 3.7% Unemployed](employment-status-77401.md) — source: <https://www.aptologia.com/us/studies/employment-status/77401>
+- [Employment and Unemployment in ZIP Code 77445 (Hempstead, TX): 5.6% Unemployed](employment-status-77445.md) — source: <https://www.aptologia.com/us/studies/employment-status/77445>
+- [Employment and Unemployment in ZIP Code 77450 (Katy, TX): 5.7% Unemployed](employment-status-77450.md) — source: <https://www.aptologia.com/us/studies/employment-status/77450>
+- [Employment and Unemployment in ZIP Code 77456 (Markham, TX): 0.0% Unemployed](employment-status-77456.md) — source: <https://www.aptologia.com/us/studies/employment-status/77456>
+- [Employment and Unemployment in ZIP Code 77479 (Sugar Land, TX)](employment-status-77479.md) — source: <https://www.aptologia.com/us/studies/employment-status/77479>
+- [Employment and Unemployment in ZIP Code 77485 (Wallis, TX): 11.6% Unemployed](employment-status-77485.md) — source: <https://www.aptologia.com/us/studies/employment-status/77485>
+- [Employment and Unemployment in ZIP Code 77502 (Pasadena, TX): 9.2% Unemployed](employment-status-77502.md) — source: <https://www.aptologia.com/us/studies/employment-status/77502>
+- [Employment and Unemployment in ZIP Code 77510 (Santa Fe, TX): 7.9% Unemployed](employment-status-77510.md) — source: <https://www.aptologia.com/us/studies/employment-status/77510>
+- [Employment and Unemployment in ZIP Code 77515 (Angleton, TX): 3.8% Unemployed](employment-status-77515.md) — source: <https://www.aptologia.com/us/studies/employment-status/77515>
+- [Employment and Unemployment in ZIP Code 77517 (Santa Fe, TX): 15.3% Unemployed](employment-status-77517.md) — source: <https://www.aptologia.com/us/studies/employment-status/77517>
+- [Employment and Unemployment in ZIP Code 77523 (Baytown, TX): 6.5% Unemployed](employment-status-77523.md) — source: <https://www.aptologia.com/us/studies/employment-status/77523>
+- [Employment and Unemployment in ZIP Code 77536 (Deer Park, TX): 5.7% Unemployed](employment-status-77536.md) — source: <https://www.aptologia.com/us/studies/employment-status/77536>
+- [Employment and Unemployment in ZIP Code 77538 (Devers, TX): 10.3% Unemployed](employment-status-77538.md) — source: <https://www.aptologia.com/us/studies/employment-status/77538>
+- [Employment and Unemployment in ZIP Code 77541 (Freeport, TX): 5.7% Unemployed](employment-status-77541.md) — source: <https://www.aptologia.com/us/studies/employment-status/77541>
+- [Employment and Unemployment in ZIP Code 77551 (Galveston, TX): 4.5% Unemployed](employment-status-77551.md) — source: <https://www.aptologia.com/us/studies/employment-status/77551>
+- [Employment and Unemployment in ZIP Code 77560 (Hankamer, TX): 6.3% Unemployed](employment-status-77560.md) — source: <https://www.aptologia.com/us/studies/employment-status/77560>
+- [Employment and Unemployment in ZIP Code 77573 (League City, TX)](employment-status-77573.md) — source: <https://www.aptologia.com/us/studies/employment-status/77573>
+- [Employment and Unemployment in ZIP Code 77578 (Manvel, TX): 5.0% Unemployed](employment-status-77578.md) — source: <https://www.aptologia.com/us/studies/employment-status/77578>
+- [Employment and Unemployment in ZIP Code 77591 (Texas City, TX)](employment-status-77591.md) — source: <https://www.aptologia.com/us/studies/employment-status/77591>
+- [Employment and Unemployment in ZIP Code 77619 (Groves, TX): 4.1% Unemployed](employment-status-77619.md) — source: <https://www.aptologia.com/us/studies/employment-status/77619>
+- [Employment and Unemployment in ZIP Code 77623 (High Island, TX)](employment-status-77623.md) — source: <https://www.aptologia.com/us/studies/employment-status/77623>
+- [Employment and Unemployment in ZIP Code 77627 (Nederland, TX): 4.8% Unemployed](employment-status-77627.md) — source: <https://www.aptologia.com/us/studies/employment-status/77627>
+- [Employment and Unemployment in ZIP Code 77632 (Orange, TX): 4.9% Unemployed](employment-status-77632.md) — source: <https://www.aptologia.com/us/studies/employment-status/77632>
+- [Employment and Unemployment in ZIP Code 77659 (Sour Lake, TX): 5.5% Unemployed](employment-status-77659.md) — source: <https://www.aptologia.com/us/studies/employment-status/77659>
+- [Employment and Unemployment in ZIP Code 77665 (Winnie, TX): 11.9% Unemployed](employment-status-77665.md) — source: <https://www.aptologia.com/us/studies/employment-status/77665>
+- [Employment and Unemployment in ZIP Code 77708 (Beaumont, TX): 6.8% Unemployed](employment-status-77708.md) — source: <https://www.aptologia.com/us/studies/employment-status/77708>
+- [Employment and Unemployment in ZIP Code 77802 (Bryan, TX): 3.2% Unemployed](employment-status-77802.md) — source: <https://www.aptologia.com/us/studies/employment-status/77802>
+- [Employment and Unemployment in ZIP Code 77830 (Anderson, TX): 0.9% Unemployed](employment-status-77830.md) — source: <https://www.aptologia.com/us/studies/employment-status/77830>
+- [Employment and Unemployment in ZIP Code 77833 (Brenham, TX): 2.2% Unemployed](employment-status-77833.md) — source: <https://www.aptologia.com/us/studies/employment-status/77833>
+- [Employment and Unemployment in ZIP Code 77843 (College Station, TX)](employment-status-77843.md) — source: <https://www.aptologia.com/us/studies/employment-status/77843>
+- [Employment and Unemployment in ZIP Code 77853 (Dime Box, TX): 1.4% Unemployed](employment-status-77853.md) — source: <https://www.aptologia.com/us/studies/employment-status/77853>
+- [Employment and Unemployment in ZIP Code 77864 (Madisonville, TX)](employment-status-77864.md) — source: <https://www.aptologia.com/us/studies/employment-status/77864>
+- [Employment and Unemployment in ZIP Code 77871 (Normangee, TX): 3.8% Unemployed](employment-status-77871.md) — source: <https://www.aptologia.com/us/studies/employment-status/77871>
+- [Employment and Unemployment in ZIP Code 77878 (Snook, TX): 0.0% Unemployed](employment-status-77878.md) — source: <https://www.aptologia.com/us/studies/employment-status/77878>
+- [Employment and Unemployment in ZIP Code 77879 (Somerville, TX)](employment-status-77879.md) — source: <https://www.aptologia.com/us/studies/employment-status/77879>
+- [Employment and Unemployment in ZIP Code 77905 (Victoria, TX): 4.3% Unemployed](employment-status-77905.md) — source: <https://www.aptologia.com/us/studies/employment-status/77905>
+- [Employment and Unemployment in ZIP Code 77951 (Bloomington, TX)](employment-status-77951.md) — source: <https://www.aptologia.com/us/studies/employment-status/77951>
+- [Employment and Unemployment in ZIP Code 77957 (Edna, TX): 7.0% Unemployed](employment-status-77957.md) — source: <https://www.aptologia.com/us/studies/employment-status/77957>
+- [Employment and Unemployment in ZIP Code 77962 (Ganado, TX): 1.9% Unemployed](employment-status-77962.md) — source: <https://www.aptologia.com/us/studies/employment-status/77962>
+- [Employment and Unemployment in ZIP Code 77968 (Inez, TX): 1.6% Unemployed](employment-status-77968.md) — source: <https://www.aptologia.com/us/studies/employment-status/77968>
+- [Employment and Unemployment in ZIP Code 77975 (Moulton, TX): 2.2% Unemployed](employment-status-77975.md) — source: <https://www.aptologia.com/us/studies/employment-status/77975>
+- [Employment and Unemployment in ZIP Code 77979 (Port Lavaca, TX)](employment-status-77979.md) — source: <https://www.aptologia.com/us/studies/employment-status/77979>
+- [Employment and Unemployment in ZIP Code 78009 (Castroville, TX)](employment-status-78009.md) — source: <https://www.aptologia.com/us/studies/employment-status/78009>
+- [Employment and Unemployment in ZIP Code 78024 (Hunt, TX): 1.6% Unemployed](employment-status-78024.md) — source: <https://www.aptologia.com/us/studies/employment-status/78024>
+- [Employment and Unemployment in ZIP Code 78025 (Ingram, TX): 2.4% Unemployed](employment-status-78025.md) — source: <https://www.aptologia.com/us/studies/employment-status/78025>
+- [Employment and Unemployment in ZIP Code 78026 (Jourdanton, TX)](employment-status-78026.md) — source: <https://www.aptologia.com/us/studies/employment-status/78026>
+- [Employment and Unemployment in ZIP Code 78039 (La Coste, TX): 0.0% Unemployed](employment-status-78039.md) — source: <https://www.aptologia.com/us/studies/employment-status/78039>
+- [Employment and Unemployment in ZIP Code 78041 (Laredo, TX): 5.4% Unemployed](employment-status-78041.md) — source: <https://www.aptologia.com/us/studies/employment-status/78041>
+- [Employment and Unemployment in ZIP Code 78052 (Lytle, TX): 3.8% Unemployed](employment-status-78052.md) — source: <https://www.aptologia.com/us/studies/employment-status/78052>
+- [Employment and Unemployment in ZIP Code 78061 (Pearsall, TX): 4.9% Unemployed](employment-status-78061.md) — source: <https://www.aptologia.com/us/studies/employment-status/78061>
+- [Employment and Unemployment in ZIP Code 78069 (Somerset, TX): 4.8% Unemployed](employment-status-78069.md) — source: <https://www.aptologia.com/us/studies/employment-status/78069>
+- [Employment and Unemployment in ZIP Code 78070 (Spring Branch, TX)](employment-status-78070.md) — source: <https://www.aptologia.com/us/studies/employment-status/78070>
+- [Employment and Unemployment in ZIP Code 78076 (Zapata, TX): 7.6% Unemployed](employment-status-78076.md) — source: <https://www.aptologia.com/us/studies/employment-status/78076>
+- [Employment and Unemployment in ZIP Code 78112 (Elmendorf, TX): 7.7% Unemployed](employment-status-78112.md) — source: <https://www.aptologia.com/us/studies/employment-status/78112>
+- [Employment and Unemployment in ZIP Code 78114 (Floresville, TX)](employment-status-78114.md) — source: <https://www.aptologia.com/us/studies/employment-status/78114>
+- [Employment and Unemployment in ZIP Code 78121 (La Vernia, TX): 2.7% Unemployed](employment-status-78121.md) — source: <https://www.aptologia.com/us/studies/employment-status/78121>
+- [Employment and Unemployment in ZIP Code 78123 (Mc Queeney, TX)](employment-status-78123.md) — source: <https://www.aptologia.com/us/studies/employment-status/78123>
+- [Employment and Unemployment in ZIP Code 78133 (Canyon Lake, TX)](employment-status-78133.md) — source: <https://www.aptologia.com/us/studies/employment-status/78133>
+- [Employment and Unemployment in ZIP Code 78148 (Universal City, TX)](employment-status-78148.md) — source: <https://www.aptologia.com/us/studies/employment-status/78148>
+- [Employment and Unemployment in ZIP Code 78155 (Seguin, TX): 3.9% Unemployed](employment-status-78155.md) — source: <https://www.aptologia.com/us/studies/employment-status/78155>
+- [Employment and Unemployment in ZIP Code 78159 (Smiley, TX): 7.9% Unemployed](employment-status-78159.md) — source: <https://www.aptologia.com/us/studies/employment-status/78159>
+- [Employment and Unemployment in ZIP Code 78164 (Yorktown, TX): 4.8% Unemployed](employment-status-78164.md) — source: <https://www.aptologia.com/us/studies/employment-status/78164>
+- [Employment and Unemployment in ZIP Code 78202 (San Antonio, TX)](employment-status-78202.md) — source: <https://www.aptologia.com/us/studies/employment-status/78202>
+- [Employment and Unemployment in ZIP Code 78204 (San Antonio, TX)](employment-status-78204.md) — source: <https://www.aptologia.com/us/studies/employment-status/78204>
+- [Employment and Unemployment in ZIP Code 78205 (San Antonio, TX)](employment-status-78205.md) — source: <https://www.aptologia.com/us/studies/employment-status/78205>
+- [Employment and Unemployment in ZIP Code 78208 (San Antonio, TX)](employment-status-78208.md) — source: <https://www.aptologia.com/us/studies/employment-status/78208>
+- [Employment and Unemployment in ZIP Code 78212 (San Antonio, TX)](employment-status-78212.md) — source: <https://www.aptologia.com/us/studies/employment-status/78212>
+- [Employment and Unemployment in ZIP Code 78213 (San Antonio, TX)](employment-status-78213.md) — source: <https://www.aptologia.com/us/studies/employment-status/78213>
+- [Employment and Unemployment in ZIP Code 78214 (San Antonio, TX)](employment-status-78214.md) — source: <https://www.aptologia.com/us/studies/employment-status/78214>
+- [Employment and Unemployment in ZIP Code 78223 (San Antonio, TX)](employment-status-78223.md) — source: <https://www.aptologia.com/us/studies/employment-status/78223>
+- [Employment and Unemployment in ZIP Code 78225 (San Antonio, TX)](employment-status-78225.md) — source: <https://www.aptologia.com/us/studies/employment-status/78225>
+- [Employment and Unemployment in ZIP Code 78226 (San Antonio, TX)](employment-status-78226.md) — source: <https://www.aptologia.com/us/studies/employment-status/78226>
+- [Employment and Unemployment in ZIP Code 78231 (San Antonio, TX)](employment-status-78231.md) — source: <https://www.aptologia.com/us/studies/employment-status/78231>
+- [Employment and Unemployment in ZIP Code 78235 (San Antonio, TX)](employment-status-78235.md) — source: <https://www.aptologia.com/us/studies/employment-status/78235>
+- [Employment and Unemployment in ZIP Code 78237 (San Antonio, TX)](employment-status-78237.md) — source: <https://www.aptologia.com/us/studies/employment-status/78237>
+- [Employment and Unemployment in ZIP Code 78239 (San Antonio, TX)](employment-status-78239.md) — source: <https://www.aptologia.com/us/studies/employment-status/78239>
+- [Employment and Unemployment in ZIP Code 78247 (San Antonio, TX)](employment-status-78247.md) — source: <https://www.aptologia.com/us/studies/employment-status/78247>
+- [Employment and Unemployment in ZIP Code 78252 (San Antonio, TX)](employment-status-78252.md) — source: <https://www.aptologia.com/us/studies/employment-status/78252>
+- [Employment and Unemployment in ZIP Code 78257 (San Antonio, TX)](employment-status-78257.md) — source: <https://www.aptologia.com/us/studies/employment-status/78257>
+- [Employment and Unemployment in ZIP Code 78258 (San Antonio, TX)](employment-status-78258.md) — source: <https://www.aptologia.com/us/studies/employment-status/78258>
+- [Employment and Unemployment in ZIP Code 78261 (San Antonio, TX)](employment-status-78261.md) — source: <https://www.aptologia.com/us/studies/employment-status/78261>
+- [Employment and Unemployment in ZIP Code 78263 (San Antonio, TX)](employment-status-78263.md) — source: <https://www.aptologia.com/us/studies/employment-status/78263>
+- [Employment and Unemployment in ZIP Code 78332 (Alice, TX): 5.3% Unemployed](employment-status-78332.md) — source: <https://www.aptologia.com/us/studies/employment-status/78332>
+- [Employment and Unemployment in ZIP Code 78341 (Benavides, TX): 1.4% Unemployed](employment-status-78341.md) — source: <https://www.aptologia.com/us/studies/employment-status/78341>
+- [Employment and Unemployment in ZIP Code 78343 (Bishop, TX): 5.8% Unemployed](employment-status-78343.md) — source: <https://www.aptologia.com/us/studies/employment-status/78343>
+- [Employment and Unemployment in ZIP Code 78357 (Freer, TX): 11.7% Unemployed](employment-status-78357.md) — source: <https://www.aptologia.com/us/studies/employment-status/78357>
+- [Employment and Unemployment in ZIP Code 78363 (Kingsville, TX)](employment-status-78363.md) — source: <https://www.aptologia.com/us/studies/employment-status/78363>
+- [Employment and Unemployment in ZIP Code 78368 (Mathis, TX): 6.9% Unemployed](employment-status-78368.md) — source: <https://www.aptologia.com/us/studies/employment-status/78368>
+- [Employment and Unemployment in ZIP Code 78387 (Sinton, TX): 5.2% Unemployed](employment-status-78387.md) — source: <https://www.aptologia.com/us/studies/employment-status/78387>
+- [Employment and Unemployment in ZIP Code 78404 (Corpus Christi, TX)](employment-status-78404.md) — source: <https://www.aptologia.com/us/studies/employment-status/78404>
+- [Employment and Unemployment in ZIP Code 78412 (Corpus Christi, TX)](employment-status-78412.md) — source: <https://www.aptologia.com/us/studies/employment-status/78412>
+- [Employment and Unemployment in ZIP Code 78414 (Corpus Christi, TX)](employment-status-78414.md) — source: <https://www.aptologia.com/us/studies/employment-status/78414>
+- [Employment and Unemployment in ZIP Code 78416 (Corpus Christi, TX)](employment-status-78416.md) — source: <https://www.aptologia.com/us/studies/employment-status/78416>
+- [Employment and Unemployment in ZIP Code 78417 (Corpus Christi, TX)](employment-status-78417.md) — source: <https://www.aptologia.com/us/studies/employment-status/78417>
+- [Employment and Unemployment in ZIP Code 78418 (Corpus Christi, TX)](employment-status-78418.md) — source: <https://www.aptologia.com/us/studies/employment-status/78418>
+- [Employment and Unemployment in ZIP Code 78537 (Donna, TX): 9.9% Unemployed](employment-status-78537.md) — source: <https://www.aptologia.com/us/studies/employment-status/78537>
+- [Employment and Unemployment in ZIP Code 78538 (Edcouch, TX): 8.8% Unemployed](employment-status-78538.md) — source: <https://www.aptologia.com/us/studies/employment-status/78538>
+- [Employment and Unemployment in ZIP Code 78542 (Edinburg, TX): 9.7% Unemployed](employment-status-78542.md) — source: <https://www.aptologia.com/us/studies/employment-status/78542>
+- [Employment and Unemployment in ZIP Code 78557 (Hidalgo, TX): 8.8% Unemployed](employment-status-78557.md) — source: <https://www.aptologia.com/us/studies/employment-status/78557>
+- [Employment and Unemployment in ZIP Code 78560 (La Joya, TX): 4.8% Unemployed](employment-status-78560.md) — source: <https://www.aptologia.com/us/studies/employment-status/78560>
+- [Employment and Unemployment in ZIP Code 78570 (Mercedes, TX): 11.9% Unemployed](employment-status-78570.md) — source: <https://www.aptologia.com/us/studies/employment-status/78570>
+- [Employment and Unemployment in ZIP Code 78576 (Penitas, TX): 5.5% Unemployed](employment-status-78576.md) — source: <https://www.aptologia.com/us/studies/employment-status/78576>
+- [Employment and Unemployment in ZIP Code 78582 (Rio Grande City, TX)](employment-status-78582.md) — source: <https://www.aptologia.com/us/studies/employment-status/78582>
+- [Employment and Unemployment in ZIP Code 78583 (Rio Hondo, TX): 1.3% Unemployed](employment-status-78583.md) — source: <https://www.aptologia.com/us/studies/employment-status/78583>
+- [Employment and Unemployment in ZIP Code 78595 (Sullivan City, TX)](employment-status-78595.md) — source: <https://www.aptologia.com/us/studies/employment-status/78595>
+- [Employment and Unemployment in ZIP Code 78609 (Buchanan Dam, TX)](employment-status-78609.md) — source: <https://www.aptologia.com/us/studies/employment-status/78609>
+- [Employment and Unemployment in ZIP Code 78610 (Buda, TX): 3.2% Unemployed](employment-status-78610.md) — source: <https://www.aptologia.com/us/studies/employment-status/78610>
+- [Employment and Unemployment in ZIP Code 78612 (Cedar Creek, TX)](employment-status-78612.md) — source: <https://www.aptologia.com/us/studies/employment-status/78612>
+- [Employment and Unemployment in ZIP Code 78613 (Cedar Park, TX)](employment-status-78613.md) — source: <https://www.aptologia.com/us/studies/employment-status/78613>
+- [Employment and Unemployment in ZIP Code 78620 (Dripping Springs, TX)](employment-status-78620.md) — source: <https://www.aptologia.com/us/studies/employment-status/78620>
+- [Employment and Unemployment in ZIP Code 78631 (Harper, TX): 0.6% Unemployed](employment-status-78631.md) — source: <https://www.aptologia.com/us/studies/employment-status/78631>
+- [Employment and Unemployment in ZIP Code 78633 (Georgetown, TX)](employment-status-78633.md) — source: <https://www.aptologia.com/us/studies/employment-status/78633>
+- [Employment and Unemployment in ZIP Code 78643 (Llano, TX): 4.0% Unemployed](employment-status-78643.md) — source: <https://www.aptologia.com/us/studies/employment-status/78643>
+- [Employment and Unemployment in ZIP Code 78648 (Luling, TX): 4.1% Unemployed](employment-status-78648.md) — source: <https://www.aptologia.com/us/studies/employment-status/78648>
+- [Employment and Unemployment in ZIP Code 78652 (Manchaca, TX): 3.9% Unemployed](employment-status-78652.md) — source: <https://www.aptologia.com/us/studies/employment-status/78652>
+- [Employment and Unemployment in ZIP Code 78657 (Horseshoe Bay, TX)](employment-status-78657.md) — source: <https://www.aptologia.com/us/studies/employment-status/78657>
+- [Employment and Unemployment in ZIP Code 78661 (Prairie Lea, TX)](employment-status-78661.md) — source: <https://www.aptologia.com/us/studies/employment-status/78661>
+- [Employment and Unemployment in ZIP Code 78664 (Round Rock, TX)](employment-status-78664.md) — source: <https://www.aptologia.com/us/studies/employment-status/78664>
+- [Employment and Unemployment in ZIP Code 78666 (San Marcos, TX)](employment-status-78666.md) — source: <https://www.aptologia.com/us/studies/employment-status/78666>
+- [Employment and Unemployment in ZIP Code 78669 (Spicewood, TX): 2.7% Unemployed](employment-status-78669.md) — source: <https://www.aptologia.com/us/studies/employment-status/78669>
+- [Employment and Unemployment in ZIP Code 78702 (Austin, TX): 3.7% Unemployed](employment-status-78702.md) — source: <https://www.aptologia.com/us/studies/employment-status/78702>
+- [Employment and Unemployment in ZIP Code 78704 (Austin, TX): 4.7% Unemployed](employment-status-78704.md) — source: <https://www.aptologia.com/us/studies/employment-status/78704>
+- [Employment and Unemployment in ZIP Code 78719 (Austin, TX): 0.5% Unemployed](employment-status-78719.md) — source: <https://www.aptologia.com/us/studies/employment-status/78719>
+- [Employment and Unemployment in ZIP Code 78722 (Austin, TX): 5.2% Unemployed](employment-status-78722.md) — source: <https://www.aptologia.com/us/studies/employment-status/78722>
+- [Employment and Unemployment in ZIP Code 78725 (Austin, TX): 1.7% Unemployed](employment-status-78725.md) — source: <https://www.aptologia.com/us/studies/employment-status/78725>
+- [Employment and Unemployment in ZIP Code 78726 (Austin, TX): 1.8% Unemployed](employment-status-78726.md) — source: <https://www.aptologia.com/us/studies/employment-status/78726>
+- [Employment and Unemployment in ZIP Code 78732 (Austin, TX): 3.4% Unemployed](employment-status-78732.md) — source: <https://www.aptologia.com/us/studies/employment-status/78732>
+- [Employment and Unemployment in ZIP Code 78734 (Austin, TX): 1.8% Unemployed](employment-status-78734.md) — source: <https://www.aptologia.com/us/studies/employment-status/78734>
+- [Employment and Unemployment in ZIP Code 78736 (Austin, TX): 6.2% Unemployed](employment-status-78736.md) — source: <https://www.aptologia.com/us/studies/employment-status/78736>
+- [Employment and Unemployment in ZIP Code 78742 (Austin, TX): 20.3% Unemployed](employment-status-78742.md) — source: <https://www.aptologia.com/us/studies/employment-status/78742>
+- [Employment and Unemployment in ZIP Code 78747 (Austin, TX): 9.2% Unemployed](employment-status-78747.md) — source: <https://www.aptologia.com/us/studies/employment-status/78747>
+- [Employment and Unemployment in ZIP Code 78748 (Austin, TX): 3.7% Unemployed](employment-status-78748.md) — source: <https://www.aptologia.com/us/studies/employment-status/78748>
+- [Employment and Unemployment in ZIP Code 78751 (Austin, TX): 3.7% Unemployed](employment-status-78751.md) — source: <https://www.aptologia.com/us/studies/employment-status/78751>
+- [Employment and Unemployment in ZIP Code 78754 (Austin, TX): 1.8% Unemployed](employment-status-78754.md) — source: <https://www.aptologia.com/us/studies/employment-status/78754>
+- [Employment and Unemployment in ZIP Code 78827 (Asherton, TX): 12.6% Unemployed](employment-status-78827.md) — source: <https://www.aptologia.com/us/studies/employment-status/78827>
+- [Employment and Unemployment in ZIP Code 78830 (Big Wells, TX)](employment-status-78830.md) — source: <https://www.aptologia.com/us/studies/employment-status/78830>
+- [Employment and Unemployment in ZIP Code 78839 (Crystal City, TX)](employment-status-78839.md) — source: <https://www.aptologia.com/us/studies/employment-status/78839>
+- [Employment and Unemployment in ZIP Code 78852 (Eagle Pass, TX)](employment-status-78852.md) — source: <https://www.aptologia.com/us/studies/employment-status/78852>
+- [Employment and Unemployment in ZIP Code 78881 (Sabinal, TX): 7.9% Unemployed](employment-status-78881.md) — source: <https://www.aptologia.com/us/studies/employment-status/78881>
+- [Employment and Unemployment in ZIP Code 78933 (Cat Spring, TX)](employment-status-78933.md) — source: <https://www.aptologia.com/us/studies/employment-status/78933>
+- [Employment and Unemployment in ZIP Code 78934 (Columbus, TX): 3.2% Unemployed](employment-status-78934.md) — source: <https://www.aptologia.com/us/studies/employment-status/78934>
+- [Employment and Unemployment in ZIP Code 78941 (Flatonia, TX): 0.0% Unemployed](employment-status-78941.md) — source: <https://www.aptologia.com/us/studies/employment-status/78941>
+- [Employment and Unemployment in ZIP Code 78944 (Industry, TX): 0.5% Unemployed](employment-status-78944.md) — source: <https://www.aptologia.com/us/studies/employment-status/78944>
+- [Employment and Unemployment in ZIP Code 78945 (La Grange, TX): 1.9% Unemployed](employment-status-78945.md) — source: <https://www.aptologia.com/us/studies/employment-status/78945>
+- [Employment and Unemployment in ZIP Code 78950 (New Ulm, TX): 1.1% Unemployed](employment-status-78950.md) — source: <https://www.aptologia.com/us/studies/employment-status/78950>
+- [Employment and Unemployment in ZIP Code 78956 (Schulenburg, TX)](employment-status-78956.md) — source: <https://www.aptologia.com/us/studies/employment-status/78956>
+- [Employment and Unemployment in ZIP Code 78959 (Waelder, TX): 5.4% Unemployed](employment-status-78959.md) — source: <https://www.aptologia.com/us/studies/employment-status/78959>
+- [Employment and Unemployment in ZIP Code 79015 (Canyon, TX): 2.3% Unemployed](employment-status-79015.md) — source: <https://www.aptologia.com/us/studies/employment-status/79015>
+- [Employment and Unemployment in ZIP Code 79019 (Claude, TX): 1.3% Unemployed](employment-status-79019.md) — source: <https://www.aptologia.com/us/studies/employment-status/79019>
+- [Employment and Unemployment in ZIP Code 79039 (Groom, TX): 0.3% Unemployed](employment-status-79039.md) — source: <https://www.aptologia.com/us/studies/employment-status/79039>
+- [Employment and Unemployment in ZIP Code 79064 (Olton, TX): 0.7% Unemployed](employment-status-79064.md) — source: <https://www.aptologia.com/us/studies/employment-status/79064>
+- [Employment and Unemployment in ZIP Code 79101 (Amarillo, TX): 7.9% Unemployed](employment-status-79101.md) — source: <https://www.aptologia.com/us/studies/employment-status/79101>
+- [Employment and Unemployment in ZIP Code 79102 (Amarillo, TX): 3.7% Unemployed](employment-status-79102.md) — source: <https://www.aptologia.com/us/studies/employment-status/79102>
+- [Employment and Unemployment in ZIP Code 79104 (Amarillo, TX): 3.2% Unemployed](employment-status-79104.md) — source: <https://www.aptologia.com/us/studies/employment-status/79104>
+- [Employment and Unemployment in ZIP Code 79108 (Amarillo, TX): 2.3% Unemployed](employment-status-79108.md) — source: <https://www.aptologia.com/us/studies/employment-status/79108>
+- [Employment and Unemployment in ZIP Code 79118 (Amarillo, TX): 2.5% Unemployed](employment-status-79118.md) — source: <https://www.aptologia.com/us/studies/employment-status/79118>
+- [Employment and Unemployment in ZIP Code 79201 (Childress, TX): 0.5% Unemployed](employment-status-79201.md) — source: <https://www.aptologia.com/us/studies/employment-status/79201>
+- [Employment and Unemployment in ZIP Code 79241 (Lockney, TX): 9.9% Unemployed](employment-status-79241.md) — source: <https://www.aptologia.com/us/studies/employment-status/79241>
+- [Employment and Unemployment in ZIP Code 79244 (Matador, TX): 1.4% Unemployed](employment-status-79244.md) — source: <https://www.aptologia.com/us/studies/employment-status/79244>
+- [Employment and Unemployment in ZIP Code 79245 (Memphis, TX): 10.0% Unemployed](employment-status-79245.md) — source: <https://www.aptologia.com/us/studies/employment-status/79245>
+- [Employment and Unemployment in ZIP Code 79248 (Paducah, TX): 14.0% Unemployed](employment-status-79248.md) — source: <https://www.aptologia.com/us/studies/employment-status/79248>
+- [Employment and Unemployment in ZIP Code 79250 (Petersburg, TX)](employment-status-79250.md) — source: <https://www.aptologia.com/us/studies/employment-status/79250>
+- [Employment and Unemployment in ZIP Code 79252 (Quanah, TX): 2.0% Unemployed](employment-status-79252.md) — source: <https://www.aptologia.com/us/studies/employment-status/79252>
+- [Employment and Unemployment in ZIP Code 79257 (Silverton, TX): 1.5% Unemployed](employment-status-79257.md) — source: <https://www.aptologia.com/us/studies/employment-status/79257>
+- [Employment and Unemployment in ZIP Code 79311 (Abernathy, TX): 0.9% Unemployed](employment-status-79311.md) — source: <https://www.aptologia.com/us/studies/employment-status/79311>
+- [Employment and Unemployment in ZIP Code 79316 (Brownfield, TX)](employment-status-79316.md) — source: <https://www.aptologia.com/us/studies/employment-status/79316>
+- [Employment and Unemployment in ZIP Code 79322 (Crosbyton, TX): 3.8% Unemployed](employment-status-79322.md) — source: <https://www.aptologia.com/us/studies/employment-status/79322>
+- [Employment and Unemployment in ZIP Code 79323 (Denver City, TX)](employment-status-79323.md) — source: <https://www.aptologia.com/us/studies/employment-status/79323>
+- [Employment and Unemployment in ZIP Code 79336 (Levelland, TX): 4.0% Unemployed](employment-status-79336.md) — source: <https://www.aptologia.com/us/studies/employment-status/79336>
+- [Employment and Unemployment in ZIP Code 79339 (Littlefield, TX)](employment-status-79339.md) — source: <https://www.aptologia.com/us/studies/employment-status/79339>
+- [Employment and Unemployment in ZIP Code 79343 (Lorenzo, TX): 3.8% Unemployed](employment-status-79343.md) — source: <https://www.aptologia.com/us/studies/employment-status/79343>
+- [Employment and Unemployment in ZIP Code 79345 (Meadow, TX): 1.8% Unemployed](employment-status-79345.md) — source: <https://www.aptologia.com/us/studies/employment-status/79345>
+- [Employment and Unemployment in ZIP Code 79355 (Plains, TX): 11.1% Unemployed](employment-status-79355.md) — source: <https://www.aptologia.com/us/studies/employment-status/79355>
+- [Employment and Unemployment in ZIP Code 79356 (Post, TX): 11.5% Unemployed](employment-status-79356.md) — source: <https://www.aptologia.com/us/studies/employment-status/79356>
+- [Employment and Unemployment in ZIP Code 79358 (Ropesville, TX)](employment-status-79358.md) — source: <https://www.aptologia.com/us/studies/employment-status/79358>
+- [Employment and Unemployment in ZIP Code 79366 (Ransom Canyon, TX)](employment-status-79366.md) — source: <https://www.aptologia.com/us/studies/employment-status/79366>
+- [Employment and Unemployment in ZIP Code 79379 (Whiteface, TX): 6.4% Unemployed](employment-status-79379.md) — source: <https://www.aptologia.com/us/studies/employment-status/79379>
+- [Employment and Unemployment in ZIP Code 79382 (Wolfforth, TX): 4.4% Unemployed](employment-status-79382.md) — source: <https://www.aptologia.com/us/studies/employment-status/79382>
+- [Employment and Unemployment in ZIP Code 79401 (Lubbock, TX): 5.5% Unemployed](employment-status-79401.md) — source: <https://www.aptologia.com/us/studies/employment-status/79401>
+- [Employment and Unemployment in ZIP Code 79403 (Lubbock, TX): 9.3% Unemployed](employment-status-79403.md) — source: <https://www.aptologia.com/us/studies/employment-status/79403>
+- [Employment and Unemployment in ZIP Code 79404 (Lubbock, TX): 8.7% Unemployed](employment-status-79404.md) — source: <https://www.aptologia.com/us/studies/employment-status/79404>
+- [Employment and Unemployment in ZIP Code 79410 (Lubbock, TX): 4.9% Unemployed](employment-status-79410.md) — source: <https://www.aptologia.com/us/studies/employment-status/79410>
+- [Employment and Unemployment in ZIP Code 79411 (Lubbock, TX): 8.9% Unemployed](employment-status-79411.md) — source: <https://www.aptologia.com/us/studies/employment-status/79411>
+- [Employment and Unemployment in ZIP Code 79414 (Lubbock, TX): 5.4% Unemployed](employment-status-79414.md) — source: <https://www.aptologia.com/us/studies/employment-status/79414>
+- [Employment and Unemployment in ZIP Code 79506 (Blackwell, TX): 2.8% Unemployed](employment-status-79506.md) — source: <https://www.aptologia.com/us/studies/employment-status/79506>
+- [Employment and Unemployment in ZIP Code 79520 (Hamlin, TX): 1.7% Unemployed](employment-status-79520.md) — source: <https://www.aptologia.com/us/studies/employment-status/79520>
+- [Employment and Unemployment in ZIP Code 79529 (Knox City, TX): 1.4% Unemployed](employment-status-79529.md) — source: <https://www.aptologia.com/us/studies/employment-status/79529>
+- [Employment and Unemployment in ZIP Code 79536 (Merkel, TX): 1.3% Unemployed](employment-status-79536.md) — source: <https://www.aptologia.com/us/studies/employment-status/79536>
+- [Employment and Unemployment in ZIP Code 79563 (Tye, TX): 0.7% Unemployed](employment-status-79563.md) — source: <https://www.aptologia.com/us/studies/employment-status/79563>
+- [Employment and Unemployment in ZIP Code 79603 (Abilene, TX): 3.1% Unemployed](employment-status-79603.md) — source: <https://www.aptologia.com/us/studies/employment-status/79603>
+- [Employment and Unemployment in ZIP Code 79705 (Midland, TX): 3.9% Unemployed](employment-status-79705.md) — source: <https://www.aptologia.com/us/studies/employment-status/79705>
+- [Employment and Unemployment in ZIP Code 79707 (Midland, TX): 2.9% Unemployed](employment-status-79707.md) — source: <https://www.aptologia.com/us/studies/employment-status/79707>
+- [Employment and Unemployment in ZIP Code 79714 (Andrews, TX): 3.3% Unemployed](employment-status-79714.md) — source: <https://www.aptologia.com/us/studies/employment-status/79714>
+- [Employment and Unemployment in ZIP Code 79720 (Big Spring, TX)](employment-status-79720.md) — source: <https://www.aptologia.com/us/studies/employment-status/79720>
+- [Employment and Unemployment in ZIP Code 79731 (Crane, TX): 2.5% Unemployed](employment-status-79731.md) — source: <https://www.aptologia.com/us/studies/employment-status/79731>
+- [Employment and Unemployment in ZIP Code 79735 (Fort Stockton, TX)](employment-status-79735.md) — source: <https://www.aptologia.com/us/studies/employment-status/79735>
+- [Employment and Unemployment in ZIP Code 79752 (Mc Camey, TX): 1.0% Unemployed](employment-status-79752.md) — source: <https://www.aptologia.com/us/studies/employment-status/79752>
+- [Employment and Unemployment in ZIP Code 79766 (Odessa, TX): 3.6% Unemployed](employment-status-79766.md) — source: <https://www.aptologia.com/us/studies/employment-status/79766>
+- [Employment and Unemployment in ZIP Code 79778 (Rankin, TX): 7.8% Unemployed](employment-status-79778.md) — source: <https://www.aptologia.com/us/studies/employment-status/79778>
+- [Employment and Unemployment in ZIP Code 79789 (Wink, TX): 2.7% Unemployed](employment-status-79789.md) — source: <https://www.aptologia.com/us/studies/employment-status/79789>
+- [Employment and Unemployment in ZIP Code 79830 (Alpine, TX): 3.7% Unemployed](employment-status-79830.md) — source: <https://www.aptologia.com/us/studies/employment-status/79830>
+- [Employment and Unemployment in ZIP Code 79843 (Marfa, TX): 0.0% Unemployed](employment-status-79843.md) — source: <https://www.aptologia.com/us/studies/employment-status/79843>
+- [Employment and Unemployment in ZIP Code 79852 (Terlingua, TX): 0.0% Unemployed](employment-status-79852.md) — source: <https://www.aptologia.com/us/studies/employment-status/79852>
+- [Employment and Unemployment in ZIP Code 79906 (El Paso, TX): 12.6% Unemployed](employment-status-79906.md) — source: <https://www.aptologia.com/us/studies/employment-status/79906>
+- [Employment and Unemployment in ZIP Code 79908 (El Paso, TX): 12.0% Unemployed](employment-status-79908.md) — source: <https://www.aptologia.com/us/studies/employment-status/79908>
+- [Employment and Unemployment in ZIP Code 79912 (El Paso, TX): 5.1% Unemployed](employment-status-79912.md) — source: <https://www.aptologia.com/us/studies/employment-status/79912>
+- [Employment and Unemployment in ZIP Code 79915 (El Paso, TX): 7.0% Unemployed](employment-status-79915.md) — source: <https://www.aptologia.com/us/studies/employment-status/79915>
+- [Employment and Unemployment in ZIP Code 79922 (El Paso, TX): 2.8% Unemployed](employment-status-79922.md) — source: <https://www.aptologia.com/us/studies/employment-status/79922>
+- [Employment and Unemployment in ZIP Code 79924 (El Paso, TX): 8.8% Unemployed](employment-status-79924.md) — source: <https://www.aptologia.com/us/studies/employment-status/79924>
+- [Employment and Unemployment in ZIP Code 79932 (El Paso, TX): 4.9% Unemployed](employment-status-79932.md) — source: <https://www.aptologia.com/us/studies/employment-status/79932>
+- [Employment and Unemployment in ZIP Code 79936 (El Paso, TX): 5.5% Unemployed](employment-status-79936.md) — source: <https://www.aptologia.com/us/studies/employment-status/79936>
+- [Employment and Unemployment in ZIP Code 79938 (El Paso, TX): 5.7% Unemployed](employment-status-79938.md) — source: <https://www.aptologia.com/us/studies/employment-status/79938>
+- [Employment and Unemployment in ZIP Code 80002 (Arvada, CO): 3.4% Unemployed](employment-status-80002.md) — source: <https://www.aptologia.com/us/studies/employment-status/80002>
+- [Employment and Unemployment in ZIP Code 80012 (Aurora, CO): 6.8% Unemployed](employment-status-80012.md) — source: <https://www.aptologia.com/us/studies/employment-status/80012>
+- [Employment and Unemployment in ZIP Code 80013 (Aurora, CO): 5.2% Unemployed](employment-status-80013.md) — source: <https://www.aptologia.com/us/studies/employment-status/80013>
+- [Employment and Unemployment in ZIP Code 80018 (Aurora, CO): 2.4% Unemployed](employment-status-80018.md) — source: <https://www.aptologia.com/us/studies/employment-status/80018>
+- [Employment and Unemployment in ZIP Code 80020 (Broomfield, CO)](employment-status-80020.md) — source: <https://www.aptologia.com/us/studies/employment-status/80020>
+- [Employment and Unemployment in ZIP Code 80021 (Broomfield, CO)](employment-status-80021.md) — source: <https://www.aptologia.com/us/studies/employment-status/80021>
+- [Employment and Unemployment in ZIP Code 80023 (Broomfield, CO)](employment-status-80023.md) — source: <https://www.aptologia.com/us/studies/employment-status/80023>
+- [Employment and Unemployment in ZIP Code 80027 (Louisville, CO)](employment-status-80027.md) — source: <https://www.aptologia.com/us/studies/employment-status/80027>
+- [Employment and Unemployment in ZIP Code 80031 (Westminster, CO)](employment-status-80031.md) — source: <https://www.aptologia.com/us/studies/employment-status/80031>
+- [Employment and Unemployment in ZIP Code 80102 (Bennett, CO): 1.3% Unemployed](employment-status-80102.md) — source: <https://www.aptologia.com/us/studies/employment-status/80102>
+- [Employment and Unemployment in ZIP Code 80105 (Deer Trail, CO)](employment-status-80105.md) — source: <https://www.aptologia.com/us/studies/employment-status/80105>
+- [Employment and Unemployment in ZIP Code 80106 (Elbert, CO): 4.5% Unemployed](employment-status-80106.md) — source: <https://www.aptologia.com/us/studies/employment-status/80106>
+- [Employment and Unemployment in ZIP Code 80107 (Elizabeth, CO): 3.2% Unemployed](employment-status-80107.md) — source: <https://www.aptologia.com/us/studies/employment-status/80107>
+- [Employment and Unemployment in ZIP Code 80111 (Englewood, CO): 2.5% Unemployed](employment-status-80111.md) — source: <https://www.aptologia.com/us/studies/employment-status/80111>
+- [Employment and Unemployment in ZIP Code 80116 (Franktown, CO): 1.6% Unemployed](employment-status-80116.md) — source: <https://www.aptologia.com/us/studies/employment-status/80116>
+- [Employment and Unemployment in ZIP Code 80120 (Littleton, CO): 3.7% Unemployed](employment-status-80120.md) — source: <https://www.aptologia.com/us/studies/employment-status/80120>
+- [Employment and Unemployment in ZIP Code 80122 (Littleton, CO): 5.3% Unemployed](employment-status-80122.md) — source: <https://www.aptologia.com/us/studies/employment-status/80122>
+- [Employment and Unemployment in ZIP Code 80124 (Lone Tree, CO): 4.4% Unemployed](employment-status-80124.md) — source: <https://www.aptologia.com/us/studies/employment-status/80124>
+- [Employment and Unemployment in ZIP Code 80136 (Strasburg, CO): 7.0% Unemployed](employment-status-80136.md) — source: <https://www.aptologia.com/us/studies/employment-status/80136>
+- [Employment and Unemployment in ZIP Code 80137 (Watkins, CO): 7.7% Unemployed](employment-status-80137.md) — source: <https://www.aptologia.com/us/studies/employment-status/80137>
+- [Employment and Unemployment in ZIP Code 80138 (Parker, CO): 3.7% Unemployed](employment-status-80138.md) — source: <https://www.aptologia.com/us/studies/employment-status/80138>
+- [Employment and Unemployment in ZIP Code 80205 (Denver, CO): 5.3% Unemployed](employment-status-80205.md) — source: <https://www.aptologia.com/us/studies/employment-status/80205>
+- [Employment and Unemployment in ZIP Code 80209 (Denver, CO): 3.2% Unemployed](employment-status-80209.md) — source: <https://www.aptologia.com/us/studies/employment-status/80209>
+- [Employment and Unemployment in ZIP Code 80211 (Denver, CO): 3.8% Unemployed](employment-status-80211.md) — source: <https://www.aptologia.com/us/studies/employment-status/80211>
+- [Employment and Unemployment in ZIP Code 80214 (Denver, CO): 5.5% Unemployed](employment-status-80214.md) — source: <https://www.aptologia.com/us/studies/employment-status/80214>
+- [Employment and Unemployment in ZIP Code 80216 (Denver, CO): 6.1% Unemployed](employment-status-80216.md) — source: <https://www.aptologia.com/us/studies/employment-status/80216>
+- [Employment and Unemployment in ZIP Code 80218 (Denver, CO): 5.2% Unemployed](employment-status-80218.md) — source: <https://www.aptologia.com/us/studies/employment-status/80218>
+- [Employment and Unemployment in ZIP Code 80221 (Denver, CO): 5.9% Unemployed](employment-status-80221.md) — source: <https://www.aptologia.com/us/studies/employment-status/80221>
+- [Employment and Unemployment in ZIP Code 80229 (Denver, CO): 4.7% Unemployed](employment-status-80229.md) — source: <https://www.aptologia.com/us/studies/employment-status/80229>
+- [Employment and Unemployment in ZIP Code 80231 (Denver, CO): 4.8% Unemployed](employment-status-80231.md) — source: <https://www.aptologia.com/us/studies/employment-status/80231>
+- [Employment and Unemployment in ZIP Code 80232 (Denver, CO): 4.3% Unemployed](employment-status-80232.md) — source: <https://www.aptologia.com/us/studies/employment-status/80232>
+- [Employment and Unemployment in ZIP Code 80237 (Denver, CO): 3.9% Unemployed](employment-status-80237.md) — source: <https://www.aptologia.com/us/studies/employment-status/80237>
+- [Employment and Unemployment in ZIP Code 80239 (Denver, CO): 7.5% Unemployed](employment-status-80239.md) — source: <https://www.aptologia.com/us/studies/employment-status/80239>
+- [Employment and Unemployment in ZIP Code 80247 (Denver, CO): 5.6% Unemployed](employment-status-80247.md) — source: <https://www.aptologia.com/us/studies/employment-status/80247>
+- [Employment and Unemployment in ZIP Code 80260 (Denver, CO): 6.9% Unemployed](employment-status-80260.md) — source: <https://www.aptologia.com/us/studies/employment-status/80260>
+- [Employment and Unemployment in ZIP Code 80420 (Alma, CO): 0.1% Unemployed](employment-status-80420.md) — source: <https://www.aptologia.com/us/studies/employment-status/80420>
+- [Employment and Unemployment in ZIP Code 80422 (Black Hawk, CO)](employment-status-80422.md) — source: <https://www.aptologia.com/us/studies/employment-status/80422>
+- [Employment and Unemployment in ZIP Code 80428 (Clark, CO): 0.0% Unemployed](employment-status-80428.md) — source: <https://www.aptologia.com/us/studies/employment-status/80428>
+- [Employment and Unemployment in ZIP Code 80435 (Dillon, CO): 6.5% Unemployed](employment-status-80435.md) — source: <https://www.aptologia.com/us/studies/employment-status/80435>
+- [Employment and Unemployment in ZIP Code 80438 (Empire, CO): 4.3% Unemployed](employment-status-80438.md) — source: <https://www.aptologia.com/us/studies/employment-status/80438>
+- [Employment and Unemployment in ZIP Code 80440 (Fairplay, CO): 5.8% Unemployed](employment-status-80440.md) — source: <https://www.aptologia.com/us/studies/employment-status/80440>
+- [Employment and Unemployment in ZIP Code 80443 (Frisco, CO): 2.1% Unemployed](employment-status-80443.md) — source: <https://www.aptologia.com/us/studies/employment-status/80443>
+- [Employment and Unemployment in ZIP Code 80444 (Georgetown, CO)](employment-status-80444.md) — source: <https://www.aptologia.com/us/studies/employment-status/80444>
+- [Employment and Unemployment in ZIP Code 80449 (Hartsel, CO): 0.0% Unemployed](employment-status-80449.md) — source: <https://www.aptologia.com/us/studies/employment-status/80449>
+- [Employment and Unemployment in ZIP Code 80452 (Idaho Springs, CO)](employment-status-80452.md) — source: <https://www.aptologia.com/us/studies/employment-status/80452>
+- [Employment and Unemployment in ZIP Code 80461 (Leadville, CO): 2.3% Unemployed](employment-status-80461.md) — source: <https://www.aptologia.com/us/studies/employment-status/80461>
+- [Employment and Unemployment in ZIP Code 80466 (Nederland, CO): 1.6% Unemployed](employment-status-80466.md) — source: <https://www.aptologia.com/us/studies/employment-status/80466>
+- [Employment and Unemployment in ZIP Code 80478 (Tabernash, CO): 5.5% Unemployed](employment-status-80478.md) — source: <https://www.aptologia.com/us/studies/employment-status/80478>
+- [Employment and Unemployment in ZIP Code 80480 (Walden, CO): 5.3% Unemployed](employment-status-80480.md) — source: <https://www.aptologia.com/us/studies/employment-status/80480>
+- [Employment and Unemployment in ZIP Code 80482 (Winter Park, CO)](employment-status-80482.md) — source: <https://www.aptologia.com/us/studies/employment-status/80482>
+- [Employment and Unemployment in ZIP Code 80504 (Longmont, CO): 3.8% Unemployed](employment-status-80504.md) — source: <https://www.aptologia.com/us/studies/employment-status/80504>
+- [Employment and Unemployment in ZIP Code 80510 (Allenspark, CO)](employment-status-80510.md) — source: <https://www.aptologia.com/us/studies/employment-status/80510>
+- [Employment and Unemployment in ZIP Code 80514 (Dacono, CO): 3.0% Unemployed](employment-status-80514.md) — source: <https://www.aptologia.com/us/studies/employment-status/80514>
+- [Employment and Unemployment in ZIP Code 80517 (Estes Park, CO)](employment-status-80517.md) — source: <https://www.aptologia.com/us/studies/employment-status/80517>
+- [Employment and Unemployment in ZIP Code 80525 (Fort Collins, CO)](employment-status-80525.md) — source: <https://www.aptologia.com/us/studies/employment-status/80525>
+- [Employment and Unemployment in ZIP Code 80528 (Fort Collins, CO)](employment-status-80528.md) — source: <https://www.aptologia.com/us/studies/employment-status/80528>
+- [Employment and Unemployment in ZIP Code 80536 (Livermore, CO): 4.9% Unemployed](employment-status-80536.md) — source: <https://www.aptologia.com/us/studies/employment-status/80536>
+- [Employment and Unemployment in ZIP Code 80540 (Lyons, CO): 2.4% Unemployed](employment-status-80540.md) — source: <https://www.aptologia.com/us/studies/employment-status/80540>
+- [Employment and Unemployment in ZIP Code 80550 (Windsor, CO): 4.2% Unemployed](employment-status-80550.md) — source: <https://www.aptologia.com/us/studies/employment-status/80550>
+- [Employment and Unemployment in ZIP Code 80601 (Brighton, CO): 4.9% Unemployed](employment-status-80601.md) — source: <https://www.aptologia.com/us/studies/employment-status/80601>
+- [Employment and Unemployment in ZIP Code 80610 (Ault, CO): 3.1% Unemployed](employment-status-80610.md) — source: <https://www.aptologia.com/us/studies/employment-status/80610>
+- [Employment and Unemployment in ZIP Code 80620 (Evans, CO): 7.1% Unemployed](employment-status-80620.md) — source: <https://www.aptologia.com/us/studies/employment-status/80620>
+- [Employment and Unemployment in ZIP Code 80621 (Fort Lupton, CO)](employment-status-80621.md) — source: <https://www.aptologia.com/us/studies/employment-status/80621>
+- [Employment and Unemployment in ZIP Code 80648 (Nunn, CO): 1.3% Unemployed](employment-status-80648.md) — source: <https://www.aptologia.com/us/studies/employment-status/80648>
+- [Employment and Unemployment in ZIP Code 80654 (Wiggins, CO): 2.3% Unemployed](employment-status-80654.md) — source: <https://www.aptologia.com/us/studies/employment-status/80654>
+- [Employment and Unemployment in ZIP Code 80723 (Brush, CO): 6.5% Unemployed](employment-status-80723.md) — source: <https://www.aptologia.com/us/studies/employment-status/80723>
+- [Employment and Unemployment in ZIP Code 80733 (Hillrose, CO): 11.3% Unemployed](employment-status-80733.md) — source: <https://www.aptologia.com/us/studies/employment-status/80733>
+- [Employment and Unemployment in ZIP Code 80734 (Holyoke, CO): 3.4% Unemployed](employment-status-80734.md) — source: <https://www.aptologia.com/us/studies/employment-status/80734>
+- [Employment and Unemployment in ZIP Code 80737 (Julesburg, CO): 3.1% Unemployed](employment-status-80737.md) — source: <https://www.aptologia.com/us/studies/employment-status/80737>
+- [Employment and Unemployment in ZIP Code 80741 (Merino, CO): 2.4% Unemployed](employment-status-80741.md) — source: <https://www.aptologia.com/us/studies/employment-status/80741>
+- [Employment and Unemployment in ZIP Code 80807 (Burlington, CO)](employment-status-80807.md) — source: <https://www.aptologia.com/us/studies/employment-status/80807>
+- [Employment and Unemployment in ZIP Code 80808 (Calhan, CO): 2.0% Unemployed](employment-status-80808.md) — source: <https://www.aptologia.com/us/studies/employment-status/80808>
+- [Employment and Unemployment in ZIP Code 80809 (Cascade, CO): 13.0% Unemployed](employment-status-80809.md) — source: <https://www.aptologia.com/us/studies/employment-status/80809>
+- [Employment and Unemployment in ZIP Code 80810 (Cheyenne Wells, CO)](employment-status-80810.md) — source: <https://www.aptologia.com/us/studies/employment-status/80810>
+- [Employment and Unemployment in ZIP Code 80813 (Cripple Creek, CO)](employment-status-80813.md) — source: <https://www.aptologia.com/us/studies/employment-status/80813>
+- [Employment and Unemployment in ZIP Code 80814 (Divide, CO): 6.4% Unemployed](employment-status-80814.md) — source: <https://www.aptologia.com/us/studies/employment-status/80814>
+- [Employment and Unemployment in ZIP Code 80817 (Fountain, CO): 5.1% Unemployed](employment-status-80817.md) — source: <https://www.aptologia.com/us/studies/employment-status/80817>
+- [Employment and Unemployment in ZIP Code 80829 (Manitou Springs, CO)](employment-status-80829.md) — source: <https://www.aptologia.com/us/studies/employment-status/80829>
+- [Employment and Unemployment in ZIP Code 80831 (Peyton, CO): 5.1% Unemployed](employment-status-80831.md) — source: <https://www.aptologia.com/us/studies/employment-status/80831>
+- [Employment and Unemployment in ZIP Code 80835 (Simla, CO): 1.2% Unemployed](employment-status-80835.md) — source: <https://www.aptologia.com/us/studies/employment-status/80835>
+- [Employment and Unemployment in ZIP Code 80840 (Usaf Academy, CO)](employment-status-80840.md) — source: <https://www.aptologia.com/us/studies/employment-status/80840>
+- [Employment and Unemployment in ZIP Code 80906 (Colorado Springs, CO)](employment-status-80906.md) — source: <https://www.aptologia.com/us/studies/employment-status/80906>
+- [Employment and Unemployment in ZIP Code 80909 (Colorado Springs, CO)](employment-status-80909.md) — source: <https://www.aptologia.com/us/studies/employment-status/80909>
+- [Employment and Unemployment in ZIP Code 80910 (Colorado Springs, CO)](employment-status-80910.md) — source: <https://www.aptologia.com/us/studies/employment-status/80910>
+- [Employment and Unemployment in ZIP Code 80911 (Colorado Springs, CO)](employment-status-80911.md) — source: <https://www.aptologia.com/us/studies/employment-status/80911>
+- [Employment and Unemployment in ZIP Code 80917 (Colorado Springs, CO)](employment-status-80917.md) — source: <https://www.aptologia.com/us/studies/employment-status/80917>
+- [Employment and Unemployment in ZIP Code 80918 (Colorado Springs, CO)](employment-status-80918.md) — source: <https://www.aptologia.com/us/studies/employment-status/80918>
+- [Employment and Unemployment in ZIP Code 80928 (Colorado Springs, CO)](employment-status-80928.md) — source: <https://www.aptologia.com/us/studies/employment-status/80928>
+- [Employment and Unemployment in ZIP Code 80930 (Colorado Springs, CO)](employment-status-80930.md) — source: <https://www.aptologia.com/us/studies/employment-status/80930>
+- [Employment and Unemployment in ZIP Code 80938 (Colorado Springs, CO)](employment-status-80938.md) — source: <https://www.aptologia.com/us/studies/employment-status/80938>
+- [Employment and Unemployment in ZIP Code 81004 (Pueblo, CO): 5.8% Unemployed](employment-status-81004.md) — source: <https://www.aptologia.com/us/studies/employment-status/81004>
+- [Employment and Unemployment in ZIP Code 81006 (Pueblo, CO): 3.2% Unemployed](employment-status-81006.md) — source: <https://www.aptologia.com/us/studies/employment-status/81006>
+- [Employment and Unemployment in ZIP Code 81022 (Avondale, CO): 7.0% Unemployed](employment-status-81022.md) — source: <https://www.aptologia.com/us/studies/employment-status/81022>
+- [Employment and Unemployment in ZIP Code 81025 (Boone, CO): 4.4% Unemployed](employment-status-81025.md) — source: <https://www.aptologia.com/us/studies/employment-status/81025>
+- [Employment and Unemployment in ZIP Code 81036 (Eads, CO): 0.2% Unemployed](employment-status-81036.md) — source: <https://www.aptologia.com/us/studies/employment-status/81036>
+- [Employment and Unemployment in ZIP Code 81039 (Fowler, CO): 3.4% Unemployed](employment-status-81039.md) — source: <https://www.aptologia.com/us/studies/employment-status/81039>
+- [Employment and Unemployment in ZIP Code 81047 (Holly, CO): 2.3% Unemployed](employment-status-81047.md) — source: <https://www.aptologia.com/us/studies/employment-status/81047>
+- [Employment and Unemployment in ZIP Code 81076 (Sugar City, CO)](employment-status-81076.md) — source: <https://www.aptologia.com/us/studies/employment-status/81076>
+- [Employment and Unemployment in ZIP Code 81090 (Walsh, CO): 0.2% Unemployed](employment-status-81090.md) — source: <https://www.aptologia.com/us/studies/employment-status/81090>
+- [Employment and Unemployment in ZIP Code 81130 (Creede, CO): 9.0% Unemployed](employment-status-81130.md) — source: <https://www.aptologia.com/us/studies/employment-status/81130>
+- [Employment and Unemployment in ZIP Code 81146 (Mosca, CO): 0.5% Unemployed](employment-status-81146.md) — source: <https://www.aptologia.com/us/studies/employment-status/81146>
+- [Employment and Unemployment in ZIP Code 81201 (Salida, CO): 1.0% Unemployed](employment-status-81201.md) — source: <https://www.aptologia.com/us/studies/employment-status/81201>
+- [Employment and Unemployment in ZIP Code 81211 (Buena Vista, CO)](employment-status-81211.md) — source: <https://www.aptologia.com/us/studies/employment-status/81211>
+- [Employment and Unemployment in ZIP Code 81222 (Coaldale, CO): 0.0% Unemployed](employment-status-81222.md) — source: <https://www.aptologia.com/us/studies/employment-status/81222>
+- [Employment and Unemployment in ZIP Code 81223 (Cotopaxi, CO): 1.5% Unemployed](employment-status-81223.md) — source: <https://www.aptologia.com/us/studies/employment-status/81223>
+- [Employment and Unemployment in ZIP Code 81224 (Crested Butte, CO)](employment-status-81224.md) — source: <https://www.aptologia.com/us/studies/employment-status/81224>
+- [Employment and Unemployment in ZIP Code 81225 (Crested Butte, CO)](employment-status-81225.md) — source: <https://www.aptologia.com/us/studies/employment-status/81225>
+- [Employment and Unemployment in ZIP Code 81235 (Lake City, CO): 0.0% Unemployed](employment-status-81235.md) — source: <https://www.aptologia.com/us/studies/employment-status/81235>
+- [Employment and Unemployment in ZIP Code 81240 (Penrose, CO): 5.8% Unemployed](employment-status-81240.md) — source: <https://www.aptologia.com/us/studies/employment-status/81240>
+- [Employment and Unemployment in ZIP Code 81324 (Dove Creek, CO)](employment-status-81324.md) — source: <https://www.aptologia.com/us/studies/employment-status/81324>
+- [Employment and Unemployment in ZIP Code 81401 (Montrose, CO): 4.4% Unemployed](employment-status-81401.md) — source: <https://www.aptologia.com/us/studies/employment-status/81401>
+- [Employment and Unemployment in ZIP Code 81415 (Crawford, CO): 1.8% Unemployed](employment-status-81415.md) — source: <https://www.aptologia.com/us/studies/employment-status/81415>
+- [Employment and Unemployment in ZIP Code 81416 (Delta, CO): 2.6% Unemployed](employment-status-81416.md) — source: <https://www.aptologia.com/us/studies/employment-status/81416>
+- [Employment and Unemployment in ZIP Code 81425 (Olathe, CO): 4.9% Unemployed](employment-status-81425.md) — source: <https://www.aptologia.com/us/studies/employment-status/81425>
+- [Employment and Unemployment in ZIP Code 81431 (Redvale, CO): 5.3% Unemployed](employment-status-81431.md) — source: <https://www.aptologia.com/us/studies/employment-status/81431>
+- [Employment and Unemployment in ZIP Code 81433 (Silverton, CO)](employment-status-81433.md) — source: <https://www.aptologia.com/us/studies/employment-status/81433>
+- [Employment and Unemployment in ZIP Code 81435 (Telluride, CO): 2.5% Unemployed](employment-status-81435.md) — source: <https://www.aptologia.com/us/studies/employment-status/81435>
+- [Employment and Unemployment in ZIP Code 81501 (Grand Junction, CO)](employment-status-81501.md) — source: <https://www.aptologia.com/us/studies/employment-status/81501>
+- [Employment and Unemployment in ZIP Code 81503 (Grand Junction, CO)](employment-status-81503.md) — source: <https://www.aptologia.com/us/studies/employment-status/81503>
+- [Employment and Unemployment in ZIP Code 81506 (Grand Junction, CO)](employment-status-81506.md) — source: <https://www.aptologia.com/us/studies/employment-status/81506>
+- [Employment and Unemployment in ZIP Code 81520 (Clifton, CO): 8.3% Unemployed](employment-status-81520.md) — source: <https://www.aptologia.com/us/studies/employment-status/81520>
+- [Employment and Unemployment in ZIP Code 81521 (Fruita, CO): 3.6% Unemployed](employment-status-81521.md) — source: <https://www.aptologia.com/us/studies/employment-status/81521>
+- [Employment and Unemployment in ZIP Code 81523 (Glade Park, CO)](employment-status-81523.md) — source: <https://www.aptologia.com/us/studies/employment-status/81523>
+- [Employment and Unemployment in ZIP Code 81524 (Loma, CO): 6.1% Unemployed](employment-status-81524.md) — source: <https://www.aptologia.com/us/studies/employment-status/81524>
+- [Employment and Unemployment in ZIP Code 81601 (Glenwood Springs, CO)](employment-status-81601.md) — source: <https://www.aptologia.com/us/studies/employment-status/81601>
+- [Employment and Unemployment in ZIP Code 81615 (Snowmass Village, CO)](employment-status-81615.md) — source: <https://www.aptologia.com/us/studies/employment-status/81615>
+- [Employment and Unemployment in ZIP Code 81623 (Carbondale, CO)](employment-status-81623.md) — source: <https://www.aptologia.com/us/studies/employment-status/81623>
+- [Employment and Unemployment in ZIP Code 81624 (Collbran, CO): 8.1% Unemployed](employment-status-81624.md) — source: <https://www.aptologia.com/us/studies/employment-status/81624>
+- [Employment and Unemployment in ZIP Code 81639 (Hayden, CO): 3.1% Unemployed](employment-status-81639.md) — source: <https://www.aptologia.com/us/studies/employment-status/81639>
+- [Employment and Unemployment in ZIP Code 81641 (Meeker, CO): 0.2% Unemployed](employment-status-81641.md) — source: <https://www.aptologia.com/us/studies/employment-status/81641>
+- [Employment and Unemployment in ZIP Code 81647 (New Castle, CO)](employment-status-81647.md) — source: <https://www.aptologia.com/us/studies/employment-status/81647>
+- [Employment and Unemployment in ZIP Code 81650 (Rifle, CO): 2.7% Unemployed](employment-status-81650.md) — source: <https://www.aptologia.com/us/studies/employment-status/81650>
+- [Employment and Unemployment in ZIP Code 81657 (Vail, CO): 7.0% Unemployed](employment-status-81657.md) — source: <https://www.aptologia.com/us/studies/employment-status/81657>
+- [Employment and Unemployment in ZIP Code 82009 (Cheyenne, WY): 3.1% Unemployed](employment-status-82009.md) — source: <https://www.aptologia.com/us/studies/employment-status/82009>
+- [Employment and Unemployment in ZIP Code 82070 (Laramie, WY): 2.9% Unemployed](employment-status-82070.md) — source: <https://www.aptologia.com/us/studies/employment-status/82070>
+- [Employment and Unemployment in ZIP Code 82190 (Yellowstone National Park, WY)](employment-status-82190.md) — source: <https://www.aptologia.com/us/studies/employment-status/82190>
+- [Employment and Unemployment in ZIP Code 82410 (Basin, WY): 1.3% Unemployed](employment-status-82410.md) — source: <https://www.aptologia.com/us/studies/employment-status/82410>
+- [Employment and Unemployment in ZIP Code 82431 (Lovell, WY): 5.7% Unemployed](employment-status-82431.md) — source: <https://www.aptologia.com/us/studies/employment-status/82431>
+- [Employment and Unemployment in ZIP Code 82609 (Casper, WY): 5.0% Unemployed](employment-status-82609.md) — source: <https://www.aptologia.com/us/studies/employment-status/82609>
+- [Employment and Unemployment in ZIP Code 82701 (Newcastle, WY): 0.8% Unemployed](employment-status-82701.md) — source: <https://www.aptologia.com/us/studies/employment-status/82701>
+- [Employment and Unemployment in ZIP Code 82832 (Banner, WY): 0.0% Unemployed](employment-status-82832.md) — source: <https://www.aptologia.com/us/studies/employment-status/82832>
+- [Employment and Unemployment in ZIP Code 82836 (Dayton, WY): 0.5% Unemployed](employment-status-82836.md) — source: <https://www.aptologia.com/us/studies/employment-status/82836>
+- [Employment and Unemployment in ZIP Code 82839 (Ranchester, WY)](employment-status-82839.md) — source: <https://www.aptologia.com/us/studies/employment-status/82839>
+- [Employment and Unemployment in ZIP Code 82935 (Green River, WY)](employment-status-82935.md) — source: <https://www.aptologia.com/us/studies/employment-status/82935>
+- [Employment and Unemployment in ZIP Code 83025 (Teton Village, WY)](employment-status-83025.md) — source: <https://www.aptologia.com/us/studies/employment-status/83025>
+- [Employment and Unemployment in ZIP Code 83123 (La Barge, WY): 7.8% Unemployed](employment-status-83123.md) — source: <https://www.aptologia.com/us/studies/employment-status/83123>
+- [Employment and Unemployment in ZIP Code 83128 (Alpine, WY): 0.0% Unemployed](employment-status-83128.md) — source: <https://www.aptologia.com/us/studies/employment-status/83128>
+- [Employment and Unemployment in ZIP Code 83211 (American Falls, ID)](employment-status-83211.md) — source: <https://www.aptologia.com/us/studies/employment-status/83211>
+- [Employment and Unemployment in ZIP Code 83234 (Downey, ID): 0.4% Unemployed](employment-status-83234.md) — source: <https://www.aptologia.com/us/studies/employment-status/83234>
+- [Employment and Unemployment in ZIP Code 83236 (Firth, ID): 2.8% Unemployed](employment-status-83236.md) — source: <https://www.aptologia.com/us/studies/employment-status/83236>
+- [Employment and Unemployment in ZIP Code 83237 (Franklin, ID): 4.4% Unemployed](employment-status-83237.md) — source: <https://www.aptologia.com/us/studies/employment-status/83237>
+- [Employment and Unemployment in ZIP Code 83241 (Grace, ID): 3.9% Unemployed](employment-status-83241.md) — source: <https://www.aptologia.com/us/studies/employment-status/83241>
+- [Employment and Unemployment in ZIP Code 83251 (Mackay, ID): 6.0% Unemployed](employment-status-83251.md) — source: <https://www.aptologia.com/us/studies/employment-status/83251>
+- [Employment and Unemployment in ZIP Code 83252 (Malad City, ID)](employment-status-83252.md) — source: <https://www.aptologia.com/us/studies/employment-status/83252>
+- [Employment and Unemployment in ZIP Code 83254 (Montpelier, ID)](employment-status-83254.md) — source: <https://www.aptologia.com/us/studies/employment-status/83254>
+- [Employment and Unemployment in ZIP Code 83311 (Albion, ID): 3.6% Unemployed](employment-status-83311.md) — source: <https://www.aptologia.com/us/studies/employment-status/83311>
+- [Employment and Unemployment in ZIP Code 83325 (Eden, ID): 2.5% Unemployed](employment-status-83325.md) — source: <https://www.aptologia.com/us/studies/employment-status/83325>
+- [Employment and Unemployment in ZIP Code 83328 (Filer, ID): 3.5% Unemployed](employment-status-83328.md) — source: <https://www.aptologia.com/us/studies/employment-status/83328>
+- [Employment and Unemployment in ZIP Code 83335 (Hazelton, ID): 5.0% Unemployed](employment-status-83335.md) — source: <https://www.aptologia.com/us/studies/employment-status/83335>
+- [Employment and Unemployment in ZIP Code 83342 (Malta, ID): 0.4% Unemployed](employment-status-83342.md) — source: <https://www.aptologia.com/us/studies/employment-status/83342>
+- [Employment and Unemployment in ZIP Code 83349 (Richfield, ID): 2.3% Unemployed](employment-status-83349.md) — source: <https://www.aptologia.com/us/studies/employment-status/83349>
+- [Employment and Unemployment in ZIP Code 83406 (Idaho Falls, ID)](employment-status-83406.md) — source: <https://www.aptologia.com/us/studies/employment-status/83406>
+- [Employment and Unemployment in ZIP Code 83420 (Ashton, ID): 3.0% Unemployed](employment-status-83420.md) — source: <https://www.aptologia.com/us/studies/employment-status/83420>
+- [Employment and Unemployment in ZIP Code 83429 (Island Park, ID)](employment-status-83429.md) — source: <https://www.aptologia.com/us/studies/employment-status/83429>
+- [Employment and Unemployment in ZIP Code 83436 (Newdale, ID): 0.6% Unemployed](employment-status-83436.md) — source: <https://www.aptologia.com/us/studies/employment-status/83436>
+- [Employment and Unemployment in ZIP Code 83440 (Rexburg, ID): 7.8% Unemployed](employment-status-83440.md) — source: <https://www.aptologia.com/us/studies/employment-status/83440>
+- [Employment and Unemployment in ZIP Code 83443 (Ririe, ID): 1.3% Unemployed](employment-status-83443.md) — source: <https://www.aptologia.com/us/studies/employment-status/83443>
+- [Employment and Unemployment in ZIP Code 83445 (Saint Anthony, ID)](employment-status-83445.md) — source: <https://www.aptologia.com/us/studies/employment-status/83445>
+- [Employment and Unemployment in ZIP Code 83450 (Terreton, ID): 2.8% Unemployed](employment-status-83450.md) — source: <https://www.aptologia.com/us/studies/employment-status/83450>
+- [Employment and Unemployment in ZIP Code 83451 (Teton, ID): 2.9% Unemployed](employment-status-83451.md) — source: <https://www.aptologia.com/us/studies/employment-status/83451>
+- [Employment and Unemployment in ZIP Code 83452 (Tetonia, ID): 0.1% Unemployed](employment-status-83452.md) — source: <https://www.aptologia.com/us/studies/employment-status/83452>
+- [Employment and Unemployment in ZIP Code 83523 (Craigmont, ID): 3.6% Unemployed](employment-status-83523.md) — source: <https://www.aptologia.com/us/studies/employment-status/83523>
+- [Employment and Unemployment in ZIP Code 83535 (Juliaetta, ID): 1.9% Unemployed](employment-status-83535.md) — source: <https://www.aptologia.com/us/studies/employment-status/83535>
+- [Employment and Unemployment in ZIP Code 83537 (Kendrick, ID): 3.0% Unemployed](employment-status-83537.md) — source: <https://www.aptologia.com/us/studies/employment-status/83537>
+- [Employment and Unemployment in ZIP Code 83540 (Lapwai, ID): 5.8% Unemployed](employment-status-83540.md) — source: <https://www.aptologia.com/us/studies/employment-status/83540>
+- [Employment and Unemployment in ZIP Code 83543 (Nezperce, ID): 0.7% Unemployed](employment-status-83543.md) — source: <https://www.aptologia.com/us/studies/employment-status/83543>
+- [Employment and Unemployment in ZIP Code 83553 (Weippe, ID): 0.0% Unemployed](employment-status-83553.md) — source: <https://www.aptologia.com/us/studies/employment-status/83553>
+- [Employment and Unemployment in ZIP Code 83610 (Cambridge, ID): 5.2% Unemployed](employment-status-83610.md) — source: <https://www.aptologia.com/us/studies/employment-status/83610>
+- [Employment and Unemployment in ZIP Code 83615 (Donnelly, ID): 10.0% Unemployed](employment-status-83615.md) — source: <https://www.aptologia.com/us/studies/employment-status/83615>
+- [Employment and Unemployment in ZIP Code 83617 (Emmett, ID): 2.8% Unemployed](employment-status-83617.md) — source: <https://www.aptologia.com/us/studies/employment-status/83617>
+- [Employment and Unemployment in ZIP Code 83619 (Fruitland, ID): 1.4% Unemployed](employment-status-83619.md) — source: <https://www.aptologia.com/us/studies/employment-status/83619>
+- [Employment and Unemployment in ZIP Code 83627 (Hammett, ID): 1.8% Unemployed](employment-status-83627.md) — source: <https://www.aptologia.com/us/studies/employment-status/83627>
+- [Employment and Unemployment in ZIP Code 83629 (Horseshoe Bend, ID)](employment-status-83629.md) — source: <https://www.aptologia.com/us/studies/employment-status/83629>
+- [Employment and Unemployment in ZIP Code 83632 (Indian Valley, ID)](employment-status-83632.md) — source: <https://www.aptologia.com/us/studies/employment-status/83632>
+- [Employment and Unemployment in ZIP Code 83639 (Marsing, ID): 0.9% Unemployed](employment-status-83639.md) — source: <https://www.aptologia.com/us/studies/employment-status/83639>
+- [Employment and Unemployment in ZIP Code 83645 (Midvale, ID): 0.7% Unemployed](employment-status-83645.md) — source: <https://www.aptologia.com/us/studies/employment-status/83645>
+- [Employment and Unemployment in ZIP Code 83669 (Star, ID): 6.5% Unemployed](employment-status-83669.md) — source: <https://www.aptologia.com/us/studies/employment-status/83669>
+- [Employment and Unemployment in ZIP Code 83670 (Sweet, ID): 7.8% Unemployed](employment-status-83670.md) — source: <https://www.aptologia.com/us/studies/employment-status/83670>
+- [Employment and Unemployment in ZIP Code 83686 (Nampa, ID): 3.0% Unemployed](employment-status-83686.md) — source: <https://www.aptologia.com/us/studies/employment-status/83686>
+- [Employment and Unemployment in ZIP Code 83709 (Boise, ID): 2.4% Unemployed](employment-status-83709.md) — source: <https://www.aptologia.com/us/studies/employment-status/83709>
+- [Employment and Unemployment in ZIP Code 83713 (Boise, ID): 2.6% Unemployed](employment-status-83713.md) — source: <https://www.aptologia.com/us/studies/employment-status/83713>
+- [Employment and Unemployment in ZIP Code 83803 (Bayview, ID): 3.3% Unemployed](employment-status-83803.md) — source: <https://www.aptologia.com/us/studies/employment-status/83803>
+- [Employment and Unemployment in ZIP Code 83804 (Blanchard, ID): 6.7% Unemployed](employment-status-83804.md) — source: <https://www.aptologia.com/us/studies/employment-status/83804>
+- [Employment and Unemployment in ZIP Code 83832 (Genesee, ID): 2.5% Unemployed](employment-status-83832.md) — source: <https://www.aptologia.com/us/studies/employment-status/83832>
+- [Employment and Unemployment in ZIP Code 83835 (Hayden, ID): 4.4% Unemployed](employment-status-83835.md) — source: <https://www.aptologia.com/us/studies/employment-status/83835>
+- [Employment and Unemployment in ZIP Code 83837 (Kellogg, ID): 9.0% Unemployed](employment-status-83837.md) — source: <https://www.aptologia.com/us/studies/employment-status/83837>
+- [Employment and Unemployment in ZIP Code 83849 (Osburn, ID): 1.6% Unemployed](employment-status-83849.md) — source: <https://www.aptologia.com/us/studies/employment-status/83849>
+- [Employment and Unemployment in ZIP Code 83852 (Ponderay, ID): 6.5% Unemployed](employment-status-83852.md) — source: <https://www.aptologia.com/us/studies/employment-status/83852>
+- [Employment and Unemployment in ZIP Code 83854 (Post Falls, ID)](employment-status-83854.md) — source: <https://www.aptologia.com/us/studies/employment-status/83854>
+- [Employment and Unemployment in ZIP Code 83857 (Princeton, ID): 6.4% Unemployed](employment-status-83857.md) — source: <https://www.aptologia.com/us/studies/employment-status/83857>
+- [Employment and Unemployment in ZIP Code 83861 (Saint Maries, ID)](employment-status-83861.md) — source: <https://www.aptologia.com/us/studies/employment-status/83861>
+- [Employment and Unemployment in ZIP Code 83876 (Worley, ID): 3.4% Unemployed](employment-status-83876.md) — source: <https://www.aptologia.com/us/studies/employment-status/83876>
+- [Employment and Unemployment in ZIP Code 84003 (American Fork, UT)](employment-status-84003.md) — source: <https://www.aptologia.com/us/studies/employment-status/84003>
+- [Employment and Unemployment in ZIP Code 84004 (Alpine, UT): 1.9% Unemployed](employment-status-84004.md) — source: <https://www.aptologia.com/us/studies/employment-status/84004>
+- [Employment and Unemployment in ZIP Code 84014 (Centerville, UT)](employment-status-84014.md) — source: <https://www.aptologia.com/us/studies/employment-status/84014>
+- [Employment and Unemployment in ZIP Code 84017 (Coalville, UT): 2.7% Unemployed](employment-status-84017.md) — source: <https://www.aptologia.com/us/studies/employment-status/84017>
+- [Employment and Unemployment in ZIP Code 84025 (Farmington, UT)](employment-status-84025.md) — source: <https://www.aptologia.com/us/studies/employment-status/84025>
+- [Employment and Unemployment in ZIP Code 84027 (Fruitland, UT): 0.0% Unemployed](employment-status-84027.md) — source: <https://www.aptologia.com/us/studies/employment-status/84027>
+- [Employment and Unemployment in ZIP Code 84028 (Garden City, UT)](employment-status-84028.md) — source: <https://www.aptologia.com/us/studies/employment-status/84028>
+- [Employment and Unemployment in ZIP Code 84032 (Heber City, UT)](employment-status-84032.md) — source: <https://www.aptologia.com/us/studies/employment-status/84032>
+- [Employment and Unemployment in ZIP Code 84033 (Henefer, UT): 0.0% Unemployed](employment-status-84033.md) — source: <https://www.aptologia.com/us/studies/employment-status/84033>
+- [Employment and Unemployment in ZIP Code 84035 (Jensen, UT): 0.0% Unemployed](employment-status-84035.md) — source: <https://www.aptologia.com/us/studies/employment-status/84035>
+- [Employment and Unemployment in ZIP Code 84041 (Layton, UT): 2.8% Unemployed](employment-status-84041.md) — source: <https://www.aptologia.com/us/studies/employment-status/84041>
+- [Employment and Unemployment in ZIP Code 84042 (Lindon, UT): 4.2% Unemployed](employment-status-84042.md) — source: <https://www.aptologia.com/us/studies/employment-status/84042>
+- [Employment and Unemployment in ZIP Code 84057 (Orem, UT): 3.4% Unemployed](employment-status-84057.md) — source: <https://www.aptologia.com/us/studies/employment-status/84057>
+- [Employment and Unemployment in ZIP Code 84059 (Orem, UT): 2.1% Unemployed](employment-status-84059.md) — source: <https://www.aptologia.com/us/studies/employment-status/84059>
+- [Employment and Unemployment in ZIP Code 84060 (Park City, UT): 0.8% Unemployed](employment-status-84060.md) — source: <https://www.aptologia.com/us/studies/employment-status/84060>
+- [Employment and Unemployment in ZIP Code 84081 (West Jordan, UT)](employment-status-84081.md) — source: <https://www.aptologia.com/us/studies/employment-status/84081>
+- [Employment and Unemployment in ZIP Code 84092 (Sandy, UT): 2.6% Unemployed](employment-status-84092.md) — source: <https://www.aptologia.com/us/studies/employment-status/84092>
+- [Employment and Unemployment in ZIP Code 84097 (Orem, UT): 5.2% Unemployed](employment-status-84097.md) — source: <https://www.aptologia.com/us/studies/employment-status/84097>
+- [Employment and Unemployment in ZIP Code 84101 (Salt Lake City, UT)](employment-status-84101.md) — source: <https://www.aptologia.com/us/studies/employment-status/84101>
+- [Employment and Unemployment in ZIP Code 84104 (Salt Lake City, UT)](employment-status-84104.md) — source: <https://www.aptologia.com/us/studies/employment-status/84104>
+- [Employment and Unemployment in ZIP Code 84107 (Salt Lake City, UT)](employment-status-84107.md) — source: <https://www.aptologia.com/us/studies/employment-status/84107>
+- [Employment and Unemployment in ZIP Code 84109 (Salt Lake City, UT)](employment-status-84109.md) — source: <https://www.aptologia.com/us/studies/employment-status/84109>
