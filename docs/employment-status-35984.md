@@ -1,0 +1,112 @@
+---
+title: "Employment and Unemployment in ZIP Code 35984 (Mentone, AL): 0.4% Unemployed"
+description: "In ZIP Code 35984 (Mentone, AL), 0.4% of the civilian labor force is unemployed. That is less than half the U.S. share (5.2%). It also stands out on “"
+---
+
+# Employment and Unemployment in ZIP Code 35984 (Mentone, AL): 0.4% Unemployed
+
+In ZIP Code 35984 (Mentone, AL), 0.4% of the civilian labor force is unemployed. That is less than half the U.S. share (5.2%). It also stands out on “Not i
+
+In ZIP Code 35984 (Mentone, AL), 0.4% of the civilian labor force is unemployed. That is less than half the U.S. share (5.2%). It also stands out on “Not in…
+
+## Employment and Unemployment in ZIP Code 35984 (Mentone, AL)
+
+In ZIP Code 35984 (Mentone, AL), 0.4% of the civilian labor force is unemployed. That is less than half the U.S. share (5.2%).
+
+It also stands out on “Not in the labor force”: 59.9%, against 36.5% nationwide.
+
+It is lower than in about 94% of U.S. ZIP codes.
+
+ZIP 35984 has the 28th lowest share of 555 Alabama ZIP codes.
+
+## How it compares
+
+ZIP 35984 0.4% DeKalb County 4.1% Alabama 4.7% United States 5.2%
+
+## The full picture in ZIP 35984
+
+The dark line marks the U.S. share.
+
+Employed 39.9% Unemployed 0.2% Armed forces 0.0% Not in the labor force 59.9% Group Residents Share Alabama U.S.
+
+Employed 516 39.9% 55.2% 59.7%
+
+Unemployed 2 0.2% 2.7% 3.3%
+
+Armed forces 0 0.0% 0.4% 0.5%
+
+Not in the labor force 774 59.9% 41.7% 36.5%
+
+## Where ZIP 35984 falls among Alabama ZIP codes
+
+Each bar counts Alabama ZIP codes. The purple bar is where ZIP 35984 falls. The ends group the lowest and highest 1%.
+
+## ZIP 35984 breaks a Alabama pattern
+
+Across 502 Alabama ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a lower unemployment rate (correlation -0.42). ZIP 35984's median household income is $44,135. Going by that alone, you would expect its unemployment rate to be about 6.4%. It is 0.4%, much lower than expected.
+
+↑ Unemployment rate (0.0% to 16.8%) Median household income ($26,879 to $124,516) → Each dot is one of the Alabama ZIP codes; 251 of 502 are drawn. The purple dot is ZIP 35984. Two things moving together does not mean one causes the other.
+
+## ZIP 35984's statistical twins
+
+We compared ZIP 35984 with 511 other Alabama ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 35960.
+
+ZIP code Residents Unemployment rate
+
+ZIP 35984 1,424 0.4%
+
+ZIP 35960 9,703 4.6%
+
+ZIP 35143 3,146 0.7%
+
+ZIP 36278 4,299 3.9%
+
+ZIP 35652 9,173 3.4%
+
+ZIP 36258 1,777 0.0%
+
+## What else is unusual about ZIP 35984
+
+Measure ZIP 35984 Against U.S. ZIP codes
+
+Median rent $358 lower than about 99%
+
+Median age 61.5 years higher than about 99%
+
+Share of workers in education and health care 12.0% lower than about 98%
+
+Share of households earning $200,000 or more 1.1% lower than about 96%
+
+Share of households without internet 20.4% higher than about 95%
+
+## Highest and lowest in DeKalb County
+
+ZIP code Unemployment rate
+
+ZIP 35981 15.1%
+
+ZIP 35979 13.9%
+
+ZIP 35974 9.6%
+
+ZIP 35988 7.7%
+
+ZIP 35968 7.0%
+
+ZIP 35962 1.7%
+
+ZIP 35961 1.1%
+
+ZIP 35986 1.0%
+
+ZIP 35984 0.4%
+
+ZIP 35975 0.0%
+
+15 ZIP codes in DeKalb County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/employment-status/35984](https://www.aptologia.com/us/studies/employment-status/35984)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
