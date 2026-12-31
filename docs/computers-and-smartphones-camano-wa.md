@@ -1,0 +1,96 @@
+---
+title: "Computers and Smartphones at Home in Camano, WA: 2.8% Only Have a Smartphone"
+description: "In Camano, WA, 2.8% of households have a smartphone as their only computer. That is less than half the U.S. share (9.5%). It also stands out on “Table"
+---
+
+# Computers and Smartphones at Home in Camano, WA: 2.8% Only Have a Smartphone
+
+In Camano, WA, 2.8% of households have a smartphone as their only computer. That is less than half the U.S. share (9.5%). It also stands out on “Tablet”…
+
+## Computers and Smartphones at Home in Camano, WA
+
+In Camano, WA, 2.8% of households have a smartphone as their only computer. That is less than half the U.S. share (9.5%).
+
+It also stands out on “Tablet”: 73.7%, against 64.2% nationwide.
+
+Camano has the 84th lowest share of 369 Washington cities and towns.
+
+## How it compares
+
+Camano 2.8% Island County 4.0% Washington 6.5% United States 9.5%
+
+## The full picture in Camano
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Desktop or laptop 90.6% Smartphone 92.4% Tablet 73.7% Other computer 2.0% No computer at all 1.9% Group Households Share Washington U.S.
+
+Desktop or laptop 6,805 90.6% 86.2% 80.3%
+
+Smartphone 6,942 92.4% 93.0% 91.0%
+
+Tablet 5,537 73.7% 68.2% 64.2%
+
+Other computer 150 2.0% 2.6% 2.6%
+
+No computer at all 141 1.9% 2.9% 4.5%
+
+## Where Camano falls among Washington cities and towns
+
+Each bar counts Washington cities and towns. The purple bar is where Camano falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 394 Washington cities and towns with 1,000 or more residents, those with a higher share of residents without health insurance tend to have a higher share of households with only a smartphone (correlation 0.66). Camano's share of residents without health insurance is 3.8%. Going by that alone, you would expect its share of households with only a smartphone to be about 5.2%. It is 2.8%, close to what you would expect.
+
+↑ Share of households with only a smartphone (0.0% to 29.8%) Share of residents without health insurance (0.0% to 25.6%) → Each dot is one of the Washington cities and towns; 197 of 394 are drawn. The purple dot is Camano. Two things moving together does not mean one causes the other.
+
+## Camano's statistical twins
+
+We compared Camano with 394 other Washington cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Indianola.
+
+City or town Residents Share of households with only a smartphone
+
+Camano 17,303 2.8%
+
+Indianola 3,468 4.0%
+
+Longbranch 4,638 4.6%
+
+Lake Goodwin 5,536 6.5%
+
+Wauna 4,805 2.5%
+
+Vashon 9,934 3.4%
+
+## What else is unusual about Camano
+
+Measure Camano Against U.S. cities and towns
+
+Share of commuters traveling an hour or more 27.6% higher than about 99%
+
+Median age 56.8 years higher than about 95%
+
+## Highest and lowest in Island County
+
+City or town Share of households with only a smartphone
+
+Oak Harbor 4.6%
+
+Camano 2.8%
+
+Clinton 2.3%
+
+Coupeville 2.3%
+
+Freeland 2.1%
+
+Langley 2.0%
+
+6 cities and towns in Island County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/computers-and-smartphones/camano-wa](https://www.aptologia.com/us/studies/computers-and-smartphones/camano-wa)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
