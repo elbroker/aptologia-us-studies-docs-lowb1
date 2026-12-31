@@ -1,0 +1,76 @@
+---
+title: "Educational Attainment in Lacona, NY: 18.5% Hold a Bachelor's"
+description: "In Lacona, NY, 18.5% of adults hold a bachelor's degree or higher. That is 17.2 percentage points below the U.S. share (35.7%). It also stands out on "
+---
+
+# Educational Attainment in Lacona, NY: 18.5% Hold a Bachelor's
+
+In Lacona, NY, 18.5% of adults hold a bachelor's degree or higher. That is 17.2 percentage points below the U.S. share (35.7%). It also stands out on “High
+
+## Educational Attainment in Lacona, NY
+
+In Lacona, NY, 18.5% of adults hold a bachelor's degree or higher. That is 17.2 percentage points below the U.S. share (35.7%).
+
+It also stands out on “High school or GED”: 44.9%, against 26.0% nationwide.
+
+Lacona has the 92nd lowest share of 946 New York cities and towns.
+
+## How it compares
+
+Lacona 18.5% Oswego County 21.6% New York 40.2% United States 35.7%
+
+## The full picture in Lacona
+
+The dark line marks the U.S. share.
+
+No high school diploma 13.8% High school or GED 44.9% Some college, no degree 17.8% Associate's 5.1% Bachelor's 14.0% Master's 3.1% Professional or doctorate 1.4% Group Adults Share New York U.S.
+
+No high school diploma 79 13.8% 12.0% 10.4%
+
+High school or GED 257 44.9% 24.3% 26.0%
+
+Some college, no degree 102 17.8% 14.6% 19.1%
+
+Associate's 29 5.1% 8.8% 8.8%
+
+Bachelor's 80 14.0% 22.4% 21.6%
+
+Master's 18 3.1% 12.9% 10.1%
+
+Professional or doctorate 8 1.4% 5.0% 4.0%
+
+## Where Lacona falls among New York cities and towns
+
+Each bar counts New York cities and towns. The purple bar is where Lacona falls. The ends group the lowest and highest 1%.
+
+## Highest and lowest in Oswego County
+
+City or town Share of adults with a bachelor's degree
+
+Minetto 36.6%
+
+Phoenix 31.3%
+
+Central Square 26.3%
+
+Oswego 26.1%
+
+Sand Ridge 24.3%
+
+Mexico 18.7%
+
+Lacona 18.5%
+
+Fulton 16.4%
+
+Cleveland 16.0%
+
+Constantia 9.4%
+
+11 cities and towns in Oswego County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/lacona-ny](https://www.aptologia.com/us/studies/educational-attainment/lacona-ny)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
