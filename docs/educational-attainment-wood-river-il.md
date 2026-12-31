@@ -1,0 +1,100 @@
+---
+title: "Educational Attainment in Wood River, IL: 15.5% Hold a Bachelor's"
+description: "In Wood River, IL, 15.5% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “High scho"
+---
+
+# Educational Attainment in Wood River, IL: 15.5% Hold a Bachelor's
+
+In Wood River, IL, 15.5% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on “High school or
+
+## Educational Attainment in Wood River, IL
+
+In Wood River, IL, 15.5% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%).
+
+It also stands out on “High school or GED”: 41.6%, against 26.0% nationwide.
+
+Wood River has the 162nd lowest share of 801 Illinois cities and towns.
+
+## How it compares
+
+Wood River 15.5% Madison County 31.0% Illinois 37.8% United States 35.7%
+
+## The full picture in Wood River
+
+The dark line marks the U.S. share.
+
+No high school diploma 5.7% High school or GED 41.6% Some college, no degree 27.4% Associate's 9.7% Bachelor's 10.1% Master's 4.4% Professional or doctorate 1.0% Group Adults Share Illinois U.S.
+
+No high school diploma 406 5.7% 9.5% 10.4%
+
+High school or GED 2,952 41.6% 25.1% 26.0%
+
+Some college, no degree 1,943 27.4% 19.2% 19.1%
+
+Associate's 687 9.7% 8.3% 8.8%
+
+Bachelor's 717 10.1% 22.6% 21.6%
+
+Master's 312 4.4% 11.2% 10.1%
+
+Professional or doctorate 73 1.0% 4.1% 4.0%
+
+## Where Wood River falls among Illinois cities and towns
+
+Each bar counts Illinois cities and towns. The purple bar is where Wood River falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 697 Illinois cities and towns with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.90). Wood River's share of workers in management, science and arts is 28.6%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 19.2%. It is 15.5%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (5.4% to 82.1%) Share of workers in management, science and arts (13.7% to 73.9%) → Each dot is one of the Illinois cities and towns; 233 of 697 are drawn. The purple dot is Wood River. Two things moving together does not mean one causes the other.
+
+## Wood River's statistical twins
+
+We compared Wood River with 696 other Illinois cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Collinsville.
+
+City or town Residents Share of adults with a bachelor's degree
+
+Wood River 10,279 15.5%
+
+Collinsville 24,031 31.0%
+
+Pekin 31,781 17.9%
+
+Alton 25,279 21.5%
+
+Morris 14,898 23.6%
+
+Loves Park 23,502 25.7%
+
+## Highest and lowest in Madison County
+
+City or town Share of adults with a bachelor's degree
+
+Edwardsville 52.6%
+
+Glen Carbon 50.8%
+
+Troy 45.2%
+
+Maryville 43.8%
+
+Highland 35.8%
+
+Mitchell 9.6%
+
+Madison 9.1%
+
+Venice 6.9%
+
+South Roxana 5.7%
+
+Hartford 4.8%
+
+27 cities and towns in Madison County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/wood-river-il](https://www.aptologia.com/us/studies/educational-attainment/wood-river-il)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
