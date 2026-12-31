@@ -32001,3 +32001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Employment and Unemployment in ZIP Code 25285 (Wallback, WV): 2.7% Unemployed](employment-status-25285.md) — source: <https://www.aptologia.com/us/studies/employment-status/25285>
 - [Employment and Unemployment in ZIP Code 25286 (Walton, WV): 8.9% Unemployed](employment-status-25286.md) — source: <https://www.aptologia.com/us/studies/employment-status/25286>
 - [Employment and Unemployment in ZIP Code 25315 (Charleston, WV)](employment-status-25315.md) — source: <https://www.aptologia.com/us/studies/employment-status/25315>
+- [Employment and Unemployment in ZIP Code 25320 (Charleston, WV)](employment-status-25320.md) — source: <https://www.aptologia.com/us/studies/employment-status/25320>
+- [Employment and Unemployment in ZIP Code 25403 (Martinsburg, WV)](employment-status-25403.md) — source: <https://www.aptologia.com/us/studies/employment-status/25403>
+- [Employment and Unemployment in ZIP Code 25404 (Martinsburg, WV)](employment-status-25404.md) — source: <https://www.aptologia.com/us/studies/employment-status/25404>
+- [Employment and Unemployment in ZIP Code 25414 (Charles Town, WV)](employment-status-25414.md) — source: <https://www.aptologia.com/us/studies/employment-status/25414>
+- [Employment and Unemployment in ZIP Code 25419 (Falling Waters, WV)](employment-status-25419.md) — source: <https://www.aptologia.com/us/studies/employment-status/25419>
+- [Employment and Unemployment in ZIP Code 25422 (Great Cacapon, WV)](employment-status-25422.md) — source: <https://www.aptologia.com/us/studies/employment-status/25422>
+- [Employment and Unemployment in ZIP Code 25430 (Kearneysville, WV)](employment-status-25430.md) — source: <https://www.aptologia.com/us/studies/employment-status/25430>
+- [Employment and Unemployment in ZIP Code 25434 (Paw Paw, WV): 22.7% Unemployed](employment-status-25434.md) — source: <https://www.aptologia.com/us/studies/employment-status/25434>
+- [Employment and Unemployment in ZIP Code 25438 (Ranson, WV): 3.3% Unemployed](employment-status-25438.md) — source: <https://www.aptologia.com/us/studies/employment-status/25438>
+- [Employment and Unemployment in ZIP Code 25501 (Alkol, WV): 0.0% Unemployed](employment-status-25501.md) — source: <https://www.aptologia.com/us/studies/employment-status/25501>
+- [Employment and Unemployment in ZIP Code 25517 (Genoa, WV): 19.4% Unemployed](employment-status-25517.md) — source: <https://www.aptologia.com/us/studies/employment-status/25517>
+- [Employment and Unemployment in ZIP Code 25520 (Glenwood, WV): 0.0% Unemployed](employment-status-25520.md) — source: <https://www.aptologia.com/us/studies/employment-status/25520>
+- [Employment and Unemployment in ZIP Code 25521 (Griffithsville, WV)](employment-status-25521.md) — source: <https://www.aptologia.com/us/studies/employment-status/25521>
+- [Employment and Unemployment in ZIP Code 25523 (Hamlin, WV): 2.3% Unemployed](employment-status-25523.md) — source: <https://www.aptologia.com/us/studies/employment-status/25523>
+- [Employment and Unemployment in ZIP Code 25524 (Harts, WV): 2.1% Unemployed](employment-status-25524.md) — source: <https://www.aptologia.com/us/studies/employment-status/25524>
+- [Employment and Unemployment in ZIP Code 25535 (Lavalette, WV)](employment-status-25535.md) — source: <https://www.aptologia.com/us/studies/employment-status/25535>
+- [Employment and Unemployment in ZIP Code 25541 (Milton, WV): 2.3% Unemployed](employment-status-25541.md) — source: <https://www.aptologia.com/us/studies/employment-status/25541>
+- [Employment and Unemployment in ZIP Code 25547 (Pecks Mill, WV)](employment-status-25547.md) — source: <https://www.aptologia.com/us/studies/employment-status/25547>
+- [Employment and Unemployment in ZIP Code 25550 (Point Pleasant, WV)](employment-status-25550.md) — source: <https://www.aptologia.com/us/studies/employment-status/25550>
+- [Employment and Unemployment in ZIP Code 25555 (Prichard, WV): 2.5% Unemployed](employment-status-25555.md) — source: <https://www.aptologia.com/us/studies/employment-status/25555>
+- [Employment and Unemployment in ZIP Code 25557 (Ranger, WV): 5.0% Unemployed](employment-status-25557.md) — source: <https://www.aptologia.com/us/studies/employment-status/25557>
+- [Employment and Unemployment in ZIP Code 25559 (Salt Rock, WV)](employment-status-25559.md) — source: <https://www.aptologia.com/us/studies/employment-status/25559>
+- [Employment and Unemployment in ZIP Code 25565 (Spurlockville, WV)](employment-status-25565.md) — source: <https://www.aptologia.com/us/studies/employment-status/25565>
+- [Employment and Unemployment in ZIP Code 25567 (Sumerco, WV): 1.7% Unemployed](employment-status-25567.md) — source: <https://www.aptologia.com/us/studies/employment-status/25567>
+- [Employment and Unemployment in ZIP Code 25571 (West Hamlin, WV)](employment-status-25571.md) — source: <https://www.aptologia.com/us/studies/employment-status/25571>
+- [Employment and Unemployment in ZIP Code 25625 (Holden, WV): 0.0% Unemployed](employment-status-25625.md) — source: <https://www.aptologia.com/us/studies/employment-status/25625>
+- [Employment and Unemployment in ZIP Code 25634 (Mallory, WV): 2.8% Unemployed](employment-status-25634.md) — source: <https://www.aptologia.com/us/studies/employment-status/25634>
+- [Employment and Unemployment in ZIP Code 25635 (Man, WV): 7.7% Unemployed](employment-status-25635.md) — source: <https://www.aptologia.com/us/studies/employment-status/25635>
+- [Employment and Unemployment in ZIP Code 25637 (Mount Gay, WV): 4.2% Unemployed](employment-status-25637.md) — source: <https://www.aptologia.com/us/studies/employment-status/25637>
+- [Employment and Unemployment in ZIP Code 25646 (Stollings, WV)](employment-status-25646.md) — source: <https://www.aptologia.com/us/studies/employment-status/25646>
+- [Employment and Unemployment in ZIP Code 25652 (Whitman, WV): 24.1% Unemployed](employment-status-25652.md) — source: <https://www.aptologia.com/us/studies/employment-status/25652>
+- [Employment and Unemployment in ZIP Code 25671 (Dingess, WV): 0.0% Unemployed](employment-status-25671.md) — source: <https://www.aptologia.com/us/studies/employment-status/25671>
+- [Employment and Unemployment in ZIP Code 25678 (Matewan, WV): 26.4% Unemployed](employment-status-25678.md) — source: <https://www.aptologia.com/us/studies/employment-status/25678>
+- [Employment and Unemployment in ZIP Code 25705 (Huntington, WV)](employment-status-25705.md) — source: <https://www.aptologia.com/us/studies/employment-status/25705>
+- [Employment and Unemployment in ZIP Code 25801 (Beckley, WV): 4.0% Unemployed](employment-status-25801.md) — source: <https://www.aptologia.com/us/studies/employment-status/25801>
+- [Employment and Unemployment in ZIP Code 25825 (Cool Ridge, WV)](employment-status-25825.md) — source: <https://www.aptologia.com/us/studies/employment-status/25825>
+- [Employment and Unemployment in ZIP Code 25831 (Danese, WV): 3.2% Unemployed](employment-status-25831.md) — source: <https://www.aptologia.com/us/studies/employment-status/25831>
+- [Employment and Unemployment in ZIP Code 25832 (Daniels, WV): 2.0% Unemployed](employment-status-25832.md) — source: <https://www.aptologia.com/us/studies/employment-status/25832>
+- [Employment and Unemployment in ZIP Code 25878 (Midway, WV): 12.7% Unemployed](employment-status-25878.md) — source: <https://www.aptologia.com/us/studies/employment-status/25878>
+- [Employment and Unemployment in ZIP Code 25882 (Mullens, WV): 0.9% Unemployed](employment-status-25882.md) — source: <https://www.aptologia.com/us/studies/employment-status/25882>
+- [Employment and Unemployment in ZIP Code 25918 (Shady Spring, WV)](employment-status-25918.md) — source: <https://www.aptologia.com/us/studies/employment-status/25918>
+- [Employment and Unemployment in ZIP Code 25928 (Stephenson, WV)](employment-status-25928.md) — source: <https://www.aptologia.com/us/studies/employment-status/25928>
+- [Employment and Unemployment in ZIP Code 25938 (Victor, WV): 4.5% Unemployed](employment-status-25938.md) — source: <https://www.aptologia.com/us/studies/employment-status/25938>
+- [Employment and Unemployment in ZIP Code 26032 (Bethany, WV): 10.1% Unemployed](employment-status-26032.md) — source: <https://www.aptologia.com/us/studies/employment-status/26032>
+- [Employment and Unemployment in ZIP Code 26035 (Colliers, WV): 8.2% Unemployed](employment-status-26035.md) — source: <https://www.aptologia.com/us/studies/employment-status/26035>
+- [Employment and Unemployment in ZIP Code 26036 (Dallas, WV): 0.0% Unemployed](employment-status-26036.md) — source: <https://www.aptologia.com/us/studies/employment-status/26036>
+- [Employment and Unemployment in ZIP Code 26040 (Mcmechen, WV): 7.7% Unemployed](employment-status-26040.md) — source: <https://www.aptologia.com/us/studies/employment-status/26040>
+- [Employment and Unemployment in ZIP Code 26050 (Newell, WV): 18.2% Unemployed](employment-status-26050.md) — source: <https://www.aptologia.com/us/studies/employment-status/26050>
+- [Employment and Unemployment in ZIP Code 26055 (Proctor, WV): 4.8% Unemployed](employment-status-26055.md) — source: <https://www.aptologia.com/us/studies/employment-status/26055>
+- [Employment and Unemployment in ZIP Code 26060 (Valley Grove, WV)](employment-status-26060.md) — source: <https://www.aptologia.com/us/studies/employment-status/26060>
+- [Employment and Unemployment in ZIP Code 26104 (Parkersburg, WV)](employment-status-26104.md) — source: <https://www.aptologia.com/us/studies/employment-status/26104>
+- [Employment and Unemployment in ZIP Code 26133 (Belleville, WV)](employment-status-26133.md) — source: <https://www.aptologia.com/us/studies/employment-status/26133>
+- [Employment and Unemployment in ZIP Code 26142 (Davisville, WV)](employment-status-26142.md) — source: <https://www.aptologia.com/us/studies/employment-status/26142>
+- [Employment and Unemployment in ZIP Code 26147 (Grantsville, WV)](employment-status-26147.md) — source: <https://www.aptologia.com/us/studies/employment-status/26147>
+- [Employment and Unemployment in ZIP Code 26149 (Middlebourne, WV)](employment-status-26149.md) — source: <https://www.aptologia.com/us/studies/employment-status/26149>
+- [Employment and Unemployment in ZIP Code 26151 (Mount Zion, WV)](employment-status-26151.md) — source: <https://www.aptologia.com/us/studies/employment-status/26151>
+- [Employment and Unemployment in ZIP Code 26170 (Saint Marys, WV)](employment-status-26170.md) — source: <https://www.aptologia.com/us/studies/employment-status/26170>
+- [Employment and Unemployment in ZIP Code 26180 (Walker, WV): 1.7% Unemployed](employment-status-26180.md) — source: <https://www.aptologia.com/us/studies/employment-status/26180>
+- [Employment and Unemployment in ZIP Code 26208 (Camden On Gauley, WV)](employment-status-26208.md) — source: <https://www.aptologia.com/us/studies/employment-status/26208>
+- [Employment and Unemployment in ZIP Code 26218 (French Creek, WV)](employment-status-26218.md) — source: <https://www.aptologia.com/us/studies/employment-status/26218>
+- [Employment and Unemployment in ZIP Code 26257 (Coalton, WV): 0.0% Unemployed](employment-status-26257.md) — source: <https://www.aptologia.com/us/studies/employment-status/26257>
+- [Employment and Unemployment in ZIP Code 26273 (Huttonsville, WV)](employment-status-26273.md) — source: <https://www.aptologia.com/us/studies/employment-status/26273>
+- [Employment and Unemployment in ZIP Code 26276 (Kerens, WV): 0.0% Unemployed](employment-status-26276.md) — source: <https://www.aptologia.com/us/studies/employment-status/26276>
+- [Employment and Unemployment in ZIP Code 26287 (Parsons, WV): 7.2% Unemployed](employment-status-26287.md) — source: <https://www.aptologia.com/us/studies/employment-status/26287>
+- [Employment and Unemployment in ZIP Code 26293 (Valley Bend, WV)](employment-status-26293.md) — source: <https://www.aptologia.com/us/studies/employment-status/26293>
+- [Employment and Unemployment in ZIP Code 26320 (Alma, WV): 1.5% Unemployed](employment-status-26320.md) — source: <https://www.aptologia.com/us/studies/employment-status/26320>
+- [Employment and Unemployment in ZIP Code 26362 (Harrisville, WV)](employment-status-26362.md) — source: <https://www.aptologia.com/us/studies/employment-status/26362>
+- [Employment and Unemployment in ZIP Code 26377 (Jacksonburg, WV)](employment-status-26377.md) — source: <https://www.aptologia.com/us/studies/employment-status/26377>
+- [Employment and Unemployment in ZIP Code 26408 (Mount Clare, WV)](employment-status-26408.md) — source: <https://www.aptologia.com/us/studies/employment-status/26408>
+- [Employment and Unemployment in ZIP Code 26415 (Pennsboro, WV): 1.8% Unemployed](employment-status-26415.md) — source: <https://www.aptologia.com/us/studies/employment-status/26415>
+- [Employment and Unemployment in ZIP Code 26416 (Philippi, WV): 4.7% Unemployed](employment-status-26416.md) — source: <https://www.aptologia.com/us/studies/employment-status/26416>
+- [Employment and Unemployment in ZIP Code 26440 (Thornton, WV): 4.2% Unemployed](employment-status-26440.md) — source: <https://www.aptologia.com/us/studies/employment-status/26440>
+- [Employment and Unemployment in ZIP Code 26452 (Weston, WV): 10.5% Unemployed](employment-status-26452.md) — source: <https://www.aptologia.com/us/studies/employment-status/26452>
+- [Employment and Unemployment in ZIP Code 26456 (West Union, WV)](employment-status-26456.md) — source: <https://www.aptologia.com/us/studies/employment-status/26456>
+- [Employment and Unemployment in ZIP Code 26519 (Albright, WV): 3.9% Unemployed](employment-status-26519.md) — source: <https://www.aptologia.com/us/studies/employment-status/26519>
+- [Employment and Unemployment in ZIP Code 26534 (Granville, WV)](employment-status-26534.md) — source: <https://www.aptologia.com/us/studies/employment-status/26534>
+- [Employment and Unemployment in ZIP Code 26541 (Maidsville, WV)](employment-status-26541.md) — source: <https://www.aptologia.com/us/studies/employment-status/26541>
+- [Employment and Unemployment in ZIP Code 26554 (Fairmont, WV): 5.2% Unemployed](employment-status-26554.md) — source: <https://www.aptologia.com/us/studies/employment-status/26554>
+- [Employment and Unemployment in ZIP Code 26559 (Barrackville, WV)](employment-status-26559.md) — source: <https://www.aptologia.com/us/studies/employment-status/26559>
+- [Employment and Unemployment in ZIP Code 26581 (Littleton, WV)](employment-status-26581.md) — source: <https://www.aptologia.com/us/studies/employment-status/26581>
+- [Employment and Unemployment in ZIP Code 26585 (Metz, WV): 0.0% Unemployed](employment-status-26585.md) — source: <https://www.aptologia.com/us/studies/employment-status/26585>
+- [Employment and Unemployment in ZIP Code 26601 (Sutton, WV): 11.4% Unemployed](employment-status-26601.md) — source: <https://www.aptologia.com/us/studies/employment-status/26601>
+- [Employment and Unemployment in ZIP Code 26617 (Dille, WV): 19.3% Unemployed](employment-status-26617.md) — source: <https://www.aptologia.com/us/studies/employment-status/26617>
+- [Employment and Unemployment in ZIP Code 26624 (Gassaway, WV): 8.4% Unemployed](employment-status-26624.md) — source: <https://www.aptologia.com/us/studies/employment-status/26624>
+- [Employment and Unemployment in ZIP Code 26678 (Mount Lookout, WV)](employment-status-26678.md) — source: <https://www.aptologia.com/us/studies/employment-status/26678>
+- [Employment and Unemployment in ZIP Code 26710 (Burlington, WV)](employment-status-26710.md) — source: <https://www.aptologia.com/us/studies/employment-status/26710>
+- [Employment and Unemployment in ZIP Code 26719 (Fort Ashby, WV)](employment-status-26719.md) — source: <https://www.aptologia.com/us/studies/employment-status/26719>
+- [Employment and Unemployment in ZIP Code 26739 (Mount Storm, WV)](employment-status-26739.md) — source: <https://www.aptologia.com/us/studies/employment-status/26739>
+- [Employment and Unemployment in ZIP Code 26750 (Piedmont, WV): 14.2% Unemployed](employment-status-26750.md) — source: <https://www.aptologia.com/us/studies/employment-status/26750>
+- [Employment and Unemployment in ZIP Code 26801 (Baker, WV): 5.9% Unemployed](employment-status-26801.md) — source: <https://www.aptologia.com/us/studies/employment-status/26801>
+- [Employment and Unemployment in ZIP Code 26802 (Brandywine, WV)](employment-status-26802.md) — source: <https://www.aptologia.com/us/studies/employment-status/26802>
+- [Employment and Unemployment in ZIP Code 26807 (Franklin, WV): 2.4% Unemployed](employment-status-26807.md) — source: <https://www.aptologia.com/us/studies/employment-status/26807>
+- [Employment and Unemployment in ZIP Code 26851 (Wardensville, WV)](employment-status-26851.md) — source: <https://www.aptologia.com/us/studies/employment-status/26851>
+- [Employment and Unemployment in ZIP Code 27009 (Belews Creek, NC)](employment-status-27009.md) — source: <https://www.aptologia.com/us/studies/employment-status/27009>
+- [Employment and Unemployment in ZIP Code 27020 (Hamptonville, NC)](employment-status-27020.md) — source: <https://www.aptologia.com/us/studies/employment-status/27020>
+- [Employment and Unemployment in ZIP Code 27024 (Lowgap, NC): 4.4% Unemployed](employment-status-27024.md) — source: <https://www.aptologia.com/us/studies/employment-status/27024>
+- [Employment and Unemployment in ZIP Code 27028 (Mocksville, NC)](employment-status-27028.md) — source: <https://www.aptologia.com/us/studies/employment-status/27028>
+- [Employment and Unemployment in ZIP Code 27043 (Pinnacle, NC): 1.4% Unemployed](employment-status-27043.md) — source: <https://www.aptologia.com/us/studies/employment-status/27043>
+- [Employment and Unemployment in ZIP Code 27045 (Rural Hall, NC)](employment-status-27045.md) — source: <https://www.aptologia.com/us/studies/employment-status/27045>
+- [Employment and Unemployment in ZIP Code 27050 (Tobaccoville, NC)](employment-status-27050.md) — source: <https://www.aptologia.com/us/studies/employment-status/27050>
+- [Employment and Unemployment in ZIP Code 27052 (Walnut Cove, NC)](employment-status-27052.md) — source: <https://www.aptologia.com/us/studies/employment-status/27052>
+- [Employment and Unemployment in ZIP Code 27104 (Winston-Salem, NC)](employment-status-27104.md) — source: <https://www.aptologia.com/us/studies/employment-status/27104>
+- [Employment and Unemployment in ZIP Code 27105 (Winston-Salem, NC)](employment-status-27105.md) — source: <https://www.aptologia.com/us/studies/employment-status/27105>
+- [Employment and Unemployment in ZIP Code 27106 (Winston-Salem, NC)](employment-status-27106.md) — source: <https://www.aptologia.com/us/studies/employment-status/27106>
+- [Employment and Unemployment in ZIP Code 27107 (Winston-Salem, NC)](employment-status-27107.md) — source: <https://www.aptologia.com/us/studies/employment-status/27107>
+- [Employment and Unemployment in ZIP Code 27207 (Bear Creek, NC)](employment-status-27207.md) — source: <https://www.aptologia.com/us/studies/employment-status/27207>
+- [Employment and Unemployment in ZIP Code 27229 (Candor, NC): 1.3% Unemployed](employment-status-27229.md) — source: <https://www.aptologia.com/us/studies/employment-status/27229>
+- [Employment and Unemployment in ZIP Code 27249 (Gibsonville, NC)](employment-status-27249.md) — source: <https://www.aptologia.com/us/studies/employment-status/27249>
+- [Employment and Unemployment in ZIP Code 27268 (High Point, NC)](employment-status-27268.md) — source: <https://www.aptologia.com/us/studies/employment-status/27268>
+- [Employment and Unemployment in ZIP Code 27278 (Hillsborough, NC)](employment-status-27278.md) — source: <https://www.aptologia.com/us/studies/employment-status/27278>
+- [Employment and Unemployment in ZIP Code 27282 (Jamestown, NC): 3.7% Unemployed](employment-status-27282.md) — source: <https://www.aptologia.com/us/studies/employment-status/27282>
+- [Employment and Unemployment in ZIP Code 27291 (Leasburg, NC): 3.4% Unemployed](employment-status-27291.md) — source: <https://www.aptologia.com/us/studies/employment-status/27291>
+- [Employment and Unemployment in ZIP Code 27299 (Linwood, NC): 3.5% Unemployed](employment-status-27299.md) — source: <https://www.aptologia.com/us/studies/employment-status/27299>
+- [Employment and Unemployment in ZIP Code 27301 (McLeansville, NC)](employment-status-27301.md) — source: <https://www.aptologia.com/us/studies/employment-status/27301>
+- [Employment and Unemployment in ZIP Code 27305 (Milton, NC): 5.1% Unemployed](employment-status-27305.md) — source: <https://www.aptologia.com/us/studies/employment-status/27305>
+- [Employment and Unemployment in ZIP Code 27310 (Oak Ridge, NC): 2.6% Unemployed](employment-status-27310.md) — source: <https://www.aptologia.com/us/studies/employment-status/27310>
+- [Employment and Unemployment in ZIP Code 27320 (Reidsville, NC)](employment-status-27320.md) — source: <https://www.aptologia.com/us/studies/employment-status/27320>
+- [Employment and Unemployment in ZIP Code 27325 (Robbins, NC): 3.6% Unemployed](employment-status-27325.md) — source: <https://www.aptologia.com/us/studies/employment-status/27325>
+- [Employment and Unemployment in ZIP Code 27332 (Sanford, NC): 5.1% Unemployed](employment-status-27332.md) — source: <https://www.aptologia.com/us/studies/employment-status/27332>
+- [Employment and Unemployment in ZIP Code 27341 (Seagrove, NC): 4.7% Unemployed](employment-status-27341.md) — source: <https://www.aptologia.com/us/studies/employment-status/27341>
+- [Employment and Unemployment in ZIP Code 27355 (Staley, NC): 2.1% Unemployed](employment-status-27355.md) — source: <https://www.aptologia.com/us/studies/employment-status/27355>
+- [Employment and Unemployment in ZIP Code 27357 (Stokesdale, NC)](employment-status-27357.md) — source: <https://www.aptologia.com/us/studies/employment-status/27357>
+- [Employment and Unemployment in ZIP Code 27358 (Summerfield, NC)](employment-status-27358.md) — source: <https://www.aptologia.com/us/studies/employment-status/27358>
+- [Employment and Unemployment in ZIP Code 27371 (Troy, NC): 0.8% Unemployed](employment-status-27371.md) — source: <https://www.aptologia.com/us/studies/employment-status/27371>
+- [Employment and Unemployment in ZIP Code 27377 (Whitsett, NC): 4.2% Unemployed](employment-status-27377.md) — source: <https://www.aptologia.com/us/studies/employment-status/27377>
+- [Employment and Unemployment in ZIP Code 27403 (Greensboro, NC)](employment-status-27403.md) — source: <https://www.aptologia.com/us/studies/employment-status/27403>
+- [Employment and Unemployment in ZIP Code 27406 (Greensboro, NC)](employment-status-27406.md) — source: <https://www.aptologia.com/us/studies/employment-status/27406>
+- [Employment and Unemployment in ZIP Code 27407 (Greensboro, NC)](employment-status-27407.md) — source: <https://www.aptologia.com/us/studies/employment-status/27407>
+- [Employment and Unemployment in ZIP Code 27408 (Greensboro, NC)](employment-status-27408.md) — source: <https://www.aptologia.com/us/studies/employment-status/27408>
+- [Employment and Unemployment in ZIP Code 27409 (Greensboro, NC)](employment-status-27409.md) — source: <https://www.aptologia.com/us/studies/employment-status/27409>
+- [Employment and Unemployment in ZIP Code 27503 (Bahama, NC): 0.0% Unemployed](employment-status-27503.md) — source: <https://www.aptologia.com/us/studies/employment-status/27503>
+- [Employment and Unemployment in ZIP Code 27505 (Broadway, NC): 4.7% Unemployed](employment-status-27505.md) — source: <https://www.aptologia.com/us/studies/employment-status/27505>
+- [Employment and Unemployment in ZIP Code 27506 (Buies Creek, NC)](employment-status-27506.md) — source: <https://www.aptologia.com/us/studies/employment-status/27506>
+- [Employment and Unemployment in ZIP Code 27509 (Butner, NC): 6.3% Unemployed](employment-status-27509.md) — source: <https://www.aptologia.com/us/studies/employment-status/27509>
+- [Employment and Unemployment in ZIP Code 27511 (Cary, NC): 2.7% Unemployed](employment-status-27511.md) — source: <https://www.aptologia.com/us/studies/employment-status/27511>
+- [Employment and Unemployment in ZIP Code 27514 (Chapel Hill, NC)](employment-status-27514.md) — source: <https://www.aptologia.com/us/studies/employment-status/27514>
+- [Employment and Unemployment in ZIP Code 27523 (Apex, NC): 2.7% Unemployed](employment-status-27523.md) — source: <https://www.aptologia.com/us/studies/employment-status/27523>
+- [Employment and Unemployment in ZIP Code 27531 (Goldsboro, NC): 0.0% Unemployed](employment-status-27531.md) — source: <https://www.aptologia.com/us/studies/employment-status/27531>
+- [Employment and Unemployment in ZIP Code 27536 (Henderson, NC)](employment-status-27536.md) — source: <https://www.aptologia.com/us/studies/employment-status/27536>
+- [Employment and Unemployment in ZIP Code 27539 (Apex, NC): 4.2% Unemployed](employment-status-27539.md) — source: <https://www.aptologia.com/us/studies/employment-status/27539>
+- [Employment and Unemployment in ZIP Code 27545 (Knightdale, NC)](employment-status-27545.md) — source: <https://www.aptologia.com/us/studies/employment-status/27545>
+- [Employment and Unemployment in ZIP Code 27571 (Rolesville, NC)](employment-status-27571.md) — source: <https://www.aptologia.com/us/studies/employment-status/27571>
+- [Employment and Unemployment in ZIP Code 27572 (Rougemont, NC): 1.8% Unemployed](employment-status-27572.md) — source: <https://www.aptologia.com/us/studies/employment-status/27572>
+- [Employment and Unemployment in ZIP Code 27574 (Roxboro, NC): 4.2% Unemployed](employment-status-27574.md) — source: <https://www.aptologia.com/us/studies/employment-status/27574>
+- [Employment and Unemployment in ZIP Code 27576 (Selma, NC): 3.3% Unemployed](employment-status-27576.md) — source: <https://www.aptologia.com/us/studies/employment-status/27576>
+- [Employment and Unemployment in ZIP Code 27592 (Willow Spring, NC)](employment-status-27592.md) — source: <https://www.aptologia.com/us/studies/employment-status/27592>
+- [Employment and Unemployment in ZIP Code 27597 (Zebulon, NC): 5.4% Unemployed](employment-status-27597.md) — source: <https://www.aptologia.com/us/studies/employment-status/27597>
+- [Employment and Unemployment in ZIP Code 27604 (Raleigh, NC): 4.7% Unemployed](employment-status-27604.md) — source: <https://www.aptologia.com/us/studies/employment-status/27604>
+- [Employment and Unemployment in ZIP Code 27607 (Raleigh, NC): 4.8% Unemployed](employment-status-27607.md) — source: <https://www.aptologia.com/us/studies/employment-status/27607>
+- [Employment and Unemployment in ZIP Code 27608 (Raleigh, NC): 3.0% Unemployed](employment-status-27608.md) — source: <https://www.aptologia.com/us/studies/employment-status/27608>
+- [Employment and Unemployment in ZIP Code 27613 (Raleigh, NC): 2.4% Unemployed](employment-status-27613.md) — source: <https://www.aptologia.com/us/studies/employment-status/27613>
+- [Employment and Unemployment in ZIP Code 27614 (Raleigh, NC): 4.8% Unemployed](employment-status-27614.md) — source: <https://www.aptologia.com/us/studies/employment-status/27614>
+- [Employment and Unemployment in ZIP Code 27695 (Raleigh, NC): 0.0% Unemployed](employment-status-27695.md) — source: <https://www.aptologia.com/us/studies/employment-status/27695>
+- [Employment and Unemployment in ZIP Code 27712 (Durham, NC): 2.6% Unemployed](employment-status-27712.md) — source: <https://www.aptologia.com/us/studies/employment-status/27712>
+- [Employment and Unemployment in ZIP Code 27801 (Rocky Mount, NC)](employment-status-27801.md) — source: <https://www.aptologia.com/us/studies/employment-status/27801>
+- [Employment and Unemployment in ZIP Code 27803 (Rocky Mount, NC)](employment-status-27803.md) — source: <https://www.aptologia.com/us/studies/employment-status/27803>
+- [Employment and Unemployment in ZIP Code 27804 (Rocky Mount, NC)](employment-status-27804.md) — source: <https://www.aptologia.com/us/studies/employment-status/27804>
+- [Employment and Unemployment in ZIP Code 27808 (Bath, NC): 0.2% Unemployed](employment-status-27808.md) — source: <https://www.aptologia.com/us/studies/employment-status/27808>
+- [Employment and Unemployment in ZIP Code 27809 (Battleboro, NC)](employment-status-27809.md) — source: <https://www.aptologia.com/us/studies/employment-status/27809>
+- [Employment and Unemployment in ZIP Code 27814 (Blounts Creek, NC)](employment-status-27814.md) — source: <https://www.aptologia.com/us/studies/employment-status/27814>
+- [Employment and Unemployment in ZIP Code 27817 (Chocowinity, NC)](employment-status-27817.md) — source: <https://www.aptologia.com/us/studies/employment-status/27817>
+- [Employment and Unemployment in ZIP Code 27818 (Como, NC): 0.0% Unemployed](employment-status-27818.md) — source: <https://www.aptologia.com/us/studies/employment-status/27818>
+- [Employment and Unemployment in ZIP Code 27820 (Conway, NC): 9.1% Unemployed](employment-status-27820.md) — source: <https://www.aptologia.com/us/studies/employment-status/27820>
+- [Employment and Unemployment in ZIP Code 27826 (Fairfield, NC): 0.0% Unemployed](employment-status-27826.md) — source: <https://www.aptologia.com/us/studies/employment-status/27826>
+- [Employment and Unemployment in ZIP Code 27832 (Gaston, NC): 6.6% Unemployed](employment-status-27832.md) — source: <https://www.aptologia.com/us/studies/employment-status/27832>
+- [Employment and Unemployment in ZIP Code 27839 (Halifax, NC): 6.2% Unemployed](employment-status-27839.md) — source: <https://www.aptologia.com/us/studies/employment-status/27839>
+- [Employment and Unemployment in ZIP Code 27842 (Henrico, NC): 10.6% Unemployed](employment-status-27842.md) — source: <https://www.aptologia.com/us/studies/employment-status/27842>
+- [Employment and Unemployment in ZIP Code 27843 (Hobgood, NC): 8.4% Unemployed](employment-status-27843.md) — source: <https://www.aptologia.com/us/studies/employment-status/27843>
+- [Employment and Unemployment in ZIP Code 27844 (Hollister, NC)](employment-status-27844.md) — source: <https://www.aptologia.com/us/studies/employment-status/27844>
+- [Employment and Unemployment in ZIP Code 27845 (Jackson, NC): 12.2% Unemployed](employment-status-27845.md) — source: <https://www.aptologia.com/us/studies/employment-status/27845>
+- [Employment and Unemployment in ZIP Code 27847 (Kelford, NC): 1.5% Unemployed](employment-status-27847.md) — source: <https://www.aptologia.com/us/studies/employment-status/27847>
+- [Employment and Unemployment in ZIP Code 27849 (Lewiston Woodville, NC)](employment-status-27849.md) — source: <https://www.aptologia.com/us/studies/employment-status/27849>
+- [Employment and Unemployment in ZIP Code 27851 (Lucama, NC): 3.9% Unemployed](employment-status-27851.md) — source: <https://www.aptologia.com/us/studies/employment-status/27851>
+- [Employment and Unemployment in ZIP Code 27852 (Macclesfield, NC)](employment-status-27852.md) — source: <https://www.aptologia.com/us/studies/employment-status/27852>
+- [Employment and Unemployment in ZIP Code 27855 (Murfreesboro, NC)](employment-status-27855.md) — source: <https://www.aptologia.com/us/studies/employment-status/27855>
+- [Employment and Unemployment in ZIP Code 27865 (Pinetown, NC): 1.5% Unemployed](employment-status-27865.md) — source: <https://www.aptologia.com/us/studies/employment-status/27865>
+- [Employment and Unemployment in ZIP Code 27869 (Rich Square, NC)](employment-status-27869.md) — source: <https://www.aptologia.com/us/studies/employment-status/27869>
+- [Employment and Unemployment in ZIP Code 27871 (Robersonville, NC)](employment-status-27871.md) — source: <https://www.aptologia.com/us/studies/employment-status/27871>
+- [Employment and Unemployment in ZIP Code 27876 (Seaboard, NC): 4.0% Unemployed](employment-status-27876.md) — source: <https://www.aptologia.com/us/studies/employment-status/27876>
+- [Employment and Unemployment in ZIP Code 27885 (Swanquarter, NC)](employment-status-27885.md) — source: <https://www.aptologia.com/us/studies/employment-status/27885>
+- [Employment and Unemployment in ZIP Code 27886 (Tarboro, NC): 4.5% Unemployed](employment-status-27886.md) — source: <https://www.aptologia.com/us/studies/employment-status/27886>
+- [Employment and Unemployment in ZIP Code 27888 (Walstonburg, NC)](employment-status-27888.md) — source: <https://www.aptologia.com/us/studies/employment-status/27888>
+- [Employment and Unemployment in ZIP Code 27889 (Washington, NC)](employment-status-27889.md) — source: <https://www.aptologia.com/us/studies/employment-status/27889>
+- [Employment and Unemployment in ZIP Code 27890 (Weldon, NC): 8.2% Unemployed](employment-status-27890.md) — source: <https://www.aptologia.com/us/studies/employment-status/27890>
+- [Employment and Unemployment in ZIP Code 27892 (Williamston, NC)](employment-status-27892.md) — source: <https://www.aptologia.com/us/studies/employment-status/27892>
+- [Employment and Unemployment in ZIP Code 27896 (Wilson, NC): 2.3% Unemployed](employment-status-27896.md) — source: <https://www.aptologia.com/us/studies/employment-status/27896>
+- [Employment and Unemployment in ZIP Code 27910 (Ahoskie, NC): 7.6% Unemployed](employment-status-27910.md) — source: <https://www.aptologia.com/us/studies/employment-status/27910>
+- [Employment and Unemployment in ZIP Code 27916 (Aydlett, NC): 0.0% Unemployed](employment-status-27916.md) — source: <https://www.aptologia.com/us/studies/employment-status/27916>
+- [Employment and Unemployment in ZIP Code 27919 (Belvidere, NC): 0.0% Unemployed](employment-status-27919.md) — source: <https://www.aptologia.com/us/studies/employment-status/27919>
+- [Employment and Unemployment in ZIP Code 27923 (Coinjock, NC): 5.5% Unemployed](employment-status-27923.md) — source: <https://www.aptologia.com/us/studies/employment-status/27923>
+- [Employment and Unemployment in ZIP Code 27924 (Colerain, NC): 1.0% Unemployed](employment-status-27924.md) — source: <https://www.aptologia.com/us/studies/employment-status/27924>
+- [Employment and Unemployment in ZIP Code 27925 (Columbia, NC): 2.6% Unemployed](employment-status-27925.md) — source: <https://www.aptologia.com/us/studies/employment-status/27925>
+- [Employment and Unemployment in ZIP Code 27926 (Corapeake, NC): 0.7% Unemployed](employment-status-27926.md) — source: <https://www.aptologia.com/us/studies/employment-status/27926>
+- [Employment and Unemployment in ZIP Code 27927 (Corolla, NC): 0.0% Unemployed](employment-status-27927.md) — source: <https://www.aptologia.com/us/studies/employment-status/27927>
+- [Employment and Unemployment in ZIP Code 27936 (Frisco, NC): 0.0% Unemployed](employment-status-27936.md) — source: <https://www.aptologia.com/us/studies/employment-status/27936>
+- [Employment and Unemployment in ZIP Code 27939 (Grandy, NC): 0.9% Unemployed](employment-status-27939.md) — source: <https://www.aptologia.com/us/studies/employment-status/27939>
+- [Employment and Unemployment in ZIP Code 27941 (Harbinger, NC): 0.0% Unemployed](employment-status-27941.md) — source: <https://www.aptologia.com/us/studies/employment-status/27941>
+- [Employment and Unemployment in ZIP Code 27946 (Hobbsville, NC)](employment-status-27946.md) — source: <https://www.aptologia.com/us/studies/employment-status/27946>
+- [Employment and Unemployment in ZIP Code 27947 (Jarvisburg, NC)](employment-status-27947.md) — source: <https://www.aptologia.com/us/studies/employment-status/27947>
+- [Employment and Unemployment in ZIP Code 27959 (Nags Head, NC): 1.0% Unemployed](employment-status-27959.md) — source: <https://www.aptologia.com/us/studies/employment-status/27959>
+- [Employment and Unemployment in ZIP Code 27960 (Ocracoke, NC): 0.9% Unemployed](employment-status-27960.md) — source: <https://www.aptologia.com/us/studies/employment-status/27960>
+- [Employment and Unemployment in ZIP Code 27965 (Poplar Branch, NC)](employment-status-27965.md) — source: <https://www.aptologia.com/us/studies/employment-status/27965>
+- [Employment and Unemployment in ZIP Code 27967 (Powellsville, NC)](employment-status-27967.md) — source: <https://www.aptologia.com/us/studies/employment-status/27967>
+- [Employment and Unemployment in ZIP Code 27968 (Rodanthe, NC): 2.5% Unemployed](employment-status-27968.md) — source: <https://www.aptologia.com/us/studies/employment-status/27968>
+- [Employment and Unemployment in ZIP Code 27979 (Sunbury, NC): 3.2% Unemployed](employment-status-27979.md) — source: <https://www.aptologia.com/us/studies/employment-status/27979>
+- [Employment and Unemployment in ZIP Code 27980 (Tyner, NC): 2.1% Unemployed](employment-status-27980.md) — source: <https://www.aptologia.com/us/studies/employment-status/27980>
+- [Employment and Unemployment in ZIP Code 27981 (Wanchese, NC): 2.0% Unemployed](employment-status-27981.md) — source: <https://www.aptologia.com/us/studies/employment-status/27981>
+- [Employment and Unemployment in ZIP Code 28006 (Alexis, NC): 3.8% Unemployed](employment-status-28006.md) — source: <https://www.aptologia.com/us/studies/employment-status/28006>
+- [Employment and Unemployment in ZIP Code 28007 (Ansonville, NC)](employment-status-28007.md) — source: <https://www.aptologia.com/us/studies/employment-status/28007>
+- [Employment and Unemployment in ZIP Code 28009 (Badin, NC): 7.4% Unemployed](employment-status-28009.md) — source: <https://www.aptologia.com/us/studies/employment-status/28009>
+- [Employment and Unemployment in ZIP Code 28012 (Belmont, NC): 4.2% Unemployed](employment-status-28012.md) — source: <https://www.aptologia.com/us/studies/employment-status/28012>
+- [Employment and Unemployment in ZIP Code 28021 (Cherryville, NC)](employment-status-28021.md) — source: <https://www.aptologia.com/us/studies/employment-status/28021>
+- [Employment and Unemployment in ZIP Code 28027 (Concord, NC): 4.9% Unemployed](employment-status-28027.md) — source: <https://www.aptologia.com/us/studies/employment-status/28027>
+- [Employment and Unemployment in ZIP Code 28031 (Cornelius, NC): 2.5% Unemployed](employment-status-28031.md) — source: <https://www.aptologia.com/us/studies/employment-status/28031>
+- [Employment and Unemployment in ZIP Code 28032 (Cramerton, NC): 3.1% Unemployed](employment-status-28032.md) — source: <https://www.aptologia.com/us/studies/employment-status/28032>
+- [Employment and Unemployment in ZIP Code 28033 (Crouse, NC): 5.9% Unemployed](employment-status-28033.md) — source: <https://www.aptologia.com/us/studies/employment-status/28033>
+- [Employment and Unemployment in ZIP Code 28043 (Forest City, NC)](employment-status-28043.md) — source: <https://www.aptologia.com/us/studies/employment-status/28043>
+- [Employment and Unemployment in ZIP Code 28071 (Gold Hill, NC): 1.9% Unemployed](employment-status-28071.md) — source: <https://www.aptologia.com/us/studies/employment-status/28071>
+- [Employment and Unemployment in ZIP Code 28081 (Kannapolis, NC)](employment-status-28081.md) — source: <https://www.aptologia.com/us/studies/employment-status/28081>
+- [Employment and Unemployment in ZIP Code 28083 (Kannapolis, NC)](employment-status-28083.md) — source: <https://www.aptologia.com/us/studies/employment-status/28083>
+- [Employment and Unemployment in ZIP Code 28086 (Kings Mountain, NC)](employment-status-28086.md) — source: <https://www.aptologia.com/us/studies/employment-status/28086>
+- [Employment and Unemployment in ZIP Code 28101 (Mc Adenville, NC)](employment-status-28101.md) — source: <https://www.aptologia.com/us/studies/employment-status/28101>
+- [Employment and Unemployment in ZIP Code 28107 (Midland, NC): 1.7% Unemployed](employment-status-28107.md) — source: <https://www.aptologia.com/us/studies/employment-status/28107>
+- [Employment and Unemployment in ZIP Code 28119 (Morven, NC): 2.2% Unemployed](employment-status-28119.md) — source: <https://www.aptologia.com/us/studies/employment-status/28119>
+- [Employment and Unemployment in ZIP Code 28127 (New London, NC)](employment-status-28127.md) — source: <https://www.aptologia.com/us/studies/employment-status/28127>
+- [Employment and Unemployment in ZIP Code 28128 (Norwood, NC): 4.9% Unemployed](employment-status-28128.md) — source: <https://www.aptologia.com/us/studies/employment-status/28128>
+- [Employment and Unemployment in ZIP Code 28146 (Salisbury, NC): 5.2% Unemployed](employment-status-28146.md) — source: <https://www.aptologia.com/us/studies/employment-status/28146>
+- [Employment and Unemployment in ZIP Code 28147 (Salisbury, NC): 5.5% Unemployed](employment-status-28147.md) — source: <https://www.aptologia.com/us/studies/employment-status/28147>
+- [Employment and Unemployment in ZIP Code 28159 (Spencer, NC): 7.5% Unemployed](employment-status-28159.md) — source: <https://www.aptologia.com/us/studies/employment-status/28159>
+- [Employment and Unemployment in ZIP Code 28164 (Stanley, NC): 3.4% Unemployed](employment-status-28164.md) — source: <https://www.aptologia.com/us/studies/employment-status/28164>
+- [Employment and Unemployment in ZIP Code 28168 (Vale, NC): 3.9% Unemployed](employment-status-28168.md) — source: <https://www.aptologia.com/us/studies/employment-status/28168>
+- [Employment and Unemployment in ZIP Code 28170 (Wadesboro, NC): 6.6% Unemployed](employment-status-28170.md) — source: <https://www.aptologia.com/us/studies/employment-status/28170>
+- [Employment and Unemployment in ZIP Code 28173 (Waxhaw, NC): 3.9% Unemployed](employment-status-28173.md) — source: <https://www.aptologia.com/us/studies/employment-status/28173>
+- [Employment and Unemployment in ZIP Code 28203 (Charlotte, NC): 1.8% Unemployed](employment-status-28203.md) — source: <https://www.aptologia.com/us/studies/employment-status/28203>
+- [Employment and Unemployment in ZIP Code 28206 (Charlotte, NC): 4.9% Unemployed](employment-status-28206.md) — source: <https://www.aptologia.com/us/studies/employment-status/28206>
+- [Employment and Unemployment in ZIP Code 28208 (Charlotte, NC): 7.3% Unemployed](employment-status-28208.md) — source: <https://www.aptologia.com/us/studies/employment-status/28208>
+- [Employment and Unemployment in ZIP Code 28214 (Charlotte, NC): 6.8% Unemployed](employment-status-28214.md) — source: <https://www.aptologia.com/us/studies/employment-status/28214>
+- [Employment and Unemployment in ZIP Code 28223 (Charlotte, NC)](employment-status-28223.md) — source: <https://www.aptologia.com/us/studies/employment-status/28223>
+- [Employment and Unemployment in ZIP Code 28226 (Charlotte, NC): 4.1% Unemployed](employment-status-28226.md) — source: <https://www.aptologia.com/us/studies/employment-status/28226>
+- [Employment and Unemployment in ZIP Code 28262 (Charlotte, NC): 3.0% Unemployed](employment-status-28262.md) — source: <https://www.aptologia.com/us/studies/employment-status/28262>
+- [Employment and Unemployment in ZIP Code 28304 (Fayetteville, NC)](employment-status-28304.md) — source: <https://www.aptologia.com/us/studies/employment-status/28304>
+- [Employment and Unemployment in ZIP Code 28306 (Fayetteville, NC)](employment-status-28306.md) — source: <https://www.aptologia.com/us/studies/employment-status/28306>
+- [Employment and Unemployment in ZIP Code 28310 (Fort Bragg, NC)](employment-status-28310.md) — source: <https://www.aptologia.com/us/studies/employment-status/28310>
+- [Employment and Unemployment in ZIP Code 28312 (Fayetteville, NC)](employment-status-28312.md) — source: <https://www.aptologia.com/us/studies/employment-status/28312>
+- [Employment and Unemployment in ZIP Code 28328 (Clinton, NC): 4.0% Unemployed](employment-status-28328.md) — source: <https://www.aptologia.com/us/studies/employment-status/28328>
+- [Employment and Unemployment in ZIP Code 28334 (Dunn, NC): 3.9% Unemployed](employment-status-28334.md) — source: <https://www.aptologia.com/us/studies/employment-status/28334>
+- [Employment and Unemployment in ZIP Code 28338 (Ellerbe, NC): 12.7% Unemployed](employment-status-28338.md) — source: <https://www.aptologia.com/us/studies/employment-status/28338>
+- [Employment and Unemployment in ZIP Code 28343 (Gibson, NC): 14.1% Unemployed](employment-status-28343.md) — source: <https://www.aptologia.com/us/studies/employment-status/28343>
+- [Employment and Unemployment in ZIP Code 28348 (Hope Mills, NC)](employment-status-28348.md) — source: <https://www.aptologia.com/us/studies/employment-status/28348>
+- [Employment and Unemployment in ZIP Code 28351 (Laurel Hill, NC)](employment-status-28351.md) — source: <https://www.aptologia.com/us/studies/employment-status/28351>
+- [Employment and Unemployment in ZIP Code 28352 (Laurinburg, NC)](employment-status-28352.md) — source: <https://www.aptologia.com/us/studies/employment-status/28352>
+- [Employment and Unemployment in ZIP Code 28360 (Lumberton, NC): 8.4% Unemployed](employment-status-28360.md) — source: <https://www.aptologia.com/us/studies/employment-status/28360>
+- [Employment and Unemployment in ZIP Code 28364 (Maxton, NC): 5.9% Unemployed](employment-status-28364.md) — source: <https://www.aptologia.com/us/studies/employment-status/28364>
+- [Employment and Unemployment in ZIP Code 28371 (Parkton, NC): 5.3% Unemployed](employment-status-28371.md) — source: <https://www.aptologia.com/us/studies/employment-status/28371>
+- [Employment and Unemployment in ZIP Code 28382 (Roseboro, NC): 7.2% Unemployed](employment-status-28382.md) — source: <https://www.aptologia.com/us/studies/employment-status/28382>
+- [Employment and Unemployment in ZIP Code 28383 (Rowland, NC): 5.4% Unemployed](employment-status-28383.md) — source: <https://www.aptologia.com/us/studies/employment-status/28383>
+- [Employment and Unemployment in ZIP Code 28384 (Saint Pauls, NC)](employment-status-28384.md) — source: <https://www.aptologia.com/us/studies/employment-status/28384>
+- [Employment and Unemployment in ZIP Code 28385 (Salemburg, NC): 1.9% Unemployed](employment-status-28385.md) — source: <https://www.aptologia.com/us/studies/employment-status/28385>
+- [Employment and Unemployment in ZIP Code 28387 (Southern Pines, NC)](employment-status-28387.md) — source: <https://www.aptologia.com/us/studies/employment-status/28387>
+- [Employment and Unemployment in ZIP Code 28391 (Stedman, NC): 5.3% Unemployed](employment-status-28391.md) — source: <https://www.aptologia.com/us/studies/employment-status/28391>
+- [Employment and Unemployment in ZIP Code 28393 (Turkey, NC): 6.3% Unemployed](employment-status-28393.md) — source: <https://www.aptologia.com/us/studies/employment-status/28393>
+- [Employment and Unemployment in ZIP Code 28395 (Wade, NC): 2.4% Unemployed](employment-status-28395.md) — source: <https://www.aptologia.com/us/studies/employment-status/28395>
+- [Employment and Unemployment in ZIP Code 28398 (Warsaw, NC): 6.1% Unemployed](employment-status-28398.md) — source: <https://www.aptologia.com/us/studies/employment-status/28398>
+- [Employment and Unemployment in ZIP Code 28405 (Wilmington, NC)](employment-status-28405.md) — source: <https://www.aptologia.com/us/studies/employment-status/28405>
+- [Employment and Unemployment in ZIP Code 28429 (Castle Hayne, NC)](employment-status-28429.md) — source: <https://www.aptologia.com/us/studies/employment-status/28429>
+- [Employment and Unemployment in ZIP Code 28430 (Cerro Gordo, NC)](employment-status-28430.md) — source: <https://www.aptologia.com/us/studies/employment-status/28430>
+- [Employment and Unemployment in ZIP Code 28432 (Clarendon, NC): 0.0% Unemployed](employment-status-28432.md) — source: <https://www.aptologia.com/us/studies/employment-status/28432>
+- [Employment and Unemployment in ZIP Code 28442 (Hallsboro, NC): 5.7% Unemployed](employment-status-28442.md) — source: <https://www.aptologia.com/us/studies/employment-status/28442>
+- [Employment and Unemployment in ZIP Code 28443 (Hampstead, NC): 5.3% Unemployed](employment-status-28443.md) — source: <https://www.aptologia.com/us/studies/employment-status/28443>
+- [Employment and Unemployment in ZIP Code 28444 (Harrells, NC): 5.8% Unemployed](employment-status-28444.md) — source: <https://www.aptologia.com/us/studies/employment-status/28444>
+- [Employment and Unemployment in ZIP Code 28450 (Lake Waccamaw, NC)](employment-status-28450.md) — source: <https://www.aptologia.com/us/studies/employment-status/28450>
+- [Employment and Unemployment in ZIP Code 28451 (Leland, NC): 4.6% Unemployed](employment-status-28451.md) — source: <https://www.aptologia.com/us/studies/employment-status/28451>
+- [Employment and Unemployment in ZIP Code 28455 (Nakina, NC): 7.5% Unemployed](employment-status-28455.md) — source: <https://www.aptologia.com/us/studies/employment-status/28455>
+- [Employment and Unemployment in ZIP Code 28458 (Rose Hill, NC): 4.4% Unemployed](employment-status-28458.md) — source: <https://www.aptologia.com/us/studies/employment-status/28458>
+- [Employment and Unemployment in ZIP Code 28460 (Sneads Ferry, NC)](employment-status-28460.md) — source: <https://www.aptologia.com/us/studies/employment-status/28460>
+- [Employment and Unemployment in ZIP Code 28463 (Tabor City, NC)](employment-status-28463.md) — source: <https://www.aptologia.com/us/studies/employment-status/28463>
+- [Employment and Unemployment in ZIP Code 28464 (Teachey, NC): 11.3% Unemployed](employment-status-28464.md) — source: <https://www.aptologia.com/us/studies/employment-status/28464>
+- [Employment and Unemployment in ZIP Code 28465 (Oak Island, NC)](employment-status-28465.md) — source: <https://www.aptologia.com/us/studies/employment-status/28465>
+- [Employment and Unemployment in ZIP Code 28466 (Wallace, NC): 5.7% Unemployed](employment-status-28466.md) — source: <https://www.aptologia.com/us/studies/employment-status/28466>
+- [Employment and Unemployment in ZIP Code 28469 (Ocean Isle Beach, NC)](employment-status-28469.md) — source: <https://www.aptologia.com/us/studies/employment-status/28469>
+- [Employment and Unemployment in ZIP Code 28470 (Shallotte, NC): 3.8% Unemployed](employment-status-28470.md) — source: <https://www.aptologia.com/us/studies/employment-status/28470>
+- [Employment and Unemployment in ZIP Code 28510 (Arapahoe, NC): 11.4% Unemployed](employment-status-28510.md) — source: <https://www.aptologia.com/us/studies/employment-status/28510>
+- [Employment and Unemployment in ZIP Code 28512 (Atlantic Beach, NC)](employment-status-28512.md) — source: <https://www.aptologia.com/us/studies/employment-status/28512>
+- [Employment and Unemployment in ZIP Code 28513 (Ayden, NC): 5.0% Unemployed](employment-status-28513.md) — source: <https://www.aptologia.com/us/studies/employment-status/28513>
+- [Employment and Unemployment in ZIP Code 28516 (Beaufort, NC): 3.5% Unemployed](employment-status-28516.md) — source: <https://www.aptologia.com/us/studies/employment-status/28516>
+- [Employment and Unemployment in ZIP Code 28521 (Chinquapin, NC)](employment-status-28521.md) — source: <https://www.aptologia.com/us/studies/employment-status/28521>
+- [Employment and Unemployment in ZIP Code 28523 (Cove City, NC): 2.4% Unemployed](employment-status-28523.md) — source: <https://www.aptologia.com/us/studies/employment-status/28523>
+- [Employment and Unemployment in ZIP Code 28526 (Dover, NC): 1.0% Unemployed](employment-status-28526.md) — source: <https://www.aptologia.com/us/studies/employment-status/28526>
+- [Employment and Unemployment in ZIP Code 28527 (Ernul, NC): 0.7% Unemployed](employment-status-28527.md) — source: <https://www.aptologia.com/us/studies/employment-status/28527>
+- [Employment and Unemployment in ZIP Code 28529 (Grantsboro, NC)](employment-status-28529.md) — source: <https://www.aptologia.com/us/studies/employment-status/28529>
+- [Employment and Unemployment in ZIP Code 28530 (Grifton, NC): 11.2% Unemployed](employment-status-28530.md) — source: <https://www.aptologia.com/us/studies/employment-status/28530>
+- [Employment and Unemployment in ZIP Code 28532 (Havelock, NC): 4.5% Unemployed](employment-status-28532.md) — source: <https://www.aptologia.com/us/studies/employment-status/28532>
+- [Employment and Unemployment in ZIP Code 28539 (Hubert, NC): 7.0% Unemployed](employment-status-28539.md) — source: <https://www.aptologia.com/us/studies/employment-status/28539>
+- [Employment and Unemployment in ZIP Code 28557 (Morehead City, NC)](employment-status-28557.md) — source: <https://www.aptologia.com/us/studies/employment-status/28557>
+- [Employment and Unemployment in ZIP Code 28571 (Oriental, NC): 6.1% Unemployed](employment-status-28571.md) — source: <https://www.aptologia.com/us/studies/employment-status/28571>
+- [Employment and Unemployment in ZIP Code 28572 (Pink Hill, NC): 5.1% Unemployed](employment-status-28572.md) — source: <https://www.aptologia.com/us/studies/employment-status/28572>
+- [Employment and Unemployment in ZIP Code 28574 (Richlands, NC): 9.6% Unemployed](employment-status-28574.md) — source: <https://www.aptologia.com/us/studies/employment-status/28574>
+- [Employment and Unemployment in ZIP Code 28578 (Seven Springs, NC)](employment-status-28578.md) — source: <https://www.aptologia.com/us/studies/employment-status/28578>
+- [Employment and Unemployment in ZIP Code 28582 (Stella, NC): 2.4% Unemployed](employment-status-28582.md) — source: <https://www.aptologia.com/us/studies/employment-status/28582>
+- [Employment and Unemployment in ZIP Code 28585 (Trenton, NC): 3.2% Unemployed](employment-status-28585.md) — source: <https://www.aptologia.com/us/studies/employment-status/28585>
+- [Employment and Unemployment in ZIP Code 28601 (Hickory, NC): 3.0% Unemployed](employment-status-28601.md) — source: <https://www.aptologia.com/us/studies/employment-status/28601>
+- [Employment and Unemployment in ZIP Code 28605 (Blowing Rock, NC)](employment-status-28605.md) — source: <https://www.aptologia.com/us/studies/employment-status/28605>
+- [Employment and Unemployment in ZIP Code 28613 (Conover, NC): 3.8% Unemployed](employment-status-28613.md) — source: <https://www.aptologia.com/us/studies/employment-status/28613>
+- [Employment and Unemployment in ZIP Code 28615 (Creston, NC): 6.0% Unemployed](employment-status-28615.md) — source: <https://www.aptologia.com/us/studies/employment-status/28615>
+- [Employment and Unemployment in ZIP Code 28618 (Deep Gap, NC): 4.3% Unemployed](employment-status-28618.md) — source: <https://www.aptologia.com/us/studies/employment-status/28618>
+- [Employment and Unemployment in ZIP Code 28624 (Ferguson, NC): 5.7% Unemployed](employment-status-28624.md) — source: <https://www.aptologia.com/us/studies/employment-status/28624>
+- [Employment and Unemployment in ZIP Code 28626 (Fleetwood, NC): 2.9% Unemployed](employment-status-28626.md) — source: <https://www.aptologia.com/us/studies/employment-status/28626>
+- [Employment and Unemployment in ZIP Code 28630 (Granite Falls, NC)](employment-status-28630.md) — source: <https://www.aptologia.com/us/studies/employment-status/28630>
+- [Employment and Unemployment in ZIP Code 28631 (Grassy Creek, NC)](employment-status-28631.md) — source: <https://www.aptologia.com/us/studies/employment-status/28631>
+- [Employment and Unemployment in ZIP Code 28636 (Hiddenite, NC): 5.8% Unemployed](employment-status-28636.md) — source: <https://www.aptologia.com/us/studies/employment-status/28636>
+- [Employment and Unemployment in ZIP Code 28642 (Jonesville, NC)](employment-status-28642.md) — source: <https://www.aptologia.com/us/studies/employment-status/28642>
+- [Employment and Unemployment in ZIP Code 28644 (Laurel Springs, NC)](employment-status-28644.md) — source: <https://www.aptologia.com/us/studies/employment-status/28644>
+- [Employment and Unemployment in ZIP Code 28651 (Millers Creek, NC)](employment-status-28651.md) — source: <https://www.aptologia.com/us/studies/employment-status/28651>
+- [Employment and Unemployment in ZIP Code 28659 (North Wilkesboro, NC)](employment-status-28659.md) — source: <https://www.aptologia.com/us/studies/employment-status/28659>
+- [Employment and Unemployment in ZIP Code 28670 (Ronda, NC): 1.6% Unemployed](employment-status-28670.md) — source: <https://www.aptologia.com/us/studies/employment-status/28670>
+- [Employment and Unemployment in ZIP Code 28673 (Sherrills Ford, NC)](employment-status-28673.md) — source: <https://www.aptologia.com/us/studies/employment-status/28673>
+- [Employment and Unemployment in ZIP Code 28682 (Terrell, NC): 3.2% Unemployed](employment-status-28682.md) — source: <https://www.aptologia.com/us/studies/employment-status/28682>
+- [Employment and Unemployment in ZIP Code 28684 (Todd, NC): 3.7% Unemployed](employment-status-28684.md) — source: <https://www.aptologia.com/us/studies/employment-status/28684>
+- [Employment and Unemployment in ZIP Code 28697 (Wilkesboro, NC)](employment-status-28697.md) — source: <https://www.aptologia.com/us/studies/employment-status/28697>
+- [Employment and Unemployment in ZIP Code 28709 (Barnardsville, NC)](employment-status-28709.md) — source: <https://www.aptologia.com/us/studies/employment-status/28709>
+- [Employment and Unemployment in ZIP Code 28712 (Brevard, NC): 2.7% Unemployed](employment-status-28712.md) — source: <https://www.aptologia.com/us/studies/employment-status/28712>
+- [Employment and Unemployment in ZIP Code 28715 (Candler, NC): 3.8% Unemployed](employment-status-28715.md) — source: <https://www.aptologia.com/us/studies/employment-status/28715>
+- [Employment and Unemployment in ZIP Code 28718 (Cedar Mountain, NC)](employment-status-28718.md) — source: <https://www.aptologia.com/us/studies/employment-status/28718>
+- [Employment and Unemployment in ZIP Code 28723 (Cullowhee, NC): 7.9% Unemployed](employment-status-28723.md) — source: <https://www.aptologia.com/us/studies/employment-status/28723>
+- [Employment and Unemployment in ZIP Code 28726 (East Flat Rock, NC)](employment-status-28726.md) — source: <https://www.aptologia.com/us/studies/employment-status/28726>
+- [Employment and Unemployment in ZIP Code 28734 (Franklin, NC): 3.1% Unemployed](employment-status-28734.md) — source: <https://www.aptologia.com/us/studies/employment-status/28734>
+- [Employment and Unemployment in ZIP Code 28742 (Horse Shoe, NC)](employment-status-28742.md) — source: <https://www.aptologia.com/us/studies/employment-status/28742>
+- [Employment and Unemployment in ZIP Code 28743 (Hot Springs, NC)](employment-status-28743.md) — source: <https://www.aptologia.com/us/studies/employment-status/28743>
+- [Employment and Unemployment in ZIP Code 28752 (Marion, NC): 3.6% Unemployed](employment-status-28752.md) — source: <https://www.aptologia.com/us/studies/employment-status/28752>
+- [Employment and Unemployment in ZIP Code 28756 (Mill Spring, NC)](employment-status-28756.md) — source: <https://www.aptologia.com/us/studies/employment-status/28756>
+- [Employment and Unemployment in ZIP Code 28757 (Montreat, NC): 9.6% Unemployed](employment-status-28757.md) — source: <https://www.aptologia.com/us/studies/employment-status/28757>
+- [Employment and Unemployment in ZIP Code 28771 (Robbinsville, NC)](employment-status-28771.md) — source: <https://www.aptologia.com/us/studies/employment-status/28771>
+- [Employment and Unemployment in ZIP Code 28773 (Saluda, NC): 8.3% Unemployed](employment-status-28773.md) — source: <https://www.aptologia.com/us/studies/employment-status/28773>
+- [Employment and Unemployment in ZIP Code 28777 (Spruce Pine, NC)](employment-status-28777.md) — source: <https://www.aptologia.com/us/studies/employment-status/28777>
+- [Employment and Unemployment in ZIP Code 28782 (Tryon, NC): 5.7% Unemployed](employment-status-28782.md) — source: <https://www.aptologia.com/us/studies/employment-status/28782>
+- [Employment and Unemployment in ZIP Code 28786 (Waynesville, NC)](employment-status-28786.md) — source: <https://www.aptologia.com/us/studies/employment-status/28786>
+- [Employment and Unemployment in ZIP Code 28792 (Hendersonville, NC)](employment-status-28792.md) — source: <https://www.aptologia.com/us/studies/employment-status/28792>
+- [Employment and Unemployment in ZIP Code 28803 (Asheville, NC): 5.4% Unemployed](employment-status-28803.md) — source: <https://www.aptologia.com/us/studies/employment-status/28803>
+- [Employment and Unemployment in ZIP Code 28805 (Asheville, NC): 2.9% Unemployed](employment-status-28805.md) — source: <https://www.aptologia.com/us/studies/employment-status/28805>
+- [Employment and Unemployment in ZIP Code 28806 (Asheville, NC): 4.2% Unemployed](employment-status-28806.md) — source: <https://www.aptologia.com/us/studies/employment-status/28806>
+- [Employment and Unemployment in ZIP Code 28905 (Marble, NC): 4.4% Unemployed](employment-status-28905.md) — source: <https://www.aptologia.com/us/studies/employment-status/28905>
+- [Employment and Unemployment in ZIP Code 28909 (Warne, NC): 6.6% Unemployed](employment-status-28909.md) — source: <https://www.aptologia.com/us/studies/employment-status/28909>
+- [Employment and Unemployment in ZIP Code 29001 (Alcolu, SC): 1.8% Unemployed](employment-status-29001.md) — source: <https://www.aptologia.com/us/studies/employment-status/29001>
+- [Employment and Unemployment in ZIP Code 29015 (Blair, SC): 13.0% Unemployed](employment-status-29015.md) — source: <https://www.aptologia.com/us/studies/employment-status/29015>
+- [Employment and Unemployment in ZIP Code 29032 (Cassatt, SC): 4.6% Unemployed](employment-status-29032.md) — source: <https://www.aptologia.com/us/studies/employment-status/29032>
+- [Employment and Unemployment in ZIP Code 29037 (Chappells, SC)](employment-status-29037.md) — source: <https://www.aptologia.com/us/studies/employment-status/29037>
+- [Employment and Unemployment in ZIP Code 29038 (Cope, SC): 3.0% Unemployed](employment-status-29038.md) — source: <https://www.aptologia.com/us/studies/employment-status/29038>
+- [Employment and Unemployment in ZIP Code 29040 (Dalzell, SC): 10.8% Unemployed](employment-status-29040.md) — source: <https://www.aptologia.com/us/studies/employment-status/29040>
+- [Employment and Unemployment in ZIP Code 29055 (Great Falls, SC)](employment-status-29055.md) — source: <https://www.aptologia.com/us/studies/employment-status/29055>
+- [Employment and Unemployment in ZIP Code 29058 (Heath Springs, SC)](employment-status-29058.md) — source: <https://www.aptologia.com/us/studies/employment-status/29058>
+- [Employment and Unemployment in ZIP Code 29059 (Holly Hill, SC)](employment-status-29059.md) — source: <https://www.aptologia.com/us/studies/employment-status/29059>
+- [Employment and Unemployment in ZIP Code 29069 (Lamar, SC): 9.5% Unemployed](employment-status-29069.md) — source: <https://www.aptologia.com/us/studies/employment-status/29069>
+- [Employment and Unemployment in ZIP Code 29070 (Leesville, SC): 5.9% Unemployed](employment-status-29070.md) — source: <https://www.aptologia.com/us/studies/employment-status/29070>
+- [Employment and Unemployment in ZIP Code 29078 (Lugoff, SC): 2.6% Unemployed](employment-status-29078.md) — source: <https://www.aptologia.com/us/studies/employment-status/29078>
+- [Employment and Unemployment in ZIP Code 29101 (Mc Bee, SC): 8.8% Unemployed](employment-status-29101.md) — source: <https://www.aptologia.com/us/studies/employment-status/29101>
+- [Employment and Unemployment in ZIP Code 29102 (Manning, SC): 6.6% Unemployed](employment-status-29102.md) — source: <https://www.aptologia.com/us/studies/employment-status/29102>
+- [Employment and Unemployment in ZIP Code 29104 (Mayesville, SC)](employment-status-29104.md) — source: <https://www.aptologia.com/us/studies/employment-status/29104>
+- [Employment and Unemployment in ZIP Code 29105 (Monetta, SC): 11.3% Unemployed](employment-status-29105.md) — source: <https://www.aptologia.com/us/studies/employment-status/29105>
+- [Employment and Unemployment in ZIP Code 29108 (Newberry, SC): 5.2% Unemployed](employment-status-29108.md) — source: <https://www.aptologia.com/us/studies/employment-status/29108>
+- [Employment and Unemployment in ZIP Code 29113 (Norway, SC): 32.1% Unemployed](employment-status-29113.md) — source: <https://www.aptologia.com/us/studies/employment-status/29113>
+- [Employment and Unemployment in ZIP Code 29115 (Orangeburg, SC)](employment-status-29115.md) — source: <https://www.aptologia.com/us/studies/employment-status/29115>
+- [Employment and Unemployment in ZIP Code 29123 (Pelion, SC): 1.5% Unemployed](employment-status-29123.md) — source: <https://www.aptologia.com/us/studies/employment-status/29123>
+- [Employment and Unemployment in ZIP Code 29127 (Prosperity, SC)](employment-status-29127.md) — source: <https://www.aptologia.com/us/studies/employment-status/29127>
+- [Employment and Unemployment in ZIP Code 29152 (Shaw Afb, SC): 9.5% Unemployed](employment-status-29152.md) — source: <https://www.aptologia.com/us/studies/employment-status/29152>
+- [Employment and Unemployment in ZIP Code 29164 (Wagener, SC): 3.6% Unemployed](employment-status-29164.md) — source: <https://www.aptologia.com/us/studies/employment-status/29164>
+- [Employment and Unemployment in ZIP Code 29169 (West Columbia, SC)](employment-status-29169.md) — source: <https://www.aptologia.com/us/studies/employment-status/29169>
+- [Employment and Unemployment in ZIP Code 29203 (Columbia, SC): 11.9% Unemployed](employment-status-29203.md) — source: <https://www.aptologia.com/us/studies/employment-status/29203>
+- [Employment and Unemployment in ZIP Code 29204 (Columbia, SC): 8.4% Unemployed](employment-status-29204.md) — source: <https://www.aptologia.com/us/studies/employment-status/29204>
+- [Employment and Unemployment in ZIP Code 29206 (Columbia, SC): 2.8% Unemployed](employment-status-29206.md) — source: <https://www.aptologia.com/us/studies/employment-status/29206>
+- [Employment and Unemployment in ZIP Code 29208 (Columbia, SC): 16.9% Unemployed](employment-status-29208.md) — source: <https://www.aptologia.com/us/studies/employment-status/29208>
+- [Employment and Unemployment in ZIP Code 29301 (Spartanburg, SC)](employment-status-29301.md) — source: <https://www.aptologia.com/us/studies/employment-status/29301>
+- [Employment and Unemployment in ZIP Code 29302 (Spartanburg, SC)](employment-status-29302.md) — source: <https://www.aptologia.com/us/studies/employment-status/29302>
+- [Employment and Unemployment in ZIP Code 29316 (Boiling Springs, SC)](employment-status-29316.md) — source: <https://www.aptologia.com/us/studies/employment-status/29316>
+- [Employment and Unemployment in ZIP Code 29323 (Chesnee, SC): 2.4% Unemployed](employment-status-29323.md) — source: <https://www.aptologia.com/us/studies/employment-status/29323>
+- [Employment and Unemployment in ZIP Code 29325 (Clinton, SC): 5.2% Unemployed](employment-status-29325.md) — source: <https://www.aptologia.com/us/studies/employment-status/29325>
+- [Employment and Unemployment in ZIP Code 29340 (Gaffney, SC): 4.1% Unemployed](employment-status-29340.md) — source: <https://www.aptologia.com/us/studies/employment-status/29340>
+- [Employment and Unemployment in ZIP Code 29351 (Joanna, SC): 1.3% Unemployed](employment-status-29351.md) — source: <https://www.aptologia.com/us/studies/employment-status/29351>
+- [Employment and Unemployment in ZIP Code 29355 (Kinards, SC): 0.0% Unemployed](employment-status-29355.md) — source: <https://www.aptologia.com/us/studies/employment-status/29355>
+- [Employment and Unemployment in ZIP Code 29370 (Mountville, SC)](employment-status-29370.md) — source: <https://www.aptologia.com/us/studies/employment-status/29370>
+- [Employment and Unemployment in ZIP Code 29374 (Pauline, SC): 3.1% Unemployed](employment-status-29374.md) — source: <https://www.aptologia.com/us/studies/employment-status/29374>
+- [Employment and Unemployment in ZIP Code 29385 (Wellford, SC): 3.2% Unemployed](employment-status-29385.md) — source: <https://www.aptologia.com/us/studies/employment-status/29385>
+- [Employment and Unemployment in ZIP Code 29404 (Charleston Afb, SC)](employment-status-29404.md) — source: <https://www.aptologia.com/us/studies/employment-status/29404>
+- [Employment and Unemployment in ZIP Code 29407 (Charleston, SC)](employment-status-29407.md) — source: <https://www.aptologia.com/us/studies/employment-status/29407>
+- [Employment and Unemployment in ZIP Code 29409 (Charleston, SC)](employment-status-29409.md) — source: <https://www.aptologia.com/us/studies/employment-status/29409>
+- [Employment and Unemployment in ZIP Code 29410 (Hanahan, SC): 2.5% Unemployed](employment-status-29410.md) — source: <https://www.aptologia.com/us/studies/employment-status/29410>
+- [Employment and Unemployment in ZIP Code 29426 (Adams Run, SC): 0.0% Unemployed](employment-status-29426.md) — source: <https://www.aptologia.com/us/studies/employment-status/29426>
+- [Employment and Unemployment in ZIP Code 29432 (Branchville, SC)](employment-status-29432.md) — source: <https://www.aptologia.com/us/studies/employment-status/29432>
+- [Employment and Unemployment in ZIP Code 29434 (Cordesville, SC)](employment-status-29434.md) — source: <https://www.aptologia.com/us/studies/employment-status/29434>
+- [Employment and Unemployment in ZIP Code 29435 (Cottageville, SC)](employment-status-29435.md) — source: <https://www.aptologia.com/us/studies/employment-status/29435>
+- [Employment and Unemployment in ZIP Code 29436 (Cross, SC): 3.7% Unemployed](employment-status-29436.md) — source: <https://www.aptologia.com/us/studies/employment-status/29436>
+- [Employment and Unemployment in ZIP Code 29437 (Dorchester, SC)](employment-status-29437.md) — source: <https://www.aptologia.com/us/studies/employment-status/29437>
+- [Employment and Unemployment in ZIP Code 29451 (Isle Of Palms, SC)](employment-status-29451.md) — source: <https://www.aptologia.com/us/studies/employment-status/29451>
+- [Employment and Unemployment in ZIP Code 29461 (Moncks Corner, SC)](employment-status-29461.md) — source: <https://www.aptologia.com/us/studies/employment-status/29461>
+- [Employment and Unemployment in ZIP Code 29468 (Pineville, SC)](employment-status-29468.md) — source: <https://www.aptologia.com/us/studies/employment-status/29468>
+- [Employment and Unemployment in ZIP Code 29471 (Reevesville, SC)](employment-status-29471.md) — source: <https://www.aptologia.com/us/studies/employment-status/29471>
+- [Employment and Unemployment in ZIP Code 29474 (Round O, SC): 6.7% Unemployed](employment-status-29474.md) — source: <https://www.aptologia.com/us/studies/employment-status/29474>
+- [Employment and Unemployment in ZIP Code 29479 (Saint Stephen, SC)](employment-status-29479.md) — source: <https://www.aptologia.com/us/studies/employment-status/29479>
+- [Employment and Unemployment in ZIP Code 29482 (Sullivans Island, SC)](employment-status-29482.md) — source: <https://www.aptologia.com/us/studies/employment-status/29482>
+- [Employment and Unemployment in ZIP Code 29488 (Walterboro, SC)](employment-status-29488.md) — source: <https://www.aptologia.com/us/studies/employment-status/29488>
+- [Employment and Unemployment in ZIP Code 29510 (Andrews, SC): 2.3% Unemployed](employment-status-29510.md) — source: <https://www.aptologia.com/us/studies/employment-status/29510>
+- [Employment and Unemployment in ZIP Code 29520 (Cheraw, SC): 8.7% Unemployed](employment-status-29520.md) — source: <https://www.aptologia.com/us/studies/employment-status/29520>
+- [Employment and Unemployment in ZIP Code 29525 (Clio, SC): 10.4% Unemployed](employment-status-29525.md) — source: <https://www.aptologia.com/us/studies/employment-status/29525>
+- [Employment and Unemployment in ZIP Code 29527 (Conway, SC): 4.3% Unemployed](employment-status-29527.md) — source: <https://www.aptologia.com/us/studies/employment-status/29527>
+- [Employment and Unemployment in ZIP Code 29530 (Coward, SC): 3.7% Unemployed](employment-status-29530.md) — source: <https://www.aptologia.com/us/studies/employment-status/29530>
+- [Employment and Unemployment in ZIP Code 29540 (Darlington, SC)](employment-status-29540.md) — source: <https://www.aptologia.com/us/studies/employment-status/29540>
+- [Employment and Unemployment in ZIP Code 29555 (Johnsonville, SC)](employment-status-29555.md) — source: <https://www.aptologia.com/us/studies/employment-status/29555>
+- [Employment and Unemployment in ZIP Code 29560 (Lake City, SC): 7.0% Unemployed](employment-status-29560.md) — source: <https://www.aptologia.com/us/studies/employment-status/29560>
+- [Employment and Unemployment in ZIP Code 29582 (North Myrtle Beach, SC)](employment-status-29582.md) — source: <https://www.aptologia.com/us/studies/employment-status/29582>
+- [Employment and Unemployment in ZIP Code 29583 (Pamplico, SC): 14.6% Unemployed](employment-status-29583.md) — source: <https://www.aptologia.com/us/studies/employment-status/29583>
+- [Employment and Unemployment in ZIP Code 29590 (Salters, SC): 3.8% Unemployed](employment-status-29590.md) — source: <https://www.aptologia.com/us/studies/employment-status/29590>
+- [Employment and Unemployment in ZIP Code 29592 (Sellers, SC): 12.4% Unemployed](employment-status-29592.md) — source: <https://www.aptologia.com/us/studies/employment-status/29592>
+- [Employment and Unemployment in ZIP Code 29593 (Society Hill, SC)](employment-status-29593.md) — source: <https://www.aptologia.com/us/studies/employment-status/29593>
+- [Employment and Unemployment in ZIP Code 29613 (Greenville, SC)](employment-status-29613.md) — source: <https://www.aptologia.com/us/studies/employment-status/29613>
+- [Employment and Unemployment in ZIP Code 29614 (Greenville, SC)](employment-status-29614.md) — source: <https://www.aptologia.com/us/studies/employment-status/29614>
+- [Employment and Unemployment in ZIP Code 29627 (Belton, SC): 5.7% Unemployed](employment-status-29627.md) — source: <https://www.aptologia.com/us/studies/employment-status/29627>
+- [Employment and Unemployment in ZIP Code 29628 (Calhoun Falls, SC)](employment-status-29628.md) — source: <https://www.aptologia.com/us/studies/employment-status/29628>
+- [Employment and Unemployment in ZIP Code 29640 (Easley, SC): 2.8% Unemployed](employment-status-29640.md) — source: <https://www.aptologia.com/us/studies/employment-status/29640>
+- [Employment and Unemployment in ZIP Code 29642 (Easley, SC): 2.3% Unemployed](employment-status-29642.md) — source: <https://www.aptologia.com/us/studies/employment-status/29642>
+- [Employment and Unemployment in ZIP Code 29643 (Fair Play, SC): 1.6% Unemployed](employment-status-29643.md) — source: <https://www.aptologia.com/us/studies/employment-status/29643>
+- [Employment and Unemployment in ZIP Code 29644 (Fountain Inn, SC)](employment-status-29644.md) — source: <https://www.aptologia.com/us/studies/employment-status/29644>
+- [Employment and Unemployment in ZIP Code 29645 (Gray Court, SC)](employment-status-29645.md) — source: <https://www.aptologia.com/us/studies/employment-status/29645>
+- [Employment and Unemployment in ZIP Code 29650 (Greer, SC): 2.8% Unemployed](employment-status-29650.md) — source: <https://www.aptologia.com/us/studies/employment-status/29650>
+- [Employment and Unemployment in ZIP Code 29654 (Honea Path, SC)](employment-status-29654.md) — source: <https://www.aptologia.com/us/studies/employment-status/29654>
+- [Employment and Unemployment in ZIP Code 29661 (Marietta, SC): 5.0% Unemployed](employment-status-29661.md) — source: <https://www.aptologia.com/us/studies/employment-status/29661>
+- [Employment and Unemployment in ZIP Code 29669 (Pelzer, SC): 6.1% Unemployed](employment-status-29669.md) — source: <https://www.aptologia.com/us/studies/employment-status/29669>
+- [Employment and Unemployment in ZIP Code 29672 (Seneca, SC): 3.1% Unemployed](employment-status-29672.md) — source: <https://www.aptologia.com/us/studies/employment-status/29672>
+- [Employment and Unemployment in ZIP Code 29682 (Six Mile, SC): 2.6% Unemployed](employment-status-29682.md) — source: <https://www.aptologia.com/us/studies/employment-status/29682>
+- [Employment and Unemployment in ZIP Code 29686 (Tamassee, SC): 10.5% Unemployed](employment-status-29686.md) — source: <https://www.aptologia.com/us/studies/employment-status/29686>
+- [Employment and Unemployment in ZIP Code 29712 (Edgemoor, SC): 2.1% Unemployed](employment-status-29712.md) — source: <https://www.aptologia.com/us/studies/employment-status/29712>
+- [Employment and Unemployment in ZIP Code 29715 (Fort Mill, SC): 3.5% Unemployed](employment-status-29715.md) — source: <https://www.aptologia.com/us/studies/employment-status/29715>
+- [Employment and Unemployment in ZIP Code 29728 (Pageland, SC): 7.4% Unemployed](employment-status-29728.md) — source: <https://www.aptologia.com/us/studies/employment-status/29728>
+- [Employment and Unemployment in ZIP Code 29729 (Richburg, SC): 3.3% Unemployed](employment-status-29729.md) — source: <https://www.aptologia.com/us/studies/employment-status/29729>
+- [Employment and Unemployment in ZIP Code 29741 (Ruby, SC): 9.5% Unemployed](employment-status-29741.md) — source: <https://www.aptologia.com/us/studies/employment-status/29741>
+- [Employment and Unemployment in ZIP Code 29742 (Sharon, SC): 3.0% Unemployed](employment-status-29742.md) — source: <https://www.aptologia.com/us/studies/employment-status/29742>
+- [Employment and Unemployment in ZIP Code 29812 (Barnwell, SC): 7.3% Unemployed](employment-status-29812.md) — source: <https://www.aptologia.com/us/studies/employment-status/29812>
+- [Employment and Unemployment in ZIP Code 29832 (Johnston, SC): 6.0% Unemployed](employment-status-29832.md) — source: <https://www.aptologia.com/us/studies/employment-status/29832>
+- [Employment and Unemployment in ZIP Code 29845 (Plum Branch, SC)](employment-status-29845.md) — source: <https://www.aptologia.com/us/studies/employment-status/29845>
+- [Employment and Unemployment in ZIP Code 29902 (Beaufort, SC): 3.5% Unemployed](employment-status-29902.md) — source: <https://www.aptologia.com/us/studies/employment-status/29902>
+- [Employment and Unemployment in ZIP Code 29906 (Beaufort, SC): 1.8% Unemployed](employment-status-29906.md) — source: <https://www.aptologia.com/us/studies/employment-status/29906>
+- [Employment and Unemployment in ZIP Code 29907 (Beaufort, SC): 0.6% Unemployed](employment-status-29907.md) — source: <https://www.aptologia.com/us/studies/employment-status/29907>
+- [Employment and Unemployment in ZIP Code 29911 (Brunson, SC): 11.7% Unemployed](employment-status-29911.md) — source: <https://www.aptologia.com/us/studies/employment-status/29911>
+- [Employment and Unemployment in ZIP Code 29918 (Estill, SC): 6.6% Unemployed](employment-status-29918.md) — source: <https://www.aptologia.com/us/studies/employment-status/29918>
+- [Employment and Unemployment in ZIP Code 29921 (Furman, SC): 22.7% Unemployed](employment-status-29921.md) — source: <https://www.aptologia.com/us/studies/employment-status/29921>
+- [Employment and Unemployment in ZIP Code 29924 (Hampton, SC): 12.0% Unemployed](employment-status-29924.md) — source: <https://www.aptologia.com/us/studies/employment-status/29924>
+- [Employment and Unemployment in ZIP Code 29926 (Hilton Head Island, SC)](employment-status-29926.md) — source: <https://www.aptologia.com/us/studies/employment-status/29926>
+- [Employment and Unemployment in ZIP Code 29934 (Pineland, SC): 0.0% Unemployed](employment-status-29934.md) — source: <https://www.aptologia.com/us/studies/employment-status/29934>
+- [Employment and Unemployment in ZIP Code 29940 (Seabrook, SC): 2.8% Unemployed](employment-status-29940.md) — source: <https://www.aptologia.com/us/studies/employment-status/29940>
+- [Employment and Unemployment in ZIP Code 30002 (Avondale Estates, GA)](employment-status-30002.md) — source: <https://www.aptologia.com/us/studies/employment-status/30002>
+- [Employment and Unemployment in ZIP Code 30004 (Alpharetta, GA)](employment-status-30004.md) — source: <https://www.aptologia.com/us/studies/employment-status/30004>
+- [Employment and Unemployment in ZIP Code 30008 (Marietta, GA): 4.6% Unemployed](employment-status-30008.md) — source: <https://www.aptologia.com/us/studies/employment-status/30008>
+- [Employment and Unemployment in ZIP Code 30009 (Alpharetta, GA)](employment-status-30009.md) — source: <https://www.aptologia.com/us/studies/employment-status/30009>
+- [Employment and Unemployment in ZIP Code 30011 (Auburn, GA): 6.0% Unemployed](employment-status-30011.md) — source: <https://www.aptologia.com/us/studies/employment-status/30011>
+- [Employment and Unemployment in ZIP Code 30013 (Conyers, GA): 5.2% Unemployed](employment-status-30013.md) — source: <https://www.aptologia.com/us/studies/employment-status/30013>
+- [Employment and Unemployment in ZIP Code 30019 (Dacula, GA): 4.6% Unemployed](employment-status-30019.md) — source: <https://www.aptologia.com/us/studies/employment-status/30019>
+- [Employment and Unemployment in ZIP Code 30038 (Lithonia, GA): 7.5% Unemployed](employment-status-30038.md) — source: <https://www.aptologia.com/us/studies/employment-status/30038>
+- [Employment and Unemployment in ZIP Code 30045 (Lawrenceville, GA)](employment-status-30045.md) — source: <https://www.aptologia.com/us/studies/employment-status/30045>
+- [Employment and Unemployment in ZIP Code 30058 (Lithonia, GA): 11.0% Unemployed](employment-status-30058.md) — source: <https://www.aptologia.com/us/studies/employment-status/30058>
+- [Employment and Unemployment in ZIP Code 30060 (Marietta, GA): 6.9% Unemployed](employment-status-30060.md) — source: <https://www.aptologia.com/us/studies/employment-status/30060>
+- [Employment and Unemployment in ZIP Code 30068 (Marietta, GA): 3.0% Unemployed](employment-status-30068.md) — source: <https://www.aptologia.com/us/studies/employment-status/30068>
+- [Employment and Unemployment in ZIP Code 30079 (Scottdale, GA): 6.0% Unemployed](employment-status-30079.md) — source: <https://www.aptologia.com/us/studies/employment-status/30079>
+- [Employment and Unemployment in ZIP Code 30087 (Stone Mountain, GA)](employment-status-30087.md) — source: <https://www.aptologia.com/us/studies/employment-status/30087>
+- [Employment and Unemployment in ZIP Code 30106 (Austell, GA): 4.9% Unemployed](employment-status-30106.md) — source: <https://www.aptologia.com/us/studies/employment-status/30106>
+- [Employment and Unemployment in ZIP Code 30107 (Ball Ground, GA)](employment-status-30107.md) — source: <https://www.aptologia.com/us/studies/employment-status/30107>
+- [Employment and Unemployment in ZIP Code 30108 (Bowdon, GA): 3.7% Unemployed](employment-status-30108.md) — source: <https://www.aptologia.com/us/studies/employment-status/30108>
+- [Employment and Unemployment in ZIP Code 30113 (Buchanan, GA): 8.8% Unemployed](employment-status-30113.md) — source: <https://www.aptologia.com/us/studies/employment-status/30113>
+- [Employment and Unemployment in ZIP Code 30114 (Canton, GA): 4.0% Unemployed](employment-status-30114.md) — source: <https://www.aptologia.com/us/studies/employment-status/30114>
+- [Employment and Unemployment in ZIP Code 30120 (Cartersville, GA)](employment-status-30120.md) — source: <https://www.aptologia.com/us/studies/employment-status/30120>
+- [Employment and Unemployment in ZIP Code 30121 (Cartersville, GA)](employment-status-30121.md) — source: <https://www.aptologia.com/us/studies/employment-status/30121>
+- [Employment and Unemployment in ZIP Code 30132 (Dallas, GA): 4.9% Unemployed](employment-status-30132.md) — source: <https://www.aptologia.com/us/studies/employment-status/30132>
+- [Employment and Unemployment in ZIP Code 30134 (Douglasville, GA)](employment-status-30134.md) — source: <https://www.aptologia.com/us/studies/employment-status/30134>
+- [Employment and Unemployment in ZIP Code 30139 (Fairmount, GA): 2.8% Unemployed](employment-status-30139.md) — source: <https://www.aptologia.com/us/studies/employment-status/30139>
+- [Employment and Unemployment in ZIP Code 30145 (Kingston, GA): 3.1% Unemployed](employment-status-30145.md) — source: <https://www.aptologia.com/us/studies/employment-status/30145>
+- [Employment and Unemployment in ZIP Code 30148 (Marble Hill, GA)](employment-status-30148.md) — source: <https://www.aptologia.com/us/studies/employment-status/30148>
+- [Employment and Unemployment in ZIP Code 30149 (Mount Berry, GA)](employment-status-30149.md) — source: <https://www.aptologia.com/us/studies/employment-status/30149>
+- [Employment and Unemployment in ZIP Code 30152 (Kennesaw, GA): 4.6% Unemployed](employment-status-30152.md) — source: <https://www.aptologia.com/us/studies/employment-status/30152>
+- [Employment and Unemployment in ZIP Code 30165 (Rome, GA): 3.6% Unemployed](employment-status-30165.md) — source: <https://www.aptologia.com/us/studies/employment-status/30165>
+- [Employment and Unemployment in ZIP Code 30184 (White, GA): 1.3% Unemployed](employment-status-30184.md) — source: <https://www.aptologia.com/us/studies/employment-status/30184>
+- [Employment and Unemployment in ZIP Code 30205 (Brooks, GA): 3.5% Unemployed](employment-status-30205.md) — source: <https://www.aptologia.com/us/studies/employment-status/30205>
+- [Employment and Unemployment in ZIP Code 30206 (Concord, GA): 3.2% Unemployed](employment-status-30206.md) — source: <https://www.aptologia.com/us/studies/employment-status/30206>
+- [Employment and Unemployment in ZIP Code 30214 (Fayetteville, GA)](employment-status-30214.md) — source: <https://www.aptologia.com/us/studies/employment-status/30214>
+- [Employment and Unemployment in ZIP Code 30216 (Flovilla, GA): 9.6% Unemployed](employment-status-30216.md) — source: <https://www.aptologia.com/us/studies/employment-status/30216>
+- [Employment and Unemployment in ZIP Code 30217 (Franklin, GA): 3.4% Unemployed](employment-status-30217.md) — source: <https://www.aptologia.com/us/studies/employment-status/30217>
+- [Employment and Unemployment in ZIP Code 30223 (Griffin, GA): 7.9% Unemployed](employment-status-30223.md) — source: <https://www.aptologia.com/us/studies/employment-status/30223>
+- [Employment and Unemployment in ZIP Code 30240 (Lagrange, GA): 5.5% Unemployed](employment-status-30240.md) — source: <https://www.aptologia.com/us/studies/employment-status/30240>
+- [Employment and Unemployment in ZIP Code 30241 (Lagrange, GA): 7.0% Unemployed](employment-status-30241.md) — source: <https://www.aptologia.com/us/studies/employment-status/30241>
+- [Employment and Unemployment in ZIP Code 30258 (Molena, GA): 2.6% Unemployed](employment-status-30258.md) — source: <https://www.aptologia.com/us/studies/employment-status/30258>
+- [Employment and Unemployment in ZIP Code 30269 (Peachtree City, GA)](employment-status-30269.md) — source: <https://www.aptologia.com/us/studies/employment-status/30269>
+- [Employment and Unemployment in ZIP Code 30286 (Thomaston, GA): 3.8% Unemployed](employment-status-30286.md) — source: <https://www.aptologia.com/us/studies/employment-status/30286>
+- [Employment and Unemployment in ZIP Code 30290 (Tyrone, GA): 1.4% Unemployed](employment-status-30290.md) — source: <https://www.aptologia.com/us/studies/employment-status/30290>
+- [Employment and Unemployment in ZIP Code 30291 (Union City, GA)](employment-status-30291.md) — source: <https://www.aptologia.com/us/studies/employment-status/30291>
+- [Employment and Unemployment in ZIP Code 30292 (Williamson, GA)](employment-status-30292.md) — source: <https://www.aptologia.com/us/studies/employment-status/30292>
+- [Employment and Unemployment in ZIP Code 30294 (Ellenwood, GA): 7.4% Unemployed](employment-status-30294.md) — source: <https://www.aptologia.com/us/studies/employment-status/30294>
+- [Employment and Unemployment in ZIP Code 30295 (Zebulon, GA): 3.8% Unemployed](employment-status-30295.md) — source: <https://www.aptologia.com/us/studies/employment-status/30295>
+- [Employment and Unemployment in ZIP Code 30303 (Atlanta, GA): 12.7% Unemployed](employment-status-30303.md) — source: <https://www.aptologia.com/us/studies/employment-status/30303>
+- [Employment and Unemployment in ZIP Code 30307 (Atlanta, GA): 5.1% Unemployed](employment-status-30307.md) — source: <https://www.aptologia.com/us/studies/employment-status/30307>
+- [Employment and Unemployment in ZIP Code 30312 (Atlanta, GA): 5.3% Unemployed](employment-status-30312.md) — source: <https://www.aptologia.com/us/studies/employment-status/30312>
+- [Employment and Unemployment in ZIP Code 30313 (Atlanta, GA): 9.3% Unemployed](employment-status-30313.md) — source: <https://www.aptologia.com/us/studies/employment-status/30313>
+- [Employment and Unemployment in ZIP Code 30315 (Atlanta, GA): 10.8% Unemployed](employment-status-30315.md) — source: <https://www.aptologia.com/us/studies/employment-status/30315>
+- [Employment and Unemployment in ZIP Code 30316 (Atlanta, GA): 5.4% Unemployed](employment-status-30316.md) — source: <https://www.aptologia.com/us/studies/employment-status/30316>
+- [Employment and Unemployment in ZIP Code 30317 (Atlanta, GA): 6.7% Unemployed](employment-status-30317.md) — source: <https://www.aptologia.com/us/studies/employment-status/30317>
+- [Employment and Unemployment in ZIP Code 30328 (Atlanta, GA): 4.1% Unemployed](employment-status-30328.md) — source: <https://www.aptologia.com/us/studies/employment-status/30328>
+- [Employment and Unemployment in ZIP Code 30329 (Atlanta, GA): 2.1% Unemployed](employment-status-30329.md) — source: <https://www.aptologia.com/us/studies/employment-status/30329>
+- [Employment and Unemployment in ZIP Code 30332 (Atlanta, GA): 17.2% Unemployed](employment-status-30332.md) — source: <https://www.aptologia.com/us/studies/employment-status/30332>
+- [Employment and Unemployment in ZIP Code 30337 (Atlanta, GA): 11.7% Unemployed](employment-status-30337.md) — source: <https://www.aptologia.com/us/studies/employment-status/30337>
+- [Employment and Unemployment in ZIP Code 30342 (Atlanta, GA): 3.0% Unemployed](employment-status-30342.md) — source: <https://www.aptologia.com/us/studies/employment-status/30342>
+- [Employment and Unemployment in ZIP Code 30346 (Atlanta, GA): 1.6% Unemployed](employment-status-30346.md) — source: <https://www.aptologia.com/us/studies/employment-status/30346>
+- [Employment and Unemployment in ZIP Code 30354 (Atlanta, GA): 6.1% Unemployed](employment-status-30354.md) — source: <https://www.aptologia.com/us/studies/employment-status/30354>
+- [Employment and Unemployment in ZIP Code 30401 (Swainsboro, GA)](employment-status-30401.md) — source: <https://www.aptologia.com/us/studies/employment-status/30401>
+- [Employment and Unemployment in ZIP Code 30420 (Cobbtown, GA): 11.1% Unemployed](employment-status-30420.md) — source: <https://www.aptologia.com/us/studies/employment-status/30420>
+- [Employment and Unemployment in ZIP Code 30421 (Collins, GA): 3.6% Unemployed](employment-status-30421.md) — source: <https://www.aptologia.com/us/studies/employment-status/30421>
+- [Employment and Unemployment in ZIP Code 30434 (Louisville, GA)](employment-status-30434.md) — source: <https://www.aptologia.com/us/studies/employment-status/30434>
+- [Employment and Unemployment in ZIP Code 30436 (Lyons, GA): 2.5% Unemployed](employment-status-30436.md) — source: <https://www.aptologia.com/us/studies/employment-status/30436>
+- [Employment and Unemployment in ZIP Code 30441 (Midville, GA): 4.7% Unemployed](employment-status-30441.md) — source: <https://www.aptologia.com/us/studies/employment-status/30441>
+- [Employment and Unemployment in ZIP Code 30445 (Mount Vernon, GA)](employment-status-30445.md) — source: <https://www.aptologia.com/us/studies/employment-status/30445>
+- [Employment and Unemployment in ZIP Code 30450 (Portal, GA): 5.6% Unemployed](employment-status-30450.md) — source: <https://www.aptologia.com/us/studies/employment-status/30450>
+- [Employment and Unemployment in ZIP Code 30458 (Statesboro, GA)](employment-status-30458.md) — source: <https://www.aptologia.com/us/studies/employment-status/30458>
+- [Employment and Unemployment in ZIP Code 30507 (Gainesville, GA)](employment-status-30507.md) — source: <https://www.aptologia.com/us/studies/employment-status/30507>
+- [Employment and Unemployment in ZIP Code 30511 (Baldwin, GA): 0.7% Unemployed](employment-status-30511.md) — source: <https://www.aptologia.com/us/studies/employment-status/30511>
+- [Employment and Unemployment in ZIP Code 30517 (Braselton, GA): 3.1% Unemployed](employment-status-30517.md) — source: <https://www.aptologia.com/us/studies/employment-status/30517>
+- [Employment and Unemployment in ZIP Code 30518 (Buford, GA): 3.4% Unemployed](employment-status-30518.md) — source: <https://www.aptologia.com/us/studies/employment-status/30518>
+- [Employment and Unemployment in ZIP Code 30521 (Carnesville, GA)](employment-status-30521.md) — source: <https://www.aptologia.com/us/studies/employment-status/30521>
+- [Employment and Unemployment in ZIP Code 30523 (Clarkesville, GA)](employment-status-30523.md) — source: <https://www.aptologia.com/us/studies/employment-status/30523>
+- [Employment and Unemployment in ZIP Code 30525 (Clayton, GA): 0.8% Unemployed](employment-status-30525.md) — source: <https://www.aptologia.com/us/studies/employment-status/30525>
+- [Employment and Unemployment in ZIP Code 30537 (Dillard, GA): 2.9% Unemployed](employment-status-30537.md) — source: <https://www.aptologia.com/us/studies/employment-status/30537>
+- [Employment and Unemployment in ZIP Code 30545 (Helen, GA): 1.9% Unemployed](employment-status-30545.md) — source: <https://www.aptologia.com/us/studies/employment-status/30545>
+- [Employment and Unemployment in ZIP Code 30546 (Hiawassee, GA): 5.1% Unemployed](employment-status-30546.md) — source: <https://www.aptologia.com/us/studies/employment-status/30546>
+- [Employment and Unemployment in ZIP Code 30547 (Homer, GA): 1.5% Unemployed](employment-status-30547.md) — source: <https://www.aptologia.com/us/studies/employment-status/30547>
+- [Employment and Unemployment in ZIP Code 30548 (Hoschton, GA): 3.4% Unemployed](employment-status-30548.md) — source: <https://www.aptologia.com/us/studies/employment-status/30548>
+- [Employment and Unemployment in ZIP Code 30559 (Mineral Bluff, GA)](employment-status-30559.md) — source: <https://www.aptologia.com/us/studies/employment-status/30559>
+- [Employment and Unemployment in ZIP Code 30582 (Young Harris, GA)](employment-status-30582.md) — source: <https://www.aptologia.com/us/studies/employment-status/30582>
+- [Employment and Unemployment in ZIP Code 30607 (Athens, GA): 5.2% Unemployed](employment-status-30607.md) — source: <https://www.aptologia.com/us/studies/employment-status/30607>
+- [Employment and Unemployment in ZIP Code 30620 (Bethlehem, GA): 5.2% Unemployed](employment-status-30620.md) — source: <https://www.aptologia.com/us/studies/employment-status/30620>
+- [Employment and Unemployment in ZIP Code 30621 (Bishop, GA): 7.2% Unemployed](employment-status-30621.md) — source: <https://www.aptologia.com/us/studies/employment-status/30621>
+- [Employment and Unemployment in ZIP Code 30622 (Bogart, GA): 3.7% Unemployed](employment-status-30622.md) — source: <https://www.aptologia.com/us/studies/employment-status/30622>
+- [Employment and Unemployment in ZIP Code 30627 (Carlton, GA): 6.2% Unemployed](employment-status-30627.md) — source: <https://www.aptologia.com/us/studies/employment-status/30627>
+- [Employment and Unemployment in ZIP Code 30628 (Colbert, GA): 1.3% Unemployed](employment-status-30628.md) — source: <https://www.aptologia.com/us/studies/employment-status/30628>
+- [Employment and Unemployment in ZIP Code 30633 (Danielsville, GA)](employment-status-30633.md) — source: <https://www.aptologia.com/us/studies/employment-status/30633>
+- [Employment and Unemployment in ZIP Code 30635 (Elberton, GA): 4.8% Unemployed](employment-status-30635.md) — source: <https://www.aptologia.com/us/studies/employment-status/30635>
+- [Employment and Unemployment in ZIP Code 30643 (Hartwell, GA): 4.0% Unemployed](employment-status-30643.md) — source: <https://www.aptologia.com/us/studies/employment-status/30643>
+- [Employment and Unemployment in ZIP Code 30662 (Royston, GA): 6.1% Unemployed](employment-status-30662.md) — source: <https://www.aptologia.com/us/studies/employment-status/30662>
+- [Employment and Unemployment in ZIP Code 30663 (Rutledge, GA): 0.7% Unemployed](employment-status-30663.md) — source: <https://www.aptologia.com/us/studies/employment-status/30663>
+- [Employment and Unemployment in ZIP Code 30683 (Winterville, GA)](employment-status-30683.md) — source: <https://www.aptologia.com/us/studies/employment-status/30683>
+- [Employment and Unemployment in ZIP Code 30721 (Dalton, GA): 3.9% Unemployed](employment-status-30721.md) — source: <https://www.aptologia.com/us/studies/employment-status/30721>
+- [Employment and Unemployment in ZIP Code 30725 (Flintstone, GA)](employment-status-30725.md) — source: <https://www.aptologia.com/us/studies/employment-status/30725>
+- [Employment and Unemployment in ZIP Code 30736 (Ringgold, GA): 3.2% Unemployed](employment-status-30736.md) — source: <https://www.aptologia.com/us/studies/employment-status/30736>
+- [Employment and Unemployment in ZIP Code 30740 (Rocky Face, GA)](employment-status-30740.md) — source: <https://www.aptologia.com/us/studies/employment-status/30740>
+- [Employment and Unemployment in ZIP Code 30752 (Trenton, GA): 3.5% Unemployed](employment-status-30752.md) — source: <https://www.aptologia.com/us/studies/employment-status/30752>
+- [Employment and Unemployment in ZIP Code 30833 (Wrens, GA): 14.3% Unemployed](employment-status-30833.md) — source: <https://www.aptologia.com/us/studies/employment-status/30833>
+- [Employment and Unemployment in ZIP Code 30906 (Augusta, GA): 9.4% Unemployed](employment-status-30906.md) — source: <https://www.aptologia.com/us/studies/employment-status/30906>
+- [Employment and Unemployment in ZIP Code 30909 (Augusta, GA): 6.1% Unemployed](employment-status-30909.md) — source: <https://www.aptologia.com/us/studies/employment-status/30909>
+- [Employment and Unemployment in ZIP Code 31001 (Abbeville, GA): 9.4% Unemployed](employment-status-31001.md) — source: <https://www.aptologia.com/us/studies/employment-status/31001>
+- [Employment and Unemployment in ZIP Code 31005 (Bonaire, GA): 1.9% Unemployed](employment-status-31005.md) — source: <https://www.aptologia.com/us/studies/employment-status/31005>
+- [Employment and Unemployment in ZIP Code 31016 (Culloden, GA): 0.6% Unemployed](employment-status-31016.md) — source: <https://www.aptologia.com/us/studies/employment-status/31016>
+- [Employment and Unemployment in ZIP Code 31021 (Dublin, GA): 6.5% Unemployed](employment-status-31021.md) — source: <https://www.aptologia.com/us/studies/employment-status/31021>
+- [Employment and Unemployment in ZIP Code 31022 (Dudley, GA): 3.2% Unemployed](employment-status-31022.md) — source: <https://www.aptologia.com/us/studies/employment-status/31022>
+- [Employment and Unemployment in ZIP Code 31023 (Eastman, GA): 7.1% Unemployed](employment-status-31023.md) — source: <https://www.aptologia.com/us/studies/employment-status/31023>
+- [Employment and Unemployment in ZIP Code 31024 (Eatonton, GA): 3.9% Unemployed](employment-status-31024.md) — source: <https://www.aptologia.com/us/studies/employment-status/31024>
+- [Employment and Unemployment in ZIP Code 31029 (Forsyth, GA): 3.2% Unemployed](employment-status-31029.md) — source: <https://www.aptologia.com/us/studies/employment-status/31029>
+- [Employment and Unemployment in ZIP Code 31033 (Haddock, GA): 4.6% Unemployed](employment-status-31033.md) — source: <https://www.aptologia.com/us/studies/employment-status/31033>
+- [Employment and Unemployment in ZIP Code 31035 (Harrison, GA): 4.5% Unemployed](employment-status-31035.md) — source: <https://www.aptologia.com/us/studies/employment-status/31035>
+- [Employment and Unemployment in ZIP Code 31036 (Hawkinsville, GA)](employment-status-31036.md) — source: <https://www.aptologia.com/us/studies/employment-status/31036>
+- [Employment and Unemployment in ZIP Code 31037 (Mc Rae Helena, GA)](employment-status-31037.md) — source: <https://www.aptologia.com/us/studies/employment-status/31037>
+- [Employment and Unemployment in ZIP Code 31046 (Juliette, GA): 1.5% Unemployed](employment-status-31046.md) — source: <https://www.aptologia.com/us/studies/employment-status/31046>
+- [Employment and Unemployment in ZIP Code 31047 (Kathleen, GA): 1.9% Unemployed](employment-status-31047.md) — source: <https://www.aptologia.com/us/studies/employment-status/31047>
+- [Employment and Unemployment in ZIP Code 31054 (Mc Intyre, GA): 2.9% Unemployed](employment-status-31054.md) — source: <https://www.aptologia.com/us/studies/employment-status/31054>
+- [Employment and Unemployment in ZIP Code 31057 (Marshallville, GA)](employment-status-31057.md) — source: <https://www.aptologia.com/us/studies/employment-status/31057>
+- [Employment and Unemployment in ZIP Code 31063 (Montezuma, GA): 3.5% Unemployed](employment-status-31063.md) — source: <https://www.aptologia.com/us/studies/employment-status/31063>
+- [Employment and Unemployment in ZIP Code 31065 (Montrose, GA): 0.3% Unemployed](employment-status-31065.md) — source: <https://www.aptologia.com/us/studies/employment-status/31065>
+- [Employment and Unemployment in ZIP Code 31068 (Oglethorpe, GA)](employment-status-31068.md) — source: <https://www.aptologia.com/us/studies/employment-status/31068>
+- [Employment and Unemployment in ZIP Code 31069 (Perry, GA): 5.4% Unemployed](employment-status-31069.md) — source: <https://www.aptologia.com/us/studies/employment-status/31069>
+- [Employment and Unemployment in ZIP Code 31076 (Reynolds, GA): 1.9% Unemployed](employment-status-31076.md) — source: <https://www.aptologia.com/us/studies/employment-status/31076>
+- [Employment and Unemployment in ZIP Code 31077 (Rhine, GA): 0.2% Unemployed](employment-status-31077.md) — source: <https://www.aptologia.com/us/studies/employment-status/31077>
+- [Employment and Unemployment in ZIP Code 31085 (Shady Dale, GA)](employment-status-31085.md) — source: <https://www.aptologia.com/us/studies/employment-status/31085>
+- [Employment and Unemployment in ZIP Code 31087 (Sparta, GA): 6.5% Unemployed](employment-status-31087.md) — source: <https://www.aptologia.com/us/studies/employment-status/31087>
+- [Employment and Unemployment in ZIP Code 31090 (Toomsboro, GA): 0.0% Unemployed](employment-status-31090.md) — source: <https://www.aptologia.com/us/studies/employment-status/31090>
+- [Employment and Unemployment in ZIP Code 31091 (Unadilla, GA): 4.9% Unemployed](employment-status-31091.md) — source: <https://www.aptologia.com/us/studies/employment-status/31091>
+- [Employment and Unemployment in ZIP Code 31098 (Warner Robins, GA)](employment-status-31098.md) — source: <https://www.aptologia.com/us/studies/employment-status/31098>
+- [Employment and Unemployment in ZIP Code 31201 (Macon, GA): 3.3% Unemployed](employment-status-31201.md) — source: <https://www.aptologia.com/us/studies/employment-status/31201>
+- [Employment and Unemployment in ZIP Code 31210 (Macon, GA): 4.2% Unemployed](employment-status-31210.md) — source: <https://www.aptologia.com/us/studies/employment-status/31210>
+- [Employment and Unemployment in ZIP Code 31216 (Macon, GA): 3.2% Unemployed](employment-status-31216.md) — source: <https://www.aptologia.com/us/studies/employment-status/31216>
+- [Employment and Unemployment in ZIP Code 31301 (Allenhurst, GA)](employment-status-31301.md) — source: <https://www.aptologia.com/us/studies/employment-status/31301>
+- [Employment and Unemployment in ZIP Code 31302 (Bloomingdale, GA)](employment-status-31302.md) — source: <https://www.aptologia.com/us/studies/employment-status/31302>
+- [Employment and Unemployment in ZIP Code 31305 (Darien, GA): 2.2% Unemployed](employment-status-31305.md) — source: <https://www.aptologia.com/us/studies/employment-status/31305>
+- [Employment and Unemployment in ZIP Code 31307 (Eden, GA): 2.1% Unemployed](employment-status-31307.md) — source: <https://www.aptologia.com/us/studies/employment-status/31307>
+- [Employment and Unemployment in ZIP Code 31308 (Ellabell, GA): 11.4% Unemployed](employment-status-31308.md) — source: <https://www.aptologia.com/us/studies/employment-status/31308>
+- [Employment and Unemployment in ZIP Code 31312 (Guyton, GA): 4.4% Unemployed](employment-status-31312.md) — source: <https://www.aptologia.com/us/studies/employment-status/31312>
+- [Employment and Unemployment in ZIP Code 31316 (Ludowici, GA): 8.1% Unemployed](employment-status-31316.md) — source: <https://www.aptologia.com/us/studies/employment-status/31316>
+- [Employment and Unemployment in ZIP Code 31323 (Riceboro, GA): 16.9% Unemployed](employment-status-31323.md) — source: <https://www.aptologia.com/us/studies/employment-status/31323>
+- [Employment and Unemployment in ZIP Code 31401 (Savannah, GA): 8.4% Unemployed](employment-status-31401.md) — source: <https://www.aptologia.com/us/studies/employment-status/31401>
+- [Employment and Unemployment in ZIP Code 31404 (Savannah, GA): 7.2% Unemployed](employment-status-31404.md) — source: <https://www.aptologia.com/us/studies/employment-status/31404>
+- [Employment and Unemployment in ZIP Code 31419 (Savannah, GA): 4.5% Unemployed](employment-status-31419.md) — source: <https://www.aptologia.com/us/studies/employment-status/31419>
+- [Employment and Unemployment in ZIP Code 31516 (Blackshear, GA)](employment-status-31516.md) — source: <https://www.aptologia.com/us/studies/employment-status/31516>
+- [Employment and Unemployment in ZIP Code 31519 (Broxton, GA): 0.0% Unemployed](employment-status-31519.md) — source: <https://www.aptologia.com/us/studies/employment-status/31519>
+- [Employment and Unemployment in ZIP Code 31523 (Brunswick, GA): 2.8% Unemployed](employment-status-31523.md) — source: <https://www.aptologia.com/us/studies/employment-status/31523>
+- [Employment and Unemployment in ZIP Code 31527 (Jekyll Island, GA)](employment-status-31527.md) — source: <https://www.aptologia.com/us/studies/employment-status/31527>
+- [Employment and Unemployment in ZIP Code 31532 (Denton, GA): 0.7% Unemployed](employment-status-31532.md) — source: <https://www.aptologia.com/us/studies/employment-status/31532>
+- [Employment and Unemployment in ZIP Code 31533 (Douglas, GA): 5.2% Unemployed](employment-status-31533.md) — source: <https://www.aptologia.com/us/studies/employment-status/31533>
+- [Employment and Unemployment in ZIP Code 31535 (Douglas, GA): 5.2% Unemployed](employment-status-31535.md) — source: <https://www.aptologia.com/us/studies/employment-status/31535>
+- [Employment and Unemployment in ZIP Code 31549 (Lumber City, GA)](employment-status-31549.md) — source: <https://www.aptologia.com/us/studies/employment-status/31549>
+- [Employment and Unemployment in ZIP Code 31553 (Nahunta, GA): 3.7% Unemployed](employment-status-31553.md) — source: <https://www.aptologia.com/us/studies/employment-status/31553>
+- [Employment and Unemployment in ZIP Code 31555 (Odum, GA): 10.2% Unemployed](employment-status-31555.md) — source: <https://www.aptologia.com/us/studies/employment-status/31555>
+- [Employment and Unemployment in ZIP Code 31605 (Valdosta, GA): 2.8% Unemployed](employment-status-31605.md) — source: <https://www.aptologia.com/us/studies/employment-status/31605>
+- [Employment and Unemployment in ZIP Code 31623 (Argyle, GA): 1.3% Unemployed](employment-status-31623.md) — source: <https://www.aptologia.com/us/studies/employment-status/31623>
+- [Employment and Unemployment in ZIP Code 31624 (Axson, GA): 0.0% Unemployed](employment-status-31624.md) — source: <https://www.aptologia.com/us/studies/employment-status/31624>
+- [Employment and Unemployment in ZIP Code 31637 (Lenox, GA): 1.5% Unemployed](employment-status-31637.md) — source: <https://www.aptologia.com/us/studies/employment-status/31637>
+- [Employment and Unemployment in ZIP Code 31638 (Morven, GA): 1.9% Unemployed](employment-status-31638.md) — source: <https://www.aptologia.com/us/studies/employment-status/31638>
+- [Employment and Unemployment in ZIP Code 31641 (Naylor, GA): 0.0% Unemployed](employment-status-31641.md) — source: <https://www.aptologia.com/us/studies/employment-status/31641>
+- [Employment and Unemployment in ZIP Code 31647 (Sparks, GA): 5.4% Unemployed](employment-status-31647.md) — source: <https://www.aptologia.com/us/studies/employment-status/31647>
+- [Employment and Unemployment in ZIP Code 31650 (Willacoochee, GA)](employment-status-31650.md) — source: <https://www.aptologia.com/us/studies/employment-status/31650>
+- [Employment and Unemployment in ZIP Code 31705 (Albany, GA): 15.2% Unemployed](employment-status-31705.md) — source: <https://www.aptologia.com/us/studies/employment-status/31705>
+- [Employment and Unemployment in ZIP Code 31707 (Albany, GA): 5.2% Unemployed](employment-status-31707.md) — source: <https://www.aptologia.com/us/studies/employment-status/31707>
+- [Employment and Unemployment in ZIP Code 31712 (Arabi, GA): 4.4% Unemployed](employment-status-31712.md) — source: <https://www.aptologia.com/us/studies/employment-status/31712>
+- [Employment and Unemployment in ZIP Code 31721 (Albany, GA): 4.4% Unemployed](employment-status-31721.md) — source: <https://www.aptologia.com/us/studies/employment-status/31721>
+- [Employment and Unemployment in ZIP Code 31730 (Camilla, GA): 6.2% Unemployed](employment-status-31730.md) — source: <https://www.aptologia.com/us/studies/employment-status/31730>
+- [Employment and Unemployment in ZIP Code 31733 (Chula, GA): 1.0% Unemployed](employment-status-31733.md) — source: <https://www.aptologia.com/us/studies/employment-status/31733>
+- [Employment and Unemployment in ZIP Code 31735 (Cobb, GA): 1.3% Unemployed](employment-status-31735.md) — source: <https://www.aptologia.com/us/studies/employment-status/31735>
+- [Employment and Unemployment in ZIP Code 31750 (Fitzgerald, GA)](employment-status-31750.md) — source: <https://www.aptologia.com/us/studies/employment-status/31750>
+- [Employment and Unemployment in ZIP Code 31763 (Leesburg, GA): 3.3% Unemployed](employment-status-31763.md) — source: <https://www.aptologia.com/us/studies/employment-status/31763>
+- [Employment and Unemployment in ZIP Code 31765 (Meigs, GA): 7.8% Unemployed](employment-status-31765.md) — source: <https://www.aptologia.com/us/studies/employment-status/31765>
+- [Employment and Unemployment in ZIP Code 31792 (Thomasville, GA)](employment-status-31792.md) — source: <https://www.aptologia.com/us/studies/employment-status/31792>
+- [Employment and Unemployment in ZIP Code 31803 (Buena Vista, GA)](employment-status-31803.md) — source: <https://www.aptologia.com/us/studies/employment-status/31803>
+- [Employment and Unemployment in ZIP Code 31805 (Cusseta, GA): 8.6% Unemployed](employment-status-31805.md) — source: <https://www.aptologia.com/us/studies/employment-status/31805>
+- [Employment and Unemployment in ZIP Code 31825 (Richland, GA): 6.7% Unemployed](employment-status-31825.md) — source: <https://www.aptologia.com/us/studies/employment-status/31825>
+- [Employment and Unemployment in ZIP Code 31836 (Woodland, GA): 0.0% Unemployed](employment-status-31836.md) — source: <https://www.aptologia.com/us/studies/employment-status/31836>
+- [Employment and Unemployment in ZIP Code 31909 (Columbus, GA): 4.3% Unemployed](employment-status-31909.md) — source: <https://www.aptologia.com/us/studies/employment-status/31909>
+- [Employment and Unemployment in ZIP Code 32009 (Bryceville, FL)](employment-status-32009.md) — source: <https://www.aptologia.com/us/studies/employment-status/32009>
+- [Employment and Unemployment in ZIP Code 32024 (Lake City, FL): 4.5% Unemployed](employment-status-32024.md) — source: <https://www.aptologia.com/us/studies/employment-status/32024>
+- [Employment and Unemployment in ZIP Code 32025 (Lake City, FL): 2.2% Unemployed](employment-status-32025.md) — source: <https://www.aptologia.com/us/studies/employment-status/32025>
+- [Employment and Unemployment in ZIP Code 32033 (Elkton, FL): 2.1% Unemployed](employment-status-32033.md) — source: <https://www.aptologia.com/us/studies/employment-status/32033>
+- [Employment and Unemployment in ZIP Code 32034 (Fernandina Beach, FL)](employment-status-32034.md) — source: <https://www.aptologia.com/us/studies/employment-status/32034>
+- [Employment and Unemployment in ZIP Code 32054 (Lake Butler, FL)](employment-status-32054.md) — source: <https://www.aptologia.com/us/studies/employment-status/32054>
+- [Employment and Unemployment in ZIP Code 32058 (Lawtey, FL): 3.7% Unemployed](employment-status-32058.md) — source: <https://www.aptologia.com/us/studies/employment-status/32058>
+- [Employment and Unemployment in ZIP Code 32062 (Mc Alpin, FL): 0.0% Unemployed](employment-status-32062.md) — source: <https://www.aptologia.com/us/studies/employment-status/32062>
+- [Employment and Unemployment in ZIP Code 32068 (Middleburg, FL)](employment-status-32068.md) — source: <https://www.aptologia.com/us/studies/employment-status/32068>
+- [Employment and Unemployment in ZIP Code 32073 (Orange Park, FL)](employment-status-32073.md) — source: <https://www.aptologia.com/us/studies/employment-status/32073>
+- [Employment and Unemployment in ZIP Code 32080 (Saint Augustine, FL)](employment-status-32080.md) — source: <https://www.aptologia.com/us/studies/employment-status/32080>
+- [Employment and Unemployment in ZIP Code 32086 (Saint Augustine, FL)](employment-status-32086.md) — source: <https://www.aptologia.com/us/studies/employment-status/32086>
+- [Employment and Unemployment in ZIP Code 32091 (Starke, FL): 4.7% Unemployed](employment-status-32091.md) — source: <https://www.aptologia.com/us/studies/employment-status/32091>
+- [Employment and Unemployment in ZIP Code 32097 (Yulee, FL): 2.9% Unemployed](employment-status-32097.md) — source: <https://www.aptologia.com/us/studies/employment-status/32097>
+- [Employment and Unemployment in ZIP Code 32112 (Crescent City, FL)](employment-status-32112.md) — source: <https://www.aptologia.com/us/studies/employment-status/32112>
+- [Employment and Unemployment in ZIP Code 32113 (Citra, FL): 5.3% Unemployed](employment-status-32113.md) — source: <https://www.aptologia.com/us/studies/employment-status/32113>
+- [Employment and Unemployment in ZIP Code 32114 (Daytona Beach, FL)](employment-status-32114.md) — source: <https://www.aptologia.com/us/studies/employment-status/32114>
+- [Employment and Unemployment in ZIP Code 32118 (Daytona Beach, FL)](employment-status-32118.md) — source: <https://www.aptologia.com/us/studies/employment-status/32118>
+- [Employment and Unemployment in ZIP Code 32128 (Port Orange, FL)](employment-status-32128.md) — source: <https://www.aptologia.com/us/studies/employment-status/32128>
+- [Employment and Unemployment in ZIP Code 32129 (Port Orange, FL)](employment-status-32129.md) — source: <https://www.aptologia.com/us/studies/employment-status/32129>
+- [Employment and Unemployment in ZIP Code 32130 (De Leon Springs, FL)](employment-status-32130.md) — source: <https://www.aptologia.com/us/studies/employment-status/32130>
+- [Employment and Unemployment in ZIP Code 32131 (East Palatka, FL)](employment-status-32131.md) — source: <https://www.aptologia.com/us/studies/employment-status/32131>
+- [Employment and Unemployment in ZIP Code 32162 (The Villages, FL)](employment-status-32162.md) — source: <https://www.aptologia.com/us/studies/employment-status/32162>
+- [Employment and Unemployment in ZIP Code 32163 (The Villages, FL)](employment-status-32163.md) — source: <https://www.aptologia.com/us/studies/employment-status/32163>
+- [Employment and Unemployment in ZIP Code 32164 (Palm Coast, FL)](employment-status-32164.md) — source: <https://www.aptologia.com/us/studies/employment-status/32164>
+- [Employment and Unemployment in ZIP Code 32168 (New Smyrna Beach, FL)](employment-status-32168.md) — source: <https://www.aptologia.com/us/studies/employment-status/32168>
+- [Employment and Unemployment in ZIP Code 32169 (New Smyrna Beach, FL)](employment-status-32169.md) — source: <https://www.aptologia.com/us/studies/employment-status/32169>
+- [Employment and Unemployment in ZIP Code 32177 (Palatka, FL): 8.0% Unemployed](employment-status-32177.md) — source: <https://www.aptologia.com/us/studies/employment-status/32177>
+- [Employment and Unemployment in ZIP Code 32181 (Pomona Park, FL)](employment-status-32181.md) — source: <https://www.aptologia.com/us/studies/employment-status/32181>
+- [Employment and Unemployment in ZIP Code 32189 (Satsuma, FL): 14.8% Unemployed](employment-status-32189.md) — source: <https://www.aptologia.com/us/studies/employment-status/32189>
+- [Employment and Unemployment in ZIP Code 32195 (Weirsdale, FL): 3.6% Unemployed](employment-status-32195.md) — source: <https://www.aptologia.com/us/studies/employment-status/32195>
+- [Employment and Unemployment in ZIP Code 32202 (Jacksonville, FL)](employment-status-32202.md) — source: <https://www.aptologia.com/us/studies/employment-status/32202>
+- [Employment and Unemployment in ZIP Code 32206 (Jacksonville, FL)](employment-status-32206.md) — source: <https://www.aptologia.com/us/studies/employment-status/32206>
+- [Employment and Unemployment in ZIP Code 32207 (Jacksonville, FL)](employment-status-32207.md) — source: <https://www.aptologia.com/us/studies/employment-status/32207>
+- [Employment and Unemployment in ZIP Code 32209 (Jacksonville, FL)](employment-status-32209.md) — source: <https://www.aptologia.com/us/studies/employment-status/32209>
+- [Employment and Unemployment in ZIP Code 32212 (Jacksonville, FL)](employment-status-32212.md) — source: <https://www.aptologia.com/us/studies/employment-status/32212>
+- [Employment and Unemployment in ZIP Code 32217 (Jacksonville, FL)](employment-status-32217.md) — source: <https://www.aptologia.com/us/studies/employment-status/32217>
+- [Employment and Unemployment in ZIP Code 32221 (Jacksonville, FL)](employment-status-32221.md) — source: <https://www.aptologia.com/us/studies/employment-status/32221>
+- [Employment and Unemployment in ZIP Code 32222 (Jacksonville, FL)](employment-status-32222.md) — source: <https://www.aptologia.com/us/studies/employment-status/32222>
+- [Employment and Unemployment in ZIP Code 32223 (Jacksonville, FL)](employment-status-32223.md) — source: <https://www.aptologia.com/us/studies/employment-status/32223>
+- [Employment and Unemployment in ZIP Code 32233 (Atlantic Beach, FL)](employment-status-32233.md) — source: <https://www.aptologia.com/us/studies/employment-status/32233>
+- [Employment and Unemployment in ZIP Code 32234 (Jacksonville, FL)](employment-status-32234.md) — source: <https://www.aptologia.com/us/studies/employment-status/32234>
+- [Employment and Unemployment in ZIP Code 32250 (Jacksonville Beach, FL)](employment-status-32250.md) — source: <https://www.aptologia.com/us/studies/employment-status/32250>
+- [Employment and Unemployment in ZIP Code 32254 (Jacksonville, FL)](employment-status-32254.md) — source: <https://www.aptologia.com/us/studies/employment-status/32254>
+- [Employment and Unemployment in ZIP Code 32256 (Jacksonville, FL)](employment-status-32256.md) — source: <https://www.aptologia.com/us/studies/employment-status/32256>
+- [Employment and Unemployment in ZIP Code 32257 (Jacksonville, FL)](employment-status-32257.md) — source: <https://www.aptologia.com/us/studies/employment-status/32257>
+- [Employment and Unemployment in ZIP Code 32266 (Neptune Beach, FL)](employment-status-32266.md) — source: <https://www.aptologia.com/us/studies/employment-status/32266>
+- [Employment and Unemployment in ZIP Code 32303 (Tallahassee, FL)](employment-status-32303.md) — source: <https://www.aptologia.com/us/studies/employment-status/32303>
+- [Employment and Unemployment in ZIP Code 32306 (Tallahassee, FL)](employment-status-32306.md) — source: <https://www.aptologia.com/us/studies/employment-status/32306>
+- [Employment and Unemployment in ZIP Code 32307 (Tallahassee, FL)](employment-status-32307.md) — source: <https://www.aptologia.com/us/studies/employment-status/32307>
+- [Employment and Unemployment in ZIP Code 32321 (Bristol, FL): 7.3% Unemployed](employment-status-32321.md) — source: <https://www.aptologia.com/us/studies/employment-status/32321>
+- [Employment and Unemployment in ZIP Code 32322 (Carrabelle, FL)](employment-status-32322.md) — source: <https://www.aptologia.com/us/studies/employment-status/32322>
+- [Employment and Unemployment in ZIP Code 32327 (Crawfordville, FL)](employment-status-32327.md) — source: <https://www.aptologia.com/us/studies/employment-status/32327>
+- [Employment and Unemployment in ZIP Code 32328 (Eastpoint, FL)](employment-status-32328.md) — source: <https://www.aptologia.com/us/studies/employment-status/32328>
+- [Employment and Unemployment in ZIP Code 32330 (Greensboro, FL)](employment-status-32330.md) — source: <https://www.aptologia.com/us/studies/employment-status/32330>
+- [Employment and Unemployment in ZIP Code 32331 (Greenville, FL)](employment-status-32331.md) — source: <https://www.aptologia.com/us/studies/employment-status/32331>
+- [Employment and Unemployment in ZIP Code 32332 (Gretna, FL): 3.9% Unemployed](employment-status-32332.md) — source: <https://www.aptologia.com/us/studies/employment-status/32332>
+- [Employment and Unemployment in ZIP Code 32333 (Havana, FL): 5.2% Unemployed](employment-status-32333.md) — source: <https://www.aptologia.com/us/studies/employment-status/32333>
+- [Employment and Unemployment in ZIP Code 32344 (Monticello, FL)](employment-status-32344.md) — source: <https://www.aptologia.com/us/studies/employment-status/32344>
+- [Employment and Unemployment in ZIP Code 32347 (Perry, FL): 4.8% Unemployed](employment-status-32347.md) — source: <https://www.aptologia.com/us/studies/employment-status/32347>
+- [Employment and Unemployment in ZIP Code 32348 (Perry, FL): 6.5% Unemployed](employment-status-32348.md) — source: <https://www.aptologia.com/us/studies/employment-status/32348>
+- [Employment and Unemployment in ZIP Code 32405 (Panama City, FL)](employment-status-32405.md) — source: <https://www.aptologia.com/us/studies/employment-status/32405>
+- [Employment and Unemployment in ZIP Code 32407 (Panama City Beach, FL)](employment-status-32407.md) — source: <https://www.aptologia.com/us/studies/employment-status/32407>
+- [Employment and Unemployment in ZIP Code 32408 (Panama City, FL)](employment-status-32408.md) — source: <https://www.aptologia.com/us/studies/employment-status/32408>
+- [Employment and Unemployment in ZIP Code 32421 (Altha, FL): 4.5% Unemployed](employment-status-32421.md) — source: <https://www.aptologia.com/us/studies/employment-status/32421>
+- [Employment and Unemployment in ZIP Code 32423 (Bascom, FL): 3.3% Unemployed](employment-status-32423.md) — source: <https://www.aptologia.com/us/studies/employment-status/32423>
+- [Employment and Unemployment in ZIP Code 32424 (Blountstown, FL)](employment-status-32424.md) — source: <https://www.aptologia.com/us/studies/employment-status/32424>
+- [Employment and Unemployment in ZIP Code 32433 (Defuniak Springs, FL)](employment-status-32433.md) — source: <https://www.aptologia.com/us/studies/employment-status/32433>
+- [Employment and Unemployment in ZIP Code 32440 (Graceville, FL)](employment-status-32440.md) — source: <https://www.aptologia.com/us/studies/employment-status/32440>
+- [Employment and Unemployment in ZIP Code 32445 (Malone, FL): 5.0% Unemployed](employment-status-32445.md) — source: <https://www.aptologia.com/us/studies/employment-status/32445>
+- [Employment and Unemployment in ZIP Code 32448 (Marianna, FL): 6.0% Unemployed](employment-status-32448.md) — source: <https://www.aptologia.com/us/studies/employment-status/32448>
+- [Employment and Unemployment in ZIP Code 32460 (Sneads, FL): 3.0% Unemployed](employment-status-32460.md) — source: <https://www.aptologia.com/us/studies/employment-status/32460>
+- [Employment and Unemployment in ZIP Code 32501 (Pensacola, FL)](employment-status-32501.md) — source: <https://www.aptologia.com/us/studies/employment-status/32501>
+- [Employment and Unemployment in ZIP Code 32505 (Pensacola, FL): 7.0% Unemployed](employment-status-32505.md) — source: <https://www.aptologia.com/us/studies/employment-status/32505>
+- [Employment and Unemployment in ZIP Code 32547 (Fort Walton Beach, FL)](employment-status-32547.md) — source: <https://www.aptologia.com/us/studies/employment-status/32547>
+- [Employment and Unemployment in ZIP Code 32570 (Milton, FL): 6.2% Unemployed](employment-status-32570.md) — source: <https://www.aptologia.com/us/studies/employment-status/32570>
+- [Employment and Unemployment in ZIP Code 32583 (Milton, FL): 4.1% Unemployed](employment-status-32583.md) — source: <https://www.aptologia.com/us/studies/employment-status/32583>
+- [Employment and Unemployment in ZIP Code 32603 (Gainesville, FL)](employment-status-32603.md) — source: <https://www.aptologia.com/us/studies/employment-status/32603>
+- [Employment and Unemployment in ZIP Code 32608 (Gainesville, FL)](employment-status-32608.md) — source: <https://www.aptologia.com/us/studies/employment-status/32608>
+- [Employment and Unemployment in ZIP Code 32609 (Gainesville, FL)](employment-status-32609.md) — source: <https://www.aptologia.com/us/studies/employment-status/32609>
+- [Employment and Unemployment in ZIP Code 32621 (Bronson, FL): 3.4% Unemployed](employment-status-32621.md) — source: <https://www.aptologia.com/us/studies/employment-status/32621>
+- [Employment and Unemployment in ZIP Code 32622 (Brooker, FL): 4.0% Unemployed](employment-status-32622.md) — source: <https://www.aptologia.com/us/studies/employment-status/32622>
+- [Employment and Unemployment in ZIP Code 32626 (Chiefland, FL): 6.5% Unemployed](employment-status-32626.md) — source: <https://www.aptologia.com/us/studies/employment-status/32626>
+- [Employment and Unemployment in ZIP Code 32628 (Cross City, FL)](employment-status-32628.md) — source: <https://www.aptologia.com/us/studies/employment-status/32628>
+- [Employment and Unemployment in ZIP Code 32641 (Gainesville, FL)](employment-status-32641.md) — source: <https://www.aptologia.com/us/studies/employment-status/32641>
+- [Employment and Unemployment in ZIP Code 32643 (High Springs, FL)](employment-status-32643.md) — source: <https://www.aptologia.com/us/studies/employment-status/32643>
+- [Employment and Unemployment in ZIP Code 32653 (Gainesville, FL)](employment-status-32653.md) — source: <https://www.aptologia.com/us/studies/employment-status/32653>
+- [Employment and Unemployment in ZIP Code 32668 (Morriston, FL): 4.4% Unemployed](employment-status-32668.md) — source: <https://www.aptologia.com/us/studies/employment-status/32668>
+- [Employment and Unemployment in ZIP Code 32669 (Newberry, FL): 3.2% Unemployed](employment-status-32669.md) — source: <https://www.aptologia.com/us/studies/employment-status/32669>
+- [Employment and Unemployment in ZIP Code 32686 (Reddick, FL): 5.4% Unemployed](employment-status-32686.md) — source: <https://www.aptologia.com/us/studies/employment-status/32686>
+- [Employment and Unemployment in ZIP Code 32696 (Williston, FL): 3.5% Unemployed](employment-status-32696.md) — source: <https://www.aptologia.com/us/studies/employment-status/32696>
+- [Employment and Unemployment in ZIP Code 32701 (Altamonte Springs, FL)](employment-status-32701.md) — source: <https://www.aptologia.com/us/studies/employment-status/32701>
+- [Employment and Unemployment in ZIP Code 32702 (Altoona, FL): 15.0% Unemployed](employment-status-32702.md) — source: <https://www.aptologia.com/us/studies/employment-status/32702>
+- [Employment and Unemployment in ZIP Code 32707 (Casselberry, FL)](employment-status-32707.md) — source: <https://www.aptologia.com/us/studies/employment-status/32707>
+- [Employment and Unemployment in ZIP Code 32712 (Apopka, FL): 4.0% Unemployed](employment-status-32712.md) — source: <https://www.aptologia.com/us/studies/employment-status/32712>
+- [Employment and Unemployment in ZIP Code 32726 (Eustis, FL): 2.6% Unemployed](employment-status-32726.md) — source: <https://www.aptologia.com/us/studies/employment-status/32726>
+- [Employment and Unemployment in ZIP Code 32730 (Casselberry, FL)](employment-status-32730.md) — source: <https://www.aptologia.com/us/studies/employment-status/32730>
+- [Employment and Unemployment in ZIP Code 32732 (Geneva, FL): 1.2% Unemployed](employment-status-32732.md) — source: <https://www.aptologia.com/us/studies/employment-status/32732>
+- [Employment and Unemployment in ZIP Code 32735 (Grand Island, FL)](employment-status-32735.md) — source: <https://www.aptologia.com/us/studies/employment-status/32735>
+- [Employment and Unemployment in ZIP Code 32736 (Eustis, FL): 5.7% Unemployed](employment-status-32736.md) — source: <https://www.aptologia.com/us/studies/employment-status/32736>
+- [Employment and Unemployment in ZIP Code 32744 (Lake Helen, FL)](employment-status-32744.md) — source: <https://www.aptologia.com/us/studies/employment-status/32744>
+- [Employment and Unemployment in ZIP Code 32763 (Orange City, FL)](employment-status-32763.md) — source: <https://www.aptologia.com/us/studies/employment-status/32763>
+- [Employment and Unemployment in ZIP Code 32764 (Osteen, FL): 0.9% Unemployed](employment-status-32764.md) — source: <https://www.aptologia.com/us/studies/employment-status/32764>
+- [Employment and Unemployment in ZIP Code 32765 (Oviedo, FL): 4.9% Unemployed](employment-status-32765.md) — source: <https://www.aptologia.com/us/studies/employment-status/32765>
+- [Employment and Unemployment in ZIP Code 32778 (Tavares, FL): 2.5% Unemployed](employment-status-32778.md) — source: <https://www.aptologia.com/us/studies/employment-status/32778>
+- [Employment and Unemployment in ZIP Code 32779 (Longwood, FL): 4.5% Unemployed](employment-status-32779.md) — source: <https://www.aptologia.com/us/studies/employment-status/32779>
+- [Employment and Unemployment in ZIP Code 32789 (Winter Park, FL)](employment-status-32789.md) — source: <https://www.aptologia.com/us/studies/employment-status/32789>
+- [Employment and Unemployment in ZIP Code 32804 (Orlando, FL): 3.0% Unemployed](employment-status-32804.md) — source: <https://www.aptologia.com/us/studies/employment-status/32804>
+- [Employment and Unemployment in ZIP Code 32807 (Orlando, FL): 4.3% Unemployed](employment-status-32807.md) — source: <https://www.aptologia.com/us/studies/employment-status/32807>
+- [Employment and Unemployment in ZIP Code 32809 (Orlando, FL): 6.3% Unemployed](employment-status-32809.md) — source: <https://www.aptologia.com/us/studies/employment-status/32809>
+- [Employment and Unemployment in ZIP Code 32812 (Orlando, FL): 5.4% Unemployed](employment-status-32812.md) — source: <https://www.aptologia.com/us/studies/employment-status/32812>
+- [Employment and Unemployment in ZIP Code 32814 (Orlando, FL): 2.7% Unemployed](employment-status-32814.md) — source: <https://www.aptologia.com/us/studies/employment-status/32814>
+- [Employment and Unemployment in ZIP Code 32820 (Orlando, FL): 6.7% Unemployed](employment-status-32820.md) — source: <https://www.aptologia.com/us/studies/employment-status/32820>
+- [Employment and Unemployment in ZIP Code 32825 (Orlando, FL): 5.1% Unemployed](employment-status-32825.md) — source: <https://www.aptologia.com/us/studies/employment-status/32825>
+- [Employment and Unemployment in ZIP Code 32837 (Orlando, FL): 5.7% Unemployed](employment-status-32837.md) — source: <https://www.aptologia.com/us/studies/employment-status/32837>
+- [Employment and Unemployment in ZIP Code 32903 (Indialantic, FL)](employment-status-32903.md) — source: <https://www.aptologia.com/us/studies/employment-status/32903>
+- [Employment and Unemployment in ZIP Code 32904 (Melbourne, FL): 4.2% Unemployed](employment-status-32904.md) — source: <https://www.aptologia.com/us/studies/employment-status/32904>
+- [Employment and Unemployment in ZIP Code 32920 (Cape Canaveral, FL)](employment-status-32920.md) — source: <https://www.aptologia.com/us/studies/employment-status/32920>
+- [Employment and Unemployment in ZIP Code 32925 (Patrick Afb, FL)](employment-status-32925.md) — source: <https://www.aptologia.com/us/studies/employment-status/32925>
+- [Employment and Unemployment in ZIP Code 32935 (Melbourne, FL): 3.8% Unemployed](employment-status-32935.md) — source: <https://www.aptologia.com/us/studies/employment-status/32935>
+- [Employment and Unemployment in ZIP Code 32951 (Melbourne Beach, FL)](employment-status-32951.md) — source: <https://www.aptologia.com/us/studies/employment-status/32951>
+- [Employment and Unemployment in ZIP Code 33013 (Hialeah, FL): 5.2% Unemployed](employment-status-33013.md) — source: <https://www.aptologia.com/us/studies/employment-status/33013>
+- [Employment and Unemployment in ZIP Code 33014 (Hialeah, FL): 4.0% Unemployed](employment-status-33014.md) — source: <https://www.aptologia.com/us/studies/employment-status/33014>
+- [Employment and Unemployment in ZIP Code 33015 (Hialeah, FL): 5.0% Unemployed](employment-status-33015.md) — source: <https://www.aptologia.com/us/studies/employment-status/33015>
+- [Employment and Unemployment in ZIP Code 33016 (Hialeah, FL): 4.4% Unemployed](employment-status-33016.md) — source: <https://www.aptologia.com/us/studies/employment-status/33016>
+- [Employment and Unemployment in ZIP Code 33025 (Hollywood, FL): 4.2% Unemployed](employment-status-33025.md) — source: <https://www.aptologia.com/us/studies/employment-status/33025>
+- [Employment and Unemployment in ZIP Code 33027 (Hollywood, FL): 3.7% Unemployed](employment-status-33027.md) — source: <https://www.aptologia.com/us/studies/employment-status/33027>
+- [Employment and Unemployment in ZIP Code 33028 (Pembroke Pines, FL)](employment-status-33028.md) — source: <https://www.aptologia.com/us/studies/employment-status/33028>
+- [Employment and Unemployment in ZIP Code 33029 (Hollywood, FL): 4.0% Unemployed](employment-status-33029.md) — source: <https://www.aptologia.com/us/studies/employment-status/33029>
+- [Employment and Unemployment in ZIP Code 33030 (Homestead, FL): 2.3% Unemployed](employment-status-33030.md) — source: <https://www.aptologia.com/us/studies/employment-status/33030>
+- [Employment and Unemployment in ZIP Code 33032 (Homestead, FL): 5.9% Unemployed](employment-status-33032.md) — source: <https://www.aptologia.com/us/studies/employment-status/33032>
+- [Employment and Unemployment in ZIP Code 33035 (Homestead, FL): 3.4% Unemployed](employment-status-33035.md) — source: <https://www.aptologia.com/us/studies/employment-status/33035>
+- [Employment and Unemployment in ZIP Code 33036 (Islamorada, FL)](employment-status-33036.md) — source: <https://www.aptologia.com/us/studies/employment-status/33036>
+- [Employment and Unemployment in ZIP Code 33037 (Key Largo, FL): 3.7% Unemployed](employment-status-33037.md) — source: <https://www.aptologia.com/us/studies/employment-status/33037>
+- [Employment and Unemployment in ZIP Code 33040 (Key West, FL): 2.7% Unemployed](employment-status-33040.md) — source: <https://www.aptologia.com/us/studies/employment-status/33040>
+- [Employment and Unemployment in ZIP Code 33050 (Marathon, FL): 4.5% Unemployed](employment-status-33050.md) — source: <https://www.aptologia.com/us/studies/employment-status/33050>
+- [Employment and Unemployment in ZIP Code 33063 (Pompano Beach, FL)](employment-status-33063.md) — source: <https://www.aptologia.com/us/studies/employment-status/33063>
+- [Employment and Unemployment in ZIP Code 33071 (Pompano Beach, FL)](employment-status-33071.md) — source: <https://www.aptologia.com/us/studies/employment-status/33071>
+- [Employment and Unemployment in ZIP Code 33128 (Miami, FL): 4.3% Unemployed](employment-status-33128.md) — source: <https://www.aptologia.com/us/studies/employment-status/33128>
+- [Employment and Unemployment in ZIP Code 33130 (Miami, FL): 4.0% Unemployed](employment-status-33130.md) — source: <https://www.aptologia.com/us/studies/employment-status/33130>
+- [Employment and Unemployment in ZIP Code 33131 (Miami, FL): 3.3% Unemployed](employment-status-33131.md) — source: <https://www.aptologia.com/us/studies/employment-status/33131>
+- [Employment and Unemployment in ZIP Code 33133 (Miami, FL): 3.6% Unemployed](employment-status-33133.md) — source: <https://www.aptologia.com/us/studies/employment-status/33133>
+- [Employment and Unemployment in ZIP Code 33134 (Miami, FL): 2.7% Unemployed](employment-status-33134.md) — source: <https://www.aptologia.com/us/studies/employment-status/33134>
+- [Employment and Unemployment in ZIP Code 33137 (Miami, FL): 4.6% Unemployed](employment-status-33137.md) — source: <https://www.aptologia.com/us/studies/employment-status/33137>
+- [Employment and Unemployment in ZIP Code 33138 (Miami, FL): 6.0% Unemployed](employment-status-33138.md) — source: <https://www.aptologia.com/us/studies/employment-status/33138>
+- [Employment and Unemployment in ZIP Code 33145 (Miami, FL): 3.9% Unemployed](employment-status-33145.md) — source: <https://www.aptologia.com/us/studies/employment-status/33145>
+- [Employment and Unemployment in ZIP Code 33160 (North Miami Beach, FL)](employment-status-33160.md) — source: <https://www.aptologia.com/us/studies/employment-status/33160>
+- [Employment and Unemployment in ZIP Code 33161 (Miami, FL): 6.8% Unemployed](employment-status-33161.md) — source: <https://www.aptologia.com/us/studies/employment-status/33161>
+- [Employment and Unemployment in ZIP Code 33166 (Miami, FL): 1.3% Unemployed](employment-status-33166.md) — source: <https://www.aptologia.com/us/studies/employment-status/33166>
+- [Employment and Unemployment in ZIP Code 33167 (Miami, FL): 4.8% Unemployed](employment-status-33167.md) — source: <https://www.aptologia.com/us/studies/employment-status/33167>
+- [Employment and Unemployment in ZIP Code 33170 (Miami, FL): 5.9% Unemployed](employment-status-33170.md) — source: <https://www.aptologia.com/us/studies/employment-status/33170>
+- [Employment and Unemployment in ZIP Code 33174 (Miami, FL): 5.6% Unemployed](employment-status-33174.md) — source: <https://www.aptologia.com/us/studies/employment-status/33174>
+- [Employment and Unemployment in ZIP Code 33177 (Miami, FL): 4.3% Unemployed](employment-status-33177.md) — source: <https://www.aptologia.com/us/studies/employment-status/33177>
+- [Employment and Unemployment in ZIP Code 33179 (Miami, FL): 6.4% Unemployed](employment-status-33179.md) — source: <https://www.aptologia.com/us/studies/employment-status/33179>
+- [Employment and Unemployment in ZIP Code 33184 (Miami, FL): 2.5% Unemployed](employment-status-33184.md) — source: <https://www.aptologia.com/us/studies/employment-status/33184>
+- [Employment and Unemployment in ZIP Code 33185 (Miami, FL): 2.4% Unemployed](employment-status-33185.md) — source: <https://www.aptologia.com/us/studies/employment-status/33185>
+- [Employment and Unemployment in ZIP Code 33186 (Miami, FL): 2.3% Unemployed](employment-status-33186.md) — source: <https://www.aptologia.com/us/studies/employment-status/33186>
+- [Employment and Unemployment in ZIP Code 33187 (Miami, FL): 3.2% Unemployed](employment-status-33187.md) — source: <https://www.aptologia.com/us/studies/employment-status/33187>
+- [Employment and Unemployment in ZIP Code 33304 (Fort Lauderdale, FL)](employment-status-33304.md) — source: <https://www.aptologia.com/us/studies/employment-status/33304>
+- [Employment and Unemployment in ZIP Code 33306 (Fort Lauderdale, FL)](employment-status-33306.md) — source: <https://www.aptologia.com/us/studies/employment-status/33306>
+- [Employment and Unemployment in ZIP Code 33309 (Fort Lauderdale, FL)](employment-status-33309.md) — source: <https://www.aptologia.com/us/studies/employment-status/33309>
+- [Employment and Unemployment in ZIP Code 33312 (Fort Lauderdale, FL)](employment-status-33312.md) — source: <https://www.aptologia.com/us/studies/employment-status/33312>
+- [Employment and Unemployment in ZIP Code 33315 (Fort Lauderdale, FL)](employment-status-33315.md) — source: <https://www.aptologia.com/us/studies/employment-status/33315>
+- [Employment and Unemployment in ZIP Code 33317 (Fort Lauderdale, FL)](employment-status-33317.md) — source: <https://www.aptologia.com/us/studies/employment-status/33317>
+- [Employment and Unemployment in ZIP Code 33328 (Fort Lauderdale, FL)](employment-status-33328.md) — source: <https://www.aptologia.com/us/studies/employment-status/33328>
+- [Employment and Unemployment in ZIP Code 33332 (Fort Lauderdale, FL)](employment-status-33332.md) — source: <https://www.aptologia.com/us/studies/employment-status/33332>
+- [Employment and Unemployment in ZIP Code 33403 (West Palm Beach, FL)](employment-status-33403.md) — source: <https://www.aptologia.com/us/studies/employment-status/33403>
+- [Employment and Unemployment in ZIP Code 33408 (North Palm Beach, FL)](employment-status-33408.md) — source: <https://www.aptologia.com/us/studies/employment-status/33408>
+- [Employment and Unemployment in ZIP Code 33413 (West Palm Beach, FL)](employment-status-33413.md) — source: <https://www.aptologia.com/us/studies/employment-status/33413>
+- [Employment and Unemployment in ZIP Code 33415 (West Palm Beach, FL)](employment-status-33415.md) — source: <https://www.aptologia.com/us/studies/employment-status/33415>
+- [Employment and Unemployment in ZIP Code 33417 (West Palm Beach, FL)](employment-status-33417.md) — source: <https://www.aptologia.com/us/studies/employment-status/33417>
+- [Employment and Unemployment in ZIP Code 33436 (Boynton Beach, FL)](employment-status-33436.md) — source: <https://www.aptologia.com/us/studies/employment-status/33436>
+- [Employment and Unemployment in ZIP Code 33445 (Delray Beach, FL)](employment-status-33445.md) — source: <https://www.aptologia.com/us/studies/employment-status/33445>
+- [Employment and Unemployment in ZIP Code 33446 (Delray Beach, FL)](employment-status-33446.md) — source: <https://www.aptologia.com/us/studies/employment-status/33446>
+- [Employment and Unemployment in ZIP Code 33449 (Lake Worth, FL)](employment-status-33449.md) — source: <https://www.aptologia.com/us/studies/employment-status/33449>
+- [Employment and Unemployment in ZIP Code 33462 (Lake Worth, FL)](employment-status-33462.md) — source: <https://www.aptologia.com/us/studies/employment-status/33462>
+- [Employment and Unemployment in ZIP Code 33463 (Lake Worth, FL)](employment-status-33463.md) — source: <https://www.aptologia.com/us/studies/employment-status/33463>
+- [Employment and Unemployment in ZIP Code 33470 (Loxahatchee, FL)](employment-status-33470.md) — source: <https://www.aptologia.com/us/studies/employment-status/33470>
+- [Employment and Unemployment in ZIP Code 33473 (Boynton Beach, FL)](employment-status-33473.md) — source: <https://www.aptologia.com/us/studies/employment-status/33473>
+- [Employment and Unemployment in ZIP Code 33476 (Pahokee, FL): 15.3% Unemployed](employment-status-33476.md) — source: <https://www.aptologia.com/us/studies/employment-status/33476>
+- [Employment and Unemployment in ZIP Code 33477 (Jupiter, FL): 1.1% Unemployed](employment-status-33477.md) — source: <https://www.aptologia.com/us/studies/employment-status/33477>
+- [Employment and Unemployment in ZIP Code 33478 (Jupiter, FL): 3.0% Unemployed](employment-status-33478.md) — source: <https://www.aptologia.com/us/studies/employment-status/33478>
+- [Employment and Unemployment in ZIP Code 33480 (Palm Beach, FL)](employment-status-33480.md) — source: <https://www.aptologia.com/us/studies/employment-status/33480>
+- [Employment and Unemployment in ZIP Code 33484 (Delray Beach, FL)](employment-status-33484.md) — source: <https://www.aptologia.com/us/studies/employment-status/33484>
+- [Employment and Unemployment in ZIP Code 33498 (Boca Raton, FL)](employment-status-33498.md) — source: <https://www.aptologia.com/us/studies/employment-status/33498>
+- [Employment and Unemployment in ZIP Code 33523 (Dade City, FL)](employment-status-33523.md) — source: <https://www.aptologia.com/us/studies/employment-status/33523>
+- [Employment and Unemployment in ZIP Code 33534 (Gibsonton, FL): 5.4% Unemployed](employment-status-33534.md) — source: <https://www.aptologia.com/us/studies/employment-status/33534>
+- [Employment and Unemployment in ZIP Code 33538 (Lake Panasoffkee, FL)](employment-status-33538.md) — source: <https://www.aptologia.com/us/studies/employment-status/33538>
+- [Employment and Unemployment in ZIP Code 33541 (Zephyrhills, FL)](employment-status-33541.md) — source: <https://www.aptologia.com/us/studies/employment-status/33541>
+- [Employment and Unemployment in ZIP Code 33545 (Wesley Chapel, FL)](employment-status-33545.md) — source: <https://www.aptologia.com/us/studies/employment-status/33545>
+- [Employment and Unemployment in ZIP Code 33547 (Lithia, FL): 3.8% Unemployed](employment-status-33547.md) — source: <https://www.aptologia.com/us/studies/employment-status/33547>
+- [Employment and Unemployment in ZIP Code 33558 (Lutz, FL): 4.3% Unemployed](employment-status-33558.md) — source: <https://www.aptologia.com/us/studies/employment-status/33558>
+- [Employment and Unemployment in ZIP Code 33565 (Plant City, FL)](employment-status-33565.md) — source: <https://www.aptologia.com/us/studies/employment-status/33565>
+- [Employment and Unemployment in ZIP Code 33567 (Plant City, FL)](employment-status-33567.md) — source: <https://www.aptologia.com/us/studies/employment-status/33567>
+- [Employment and Unemployment in ZIP Code 33569 (Riverview, FL): 3.9% Unemployed](employment-status-33569.md) — source: <https://www.aptologia.com/us/studies/employment-status/33569>
+- [Employment and Unemployment in ZIP Code 33578 (Riverview, FL): 4.2% Unemployed](employment-status-33578.md) — source: <https://www.aptologia.com/us/studies/employment-status/33578>
+- [Employment and Unemployment in ZIP Code 33584 (Seffner, FL): 4.4% Unemployed](employment-status-33584.md) — source: <https://www.aptologia.com/us/studies/employment-status/33584>
+- [Employment and Unemployment in ZIP Code 33585 (Sumterville, FL)](employment-status-33585.md) — source: <https://www.aptologia.com/us/studies/employment-status/33585>
+- [Employment and Unemployment in ZIP Code 33592 (Thonotosassa, FL)](employment-status-33592.md) — source: <https://www.aptologia.com/us/studies/employment-status/33592>
+- [Employment and Unemployment in ZIP Code 33598 (Wimauma, FL): 5.5% Unemployed](employment-status-33598.md) — source: <https://www.aptologia.com/us/studies/employment-status/33598>
+- [Employment and Unemployment in ZIP Code 33605 (Tampa, FL): 10.2% Unemployed](employment-status-33605.md) — source: <https://www.aptologia.com/us/studies/employment-status/33605>
+- [Employment and Unemployment in ZIP Code 33609 (Tampa, FL): 3.5% Unemployed](employment-status-33609.md) — source: <https://www.aptologia.com/us/studies/employment-status/33609>
+- [Employment and Unemployment in ZIP Code 33610 (Tampa, FL): 7.4% Unemployed](employment-status-33610.md) — source: <https://www.aptologia.com/us/studies/employment-status/33610>
+- [Employment and Unemployment in ZIP Code 33612 (Tampa, FL): 5.1% Unemployed](employment-status-33612.md) — source: <https://www.aptologia.com/us/studies/employment-status/33612>
+- [Employment and Unemployment in ZIP Code 33615 (Tampa, FL): 5.2% Unemployed](employment-status-33615.md) — source: <https://www.aptologia.com/us/studies/employment-status/33615>
+- [Employment and Unemployment in ZIP Code 33616 (Tampa, FL): 3.8% Unemployed](employment-status-33616.md) — source: <https://www.aptologia.com/us/studies/employment-status/33616>
+- [Employment and Unemployment in ZIP Code 33619 (Tampa, FL): 5.8% Unemployed](employment-status-33619.md) — source: <https://www.aptologia.com/us/studies/employment-status/33619>
+- [Employment and Unemployment in ZIP Code 33620 (Tampa, FL): 8.3% Unemployed](employment-status-33620.md) — source: <https://www.aptologia.com/us/studies/employment-status/33620>
+- [Employment and Unemployment in ZIP Code 33635 (Tampa, FL): 4.4% Unemployed](employment-status-33635.md) — source: <https://www.aptologia.com/us/studies/employment-status/33635>
+- [Employment and Unemployment in ZIP Code 33701 (Saint Petersburg, FL)](employment-status-33701.md) — source: <https://www.aptologia.com/us/studies/employment-status/33701>
+- [Employment and Unemployment in ZIP Code 33703 (Saint Petersburg, FL)](employment-status-33703.md) — source: <https://www.aptologia.com/us/studies/employment-status/33703>
+- [Employment and Unemployment in ZIP Code 33705 (Saint Petersburg, FL)](employment-status-33705.md) — source: <https://www.aptologia.com/us/studies/employment-status/33705>
+- [Employment and Unemployment in ZIP Code 33706 (Saint Petersburg, FL)](employment-status-33706.md) — source: <https://www.aptologia.com/us/studies/employment-status/33706>
+- [Employment and Unemployment in ZIP Code 33711 (Saint Petersburg, FL)](employment-status-33711.md) — source: <https://www.aptologia.com/us/studies/employment-status/33711>
+- [Employment and Unemployment in ZIP Code 33760 (Clearwater, FL)](employment-status-33760.md) — source: <https://www.aptologia.com/us/studies/employment-status/33760>
+- [Employment and Unemployment in ZIP Code 33761 (Clearwater, FL)](employment-status-33761.md) — source: <https://www.aptologia.com/us/studies/employment-status/33761>
+- [Employment and Unemployment in ZIP Code 33763 (Clearwater, FL)](employment-status-33763.md) — source: <https://www.aptologia.com/us/studies/employment-status/33763>
+- [Employment and Unemployment in ZIP Code 33770 (Largo, FL): 6.4% Unemployed](employment-status-33770.md) — source: <https://www.aptologia.com/us/studies/employment-status/33770>
+- [Employment and Unemployment in ZIP Code 33777 (Seminole, FL): 3.3% Unemployed](employment-status-33777.md) — source: <https://www.aptologia.com/us/studies/employment-status/33777>
+- [Employment and Unemployment in ZIP Code 33812 (Lakeland, FL): 2.4% Unemployed](employment-status-33812.md) — source: <https://www.aptologia.com/us/studies/employment-status/33812>
+- [Employment and Unemployment in ZIP Code 33827 (Babson Park, FL)](employment-status-33827.md) — source: <https://www.aptologia.com/us/studies/employment-status/33827>
+- [Employment and Unemployment in ZIP Code 33830 (Bartow, FL): 4.2% Unemployed](employment-status-33830.md) — source: <https://www.aptologia.com/us/studies/employment-status/33830>
+- [Employment and Unemployment in ZIP Code 33839 (Eagle Lake, FL)](employment-status-33839.md) — source: <https://www.aptologia.com/us/studies/employment-status/33839>
+- [Employment and Unemployment in ZIP Code 33844 (Haines City, FL)](employment-status-33844.md) — source: <https://www.aptologia.com/us/studies/employment-status/33844>
+- [Employment and Unemployment in ZIP Code 33853 (Lake Wales, FL)](employment-status-33853.md) — source: <https://www.aptologia.com/us/studies/employment-status/33853>
+- [Employment and Unemployment in ZIP Code 33854 (Lakeshore, FL): 2.0% Unemployed](employment-status-33854.md) — source: <https://www.aptologia.com/us/studies/employment-status/33854>
+- [Employment and Unemployment in ZIP Code 33868 (Polk City, FL): 5.1% Unemployed](employment-status-33868.md) — source: <https://www.aptologia.com/us/studies/employment-status/33868>
+- [Employment and Unemployment in ZIP Code 33881 (Winter Haven, FL)](employment-status-33881.md) — source: <https://www.aptologia.com/us/studies/employment-status/33881>
+- [Employment and Unemployment in ZIP Code 33898 (Lake Wales, FL)](employment-status-33898.md) — source: <https://www.aptologia.com/us/studies/employment-status/33898>
+- [Employment and Unemployment in ZIP Code 33901 (Fort Myers, FL)](employment-status-33901.md) — source: <https://www.aptologia.com/us/studies/employment-status/33901>
+- [Employment and Unemployment in ZIP Code 33908 (Fort Myers, FL)](employment-status-33908.md) — source: <https://www.aptologia.com/us/studies/employment-status/33908>
+- [Employment and Unemployment in ZIP Code 33913 (Fort Myers, FL)](employment-status-33913.md) — source: <https://www.aptologia.com/us/studies/employment-status/33913>
+- [Employment and Unemployment in ZIP Code 33916 (Fort Myers, FL)](employment-status-33916.md) — source: <https://www.aptologia.com/us/studies/employment-status/33916>
+- [Employment and Unemployment in ZIP Code 33917 (North Fort Myers, FL)](employment-status-33917.md) — source: <https://www.aptologia.com/us/studies/employment-status/33917>
+- [Employment and Unemployment in ZIP Code 33928 (Estero, FL): 3.0% Unemployed](employment-status-33928.md) — source: <https://www.aptologia.com/us/studies/employment-status/33928>
+- [Employment and Unemployment in ZIP Code 33930 (Felda, FL): 0.0% Unemployed](employment-status-33930.md) — source: <https://www.aptologia.com/us/studies/employment-status/33930>
+- [Employment and Unemployment in ZIP Code 33948 (Port Charlotte, FL)](employment-status-33948.md) — source: <https://www.aptologia.com/us/studies/employment-status/33948>
+- [Employment and Unemployment in ZIP Code 33953 (Port Charlotte, FL)](employment-status-33953.md) — source: <https://www.aptologia.com/us/studies/employment-status/33953>
+- [Employment and Unemployment in ZIP Code 33960 (Venus, FL): 0.0% Unemployed](employment-status-33960.md) — source: <https://www.aptologia.com/us/studies/employment-status/33960>
+- [Employment and Unemployment in ZIP Code 33972 (Lehigh Acres, FL)](employment-status-33972.md) — source: <https://www.aptologia.com/us/studies/employment-status/33972>
+- [Employment and Unemployment in ZIP Code 33973 (Lehigh Acres, FL)](employment-status-33973.md) — source: <https://www.aptologia.com/us/studies/employment-status/33973>
+- [Employment and Unemployment in ZIP Code 33976 (Lehigh Acres, FL)](employment-status-33976.md) — source: <https://www.aptologia.com/us/studies/employment-status/33976>
+- [Employment and Unemployment in ZIP Code 33983 (Punta Gorda, FL)](employment-status-33983.md) — source: <https://www.aptologia.com/us/studies/employment-status/33983>
+- [Employment and Unemployment in ZIP Code 34119 (Naples, FL): 6.6% Unemployed](employment-status-34119.md) — source: <https://www.aptologia.com/us/studies/employment-status/34119>
+- [Employment and Unemployment in ZIP Code 34138 (Chokoloskee, FL)](employment-status-34138.md) — source: <https://www.aptologia.com/us/studies/employment-status/34138>
+- [Employment and Unemployment in ZIP Code 34207 (Bradenton, FL): 9.4% Unemployed](employment-status-34207.md) — source: <https://www.aptologia.com/us/studies/employment-status/34207>
+- [Employment and Unemployment in ZIP Code 34212 (Bradenton, FL): 2.4% Unemployed](employment-status-34212.md) — source: <https://www.aptologia.com/us/studies/employment-status/34212>
+- [Employment and Unemployment in ZIP Code 34215 (Cortez, FL): 0.0% Unemployed](employment-status-34215.md) — source: <https://www.aptologia.com/us/studies/employment-status/34215>
+- [Employment and Unemployment in ZIP Code 34217 (Bradenton Beach, FL)](employment-status-34217.md) — source: <https://www.aptologia.com/us/studies/employment-status/34217>
+- [Employment and Unemployment in ZIP Code 34233 (Sarasota, FL): 1.5% Unemployed](employment-status-34233.md) — source: <https://www.aptologia.com/us/studies/employment-status/34233>
+- [Employment and Unemployment in ZIP Code 34235 (Sarasota, FL): 3.6% Unemployed](employment-status-34235.md) — source: <https://www.aptologia.com/us/studies/employment-status/34235>
+- [Employment and Unemployment in ZIP Code 34237 (Sarasota, FL): 3.0% Unemployed](employment-status-34237.md) — source: <https://www.aptologia.com/us/studies/employment-status/34237>
+- [Employment and Unemployment in ZIP Code 34239 (Sarasota, FL): 2.7% Unemployed](employment-status-34239.md) — source: <https://www.aptologia.com/us/studies/employment-status/34239>
+- [Employment and Unemployment in ZIP Code 34243 (Sarasota, FL): 3.2% Unemployed](employment-status-34243.md) — source: <https://www.aptologia.com/us/studies/employment-status/34243>
+- [Employment and Unemployment in ZIP Code 34266 (Arcadia, FL): 9.9% Unemployed](employment-status-34266.md) — source: <https://www.aptologia.com/us/studies/employment-status/34266>
+- [Employment and Unemployment in ZIP Code 34285 (Venice, FL): 4.8% Unemployed](employment-status-34285.md) — source: <https://www.aptologia.com/us/studies/employment-status/34285>
+- [Employment and Unemployment in ZIP Code 34289 (North Port, FL)](employment-status-34289.md) — source: <https://www.aptologia.com/us/studies/employment-status/34289>
+- [Employment and Unemployment in ZIP Code 34291 (North Port, FL)](employment-status-34291.md) — source: <https://www.aptologia.com/us/studies/employment-status/34291>
+- [Employment and Unemployment in ZIP Code 34292 (Venice, FL): 1.8% Unemployed](employment-status-34292.md) — source: <https://www.aptologia.com/us/studies/employment-status/34292>
+- [Employment and Unemployment in ZIP Code 34293 (Venice, FL): 4.1% Unemployed](employment-status-34293.md) — source: <https://www.aptologia.com/us/studies/employment-status/34293>
+- [Employment and Unemployment in ZIP Code 34420 (Belleview, FL): 4.8% Unemployed](employment-status-34420.md) — source: <https://www.aptologia.com/us/studies/employment-status/34420>
+- [Employment and Unemployment in ZIP Code 34429 (Crystal River, FL)](employment-status-34429.md) — source: <https://www.aptologia.com/us/studies/employment-status/34429>
+- [Employment and Unemployment in ZIP Code 34432 (Dunnellon, FL): 5.5% Unemployed](employment-status-34432.md) — source: <https://www.aptologia.com/us/studies/employment-status/34432>
+- [Employment and Unemployment in ZIP Code 34446 (Homosassa, FL): 8.5% Unemployed](employment-status-34446.md) — source: <https://www.aptologia.com/us/studies/employment-status/34446>
+- [Employment and Unemployment in ZIP Code 34449 (Inglis, FL): 5.2% Unemployed](employment-status-34449.md) — source: <https://www.aptologia.com/us/studies/employment-status/34449>
+- [Employment and Unemployment in ZIP Code 34452 (Inverness, FL): 5.9% Unemployed](employment-status-34452.md) — source: <https://www.aptologia.com/us/studies/employment-status/34452>
+- [Employment and Unemployment in ZIP Code 34461 (Lecanto, FL): 6.3% Unemployed](employment-status-34461.md) — source: <https://www.aptologia.com/us/studies/employment-status/34461>
+- [Employment and Unemployment in ZIP Code 34470 (Ocala, FL): 6.0% Unemployed](employment-status-34470.md) — source: <https://www.aptologia.com/us/studies/employment-status/34470>
+- [Employment and Unemployment in ZIP Code 34471 (Ocala, FL): 3.9% Unemployed](employment-status-34471.md) — source: <https://www.aptologia.com/us/studies/employment-status/34471>
+- [Employment and Unemployment in ZIP Code 34476 (Ocala, FL): 3.8% Unemployed](employment-status-34476.md) — source: <https://www.aptologia.com/us/studies/employment-status/34476>
+- [Employment and Unemployment in ZIP Code 34480 (Ocala, FL): 4.4% Unemployed](employment-status-34480.md) — source: <https://www.aptologia.com/us/studies/employment-status/34480>
+- [Employment and Unemployment in ZIP Code 34484 (Oxford, FL): 5.5% Unemployed](employment-status-34484.md) — source: <https://www.aptologia.com/us/studies/employment-status/34484>
+- [Employment and Unemployment in ZIP Code 34491 (Summerfield, FL)](employment-status-34491.md) — source: <https://www.aptologia.com/us/studies/employment-status/34491>
+- [Employment and Unemployment in ZIP Code 34602 (Brooksville, FL)](employment-status-34602.md) — source: <https://www.aptologia.com/us/studies/employment-status/34602>
+- [Employment and Unemployment in ZIP Code 34613 (Brooksville, FL)](employment-status-34613.md) — source: <https://www.aptologia.com/us/studies/employment-status/34613>
+- [Employment and Unemployment in ZIP Code 34638 (Land O Lakes, FL)](employment-status-34638.md) — source: <https://www.aptologia.com/us/studies/employment-status/34638>
+- [Employment and Unemployment in ZIP Code 34652 (New Port Richey, FL)](employment-status-34652.md) — source: <https://www.aptologia.com/us/studies/employment-status/34652>
+- [Employment and Unemployment in ZIP Code 34653 (New Port Richey, FL)](employment-status-34653.md) — source: <https://www.aptologia.com/us/studies/employment-status/34653>
+- [Employment and Unemployment in ZIP Code 34655 (New Port Richey, FL)](employment-status-34655.md) — source: <https://www.aptologia.com/us/studies/employment-status/34655>
+- [Employment and Unemployment in ZIP Code 34668 (Port Richey, FL)](employment-status-34668.md) — source: <https://www.aptologia.com/us/studies/employment-status/34668>
+- [Employment and Unemployment in ZIP Code 34688 (Tarpon Springs, FL)](employment-status-34688.md) — source: <https://www.aptologia.com/us/studies/employment-status/34688>
+- [Employment and Unemployment in ZIP Code 34705 (Astatula, FL): 6.0% Unemployed](employment-status-34705.md) — source: <https://www.aptologia.com/us/studies/employment-status/34705>
+- [Employment and Unemployment in ZIP Code 34711 (Clermont, FL): 4.8% Unemployed](employment-status-34711.md) — source: <https://www.aptologia.com/us/studies/employment-status/34711>
+- [Employment and Unemployment in ZIP Code 34714 (Clermont, FL): 4.0% Unemployed](employment-status-34714.md) — source: <https://www.aptologia.com/us/studies/employment-status/34714>
+- [Employment and Unemployment in ZIP Code 34734 (Gotha, FL): 4.6% Unemployed](employment-status-34734.md) — source: <https://www.aptologia.com/us/studies/employment-status/34734>
+- [Employment and Unemployment in ZIP Code 34736 (Groveland, FL): 2.7% Unemployed](employment-status-34736.md) — source: <https://www.aptologia.com/us/studies/employment-status/34736>
+- [Employment and Unemployment in ZIP Code 34739 (Kenansville, FL)](employment-status-34739.md) — source: <https://www.aptologia.com/us/studies/employment-status/34739>
+- [Employment and Unemployment in ZIP Code 34743 (Kissimmee, FL): 6.7% Unemployed](employment-status-34743.md) — source: <https://www.aptologia.com/us/studies/employment-status/34743>
+- [Employment and Unemployment in ZIP Code 34747 (Kissimmee, FL): 3.2% Unemployed](employment-status-34747.md) — source: <https://www.aptologia.com/us/studies/employment-status/34747>
+- [Employment and Unemployment in ZIP Code 34756 (Montverde, FL): 0.6% Unemployed](employment-status-34756.md) — source: <https://www.aptologia.com/us/studies/employment-status/34756>
+- [Employment and Unemployment in ZIP Code 34760 (Oakland, FL): 0.0% Unemployed](employment-status-34760.md) — source: <https://www.aptologia.com/us/studies/employment-status/34760>
+- [Employment and Unemployment in ZIP Code 34786 (Windermere, FL)](employment-status-34786.md) — source: <https://www.aptologia.com/us/studies/employment-status/34786>
+- [Employment and Unemployment in ZIP Code 34787 (Winter Garden, FL)](employment-status-34787.md) — source: <https://www.aptologia.com/us/studies/employment-status/34787>
+- [Employment and Unemployment in ZIP Code 34797 (Yalaha, FL): 0.0% Unemployed](employment-status-34797.md) — source: <https://www.aptologia.com/us/studies/employment-status/34797>
+- [Employment and Unemployment in ZIP Code 34949 (Fort Pierce, FL)](employment-status-34949.md) — source: <https://www.aptologia.com/us/studies/employment-status/34949>
+- [Employment and Unemployment in ZIP Code 34950 (Fort Pierce, FL)](employment-status-34950.md) — source: <https://www.aptologia.com/us/studies/employment-status/34950>
+- [Employment and Unemployment in ZIP Code 34953 (Port Saint Lucie, FL)](employment-status-34953.md) — source: <https://www.aptologia.com/us/studies/employment-status/34953>
+- [Employment and Unemployment in ZIP Code 34981 (Fort Pierce, FL)](employment-status-34981.md) — source: <https://www.aptologia.com/us/studies/employment-status/34981>
+- [Employment and Unemployment in ZIP Code 34983 (Port Saint Lucie, FL)](employment-status-34983.md) — source: <https://www.aptologia.com/us/studies/employment-status/34983>
+- [Employment and Unemployment in ZIP Code 34984 (Port Saint Lucie, FL)](employment-status-34984.md) — source: <https://www.aptologia.com/us/studies/employment-status/34984>
+- [Employment and Unemployment in ZIP Code 34990 (Palm City, FL): 4.3% Unemployed](employment-status-34990.md) — source: <https://www.aptologia.com/us/studies/employment-status/34990>
+- [Employment and Unemployment in ZIP Code 35004 (Moody, AL): 6.8% Unemployed](employment-status-35004.md) — source: <https://www.aptologia.com/us/studies/employment-status/35004>
+- [Employment and Unemployment in ZIP Code 35014 (Alpine, AL): 4.6% Unemployed](employment-status-35014.md) — source: <https://www.aptologia.com/us/studies/employment-status/35014>
+- [Employment and Unemployment in ZIP Code 35023 (Bessemer, AL): 6.4% Unemployed](employment-status-35023.md) — source: <https://www.aptologia.com/us/studies/employment-status/35023>
+- [Employment and Unemployment in ZIP Code 35034 (Brent, AL): 16.9% Unemployed](employment-status-35034.md) — source: <https://www.aptologia.com/us/studies/employment-status/35034>
+- [Employment and Unemployment in ZIP Code 35035 (Brierfield, AL)](employment-status-35035.md) — source: <https://www.aptologia.com/us/studies/employment-status/35035>
+- [Employment and Unemployment in ZIP Code 35044 (Childersburg, AL)](employment-status-35044.md) — source: <https://www.aptologia.com/us/studies/employment-status/35044>
+- [Employment and Unemployment in ZIP Code 35055 (Cullman, AL): 2.4% Unemployed](employment-status-35055.md) — source: <https://www.aptologia.com/us/studies/employment-status/35055>
+- [Employment and Unemployment in ZIP Code 35058 (Cullman, AL): 3.0% Unemployed](employment-status-35058.md) — source: <https://www.aptologia.com/us/studies/employment-status/35058>
+- [Employment and Unemployment in ZIP Code 35068 (Fultondale, AL)](employment-status-35068.md) — source: <https://www.aptologia.com/us/studies/employment-status/35068>
+- [Employment and Unemployment in ZIP Code 35072 (Goodwater, AL): 1.8% Unemployed](employment-status-35072.md) — source: <https://www.aptologia.com/us/studies/employment-status/35072>
+- [Employment and Unemployment in ZIP Code 35073 (Graysville, AL)](employment-status-35073.md) — source: <https://www.aptologia.com/us/studies/employment-status/35073>
+- [Employment and Unemployment in ZIP Code 35077 (Hanceville, AL)](employment-status-35077.md) — source: <https://www.aptologia.com/us/studies/employment-status/35077>
+- [Employment and Unemployment in ZIP Code 35087 (Joppa, AL): 1.1% Unemployed](employment-status-35087.md) — source: <https://www.aptologia.com/us/studies/employment-status/35087>
+- [Employment and Unemployment in ZIP Code 35089 (Kellyton, AL): 2.0% Unemployed](employment-status-35089.md) — source: <https://www.aptologia.com/us/studies/employment-status/35089>
+- [Employment and Unemployment in ZIP Code 35094 (Leeds, AL): 1.9% Unemployed](employment-status-35094.md) — source: <https://www.aptologia.com/us/studies/employment-status/35094>
+- [Employment and Unemployment in ZIP Code 35098 (Logan, AL): 9.3% Unemployed](employment-status-35098.md) — source: <https://www.aptologia.com/us/studies/employment-status/35098>
+- [Employment and Unemployment in ZIP Code 35111 (Mc Calla, AL): 6.0% Unemployed](employment-status-35111.md) — source: <https://www.aptologia.com/us/studies/employment-status/35111>
+- [Employment and Unemployment in ZIP Code 35115 (Montevallo, AL)](employment-status-35115.md) — source: <https://www.aptologia.com/us/studies/employment-status/35115>
+- [Employment and Unemployment in ZIP Code 35116 (Morris, AL): 2.0% Unemployed](employment-status-35116.md) — source: <https://www.aptologia.com/us/studies/employment-status/35116>
+- [Employment and Unemployment in ZIP Code 35117 (Mount Olive, AL)](employment-status-35117.md) — source: <https://www.aptologia.com/us/studies/employment-status/35117>
+- [Employment and Unemployment in ZIP Code 35125 (Pell City, AL): 4.3% Unemployed](employment-status-35125.md) — source: <https://www.aptologia.com/us/studies/employment-status/35125>
+- [Employment and Unemployment in ZIP Code 35127 (Pleasant Grove, AL)](employment-status-35127.md) — source: <https://www.aptologia.com/us/studies/employment-status/35127>
+- [Employment and Unemployment in ZIP Code 35133 (Remlap, AL): 5.3% Unemployed](employment-status-35133.md) — source: <https://www.aptologia.com/us/studies/employment-status/35133>
+- [Employment and Unemployment in ZIP Code 35135 (Riverside, AL): 5.6% Unemployed](employment-status-35135.md) — source: <https://www.aptologia.com/us/studies/employment-status/35135>
+- [Employment and Unemployment in ZIP Code 35143 (Shelby, AL): 0.7% Unemployed](employment-status-35143.md) — source: <https://www.aptologia.com/us/studies/employment-status/35143>
+- [Employment and Unemployment in ZIP Code 35151 (Sylacauga, AL): 4.8% Unemployed](employment-status-35151.md) — source: <https://www.aptologia.com/us/studies/employment-status/35151>
+- [Employment and Unemployment in ZIP Code 35171 (Thorsby, AL): 2.9% Unemployed](employment-status-35171.md) — source: <https://www.aptologia.com/us/studies/employment-status/35171>
+- [Employment and Unemployment in ZIP Code 35172 (Trafford, AL): 2.9% Unemployed](employment-status-35172.md) — source: <https://www.aptologia.com/us/studies/employment-status/35172>
+- [Employment and Unemployment in ZIP Code 35176 (Vandiver, AL): 0.3% Unemployed](employment-status-35176.md) — source: <https://www.aptologia.com/us/studies/employment-status/35176>
+- [Employment and Unemployment in ZIP Code 35184 (West Blocton, AL)](employment-status-35184.md) — source: <https://www.aptologia.com/us/studies/employment-status/35184>
+- [Employment and Unemployment in ZIP Code 35188 (Woodstock, AL)](employment-status-35188.md) — source: <https://www.aptologia.com/us/studies/employment-status/35188>
+- [Employment and Unemployment in ZIP Code 35210 (Birmingham, AL)](employment-status-35210.md) — source: <https://www.aptologia.com/us/studies/employment-status/35210>
+- [Employment and Unemployment in ZIP Code 35211 (Birmingham, AL)](employment-status-35211.md) — source: <https://www.aptologia.com/us/studies/employment-status/35211>
+- [Employment and Unemployment in ZIP Code 35214 (Birmingham, AL)](employment-status-35214.md) — source: <https://www.aptologia.com/us/studies/employment-status/35214>
+- [Employment and Unemployment in ZIP Code 35215 (Birmingham, AL)](employment-status-35215.md) — source: <https://www.aptologia.com/us/studies/employment-status/35215>
+- [Employment and Unemployment in ZIP Code 35221 (Birmingham, AL)](employment-status-35221.md) — source: <https://www.aptologia.com/us/studies/employment-status/35221>
+- [Employment and Unemployment in ZIP Code 35222 (Birmingham, AL)](employment-status-35222.md) — source: <https://www.aptologia.com/us/studies/employment-status/35222>
+- [Employment and Unemployment in ZIP Code 35226 (Birmingham, AL)](employment-status-35226.md) — source: <https://www.aptologia.com/us/studies/employment-status/35226>
+- [Employment and Unemployment in ZIP Code 35229 (Birmingham, AL)](employment-status-35229.md) — source: <https://www.aptologia.com/us/studies/employment-status/35229>
+- [Employment and Unemployment in ZIP Code 35233 (Birmingham, AL)](employment-status-35233.md) — source: <https://www.aptologia.com/us/studies/employment-status/35233>
+- [Employment and Unemployment in ZIP Code 35234 (Birmingham, AL)](employment-status-35234.md) — source: <https://www.aptologia.com/us/studies/employment-status/35234>
+- [Employment and Unemployment in ZIP Code 35447 (Carrollton, AL)](employment-status-35447.md) — source: <https://www.aptologia.com/us/studies/employment-status/35447>
+- [Employment and Unemployment in ZIP Code 35452 (Coker, AL): 0.6% Unemployed](employment-status-35452.md) — source: <https://www.aptologia.com/us/studies/employment-status/35452>
+- [Employment and Unemployment in ZIP Code 35453 (Cottondale, AL)](employment-status-35453.md) — source: <https://www.aptologia.com/us/studies/employment-status/35453>
+- [Employment and Unemployment in ZIP Code 35463 (Fosters, AL): 8.5% Unemployed](employment-status-35463.md) — source: <https://www.aptologia.com/us/studies/employment-status/35463>
+- [Employment and Unemployment in ZIP Code 35474 (Moundville, AL)](employment-status-35474.md) — source: <https://www.aptologia.com/us/studies/employment-status/35474>
+- [Employment and Unemployment in ZIP Code 35476 (Northport, AL): 8.4% Unemployed](employment-status-35476.md) — source: <https://www.aptologia.com/us/studies/employment-status/35476>
+- [Employment and Unemployment in ZIP Code 35503 (Jasper, AL): 4.0% Unemployed](employment-status-35503.md) — source: <https://www.aptologia.com/us/studies/employment-status/35503>
+- [Employment and Unemployment in ZIP Code 35540 (Addison, AL): 2.7% Unemployed](employment-status-35540.md) — source: <https://www.aptologia.com/us/studies/employment-status/35540>
+- [Employment and Unemployment in ZIP Code 35546 (Berry, AL): 3.9% Unemployed](employment-status-35546.md) — source: <https://www.aptologia.com/us/studies/employment-status/35546>
+- [Employment and Unemployment in ZIP Code 35553 (Double Springs, AL)](employment-status-35553.md) — source: <https://www.aptologia.com/us/studies/employment-status/35553>
+- [Employment and Unemployment in ZIP Code 35554 (Eldridge, AL): 0.4% Unemployed](employment-status-35554.md) — source: <https://www.aptologia.com/us/studies/employment-status/35554>
+- [Employment and Unemployment in ZIP Code 35555 (Fayette, AL): 10.4% Unemployed](employment-status-35555.md) — source: <https://www.aptologia.com/us/studies/employment-status/35555>
+- [Employment and Unemployment in ZIP Code 35564 (Hackleburg, AL)](employment-status-35564.md) — source: <https://www.aptologia.com/us/studies/employment-status/35564>
+- [Employment and Unemployment in ZIP Code 35565 (Haleyville, AL)](employment-status-35565.md) — source: <https://www.aptologia.com/us/studies/employment-status/35565>
+- [Employment and Unemployment in ZIP Code 35570 (Hamilton, AL): 2.4% Unemployed](employment-status-35570.md) — source: <https://www.aptologia.com/us/studies/employment-status/35570>
+- [Employment and Unemployment in ZIP Code 35571 (Hodges, AL): 6.6% Unemployed](employment-status-35571.md) — source: <https://www.aptologia.com/us/studies/employment-status/35571>
+- [Employment and Unemployment in ZIP Code 35574 (Kennedy, AL): 0.4% Unemployed](employment-status-35574.md) — source: <https://www.aptologia.com/us/studies/employment-status/35574>
+- [Employment and Unemployment in ZIP Code 35575 (Lynn, AL): 2.8% Unemployed](employment-status-35575.md) — source: <https://www.aptologia.com/us/studies/employment-status/35575>
+- [Employment and Unemployment in ZIP Code 35578 (Nauvoo, AL): 7.6% Unemployed](employment-status-35578.md) — source: <https://www.aptologia.com/us/studies/employment-status/35578>
+- [Employment and Unemployment in ZIP Code 35579 (Oakman, AL): 5.4% Unemployed](employment-status-35579.md) — source: <https://www.aptologia.com/us/studies/employment-status/35579>
+- [Employment and Unemployment in ZIP Code 35582 (Red Bay, AL): 2.8% Unemployed](employment-status-35582.md) — source: <https://www.aptologia.com/us/studies/employment-status/35582>
+- [Employment and Unemployment in ZIP Code 35585 (Spruce Pine, AL)](employment-status-35585.md) — source: <https://www.aptologia.com/us/studies/employment-status/35585>
+- [Employment and Unemployment in ZIP Code 35586 (Sulligent, AL)](employment-status-35586.md) — source: <https://www.aptologia.com/us/studies/employment-status/35586>
+- [Employment and Unemployment in ZIP Code 35593 (Vina, AL): 0.5% Unemployed](employment-status-35593.md) — source: <https://www.aptologia.com/us/studies/employment-status/35593>
+- [Employment and Unemployment in ZIP Code 35601 (Decatur, AL): 5.3% Unemployed](employment-status-35601.md) — source: <https://www.aptologia.com/us/studies/employment-status/35601>
+- [Employment and Unemployment in ZIP Code 35603 (Decatur, AL): 2.7% Unemployed](employment-status-35603.md) — source: <https://www.aptologia.com/us/studies/employment-status/35603>
+- [Employment and Unemployment in ZIP Code 35620 (Elkmont, AL): 3.0% Unemployed](employment-status-35620.md) — source: <https://www.aptologia.com/us/studies/employment-status/35620>
+- [Employment and Unemployment in ZIP Code 35622 (Falkville, AL): 3.7% Unemployed](employment-status-35622.md) — source: <https://www.aptologia.com/us/studies/employment-status/35622>
+- [Employment and Unemployment in ZIP Code 35632 (Florence, AL): 7.1% Unemployed](employment-status-35632.md) — source: <https://www.aptologia.com/us/studies/employment-status/35632>
+- [Employment and Unemployment in ZIP Code 35643 (Hillsboro, AL): 0.8% Unemployed](employment-status-35643.md) — source: <https://www.aptologia.com/us/studies/employment-status/35643>
+- [Employment and Unemployment in ZIP Code 35645 (Killen, AL): 1.5% Unemployed](employment-status-35645.md) — source: <https://www.aptologia.com/us/studies/employment-status/35645>
+- [Employment and Unemployment in ZIP Code 35647 (Lester, AL): 5.8% Unemployed](employment-status-35647.md) — source: <https://www.aptologia.com/us/studies/employment-status/35647>
+- [Employment and Unemployment in ZIP Code 35651 (Mount Hope, AL)](employment-status-35651.md) — source: <https://www.aptologia.com/us/studies/employment-status/35651>

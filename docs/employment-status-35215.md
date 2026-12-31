@@ -1,0 +1,94 @@
+---
+title: "Employment and Unemployment in ZIP Code 35215 (Birmingham, AL)"
+description: "In ZIP Code 35215 (Birmingham, AL), 7.3% of the civilian labor force is unemployed. That is 2.0 percentage points above the U.S. share (5.2%). It also"
+---
+
+# Employment and Unemployment in ZIP Code 35215 (Birmingham, AL)
+
+In ZIP Code 35215 (Birmingham, AL), 7.3% of the civilian labor force is unemployed. That is 2.0 percentage points above the U.S. share (5.2%). It also stan
+
+In ZIP Code 35215 (Birmingham, AL), 7.3% of the civilian labor force is unemployed. That is 2.0 percentage points above the U.S. share (5.2%). It also stands…
+
+In ZIP Code 35215 (Birmingham, AL), 7.3% of the civilian labor force is unemployed. That is 2.0 percentage points above the U.S. share (5.2%).
+
+It also stands out on “Employed”: 55.7%, against 59.7% nationwide.
+
+ZIP 35215 has the 131st highest share of 555 Alabama ZIP codes.
+
+## How it compares
+
+ZIP 35215 7.3% Jefferson County 4.7% Alabama 4.7% United States 5.2%
+
+## The full picture in ZIP 35215
+
+The dark line marks the U.S. share.
+
+Employed 55.7% Unemployed 4.4% Armed forces 0.2% Not in the labor force 39.8% Group Residents Share Alabama U.S.
+
+Employed 18,279 55.7% 55.2% 59.7%
+
+Unemployed 1,432 4.4% 2.7% 3.3%
+
+Armed forces 52 0.2% 0.4% 0.5%
+
+Not in the labor force 13,068 39.8% 41.7% 36.5%
+
+## Where ZIP 35215 falls among Alabama ZIP codes
+
+Each bar counts Alabama ZIP codes. The purple bar is where ZIP 35215 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 502 Alabama ZIP codes with 1,000 or more residents, those with a higher median household income tend to have a lower unemployment rate (correlation -0.42). ZIP 35215's median household income is $52,793. Going by that alone, you would expect its unemployment rate to be about 5.7%. It is 7.3%, close to what you would expect.
+
+↑ Unemployment rate (0.0% to 16.8%) Median household income ($26,879 to $124,516) → Each dot is one of the Alabama ZIP codes; 251 of 502 are drawn. The purple dot is ZIP 35215. Two things moving together does not mean one causes the other.
+
+## ZIP 35215's statistical twins
+
+We compared ZIP 35215 with 511 other Alabama ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 36116.
+
+ZIP code Residents Unemployment rate
+
+ZIP 35215 43,903 7.3%
+
+ZIP 36116 45,250 8.5%
+
+ZIP 35235 20,526 7.0%
+
+ZIP 35810 32,843 5.8%
+
+ZIP 36606 18,728 4.4%
+
+ZIP 36611 6,332 4.6%
+
+## Highest and lowest in Jefferson County
+
+ZIP code Unemployment rate
+
+ZIP 35206 10.5%
+
+ZIP 35204 10.2%
+
+ZIP 35221 10.1%
+
+ZIP 35207 9.5%
+
+ZIP 35224 9.5%
+
+ZIP 35213 1.5%
+
+ZIP 35173 1.3%
+
+ZIP 35233 1.0%
+
+ZIP 35006 0.8%
+
+ZIP 35117 0.7%
+
+49 ZIP codes in Jefferson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/employment-status/35215](https://www.aptologia.com/us/studies/employment-status/35215)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
