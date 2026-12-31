@@ -1,0 +1,102 @@
+---
+title: "Computers and Smartphones at Home in ZIP Code 88317 (Cloudcroft, NM)"
+description: "In ZIP Code 88317 (Cloudcroft, NM), 12.6% of households have a smartphone as their only computer. That is 3.1 percentage points above the U.S. share ("
+---
+
+# Computers and Smartphones at Home in ZIP Code 88317 (Cloudcroft, NM)
+
+In ZIP Code 88317 (Cloudcroft, NM), 12.6% of households have a smartphone as their only computer. That is 3.1 percentage points above the U.S. share (9.5%)
+
+It also stands out on “Tablet”: 46.3%, against 64.2% nationwide.
+
+ZIP 88317 has the 73rd lowest share of 158 New Mexico ZIP codes.
+
+## How it compares
+
+ZIP 88317 12.6% Otero County 15.6% New Mexico 11.6% United States 9.5%
+
+## The full picture in ZIP 88317
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Desktop or laptop 86.6% Smartphone 100.0% Tablet 46.3% Other computer 0.0% No computer at all 0.0% Group Households Share New Mexico U.S.
+
+Desktop or laptop 819 86.6% 76.0% 80.3%
+
+Smartphone 946 100.0% 88.6% 91.0%
+
+Tablet 438 46.3% 58.5% 64.2%
+
+Other computer 0 0.0% 3.4% 2.6%
+
+No computer at all 0 0.0% 6.3% 4.5%
+
+## Where ZIP 88317 falls among New Mexico ZIP codes
+
+Each bar counts New Mexico ZIP codes. The purple bar is where ZIP 88317 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 167 New Mexico ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a lower share of households with only a smartphone (correlation -0.63). ZIP 88317's median home value is $214,300. Going by that alone, you would expect its share of households with only a smartphone to be about 14.8%. It is 12.6%, close to what you would expect.
+
+↑ Share of households with only a smartphone (0.0% to 51.4%) Median home value ($28,000 to $673,100) → Each dot is one of the New Mexico ZIP codes. The purple dot is ZIP 88317. Two things moving together does not mean one causes the other.
+
+## ZIP 88317's statistical twins
+
+We compared ZIP 88317 with 178 other New Mexico ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 87056.
+
+ZIP code Residents Share of households with only a smartphone
+
+ZIP 88317 2,077 12.6%
+
+ZIP 87056 1,084 3.2%
+
+ZIP 87579 1,184 7.7%
+
+ZIP 87025 1,299 14.5%
+
+ZIP 87015 14,443 7.6%
+
+ZIP 87008 2,520 7.8%
+
+## What else is unusual about ZIP 88317
+
+Measure ZIP 88317 Against U.S. ZIP codes
+
+Share of homeowners spending 30% or more on housing 5.8% lower than about 99%
+
+Share of commuters traveling an hour or more 49.1% higher than about 99%
+
+Share of adults who are veterans 17.8% higher than about 99%
+
+Share of vacant homes kept for seasonal use 95.6% higher than about 98%
+
+Unemployment rate 0.2% lower than about 96%
+
+Share of residents who came from another state 6.1% higher than about 95%
+
+## Highest and lowest in Otero County
+
+ZIP code Share of households with only a smartphone
+
+ZIP 88337 22.8%
+
+ZIP 88081 21.3%
+
+ZIP 88352 16.7%
+
+ZIP 88310 14.2%
+
+ZIP 88340 12.8%
+
+ZIP 88317 12.6%
+
+ZIP 88330 2.4%
+
+7 ZIP codes in Otero County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/computers-and-smartphones/88317](https://www.aptologia.com/us/studies/computers-and-smartphones/88317)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
