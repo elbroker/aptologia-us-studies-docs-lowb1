@@ -1,0 +1,92 @@
+---
+title: "Employment and Unemployment in ZIP Code 87740 (Raton, NM): 3.9% Unemployed"
+description: "In ZIP Code 87740 (Raton, NM), 3.9% of the civilian labor force is unemployed. That is 1.3 percentage points below the U.S. share (5.2%). It also stan"
+---
+
+# Employment and Unemployment in ZIP Code 87740 (Raton, NM): 3.9% Unemployed
+
+In ZIP Code 87740 (Raton, NM), 3.9% of the civilian labor force is unemployed. That is 1.3 percentage points below the U.S. share (5.2%). It also stands ou
+
+In ZIP Code 87740 (Raton, NM), 3.9% of the civilian labor force is unemployed. That is 1.3 percentage points below the U.S. share (5.2%). It also stands out…
+
+## Employment and Unemployment in ZIP Code 87740 (Raton, NM)
+
+In ZIP Code 87740 (Raton, NM), 3.9% of the civilian labor force is unemployed. That is 1.3 percentage points below the U.S. share (5.2%).
+
+It also stands out on “Not in the labor force”: 51.2%, against 36.5% nationwide.
+
+ZIP 87740 has the 69th lowest share of 214 New Mexico ZIP codes.
+
+## How it compares
+
+ZIP 87740 3.9% Colfax County 3.8% New Mexico 6.0% United States 5.2%
+
+## The full picture in ZIP 87740
+
+The dark line marks the U.S. share.
+
+Employed 46.9% Unemployed 1.9% Armed forces 0.0% Not in the labor force 51.2% Group Residents Share New Mexico U.S.
+
+Employed 2,739 46.9% 53.5% 59.7%
+
+Unemployed 111 1.9% 3.4% 3.3%
+
+Armed forces 0 0.0% 0.9% 0.5%
+
+Not in the labor force 2,989 51.2% 42.2% 36.5%
+
+## Where ZIP 87740 falls among New Mexico ZIP codes
+
+Each bar counts New Mexico ZIP codes. The purple bar is where ZIP 87740 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 176 New Mexico ZIP codes with 1,000 or more residents, those with a higher share of households without a car tend to have a higher unemployment rate (correlation 0.46). ZIP 87740's share of households without a car is 10.4%. Going by that alone, you would expect its unemployment rate to be about 9.7%. It is 3.9%.
+
+↑ Unemployment rate (0.0% to 31.6%) Share of households without a car (0.0% to 21.3%) → Each dot is one of the New Mexico ZIP codes. The purple dot is ZIP 87740. Two things moving together does not mean one causes the other.
+
+## ZIP 87740's statistical twins
+
+We compared ZIP 87740 with 178 other New Mexico ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 87002.
+
+ZIP code Residents Unemployment rate
+
+ZIP 87740 7,078 3.9%
+
+ZIP 87002 21,265 8.0%
+
+ZIP 88401 6,818 8.3%
+
+ZIP 87532 18,948 5.2%
+
+ZIP 87410 15,012 5.7%
+
+ZIP 87401 45,229 5.8%
+
+## What else is unusual about ZIP 87740
+
+Measure ZIP 87740 Against U.S. ZIP codes
+
+Median rent $746 lower than about 94%
+
+Share of workers who work from home 3.0% lower than about 94%
+
+## Highest and lowest in Colfax County
+
+ZIP code Unemployment rate
+
+ZIP 87714 6.1%
+
+ZIP 87740 3.9%
+
+ZIP 87747 2.7%
+
+ZIP 87710 1.0%
+
+4 ZIP codes in Colfax County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/employment-status/87740](https://www.aptologia.com/us/studies/employment-status/87740)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
