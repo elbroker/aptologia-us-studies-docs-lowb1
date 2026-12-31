@@ -23001,3 +23001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Educational Attainment in ZIP Code 64866 (Stark City, MO)](educational-attainment-64866.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/64866>
 - [Educational Attainment in ZIP Code 64873 (Wentworth, MO)](educational-attainment-64873.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/64873>
 - [Educational Attainment in ZIP Code 65010 (Ashland, MO)](educational-attainment-65010.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65010>
+- [Educational Attainment in ZIP Code 65016 (Bonnots Mill, MO)](educational-attainment-65016.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65016>
+- [Educational Attainment in ZIP Code 65017 (Brumley, MO)](educational-attainment-65017.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65017>
+- [Educational Attainment in ZIP Code 65020 (Camdenton, MO)](educational-attainment-65020.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65020>
+- [Educational Attainment in ZIP Code 65023 (Centertown, MO)](educational-attainment-65023.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65023>
+- [Educational Attainment in ZIP Code 65035 (Freeburg, MO)](educational-attainment-65035.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65035>
+- [Educational Attainment in ZIP Code 65040 (Henley, MO): 31.5% Hold a Bachelor's](educational-attainment-65040.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65040>
+- [Educational Attainment in ZIP Code 65041 (Hermann, MO)](educational-attainment-65041.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65041>
+- [Educational Attainment in ZIP Code 65046 (Jamestown, MO)](educational-attainment-65046.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65046>
+- [Educational Attainment in ZIP Code 65047 (Kaiser, MO): 9.4% Hold a Bachelor's](educational-attainment-65047.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65047>
+- [Educational Attainment in ZIP Code 65052 (Linn Creek, MO)](educational-attainment-65052.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65052>
+- [Educational Attainment in ZIP Code 65054 (Loose Creek, MO)](educational-attainment-65054.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65054>
+- [Educational Attainment in ZIP Code 65058 (Meta, MO): 21.9% Hold a Bachelor's](educational-attainment-65058.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65058>
+- [Educational Attainment in ZIP Code 65059 (Mokane, MO): 19.9% Hold a Bachelor's](educational-attainment-65059.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65059>
+- [Educational Attainment in ZIP Code 65063 (New Bloomfield, MO)](educational-attainment-65063.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65063>
+- [Educational Attainment in ZIP Code 65064 (Olean, MO): 12.7% Hold a Bachelor's](educational-attainment-65064.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65064>
+- [Educational Attainment in ZIP Code 65065 (Osage Beach, MO)](educational-attainment-65065.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65065>
+- [Educational Attainment in ZIP Code 65066 (Owensville, MO)](educational-attainment-65066.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65066>
+- [Educational Attainment in ZIP Code 65072 (Rocky Mount, MO)](educational-attainment-65072.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65072>
+- [Educational Attainment in ZIP Code 65075 (Saint Elizabeth, MO)](educational-attainment-65075.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65075>
+- [Educational Attainment in ZIP Code 65078 (Stover, MO): 12.9% Hold a Bachelor's](educational-attainment-65078.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65078>
+- [Educational Attainment in ZIP Code 65231 (Auxvasse, MO)](educational-attainment-65231.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65231>
+- [Educational Attainment in ZIP Code 65243 (Clark, MO): 23.7% Hold a Bachelor's](educational-attainment-65243.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65243>
+- [Educational Attainment in ZIP Code 65248 (Fayette, MO)](educational-attainment-65248.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65248>
+- [Educational Attainment in ZIP Code 65254 (Glasgow, MO)](educational-attainment-65254.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65254>
+- [Educational Attainment in ZIP Code 65270 (Moberly, MO)](educational-attainment-65270.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65270>
+- [Educational Attainment in ZIP Code 65284 (Sturgeon, MO)](educational-attainment-65284.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65284>
+- [Educational Attainment in ZIP Code 65305 (Whiteman Air Force Base, MO)](educational-attainment-65305.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65305>
+- [Educational Attainment in ZIP Code 65325 (Cole Camp, MO)](educational-attainment-65325.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65325>
+- [Educational Attainment in ZIP Code 65332 (Green Ridge, MO)](educational-attainment-65332.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65332>
+- [Educational Attainment in ZIP Code 65333 (Houstonia, MO)](educational-attainment-65333.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65333>
+- [Educational Attainment in ZIP Code 65438 (Birch Tree, MO)](educational-attainment-65438.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65438>
+- [Educational Attainment in ZIP Code 65444 (Bucyrus, MO)](educational-attainment-65444.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65444>
+- [Educational Attainment in ZIP Code 65459 (Dixon, MO): 17.4% Hold a Bachelor's](educational-attainment-65459.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65459>
+- [Educational Attainment in ZIP Code 65463 (Eldridge, MO)](educational-attainment-65463.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65463>
+- [Educational Attainment in ZIP Code 65550 (Newburg, MO)](educational-attainment-65550.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65550>
+- [Educational Attainment in ZIP Code 65555 (Raymondville, MO)](educational-attainment-65555.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65555>
+- [Educational Attainment in ZIP Code 65571 (Summersville, MO)](educational-attainment-65571.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65571>
+- [Educational Attainment in ZIP Code 65590 (Long Lane, MO)](educational-attainment-65590.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65590>
+- [Educational Attainment in ZIP Code 65591 (Montreal, MO)](educational-attainment-65591.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65591>
+- [Educational Attainment in ZIP Code 65604 (Ash Grove, MO)](educational-attainment-65604.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65604>
+- [Educational Attainment in ZIP Code 65605 (Aurora, MO): 13.4% Hold a Bachelor's](educational-attainment-65605.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65605>
+- [Educational Attainment in ZIP Code 65617 (Brighton, MO)](educational-attainment-65617.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65617>
+- [Educational Attainment in ZIP Code 65630 (Chestnutridge, MO)](educational-attainment-65630.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65630>
+- [Educational Attainment in ZIP Code 65640 (Dunnegan, MO)](educational-attainment-65640.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65640>
+- [Educational Attainment in ZIP Code 65647 (Exeter, MO): 5.8% Hold a Bachelor's](educational-attainment-65647.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65647>
+- [Educational Attainment in ZIP Code 65674 (Humansville, MO)](educational-attainment-65674.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65674>
+- [Educational Attainment in ZIP Code 65680 (Kissee Mills, MO)](educational-attainment-65680.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65680>
+- [Educational Attainment in ZIP Code 65681 (Lampe, MO): 25.4% Hold a Bachelor's](educational-attainment-65681.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65681>
+- [Educational Attainment in ZIP Code 65689 (Cabool, MO): 17.6% Hold a Bachelor's](educational-attainment-65689.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65689>
+- [Educational Attainment in ZIP Code 65710 (Morrisville, MO)](educational-attainment-65710.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65710>
+- [Educational Attainment in ZIP Code 65712 (Mount Vernon, MO)](educational-attainment-65712.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65712>
+- [Educational Attainment in ZIP Code 65713 (Niangua, MO)](educational-attainment-65713.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65713>
+- [Educational Attainment in ZIP Code 65717 (Norwood, MO)](educational-attainment-65717.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65717>
+- [Educational Attainment in ZIP Code 65734 (Purdy, MO): 13.9% Hold a Bachelor's](educational-attainment-65734.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65734>
+- [Educational Attainment in ZIP Code 65737 (Reeds Spring, MO)](educational-attainment-65737.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65737>
+- [Educational Attainment in ZIP Code 65738 (Republic, MO)](educational-attainment-65738.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65738>
+- [Educational Attainment in ZIP Code 65739 (Ridgedale, MO)](educational-attainment-65739.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65739>
+- [Educational Attainment in ZIP Code 65746 (Seymour, MO)](educational-attainment-65746.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65746>
+- [Educational Attainment in ZIP Code 65756 (Stotts City, MO)](educational-attainment-65756.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65756>
+- [Educational Attainment in ZIP Code 65771 (Walnut Shade, MO)](educational-attainment-65771.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65771>
+- [Educational Attainment in ZIP Code 65779 (Wheatland, MO)](educational-attainment-65779.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65779>
+- [Educational Attainment in ZIP Code 65791 (Thayer, MO): 14.0% Hold a Bachelor's](educational-attainment-65791.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65791>
+- [Educational Attainment in ZIP Code 65793 (Willow Springs, MO)](educational-attainment-65793.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65793>
+- [Educational Attainment in ZIP Code 65809 (Springfield, MO)](educational-attainment-65809.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/65809>
+- [Educational Attainment in ZIP Code 66007 (Basehor, KS)](educational-attainment-66007.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66007>
+- [Educational Attainment in ZIP Code 66013 (Bucyrus, KS)](educational-attainment-66013.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66013>
+- [Educational Attainment in ZIP Code 66015 (Colony, KS): 17.6% Hold a Bachelor's](educational-attainment-66015.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66015>
+- [Educational Attainment in ZIP Code 66020 (Easton, KS): 24.8% Hold a Bachelor's](educational-attainment-66020.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66020>
+- [Educational Attainment in ZIP Code 66025 (Eudora, KS): 35.3% Hold a Bachelor's](educational-attainment-66025.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66025>
+- [Educational Attainment in ZIP Code 66033 (Greeley, KS)](educational-attainment-66033.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66033>
+- [Educational Attainment in ZIP Code 66040 (Lacygne, KS)](educational-attainment-66040.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66040>
+- [Educational Attainment in ZIP Code 66042 (Lane, KS): 11.2% Hold a Bachelor's](educational-attainment-66042.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66042>
+- [Educational Attainment in ZIP Code 66043 (Lansing, KS)](educational-attainment-66043.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66043>
+- [Educational Attainment in ZIP Code 66060 (Nortonville, KS)](educational-attainment-66060.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66060>
+- [Educational Attainment in ZIP Code 66064 (Osawatomie, KS)](educational-attainment-66064.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66064>
+- [Educational Attainment in ZIP Code 66076 (Pomona, KS): 17.9% Hold a Bachelor's](educational-attainment-66076.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66076>
+- [Educational Attainment in ZIP Code 66078 (Princeton, KS)](educational-attainment-66078.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66078>
+- [Educational Attainment in ZIP Code 66080 (Richmond, KS)](educational-attainment-66080.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66080>
+- [Educational Attainment in ZIP Code 66087 (Troy, KS): 19.2% Hold a Bachelor's](educational-attainment-66087.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66087>
+- [Educational Attainment in ZIP Code 66090 (Wathena, KS)](educational-attainment-66090.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66090>
+- [Educational Attainment in ZIP Code 66092 (Wellsville, KS)](educational-attainment-66092.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66092>
+- [Educational Attainment in ZIP Code 66111 (Kansas City, KS)](educational-attainment-66111.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66111>
+- [Educational Attainment in ZIP Code 66206 (Leawood, KS)](educational-attainment-66206.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66206>
+- [Educational Attainment in ZIP Code 66220 (Lenexa, KS): 73.4% Hold a Bachelor's](educational-attainment-66220.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66220>
+- [Educational Attainment in ZIP Code 66227 (Lenexa, KS): 70.1% Hold a Bachelor's](educational-attainment-66227.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66227>
+- [Educational Attainment in ZIP Code 66402 (Auburn, KS): 35.7% Hold a Bachelor's](educational-attainment-66402.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66402>
+- [Educational Attainment in ZIP Code 66409 (Berryton, KS)](educational-attainment-66409.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66409>
+- [Educational Attainment in ZIP Code 66414 (Carbondale, KS)](educational-attainment-66414.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66414>
+- [Educational Attainment in ZIP Code 66427 (Frankfort, KS)](educational-attainment-66427.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66427>
+- [Educational Attainment in ZIP Code 66439 (Horton, KS): 14.0% Hold a Bachelor's](educational-attainment-66439.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66439>
+- [Educational Attainment in ZIP Code 66449 (Leonardville, KS)](educational-attainment-66449.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66449>
+- [Educational Attainment in ZIP Code 66509 (Mayetta, KS)](educational-attainment-66509.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66509>
+- [Educational Attainment in ZIP Code 66512 (Meriden, KS)](educational-attainment-66512.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66512>
+- [Educational Attainment in ZIP Code 66528 (Quenemo, KS)](educational-attainment-66528.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66528>
+- [Educational Attainment in ZIP Code 66533 (Rossville, KS)](educational-attainment-66533.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66533>
+- [Educational Attainment in ZIP Code 66535 (Saint George, KS)](educational-attainment-66535.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66535>
+- [Educational Attainment in ZIP Code 66536 (Saint Marys, KS)](educational-attainment-66536.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66536>
+- [Educational Attainment in ZIP Code 66546 (Wakarusa, KS)](educational-attainment-66546.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66546>
+- [Educational Attainment in ZIP Code 66548 (Waterville, KS)](educational-attainment-66548.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66548>
+- [Educational Attainment in ZIP Code 66609 (Topeka, KS): 28.6% Hold a Bachelor's](educational-attainment-66609.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66609>
+- [Educational Attainment in ZIP Code 66618 (Topeka, KS): 42.1% Hold a Bachelor's](educational-attainment-66618.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66618>
+- [Educational Attainment in ZIP Code 66713 (Baxter Springs, KS)](educational-attainment-66713.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66713>
+- [Educational Attainment in ZIP Code 66724 (Cherokee, KS)](educational-attainment-66724.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66724>
+- [Educational Attainment in ZIP Code 66756 (Mulberry, KS)](educational-attainment-66756.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66756>
+- [Educational Attainment in ZIP Code 66757 (Neodesha, KS)](educational-attainment-66757.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66757>
+- [Educational Attainment in ZIP Code 66839 (Burlington, KS)](educational-attainment-66839.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66839>
+- [Educational Attainment in ZIP Code 66845 (Cottonwood Falls, KS)](educational-attainment-66845.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66845>
+- [Educational Attainment in ZIP Code 66846 (Council Grove, KS)](educational-attainment-66846.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66846>
+- [Educational Attainment in ZIP Code 66861 (Marion, KS): 31.1% Hold a Bachelor's](educational-attainment-66861.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66861>
+- [Educational Attainment in ZIP Code 66865 (Olpe, KS): 33.9% Hold a Bachelor's](educational-attainment-66865.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66865>
+- [Educational Attainment in ZIP Code 66871 (Waverly, KS)](educational-attainment-66871.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66871>
+- [Educational Attainment in ZIP Code 66951 (Kensington, KS)](educational-attainment-66951.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/66951>
+- [Educational Attainment in ZIP Code 67003 (Anthony, KS)](educational-attainment-67003.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67003>
+- [Educational Attainment in ZIP Code 67013 (Belle Plaine, KS)](educational-attainment-67013.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67013>
+- [Educational Attainment in ZIP Code 67020 (Burrton, KS)](educational-attainment-67020.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67020>
+- [Educational Attainment in ZIP Code 67026 (Clearwater, KS)](educational-attainment-67026.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67026>
+- [Educational Attainment in ZIP Code 67031 (Conway Springs, KS)](educational-attainment-67031.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67031>
+- [Educational Attainment in ZIP Code 67039 (Douglass, KS)](educational-attainment-67039.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67039>
+- [Educational Attainment in ZIP Code 67054 (Greensburg, KS)](educational-attainment-67054.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67054>
+- [Educational Attainment in ZIP Code 67062 (Hesston, KS)](educational-attainment-67062.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67062>
+- [Educational Attainment in ZIP Code 67063 (Hillsboro, KS)](educational-attainment-67063.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67063>
+- [Educational Attainment in ZIP Code 67067 (Kechi, KS): 58.6% Hold a Bachelor's](educational-attainment-67067.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67067>
+- [Educational Attainment in ZIP Code 67120 (Peck, KS): 28.8% Hold a Bachelor's](educational-attainment-67120.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67120>
+- [Educational Attainment in ZIP Code 67123 (Potwin, KS): 17.0% Hold a Bachelor's](educational-attainment-67123.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67123>
+- [Educational Attainment in ZIP Code 67146 (Udall, KS): 17.9% Hold a Bachelor's](educational-attainment-67146.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67146>
+- [Educational Attainment in ZIP Code 67149 (Viola, KS): 27.3% Hold a Bachelor's](educational-attainment-67149.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67149>
+- [Educational Attainment in ZIP Code 67154 (Whitewater, KS)](educational-attainment-67154.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67154>
+- [Educational Attainment in ZIP Code 67220 (Wichita, KS)](educational-attainment-67220.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67220>
+- [Educational Attainment in ZIP Code 67228 (Wichita, KS)](educational-attainment-67228.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67228>
+- [Educational Attainment in ZIP Code 67230 (Wichita, KS)](educational-attainment-67230.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67230>
+- [Educational Attainment in ZIP Code 67335 (Cherryvale, KS)](educational-attainment-67335.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67335>
+- [Educational Attainment in ZIP Code 67337 (Coffeyville, KS)](educational-attainment-67337.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67337>
+- [Educational Attainment in ZIP Code 67344 (Elk City, KS)](educational-attainment-67344.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67344>
+- [Educational Attainment in ZIP Code 67357 (Parsons, KS)](educational-attainment-67357.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67357>
+- [Educational Attainment in ZIP Code 67420 (Beloit, KS): 28.1% Hold a Bachelor's](educational-attainment-67420.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67420>
+- [Educational Attainment in ZIP Code 67432 (Clay Center, KS)](educational-attainment-67432.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67432>
+- [Educational Attainment in ZIP Code 67446 (Glen Elder, KS)](educational-attainment-67446.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67446>
+- [Educational Attainment in ZIP Code 67448 (Gypsum, KS): 17.5% Hold a Bachelor's](educational-attainment-67448.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67448>
+- [Educational Attainment in ZIP Code 67467 (Minneapolis, KS)](educational-attainment-67467.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67467>
+- [Educational Attainment in ZIP Code 67487 (Wakefield, KS)](educational-attainment-67487.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67487>
+- [Educational Attainment in ZIP Code 67490 (Wilson, KS): 20.6% Hold a Bachelor's](educational-attainment-67490.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67490>
+- [Educational Attainment in ZIP Code 67505 (South Hutchinson, KS)](educational-attainment-67505.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67505>
+- [Educational Attainment in ZIP Code 67525 (Claflin, KS)](educational-attainment-67525.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67525>
+- [Educational Attainment in ZIP Code 67526 (Ellinwood, KS)](educational-attainment-67526.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67526>
+- [Educational Attainment in ZIP Code 67543 (Haven, KS): 21.2% Hold a Bachelor's](educational-attainment-67543.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67543>
+- [Educational Attainment in ZIP Code 67550 (Larned, KS): 17.7% Hold a Bachelor's](educational-attainment-67550.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67550>
+- [Educational Attainment in ZIP Code 67561 (Nickerson, KS)](educational-attainment-67561.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67561>
+- [Educational Attainment in ZIP Code 67570 (Pretty Prairie, KS)](educational-attainment-67570.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67570>
+- [Educational Attainment in ZIP Code 67576 (St John, KS)](educational-attainment-67576.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67576>
+- [Educational Attainment in ZIP Code 67578 (Stafford, KS)](educational-attainment-67578.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67578>
+- [Educational Attainment in ZIP Code 67579 (Sterling, KS)](educational-attainment-67579.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67579>
+- [Educational Attainment in ZIP Code 67583 (Turon, KS): 33.2% Hold a Bachelor's](educational-attainment-67583.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67583>
+- [Educational Attainment in ZIP Code 67637 (Ellis, KS): 32.2% Hold a Bachelor's](educational-attainment-67637.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67637>
+- [Educational Attainment in ZIP Code 67663 (Plainville, KS)](educational-attainment-67663.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67663>
+- [Educational Attainment in ZIP Code 67665 (Russell, KS)](educational-attainment-67665.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67665>
+- [Educational Attainment in ZIP Code 67669 (Stockton, KS)](educational-attainment-67669.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67669>
+- [Educational Attainment in ZIP Code 67671 (Victoria, KS)](educational-attainment-67671.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67671>
+- [Educational Attainment in ZIP Code 67701 (Colby, KS): 38.3% Hold a Bachelor's](educational-attainment-67701.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67701>
+- [Educational Attainment in ZIP Code 67735 (Goodland, KS)](educational-attainment-67735.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67735>
+- [Educational Attainment in ZIP Code 67748 (Oakley, KS): 26.0% Hold a Bachelor's](educational-attainment-67748.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67748>
+- [Educational Attainment in ZIP Code 67752 (Quinter, KS)](educational-attainment-67752.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67752>
+- [Educational Attainment in ZIP Code 67756 (Saint Francis, KS)](educational-attainment-67756.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67756>
+- [Educational Attainment in ZIP Code 67839 (Dighton, KS)](educational-attainment-67839.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67839>
+- [Educational Attainment in ZIP Code 67864 (Meade, KS): 30.0% Hold a Bachelor's](educational-attainment-67864.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67864>
+- [Educational Attainment in ZIP Code 67865 (Minneola, KS)](educational-attainment-67865.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67865>
+- [Educational Attainment in ZIP Code 67867 (Montezuma, KS)](educational-attainment-67867.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67867>
+- [Educational Attainment in ZIP Code 67871 (Scott City, KS)](educational-attainment-67871.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67871>
+- [Educational Attainment in ZIP Code 67876 (Spearville, KS)](educational-attainment-67876.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67876>
+- [Educational Attainment in ZIP Code 67951 (Hugoton, KS)](educational-attainment-67951.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/67951>
+- [Educational Attainment in ZIP Code 68004 (Bancroft, NE)](educational-attainment-68004.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68004>
+- [Educational Attainment in ZIP Code 68017 (Ceresco, NE)](educational-attainment-68017.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68017>
+- [Educational Attainment in ZIP Code 68045 (Oakland, NE)](educational-attainment-68045.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68045>
+- [Educational Attainment in ZIP Code 68061 (Tekamah, NE)](educational-attainment-68061.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68061>
+- [Educational Attainment in ZIP Code 68064 (Valley, NE): 44.5% Hold a Bachelor's](educational-attainment-68064.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68064>
+- [Educational Attainment in ZIP Code 68349 (Elmwood, NE)](educational-attainment-68349.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68349>
+- [Educational Attainment in ZIP Code 68355 (Falls City, NE)](educational-attainment-68355.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68355>
+- [Educational Attainment in ZIP Code 68372 (Hickman, NE)](educational-attainment-68372.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68372>
+- [Educational Attainment in ZIP Code 68401 (Mc Cool Junction, NE)](educational-attainment-68401.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68401>
+- [Educational Attainment in ZIP Code 68404 (Martell, NE)](educational-attainment-68404.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68404>
+- [Educational Attainment in ZIP Code 68420 (Pawnee City, NE)](educational-attainment-68420.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68420>
+- [Educational Attainment in ZIP Code 68428 (Raymond, NE)](educational-attainment-68428.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68428>
+- [Educational Attainment in ZIP Code 68446 (Syracuse, NE)](educational-attainment-68446.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68446>
+- [Educational Attainment in ZIP Code 68520 (Lincoln, NE)](educational-attainment-68520.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68520>
+- [Educational Attainment in ZIP Code 68523 (Lincoln, NE)](educational-attainment-68523.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68523>
+- [Educational Attainment in ZIP Code 68527 (Lincoln, NE)](educational-attainment-68527.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68527>
+- [Educational Attainment in ZIP Code 68532 (Lincoln, NE)](educational-attainment-68532.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68532>
+- [Educational Attainment in ZIP Code 68620 (Albion, NE): 21.9% Hold a Bachelor's](educational-attainment-68620.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68620>
+- [Educational Attainment in ZIP Code 68633 (Dodge, NE): 20.1% Hold a Bachelor's](educational-attainment-68633.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68633>
+- [Educational Attainment in ZIP Code 68636 (Elgin, NE): 24.4% Hold a Bachelor's](educational-attainment-68636.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68636>
+- [Educational Attainment in ZIP Code 68640 (Genoa, NE): 23.5% Hold a Bachelor's](educational-attainment-68640.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68640>
+- [Educational Attainment in ZIP Code 68643 (Leigh, NE): 23.1% Hold a Bachelor's](educational-attainment-68643.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68643>
+- [Educational Attainment in ZIP Code 68649 (North Bend, NE)](educational-attainment-68649.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68649>
+- [Educational Attainment in ZIP Code 68660 (Saint Edward, NE)](educational-attainment-68660.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68660>
+- [Educational Attainment in ZIP Code 68716 (Beemer, NE): 21.9% Hold a Bachelor's](educational-attainment-68716.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68716>
+- [Educational Attainment in ZIP Code 68718 (Bloomfield, NE)](educational-attainment-68718.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68718>
+- [Educational Attainment in ZIP Code 68731 (Dakota City, NE)](educational-attainment-68731.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68731>
+- [Educational Attainment in ZIP Code 68735 (Ewing, NE): 36.9% Hold a Bachelor's](educational-attainment-68735.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68735>
+- [Educational Attainment in ZIP Code 68745 (Laurel, NE): 35.2% Hold a Bachelor's](educational-attainment-68745.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68745>
+- [Educational Attainment in ZIP Code 68748 (Madison, NE)](educational-attainment-68748.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68748>
+- [Educational Attainment in ZIP Code 68765 (Osmond, NE): 22.7% Hold a Bachelor's](educational-attainment-68765.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68765>
+- [Educational Attainment in ZIP Code 68770 (Ponca, NE): 25.6% Hold a Bachelor's](educational-attainment-68770.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68770>
+- [Educational Attainment in ZIP Code 68779 (Stanton, NE)](educational-attainment-68779.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68779>
+- [Educational Attainment in ZIP Code 68780 (Stuart, NE): 31.8% Hold a Bachelor's](educational-attainment-68780.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68780>
+- [Educational Attainment in ZIP Code 68781 (Tilden, NE): 22.3% Hold a Bachelor's](educational-attainment-68781.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68781>
+- [Educational Attainment in ZIP Code 68783 (Verdigre, NE)](educational-attainment-68783.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68783>
+- [Educational Attainment in ZIP Code 68810 (Alda, NE): 12.8% Hold a Bachelor's](educational-attainment-68810.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68810>
+- [Educational Attainment in ZIP Code 68814 (Ansley, NE): 24.4% Hold a Bachelor's](educational-attainment-68814.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68814>
+- [Educational Attainment in ZIP Code 68825 (Callaway, NE)](educational-attainment-68825.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68825>
+- [Educational Attainment in ZIP Code 68863 (Overton, NE)](educational-attainment-68863.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68863>
+- [Educational Attainment in ZIP Code 68865 (Phillips, NE)](educational-attainment-68865.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68865>
+- [Educational Attainment in ZIP Code 68872 (Saint Libory, NE)](educational-attainment-68872.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68872>
+- [Educational Attainment in ZIP Code 68876 (Shelton, NE)](educational-attainment-68876.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68876>
+- [Educational Attainment in ZIP Code 68920 (Alma, NE): 30.4% Hold a Bachelor's](educational-attainment-68920.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68920>
+- [Educational Attainment in ZIP Code 68939 (Franklin, NE)](educational-attainment-68939.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68939>
+- [Educational Attainment in ZIP Code 68955 (Juniata, NE)](educational-attainment-68955.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68955>
+- [Educational Attainment in ZIP Code 68959 (Minden, NE): 33.8% Hold a Bachelor's](educational-attainment-68959.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68959>
+- [Educational Attainment in ZIP Code 68967 (Oxford, NE): 29.7% Hold a Bachelor's](educational-attainment-68967.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68967>
+- [Educational Attainment in ZIP Code 68970 (Red Cloud, NE)](educational-attainment-68970.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68970>
+- [Educational Attainment in ZIP Code 68978 (Superior, NE)](educational-attainment-68978.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68978>
+- [Educational Attainment in ZIP Code 68979 (Sutton, NE): 27.7% Hold a Bachelor's](educational-attainment-68979.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/68979>
+- [Educational Attainment in ZIP Code 69033 (Imperial, NE)](educational-attainment-69033.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/69033>
+- [Educational Attainment in ZIP Code 69045 (Wauneta, NE)](educational-attainment-69045.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/69045>
+- [Educational Attainment in ZIP Code 69138 (Gothenburg, NE)](educational-attainment-69138.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/69138>
+- [Educational Attainment in ZIP Code 69145 (Kimball, NE)](educational-attainment-69145.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/69145>
+- [Educational Attainment in ZIP Code 69155 (Paxton, NE): 21.0% Hold a Bachelor's](educational-attainment-69155.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/69155>
+- [Educational Attainment in ZIP Code 69163 (Stapleton, NE)](educational-attainment-69163.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/69163>
+- [Educational Attainment in ZIP Code 69357 (Mitchell, NE)](educational-attainment-69357.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/69357>
+- [Educational Attainment in ZIP Code 70031 (Ama, LA): 15.4% Hold a Bachelor's](educational-attainment-70031.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70031>
+- [Educational Attainment in ZIP Code 70032 (Arabi, LA): 26.9% Hold a Bachelor's](educational-attainment-70032.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70032>
+- [Educational Attainment in ZIP Code 70040 (Braithwaite, LA)](educational-attainment-70040.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70040>
+- [Educational Attainment in ZIP Code 70067 (Lafitte, LA)](educational-attainment-70067.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70067>
+- [Educational Attainment in ZIP Code 70070 (Luling, LA): 30.2% Hold a Bachelor's](educational-attainment-70070.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70070>
+- [Educational Attainment in ZIP Code 70071 (Lutcher, LA)](educational-attainment-70071.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70071>
+- [Educational Attainment in ZIP Code 70075 (Meraux, LA): 29.8% Hold a Bachelor's](educational-attainment-70075.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70075>
+- [Educational Attainment in ZIP Code 70083 (Port Sulphur, LA)](educational-attainment-70083.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70083>
+- [Educational Attainment in ZIP Code 70084 (Reserve, LA)](educational-attainment-70084.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70084>
+- [Educational Attainment in ZIP Code 70085 (Saint Bernard, LA)](educational-attainment-70085.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70085>
+- [Educational Attainment in ZIP Code 70116 (New Orleans, LA)](educational-attainment-70116.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70116>
+- [Educational Attainment in ZIP Code 70121 (New Orleans, LA)](educational-attainment-70121.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70121>
+- [Educational Attainment in ZIP Code 70129 (New Orleans, LA)](educational-attainment-70129.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70129>
+- [Educational Attainment in ZIP Code 70130 (New Orleans, LA)](educational-attainment-70130.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70130>
+- [Educational Attainment in ZIP Code 70344 (Chauvin, LA): 6.9% Hold a Bachelor's](educational-attainment-70344.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70344>
+- [Educational Attainment in ZIP Code 70354 (Galliano, LA)](educational-attainment-70354.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70354>
+- [Educational Attainment in ZIP Code 70356 (Gibson, LA): 2.0% Hold a Bachelor's](educational-attainment-70356.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70356>
+- [Educational Attainment in ZIP Code 70357 (Golden Meadow, LA)](educational-attainment-70357.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70357>
+- [Educational Attainment in ZIP Code 70359 (Gray, LA): 15.0% Hold a Bachelor's](educational-attainment-70359.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70359>
+- [Educational Attainment in ZIP Code 70374 (Lockport, LA)](educational-attainment-70374.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70374>
+- [Educational Attainment in ZIP Code 70380 (Morgan City, LA)](educational-attainment-70380.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70380>
+- [Educational Attainment in ZIP Code 70390 (Napoleonville, LA)](educational-attainment-70390.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70390>
+- [Educational Attainment in ZIP Code 70394 (Raceland, LA)](educational-attainment-70394.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70394>
+- [Educational Attainment in ZIP Code 70395 (Schriever, LA)](educational-attainment-70395.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70395>
+- [Educational Attainment in ZIP Code 70397 (Theriot, LA): 9.3% Hold a Bachelor's](educational-attainment-70397.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70397>
+- [Educational Attainment in ZIP Code 70420 (Abita Springs, LA)](educational-attainment-70420.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70420>
+- [Educational Attainment in ZIP Code 70426 (Angie, LA): 8.4% Hold a Bachelor's](educational-attainment-70426.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70426>
+- [Educational Attainment in ZIP Code 70427 (Bogalusa, LA)](educational-attainment-70427.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70427>
+- [Educational Attainment in ZIP Code 70444 (Kentwood, LA)](educational-attainment-70444.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70444>
+- [Educational Attainment in ZIP Code 70445 (Lacombe, LA)](educational-attainment-70445.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70445>
+- [Educational Attainment in ZIP Code 70447 (Madisonville, LA)](educational-attainment-70447.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70447>
+- [Educational Attainment in ZIP Code 70449 (Maurepas, LA)](educational-attainment-70449.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70449>
+- [Educational Attainment in ZIP Code 70452 (Pearl River, LA)](educational-attainment-70452.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70452>
+- [Educational Attainment in ZIP Code 70455 (Robert, LA): 17.4% Hold a Bachelor's](educational-attainment-70455.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70455>
+- [Educational Attainment in ZIP Code 70466 (Tickfaw, LA)](educational-attainment-70466.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70466>
+- [Educational Attainment in ZIP Code 70507 (Lafayette, LA)](educational-attainment-70507.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70507>
+- [Educational Attainment in ZIP Code 70512 (Arnaudville, LA)](educational-attainment-70512.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70512>
+- [Educational Attainment in ZIP Code 70514 (Baldwin, LA): 4.8% Hold a Bachelor's](educational-attainment-70514.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70514>
+- [Educational Attainment in ZIP Code 70515 (Basile, LA): 13.6% Hold a Bachelor's](educational-attainment-70515.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70515>
+- [Educational Attainment in ZIP Code 70516 (Branch, LA): 2.7% Hold a Bachelor's](educational-attainment-70516.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70516>
+- [Educational Attainment in ZIP Code 70518 (Broussard, LA)](educational-attainment-70518.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70518>
+- [Educational Attainment in ZIP Code 70520 (Carencro, LA)](educational-attainment-70520.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70520>
+- [Educational Attainment in ZIP Code 70526 (Crowley, LA)](educational-attainment-70526.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70526>
+- [Educational Attainment in ZIP Code 70528 (Delcambre, LA)](educational-attainment-70528.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70528>
+- [Educational Attainment in ZIP Code 70529 (Duson, LA): 20.6% Hold a Bachelor's](educational-attainment-70529.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70529>
+- [Educational Attainment in ZIP Code 70533 (Erath, LA): 18.5% Hold a Bachelor's](educational-attainment-70533.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70533>
+- [Educational Attainment in ZIP Code 70544 (Jeanerette, LA)](educational-attainment-70544.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70544>
+- [Educational Attainment in ZIP Code 70549 (Lake Arthur, LA)](educational-attainment-70549.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70549>
+- [Educational Attainment in ZIP Code 70552 (Loreauville, LA)](educational-attainment-70552.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70552>
+- [Educational Attainment in ZIP Code 70554 (Mamou, LA): 9.4% Hold a Bachelor's](educational-attainment-70554.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70554>
+- [Educational Attainment in ZIP Code 70555 (Maurice, LA)](educational-attainment-70555.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70555>
+- [Educational Attainment in ZIP Code 70581 (Roanoke, LA)](educational-attainment-70581.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70581>
+- [Educational Attainment in ZIP Code 70582 (Saint Martinville, LA)](educational-attainment-70582.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70582>
+- [Educational Attainment in ZIP Code 70657 (Ragley, LA): 15.1% Hold a Bachelor's](educational-attainment-70657.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70657>
+- [Educational Attainment in ZIP Code 70659 (Rosepine, LA)](educational-attainment-70659.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70659>
+- [Educational Attainment in ZIP Code 70661 (Starks, LA): 9.3% Hold a Bachelor's](educational-attainment-70661.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70661>
+- [Educational Attainment in ZIP Code 70665 (Sulphur, LA)](educational-attainment-70665.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70665>
+- [Educational Attainment in ZIP Code 70669 (Westlake, LA)](educational-attainment-70669.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70669>
+- [Educational Attainment in ZIP Code 70714 (Baker, LA): 25.6% Hold a Bachelor's](educational-attainment-70714.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70714>
+- [Educational Attainment in ZIP Code 70719 (Brusly, LA): 23.5% Hold a Bachelor's](educational-attainment-70719.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70719>
+- [Educational Attainment in ZIP Code 70729 (Erwinville, LA)](educational-attainment-70729.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70729>
+- [Educational Attainment in ZIP Code 70733 (French Settlement, LA)](educational-attainment-70733.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70733>
+- [Educational Attainment in ZIP Code 70734 (Geismar, LA)](educational-attainment-70734.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70734>
+- [Educational Attainment in ZIP Code 70740 (Grosse Tete, LA)](educational-attainment-70740.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70740>
+- [Educational Attainment in ZIP Code 70750 (Krotz Springs, LA)](educational-attainment-70750.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70750>
+- [Educational Attainment in ZIP Code 70753 (Lettsworth, LA)](educational-attainment-70753.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70753>
+- [Educational Attainment in ZIP Code 70761 (Norwood, LA)](educational-attainment-70761.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70761>
+- [Educational Attainment in ZIP Code 70767 (Port Allen, LA)](educational-attainment-70767.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70767>
+- [Educational Attainment in ZIP Code 70770 (Pride, LA): 24.0% Hold a Bachelor's](educational-attainment-70770.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70770>
+- [Educational Attainment in ZIP Code 70777 (Slaughter, LA)](educational-attainment-70777.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70777>
+- [Educational Attainment in ZIP Code 70807 (Baton Rouge, LA)](educational-attainment-70807.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70807>
+- [Educational Attainment in ZIP Code 70814 (Baton Rouge, LA)](educational-attainment-70814.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/70814>
+- [Educational Attainment in ZIP Code 71006 (Benton, LA): 36.5% Hold a Bachelor's](educational-attainment-71006.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71006>
+- [Educational Attainment in ZIP Code 71007 (Bethany, LA)](educational-attainment-71007.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71007>
+- [Educational Attainment in ZIP Code 71024 (Dubberly, LA)](educational-attainment-71024.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71024>
+- [Educational Attainment in ZIP Code 71037 (Haughton, LA)](educational-attainment-71037.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71037>
+- [Educational Attainment in ZIP Code 71038 (Haynesville, LA)](educational-attainment-71038.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71038>
+- [Educational Attainment in ZIP Code 71046 (Keatchie, LA)](educational-attainment-71046.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71046>
+- [Educational Attainment in ZIP Code 71051 (Elm Grove, LA)](educational-attainment-71051.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71051>
+- [Educational Attainment in ZIP Code 71060 (Mooringsport, LA)](educational-attainment-71060.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71060>
+- [Educational Attainment in ZIP Code 71061 (Oil City, LA)](educational-attainment-71061.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71061>
+- [Educational Attainment in ZIP Code 71065 (Pleasant Hill, LA)](educational-attainment-71065.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71065>
+- [Educational Attainment in ZIP Code 71067 (Princeton, LA)](educational-attainment-71067.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71067>
+- [Educational Attainment in ZIP Code 71068 (Ringgold, LA)](educational-attainment-71068.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71068>
+- [Educational Attainment in ZIP Code 71070 (Saline, LA): 8.2% Hold a Bachelor's](educational-attainment-71070.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71070>
+- [Educational Attainment in ZIP Code 71072 (Shongaloo, LA)](educational-attainment-71072.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71072>
+- [Educational Attainment in ZIP Code 71075 (Springhill, LA)](educational-attainment-71075.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71075>
+- [Educational Attainment in ZIP Code 71078 (Stonewall, LA)](educational-attainment-71078.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71078>
+- [Educational Attainment in ZIP Code 71082 (Vivian, LA): 11.0% Hold a Bachelor's](educational-attainment-71082.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71082>
+- [Educational Attainment in ZIP Code 71101 (Shreveport, LA)](educational-attainment-71101.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71101>
+- [Educational Attainment in ZIP Code 71103 (Shreveport, LA)](educational-attainment-71103.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71103>
+- [Educational Attainment in ZIP Code 71115 (Shreveport, LA)](educational-attainment-71115.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71115>
+- [Educational Attainment in ZIP Code 71219 (Baskin, LA): 23.3% Hold a Bachelor's](educational-attainment-71219.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71219>
+- [Educational Attainment in ZIP Code 71222 (Bernice, LA)](educational-attainment-71222.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71222>
+- [Educational Attainment in ZIP Code 71225 (Calhoun, LA)](educational-attainment-71225.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71225>
+- [Educational Attainment in ZIP Code 71227 (Choudrant, LA)](educational-attainment-71227.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71227>
+- [Educational Attainment in ZIP Code 71235 (Dubach, LA): 23.8% Hold a Bachelor's](educational-attainment-71235.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71235>
+- [Educational Attainment in ZIP Code 71238 (Eros, LA): 9.9% Hold a Bachelor's](educational-attainment-71238.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71238>
+- [Educational Attainment in ZIP Code 71247 (Hodge, LA): 12.8% Hold a Bachelor's](educational-attainment-71247.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71247>
+- [Educational Attainment in ZIP Code 71254 (Lake Providence, LA)](educational-attainment-71254.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71254>
+- [Educational Attainment in ZIP Code 71260 (Marion, LA): 15.0% Hold a Bachelor's](educational-attainment-71260.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71260>
+- [Educational Attainment in ZIP Code 71263 (Oak Grove, LA)](educational-attainment-71263.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71263>
+- [Educational Attainment in ZIP Code 71268 (Quitman, LA)](educational-attainment-71268.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71268>
+- [Educational Attainment in ZIP Code 71277 (Spearsville, LA)](educational-attainment-71277.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71277>
+- [Educational Attainment in ZIP Code 71301 (Alexandria, LA)](educational-attainment-71301.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71301>
+- [Educational Attainment in ZIP Code 71302 (Alexandria, LA)](educational-attainment-71302.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71302>
+- [Educational Attainment in ZIP Code 71323 (Center Point, LA)](educational-attainment-71323.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71323>
+- [Educational Attainment in ZIP Code 71325 (Cheneyville, LA)](educational-attainment-71325.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71325>
+- [Educational Attainment in ZIP Code 71327 (Cottonport, LA)](educational-attainment-71327.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71327>
+- [Educational Attainment in ZIP Code 71336 (Gilbert, LA)](educational-attainment-71336.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71336>
+- [Educational Attainment in ZIP Code 71343 (Jonesville, LA)](educational-attainment-71343.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71343>
+- [Educational Attainment in ZIP Code 71369 (Simmesport, LA)](educational-attainment-71369.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71369>
+- [Educational Attainment in ZIP Code 71404 (Atlanta, LA)](educational-attainment-71404.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71404>
+- [Educational Attainment in ZIP Code 71405 (Ball, LA): 30.4% Hold a Bachelor's](educational-attainment-71405.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71405>
+- [Educational Attainment in ZIP Code 71409 (Boyce, LA): 13.1% Hold a Bachelor's](educational-attainment-71409.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71409>
+- [Educational Attainment in ZIP Code 71411 (Campti, LA): 17.4% Hold a Bachelor's](educational-attainment-71411.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71411>
+- [Educational Attainment in ZIP Code 71417 (Colfax, LA): 15.8% Hold a Bachelor's](educational-attainment-71417.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71417>
+- [Educational Attainment in ZIP Code 71422 (Dodson, LA): 11.2% Hold a Bachelor's](educational-attainment-71422.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71422>
+- [Educational Attainment in ZIP Code 71429 (Florien, LA)](educational-attainment-71429.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71429>
+- [Educational Attainment in ZIP Code 71430 (Forest Hill, LA)](educational-attainment-71430.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71430>
+- [Educational Attainment in ZIP Code 71433 (Glenmora, LA)](educational-attainment-71433.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71433>
+- [Educational Attainment in ZIP Code 71447 (Lena, LA): 19.4% Hold a Bachelor's](educational-attainment-71447.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71447>
+- [Educational Attainment in ZIP Code 71449 (Many, LA): 18.1% Hold a Bachelor's](educational-attainment-71449.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71449>
+- [Educational Attainment in ZIP Code 71450 (Marthaville, LA)](educational-attainment-71450.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71450>
+- [Educational Attainment in ZIP Code 71456 (Natchez, LA)](educational-attainment-71456.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71456>
+- [Educational Attainment in ZIP Code 71461 (New Llano, LA)](educational-attainment-71461.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71461>
+- [Educational Attainment in ZIP Code 71469 (Robeline, LA)](educational-attainment-71469.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71469>
+- [Educational Attainment in ZIP Code 71639 (Dumas, AR): 9.7% Hold a Bachelor's](educational-attainment-71639.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71639>
+- [Educational Attainment in ZIP Code 71643 (Gould, AR): 5.1% Hold a Bachelor's](educational-attainment-71643.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71643>
+- [Educational Attainment in ZIP Code 71647 (Hermitage, AR)](educational-attainment-71647.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71647>
+- [Educational Attainment in ZIP Code 71653 (Lake Village, AR)](educational-attainment-71653.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71653>
+- [Educational Attainment in ZIP Code 71654 (Mc Gehee, AR)](educational-attainment-71654.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71654>
+- [Educational Attainment in ZIP Code 71667 (Star City, AR)](educational-attainment-71667.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71667>
+- [Educational Attainment in ZIP Code 71671 (Warren, AR): 15.3% Hold a Bachelor's](educational-attainment-71671.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71671>
+- [Educational Attainment in ZIP Code 71674 (Watson, AR): 24.6% Hold a Bachelor's](educational-attainment-71674.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71674>
+- [Educational Attainment in ZIP Code 71675 (Wilmar, AR): 18.4% Hold a Bachelor's](educational-attainment-71675.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71675>
+- [Educational Attainment in ZIP Code 71749 (Junction City, AR)](educational-attainment-71749.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71749>
+- [Educational Attainment in ZIP Code 71770 (Waldo, AR): 17.3% Hold a Bachelor's](educational-attainment-71770.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71770>
+- [Educational Attainment in ZIP Code 71827 (Buckner, AR)](educational-attainment-71827.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71827>
+- [Educational Attainment in ZIP Code 71836 (Foreman, AR)](educational-attainment-71836.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71836>
+- [Educational Attainment in ZIP Code 71837 (Fouke, AR): 17.5% Hold a Bachelor's](educational-attainment-71837.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71837>
+- [Educational Attainment in ZIP Code 71929 (Bismarck, AR)](educational-attainment-71929.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71929>
+- [Educational Attainment in ZIP Code 71935 (Caddo Gap, AR)](educational-attainment-71935.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71935>
+- [Educational Attainment in ZIP Code 71940 (Delight, AR)](educational-attainment-71940.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71940>
+- [Educational Attainment in ZIP Code 71941 (Donaldson, AR)](educational-attainment-71941.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71941>
+- [Educational Attainment in ZIP Code 71943 (Glenwood, AR)](educational-attainment-71943.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71943>
+- [Educational Attainment in ZIP Code 71945 (Hatfield, AR)](educational-attainment-71945.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71945>
+- [Educational Attainment in ZIP Code 71956 (Mountain Pine, AR)](educational-attainment-71956.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71956>
+- [Educational Attainment in ZIP Code 71958 (Murfreesboro, AR)](educational-attainment-71958.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71958>
+- [Educational Attainment in ZIP Code 71971 (Umpire, AR): 13.4% Hold a Bachelor's](educational-attainment-71971.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/71971>
+- [Educational Attainment in ZIP Code 72007 (Austin, AR): 34.3% Hold a Bachelor's](educational-attainment-72007.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72007>
+- [Educational Attainment in ZIP Code 72011 (Bauxite, AR)](educational-attainment-72011.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72011>
+- [Educational Attainment in ZIP Code 72013 (Bee Branch, AR)](educational-attainment-72013.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72013>
+- [Educational Attainment in ZIP Code 72021 (Brinkley, AR)](educational-attainment-72021.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72021>
+- [Educational Attainment in ZIP Code 72027 (Center Ridge, AR)](educational-attainment-72027.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72027>
+- [Educational Attainment in ZIP Code 72039 (Damascus, AR)](educational-attainment-72039.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72039>
+- [Educational Attainment in ZIP Code 72042 (De Witt, AR)](educational-attainment-72042.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72042>
+- [Educational Attainment in ZIP Code 72047 (Enola, AR): 14.0% Hold a Bachelor's](educational-attainment-72047.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72047>
+- [Educational Attainment in ZIP Code 72057 (Grapevine, AR)](educational-attainment-72057.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72057>
+- [Educational Attainment in ZIP Code 72063 (Hattieville, AR)](educational-attainment-72063.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72063>
+- [Educational Attainment in ZIP Code 72064 (Hazen, AR): 25.5% Hold a Bachelor's](educational-attainment-72064.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72064>
+- [Educational Attainment in ZIP Code 72067 (Higden, AR): 16.9% Hold a Bachelor's](educational-attainment-72067.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72067>
+- [Educational Attainment in ZIP Code 72082 (Kensett, AR): 3.7% Hold a Bachelor's](educational-attainment-72082.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72082>
+- [Educational Attainment in ZIP Code 72084 (Leola, AR): 9.7% Hold a Bachelor's](educational-attainment-72084.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72084>
+- [Educational Attainment in ZIP Code 72087 (Lonsdale, AR)](educational-attainment-72087.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72087>
+- [Educational Attainment in ZIP Code 72088 (Fairfield Bay, AR)](educational-attainment-72088.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72088>
+- [Educational Attainment in ZIP Code 72110 (Morrilton, AR)](educational-attainment-72110.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72110>
+- [Educational Attainment in ZIP Code 72135 (Roland, AR): 47.0% Hold a Bachelor's](educational-attainment-72135.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72135>
+- [Educational Attainment in ZIP Code 72142 (Scott, AR): 8.9% Hold a Bachelor's](educational-attainment-72142.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72142>
+- [Educational Attainment in ZIP Code 72173 (Vilonia, AR)](educational-attainment-72173.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72173>
+- [Educational Attainment in ZIP Code 72176 (Ward, AR): 20.2% Hold a Bachelor's](educational-attainment-72176.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72176>
+- [Educational Attainment in ZIP Code 72201 (Little Rock, AR)](educational-attainment-72201.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72201>
+- [Educational Attainment in ZIP Code 72202 (Little Rock, AR)](educational-attainment-72202.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72202>
+- [Educational Attainment in ZIP Code 72207 (Little Rock, AR)](educational-attainment-72207.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72207>
+- [Educational Attainment in ZIP Code 72320 (Brickeys, AR)](educational-attainment-72320.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72320>
+- [Educational Attainment in ZIP Code 72324 (Cherry Valley, AR)](educational-attainment-72324.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72324>
+- [Educational Attainment in ZIP Code 72326 (Colt, AR): 12.8% Hold a Bachelor's](educational-attainment-72326.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72326>
+- [Educational Attainment in ZIP Code 72331 (Earle, AR): 9.9% Hold a Bachelor's](educational-attainment-72331.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72331>
+- [Educational Attainment in ZIP Code 72347 (Hickory Ridge, AR)](educational-attainment-72347.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72347>
+- [Educational Attainment in ZIP Code 72350 (Joiner, AR): 11.1% Hold a Bachelor's](educational-attainment-72350.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72350>
+- [Educational Attainment in ZIP Code 72365 (Marked Tree, AR)](educational-attainment-72365.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72365>
+- [Educational Attainment in ZIP Code 72416 (Bono, AR): 19.9% Hold a Bachelor's](educational-attainment-72416.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72416>
+- [Educational Attainment in ZIP Code 72417 (Brookland, AR)](educational-attainment-72417.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72417>
+- [Educational Attainment in ZIP Code 72419 (Caraway, AR)](educational-attainment-72419.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72419>
+- [Educational Attainment in ZIP Code 72422 (Corning, AR)](educational-attainment-72422.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72422>
+- [Educational Attainment in ZIP Code 72432 (Harrisburg, AR)](educational-attainment-72432.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72432>
+- [Educational Attainment in ZIP Code 72442 (Manila, AR): 13.3% Hold a Bachelor's](educational-attainment-72442.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72442>
+- [Educational Attainment in ZIP Code 72447 (Monette, AR)](educational-attainment-72447.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72447>
+- [Educational Attainment in ZIP Code 72460 (Ravenden Springs, AR)](educational-attainment-72460.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72460>
+- [Educational Attainment in ZIP Code 72479 (Weiner, AR): 13.7% Hold a Bachelor's](educational-attainment-72479.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72479>
+- [Educational Attainment in ZIP Code 72482 (Williford, AR)](educational-attainment-72482.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72482>
+- [Educational Attainment in ZIP Code 72527 (Desha, AR): 17.7% Hold a Bachelor's](educational-attainment-72527.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72527>
+- [Educational Attainment in ZIP Code 72529 (Cherokee Village, AR)](educational-attainment-72529.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72529>
+- [Educational Attainment in ZIP Code 72534 (Floral, AR): 20.1% Hold a Bachelor's](educational-attainment-72534.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72534>
+- [Educational Attainment in ZIP Code 72560 (Mountain View, AR)](educational-attainment-72560.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72560>
+- [Educational Attainment in ZIP Code 72576 (Salem, AR): 16.9% Hold a Bachelor's](educational-attainment-72576.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72576>
+- [Educational Attainment in ZIP Code 72628 (Deer, AR): 9.6% Hold a Bachelor's](educational-attainment-72628.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72628>
+- [Educational Attainment in ZIP Code 72631 (Eureka Springs, AR)](educational-attainment-72631.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72631>
+- [Educational Attainment in ZIP Code 72632 (Eureka Springs, AR)](educational-attainment-72632.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72632>
+- [Educational Attainment in ZIP Code 72635 (Gassville, AR)](educational-attainment-72635.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72635>
+- [Educational Attainment in ZIP Code 72638 (Green Forest, AR)](educational-attainment-72638.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72638>
+- [Educational Attainment in ZIP Code 72639 (Harriet, AR)](educational-attainment-72639.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72639>
+- [Educational Attainment in ZIP Code 72641 (Jasper, AR): 8.3% Hold a Bachelor's](educational-attainment-72641.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72641>
+- [Educational Attainment in ZIP Code 72644 (Lead Hill, AR)](educational-attainment-72644.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72644>
+- [Educational Attainment in ZIP Code 72650 (Marshall, AR)](educational-attainment-72650.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72650>
+- [Educational Attainment in ZIP Code 72651 (Midway, AR): 7.7% Hold a Bachelor's](educational-attainment-72651.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72651>
+- [Educational Attainment in ZIP Code 72662 (Omaha, AR): 16.2% Hold a Bachelor's](educational-attainment-72662.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72662>
+- [Educational Attainment in ZIP Code 72668 (Peel, AR): 2.2% Hold a Bachelor's](educational-attainment-72668.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72668>
+- [Educational Attainment in ZIP Code 72717 (Canehill, AR)](educational-attainment-72717.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72717>
+- [Educational Attainment in ZIP Code 72718 (Cave Springs, AR)](educational-attainment-72718.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72718>
+- [Educational Attainment in ZIP Code 72734 (Gentry, AR): 19.4% Hold a Bachelor's](educational-attainment-72734.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72734>
+- [Educational Attainment in ZIP Code 72740 (Huntsville, AR)](educational-attainment-72740.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72740>
+- [Educational Attainment in ZIP Code 72774 (West Fork, AR)](educational-attainment-72774.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72774>
+- [Educational Attainment in ZIP Code 72823 (Atkins, AR): 12.4% Hold a Bachelor's](educational-attainment-72823.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72823>
+- [Educational Attainment in ZIP Code 72842 (Havana, AR): 8.1% Hold a Bachelor's](educational-attainment-72842.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72842>
+- [Educational Attainment in ZIP Code 72843 (Hector, AR): 11.7% Hold a Bachelor's](educational-attainment-72843.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72843>
+- [Educational Attainment in ZIP Code 72847 (London, AR): 20.2% Hold a Bachelor's](educational-attainment-72847.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72847>
+- [Educational Attainment in ZIP Code 72858 (Pottsville, AR)](educational-attainment-72858.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72858>
+- [Educational Attainment in ZIP Code 72932 (Cedarville, AR)](educational-attainment-72932.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72932>
+- [Educational Attainment in ZIP Code 72938 (Hartford, AR)](educational-attainment-72938.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72938>
+- [Educational Attainment in ZIP Code 72940 (Huntington, AR)](educational-attainment-72940.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72940>
+- [Educational Attainment in ZIP Code 72949 (Ozark, AR): 11.6% Hold a Bachelor's](educational-attainment-72949.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72949>
+- [Educational Attainment in ZIP Code 72951 (Ratcliff, AR)](educational-attainment-72951.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72951>
+- [Educational Attainment in ZIP Code 72952 (Rudy, AR): 20.4% Hold a Bachelor's](educational-attainment-72952.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72952>
+- [Educational Attainment in ZIP Code 72959 (Winslow, AR)](educational-attainment-72959.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/72959>
+- [Educational Attainment in ZIP Code 73004 (Amber, OK): 21.6% Hold a Bachelor's](educational-attainment-73004.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73004>
+- [Educational Attainment in ZIP Code 73006 (Apache, OK): 18.4% Hold a Bachelor's](educational-attainment-73006.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73006>
+- [Educational Attainment in ZIP Code 73007 (Arcadia, OK)](educational-attainment-73007.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73007>
+- [Educational Attainment in ZIP Code 73009 (Binger, OK): 15.5% Hold a Bachelor's](educational-attainment-73009.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73009>
+- [Educational Attainment in ZIP Code 73014 (Calumet, OK)](educational-attainment-73014.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73014>
+- [Educational Attainment in ZIP Code 73015 (Carnegie, OK)](educational-attainment-73015.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73015>
+- [Educational Attainment in ZIP Code 73016 (Cashion, OK)](educational-attainment-73016.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73016>
+- [Educational Attainment in ZIP Code 73017 (Cement, OK): 8.2% Hold a Bachelor's](educational-attainment-73017.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73017>
+- [Educational Attainment in ZIP Code 73026 (Norman, OK): 33.9% Hold a Bachelor's](educational-attainment-73026.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73026>
+- [Educational Attainment in ZIP Code 73027 (Coyle, OK): 29.7% Hold a Bachelor's](educational-attainment-73027.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73027>
+- [Educational Attainment in ZIP Code 73029 (Cyril, OK): 26.9% Hold a Bachelor's](educational-attainment-73029.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73029>
+- [Educational Attainment in ZIP Code 73030 (Davis, OK): 18.9% Hold a Bachelor's](educational-attainment-73030.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73030>
+- [Educational Attainment in ZIP Code 73045 (Harrah, OK): 24.5% Hold a Bachelor's](educational-attainment-73045.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73045>
+- [Educational Attainment in ZIP Code 73047 (Hinton, OK): 14.4% Hold a Bachelor's](educational-attainment-73047.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73047>
+- [Educational Attainment in ZIP Code 73049 (Jones, OK): 36.4% Hold a Bachelor's](educational-attainment-73049.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73049>
+- [Educational Attainment in ZIP Code 73057 (Maysville, OK)](educational-attainment-73057.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73057>
+- [Educational Attainment in ZIP Code 73059 (Minco, OK): 19.6% Hold a Bachelor's](educational-attainment-73059.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73059>
+- [Educational Attainment in ZIP Code 73065 (Newcastle, OK)](educational-attainment-73065.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73065>
+- [Educational Attainment in ZIP Code 73067 (Ninnekah, OK)](educational-attainment-73067.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73067>
+- [Educational Attainment in ZIP Code 73074 (Paoli, OK): 20.6% Hold a Bachelor's](educational-attainment-73074.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73074>
+- [Educational Attainment in ZIP Code 73080 (Purcell, OK)](educational-attainment-73080.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73080>
+- [Educational Attainment in ZIP Code 73086 (Sulphur, OK)](educational-attainment-73086.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73086>
+- [Educational Attainment in ZIP Code 73093 (Washington, OK)](educational-attainment-73093.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73093>
+- [Educational Attainment in ZIP Code 73095 (Wayne, OK): 19.9% Hold a Bachelor's](educational-attainment-73095.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73095>
+- [Educational Attainment in ZIP Code 73096 (Weatherford, OK)](educational-attainment-73096.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73096>
+- [Educational Attainment in ZIP Code 73117 (Oklahoma City, OK)](educational-attainment-73117.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73117>
+- [Educational Attainment in ZIP Code 73122 (Oklahoma City, OK)](educational-attainment-73122.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73122>
+- [Educational Attainment in ZIP Code 73128 (Oklahoma City, OK)](educational-attainment-73128.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73128>
+- [Educational Attainment in ZIP Code 73131 (Oklahoma City, OK)](educational-attainment-73131.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73131>
+- [Educational Attainment in ZIP Code 73145 (Oklahoma City, OK)](educational-attainment-73145.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73145>
+- [Educational Attainment in ZIP Code 73169 (Oklahoma City, OK)](educational-attainment-73169.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73169>
+- [Educational Attainment in ZIP Code 73179 (Oklahoma City, OK)](educational-attainment-73179.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73179>
+- [Educational Attainment in ZIP Code 73432 (Coleman, OK)](educational-attainment-73432.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73432>
+- [Educational Attainment in ZIP Code 73433 (Elmore City, OK)](educational-attainment-73433.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73433>
+- [Educational Attainment in ZIP Code 73446 (Madill, OK): 19.3% Hold a Bachelor's](educational-attainment-73446.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73446>
+- [Educational Attainment in ZIP Code 73448 (Marietta, OK)](educational-attainment-73448.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73448>
+- [Educational Attainment in ZIP Code 73449 (Mead, OK): 18.1% Hold a Bachelor's](educational-attainment-73449.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73449>
+- [Educational Attainment in ZIP Code 73456 (Ringling, OK)](educational-attainment-73456.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73456>
+- [Educational Attainment in ZIP Code 73463 (Wilson, OK): 10.8% Hold a Bachelor's](educational-attainment-73463.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73463>
+- [Educational Attainment in ZIP Code 73503 (Fort Sill, OK)](educational-attainment-73503.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73503>
+- [Educational Attainment in ZIP Code 73538 (Elgin, OK): 34.7% Hold a Bachelor's](educational-attainment-73538.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73538>
+- [Educational Attainment in ZIP Code 73547 (Granite, OK)](educational-attainment-73547.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73547>
+- [Educational Attainment in ZIP Code 73552 (Indiahoma, OK)](educational-attainment-73552.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73552>
+- [Educational Attainment in ZIP Code 73573 (Waurika, OK)](educational-attainment-73573.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73573>
+- [Educational Attainment in ZIP Code 73601 (Clinton, OK)](educational-attainment-73601.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73601>
+- [Educational Attainment in ZIP Code 73620 (Arapaho, OK)](educational-attainment-73620.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73620>
+- [Educational Attainment in ZIP Code 73632 (Cordell, OK)](educational-attainment-73632.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73632>
+- [Educational Attainment in ZIP Code 73644 (Elk City, OK)](educational-attainment-73644.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73644>
+- [Educational Attainment in ZIP Code 73645 (Erick, OK): 12.8% Hold a Bachelor's](educational-attainment-73645.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73645>
+- [Educational Attainment in ZIP Code 73651 (Hobart, OK): 13.9% Hold a Bachelor's](educational-attainment-73651.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73651>
+- [Educational Attainment in ZIP Code 73669 (Thomas, OK): 27.2% Hold a Bachelor's](educational-attainment-73669.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73669>
+- [Educational Attainment in ZIP Code 73734 (Dover, OK): 9.3% Hold a Bachelor's](educational-attainment-73734.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73734>
+- [Educational Attainment in ZIP Code 73738 (Garber, OK): 21.6% Hold a Bachelor's](educational-attainment-73738.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73738>
+- [Educational Attainment in ZIP Code 73741 (Helena, OK): 5.8% Hold a Bachelor's](educational-attainment-73741.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73741>
+- [Educational Attainment in ZIP Code 73750 (Kingfisher, OK)](educational-attainment-73750.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73750>
+- [Educational Attainment in ZIP Code 73754 (Lahoma, OK): 18.4% Hold a Bachelor's](educational-attainment-73754.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73754>
+- [Educational Attainment in ZIP Code 73759 (Medford, OK)](educational-attainment-73759.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73759>
+- [Educational Attainment in ZIP Code 73801 (Woodward, OK)](educational-attainment-73801.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73801>
+- [Educational Attainment in ZIP Code 73857 (Sharon, OK): 21.8% Hold a Bachelor's](educational-attainment-73857.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73857>
+- [Educational Attainment in ZIP Code 73858 (Shattuck, OK)](educational-attainment-73858.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73858>
+- [Educational Attainment in ZIP Code 73860 (Waynoka, OK)](educational-attainment-73860.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73860>
+- [Educational Attainment in ZIP Code 73933 (Boise City, OK)](educational-attainment-73933.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73933>
+- [Educational Attainment in ZIP Code 73939 (Goodwell, OK)](educational-attainment-73939.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73939>
+- [Educational Attainment in ZIP Code 73949 (Texhoma, OK)](educational-attainment-73949.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/73949>
+- [Educational Attainment in ZIP Code 74028 (Depew, OK): 15.7% Hold a Bachelor's](educational-attainment-74028.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74028>
+- [Educational Attainment in ZIP Code 74030 (Drumright, OK)](educational-attainment-74030.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74030>
+- [Educational Attainment in ZIP Code 74039 (Kellyville, OK)](educational-attainment-74039.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74039>
+- [Educational Attainment in ZIP Code 74044 (Mannford, OK)](educational-attainment-74044.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74044>
+- [Educational Attainment in ZIP Code 74058 (Pawnee, OK): 20.7% Hold a Bachelor's](educational-attainment-74058.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74058>
+- [Educational Attainment in ZIP Code 74072 (S Coffeyville, OK)](educational-attainment-74072.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74072>
+- [Educational Attainment in ZIP Code 74073 (Sperry, OK): 27.4% Hold a Bachelor's](educational-attainment-74073.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74073>
+- [Educational Attainment in ZIP Code 74083 (Wann, OK): 14.5% Hold a Bachelor's](educational-attainment-74083.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74083>
+- [Educational Attainment in ZIP Code 74103 (Tulsa, OK): 24.6% Hold a Bachelor's](educational-attainment-74103.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74103>
+- [Educational Attainment in ZIP Code 74106 (Tulsa, OK): 17.6% Hold a Bachelor's](educational-attainment-74106.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74106>
+- [Educational Attainment in ZIP Code 74119 (Tulsa, OK): 56.4% Hold a Bachelor's](educational-attainment-74119.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74119>
+- [Educational Attainment in ZIP Code 74330 (Adair, OK): 21.0% Hold a Bachelor's](educational-attainment-74330.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74330>
+- [Educational Attainment in ZIP Code 74331 (Afton, OK): 22.1% Hold a Bachelor's](educational-attainment-74331.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74331>
+- [Educational Attainment in ZIP Code 74346 (Jay, OK): 13.9% Hold a Bachelor's](educational-attainment-74346.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74346>
+- [Educational Attainment in ZIP Code 74347 (Kansas, OK): 15.4% Hold a Bachelor's](educational-attainment-74347.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74347>
+- [Educational Attainment in ZIP Code 74350 (Langley, OK)](educational-attainment-74350.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74350>
+- [Educational Attainment in ZIP Code 74366 (Spavinaw, OK)](educational-attainment-74366.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74366>
+- [Educational Attainment in ZIP Code 74421 (Beggs, OK): 20.7% Hold a Bachelor's](educational-attainment-74421.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74421>
+- [Educational Attainment in ZIP Code 74425 (Canadian, OK)](educational-attainment-74425.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74425>
+- [Educational Attainment in ZIP Code 74426 (Checotah, OK)](educational-attainment-74426.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74426>
+- [Educational Attainment in ZIP Code 74434 (Fort Gibson, OK)](educational-attainment-74434.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74434>
+- [Educational Attainment in ZIP Code 74435 (Gore, OK): 18.0% Hold a Bachelor's](educational-attainment-74435.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74435>
+- [Educational Attainment in ZIP Code 74441 (Hulbert, OK)](educational-attainment-74441.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74441>
+- [Educational Attainment in ZIP Code 74442 (Indianola, OK)](educational-attainment-74442.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74442>
+- [Educational Attainment in ZIP Code 74445 (Morris, OK): 24.5% Hold a Bachelor's](educational-attainment-74445.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74445>
+- [Educational Attainment in ZIP Code 74463 (Taft, OK): 1.9% Hold a Bachelor's](educational-attainment-74463.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74463>
+- [Educational Attainment in ZIP Code 74469 (Warner, OK): 11.5% Hold a Bachelor's](educational-attainment-74469.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74469>
+- [Educational Attainment in ZIP Code 74525 (Atoka, OK): 16.3% Hold a Bachelor's](educational-attainment-74525.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74525>
+- [Educational Attainment in ZIP Code 74536 (Clayton, OK)](educational-attainment-74536.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74536>
+- [Educational Attainment in ZIP Code 74547 (Hartshorne, OK)](educational-attainment-74547.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74547>
+- [Educational Attainment in ZIP Code 74554 (Krebs, OK): 12.7% Hold a Bachelor's](educational-attainment-74554.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74554>
+- [Educational Attainment in ZIP Code 74561 (Quinton, OK)](educational-attainment-74561.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74561>
+- [Educational Attainment in ZIP Code 74570 (Stuart, OK): 25.2% Hold a Bachelor's](educational-attainment-74570.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74570>
+- [Educational Attainment in ZIP Code 74572 (Tupelo, OK): 10.4% Hold a Bachelor's](educational-attainment-74572.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74572>
+- [Educational Attainment in ZIP Code 74631 (Blackwell, OK)](educational-attainment-74631.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74631>
+- [Educational Attainment in ZIP Code 74647 (Newkirk, OK)](educational-attainment-74647.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74647>
+- [Educational Attainment in ZIP Code 74652 (Shidler, OK)](educational-attainment-74652.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74652>
+- [Educational Attainment in ZIP Code 74653 (Tonkawa, OK)](educational-attainment-74653.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74653>
+- [Educational Attainment in ZIP Code 74728 (Broken Bow, OK)](educational-attainment-74728.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74728>
+- [Educational Attainment in ZIP Code 74734 (Eagletown, OK)](educational-attainment-74734.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74734>
+- [Educational Attainment in ZIP Code 74741 (Hendrix, OK)](educational-attainment-74741.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74741>
+- [Educational Attainment in ZIP Code 74764 (Valliant, OK)](educational-attainment-74764.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74764>
+- [Educational Attainment in ZIP Code 74832 (Carney, OK): 15.4% Hold a Bachelor's](educational-attainment-74832.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74832>
+- [Educational Attainment in ZIP Code 74851 (Mcloud, OK): 13.8% Hold a Bachelor's](educational-attainment-74851.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74851>
+- [Educational Attainment in ZIP Code 74852 (Macomb, OK): 13.1% Hold a Bachelor's](educational-attainment-74852.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74852>
+- [Educational Attainment in ZIP Code 74855 (Meeker, OK): 19.3% Hold a Bachelor's](educational-attainment-74855.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74855>
+- [Educational Attainment in ZIP Code 74856 (Mill Creek, OK)](educational-attainment-74856.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74856>
+- [Educational Attainment in ZIP Code 74860 (Paden, OK): 17.1% Hold a Bachelor's](educational-attainment-74860.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74860>
+- [Educational Attainment in ZIP Code 74865 (Roff, OK): 22.4% Hold a Bachelor's](educational-attainment-74865.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74865>
+- [Educational Attainment in ZIP Code 74875 (Tryon, OK): 15.7% Hold a Bachelor's](educational-attainment-74875.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74875>
+- [Educational Attainment in ZIP Code 74880 (Weleetka, OK)](educational-attainment-74880.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74880>
+- [Educational Attainment in ZIP Code 74883 (Wetumka, OK)](educational-attainment-74883.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74883>
+- [Educational Attainment in ZIP Code 74931 (Bunch, OK): 13.0% Hold a Bachelor's](educational-attainment-74931.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74931>
+- [Educational Attainment in ZIP Code 74932 (Cameron, OK)](educational-attainment-74932.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74932>
+- [Educational Attainment in ZIP Code 74937 (Heavener, OK)](educational-attainment-74937.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74937>
+- [Educational Attainment in ZIP Code 74939 (Hodgen, OK): 1.5% Hold a Bachelor's](educational-attainment-74939.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74939>
+- [Educational Attainment in ZIP Code 74951 (Panama, OK): 6.8% Hold a Bachelor's](educational-attainment-74951.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74951>
+- [Educational Attainment in ZIP Code 74955 (Sallisaw, OK)](educational-attainment-74955.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74955>
+- [Educational Attainment in ZIP Code 74959 (Spiro, OK): 12.0% Hold a Bachelor's](educational-attainment-74959.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74959>
+- [Educational Attainment in ZIP Code 74962 (Vian, OK): 19.2% Hold a Bachelor's](educational-attainment-74962.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74962>
+- [Educational Attainment in ZIP Code 74964 (Watts, OK): 13.5% Hold a Bachelor's](educational-attainment-74964.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74964>
+- [Educational Attainment in ZIP Code 74965 (Westville, OK)](educational-attainment-74965.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/74965>
+- [Educational Attainment in ZIP Code 75009 (Celina, TX): 63.4% Hold a Bachelor's](educational-attainment-75009.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75009>
+- [Educational Attainment in ZIP Code 75019 (Coppell, TX)](educational-attainment-75019.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75019>
+- [Educational Attainment in ZIP Code 75024 (Plano, TX): 72.3% Hold a Bachelor's](educational-attainment-75024.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75024>
+- [Educational Attainment in ZIP Code 75028 (Flower Mound, TX)](educational-attainment-75028.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75028>
+- [Educational Attainment in ZIP Code 75032 (Rockwall, TX)](educational-attainment-75032.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75032>
+- [Educational Attainment in ZIP Code 75041 (Garland, TX)](educational-attainment-75041.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75041>
+- [Educational Attainment in ZIP Code 75044 (Garland, TX)](educational-attainment-75044.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75044>
+- [Educational Attainment in ZIP Code 75050 (Grand Prairie, TX)](educational-attainment-75050.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75050>
+- [Educational Attainment in ZIP Code 75054 (Grand Prairie, TX)](educational-attainment-75054.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75054>
+- [Educational Attainment in ZIP Code 75060 (Irving, TX): 18.7% Hold a Bachelor's](educational-attainment-75060.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75060>
+- [Educational Attainment in ZIP Code 75063 (Irving, TX): 75.1% Hold a Bachelor's](educational-attainment-75063.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75063>
+- [Educational Attainment in ZIP Code 75072 (Mckinney, TX)](educational-attainment-75072.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75072>
+- [Educational Attainment in ZIP Code 75076 (Pottsboro, TX)](educational-attainment-75076.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75076>
+- [Educational Attainment in ZIP Code 75080 (Richardson, TX)](educational-attainment-75080.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75080>
+- [Educational Attainment in ZIP Code 75090 (Sherman, TX)](educational-attainment-75090.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75090>
+- [Educational Attainment in ZIP Code 75092 (Sherman, TX)](educational-attainment-75092.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75092>
+- [Educational Attainment in ZIP Code 75102 (Barry, TX): 15.8% Hold a Bachelor's](educational-attainment-75102.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75102>
+- [Educational Attainment in ZIP Code 75104 (Cedar Hill, TX)](educational-attainment-75104.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75104>
+- [Educational Attainment in ZIP Code 75109 (Corsicana, TX)](educational-attainment-75109.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75109>
+- [Educational Attainment in ZIP Code 75115 (Desoto, TX): 30.1% Hold a Bachelor's](educational-attainment-75115.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75115>
+- [Educational Attainment in ZIP Code 75116 (Duncanville, TX)](educational-attainment-75116.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75116>
+- [Educational Attainment in ZIP Code 75137 (Duncanville, TX)](educational-attainment-75137.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75137>
+- [Educational Attainment in ZIP Code 75142 (Kaufman, TX)](educational-attainment-75142.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75142>
+- [Educational Attainment in ZIP Code 75148 (Malakoff, TX)](educational-attainment-75148.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75148>
+- [Educational Attainment in ZIP Code 75154 (Red Oak, TX)](educational-attainment-75154.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75154>
+- [Educational Attainment in ZIP Code 75158 (Scurry, TX): 21.4% Hold a Bachelor's](educational-attainment-75158.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75158>
+- [Educational Attainment in ZIP Code 75159 (Seagoville, TX)](educational-attainment-75159.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75159>
+- [Educational Attainment in ZIP Code 75160 (Terrell, TX)](educational-attainment-75160.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75160>
+- [Educational Attainment in ZIP Code 75161 (Terrell, TX)](educational-attainment-75161.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75161>
+- [Educational Attainment in ZIP Code 75164 (Josephine, TX)](educational-attainment-75164.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75164>
+- [Educational Attainment in ZIP Code 75172 (Wilmer, TX): 16.2% Hold a Bachelor's](educational-attainment-75172.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75172>
+- [Educational Attainment in ZIP Code 75203 (Dallas, TX): 20.2% Hold a Bachelor's](educational-attainment-75203.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75203>
+- [Educational Attainment in ZIP Code 75204 (Dallas, TX): 70.9% Hold a Bachelor's](educational-attainment-75204.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75204>
+- [Educational Attainment in ZIP Code 75205 (Dallas, TX): 86.8% Hold a Bachelor's](educational-attainment-75205.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75205>
+- [Educational Attainment in ZIP Code 75223 (Dallas, TX): 23.9% Hold a Bachelor's](educational-attainment-75223.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75223>
+- [Educational Attainment in ZIP Code 75225 (Dallas, TX): 85.4% Hold a Bachelor's](educational-attainment-75225.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75225>
+- [Educational Attainment in ZIP Code 75226 (Dallas, TX): 47.0% Hold a Bachelor's](educational-attainment-75226.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75226>
+- [Educational Attainment in ZIP Code 75233 (Dallas, TX): 22.7% Hold a Bachelor's](educational-attainment-75233.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75233>
+- [Educational Attainment in ZIP Code 75241 (Dallas, TX): 12.3% Hold a Bachelor's](educational-attainment-75241.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75241>
+- [Educational Attainment in ZIP Code 75416 (Blossom, TX)](educational-attainment-75416.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75416>
+- [Educational Attainment in ZIP Code 75423 (Celeste, TX)](educational-attainment-75423.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75423>
+- [Educational Attainment in ZIP Code 75428 (Commerce, TX)](educational-attainment-75428.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75428>
+- [Educational Attainment in ZIP Code 75431 (Como, TX): 6.8% Hold a Bachelor's](educational-attainment-75431.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75431>
+- [Educational Attainment in ZIP Code 75436 (Detroit, TX)](educational-attainment-75436.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75436>
+- [Educational Attainment in ZIP Code 75439 (Ector, TX): 16.1% Hold a Bachelor's](educational-attainment-75439.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75439>
+- [Educational Attainment in ZIP Code 75449 (Ladonia, TX)](educational-attainment-75449.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75449>
+- [Educational Attainment in ZIP Code 75453 (Lone Oak, TX)](educational-attainment-75453.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75453>
+- [Educational Attainment in ZIP Code 75454 (Melissa, TX)](educational-attainment-75454.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75454>
+- [Educational Attainment in ZIP Code 75457 (Mount Vernon, TX)](educational-attainment-75457.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75457>
+- [Educational Attainment in ZIP Code 75472 (Point, TX): 22.5% Hold a Bachelor's](educational-attainment-75472.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75472>
+- [Educational Attainment in ZIP Code 75488 (Telephone, TX)](educational-attainment-75488.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75488>
+- [Educational Attainment in ZIP Code 75489 (Tom Bean, TX)](educational-attainment-75489.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75489>
+- [Educational Attainment in ZIP Code 75491 (Whitewright, TX)](educational-attainment-75491.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75491>
+- [Educational Attainment in ZIP Code 75496 (Wolfe City, TX)](educational-attainment-75496.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75496>
+- [Educational Attainment in ZIP Code 75497 (Yantis, TX): 21.4% Hold a Bachelor's](educational-attainment-75497.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75497>
+- [Educational Attainment in ZIP Code 75560 (Douglassville, TX)](educational-attainment-75560.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75560>
+- [Educational Attainment in ZIP Code 75561 (Hooks, TX): 19.2% Hold a Bachelor's](educational-attainment-75561.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75561>
+- [Educational Attainment in ZIP Code 75569 (Nash, TX): 20.3% Hold a Bachelor's](educational-attainment-75569.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75569>
+- [Educational Attainment in ZIP Code 75574 (Simms, TX): 16.7% Hold a Bachelor's](educational-attainment-75574.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75574>
+- [Educational Attainment in ZIP Code 75605 (Longview, TX)](educational-attainment-75605.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75605>
+- [Educational Attainment in ZIP Code 75631 (Beckville, TX)](educational-attainment-75631.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75631>
+- [Educational Attainment in ZIP Code 75638 (Daingerfield, TX)](educational-attainment-75638.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75638>
+- [Educational Attainment in ZIP Code 75644 (Gilmer, TX): 18.6% Hold a Bachelor's](educational-attainment-75644.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75644>
+- [Educational Attainment in ZIP Code 75645 (Gilmer, TX): 15.6% Hold a Bachelor's](educational-attainment-75645.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75645>
+- [Educational Attainment in ZIP Code 75647 (Gladewater, TX)](educational-attainment-75647.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75647>
+- [Educational Attainment in ZIP Code 75651 (Harleton, TX)](educational-attainment-75651.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75651>
+- [Educational Attainment in ZIP Code 75656 (Hughes Springs, TX)](educational-attainment-75656.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75656>
+- [Educational Attainment in ZIP Code 75662 (Kilgore, TX)](educational-attainment-75662.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75662>
+- [Educational Attainment in ZIP Code 75667 (Laneville, TX)](educational-attainment-75667.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75667>
+- [Educational Attainment in ZIP Code 75668 (Lone Star, TX)](educational-attainment-75668.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75668>
+- [Educational Attainment in ZIP Code 75670 (Marshall, TX)](educational-attainment-75670.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75670>
+- [Educational Attainment in ZIP Code 75672 (Marshall, TX)](educational-attainment-75672.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75672>
+- [Educational Attainment in ZIP Code 75686 (Pittsburg, TX)](educational-attainment-75686.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75686>
+- [Educational Attainment in ZIP Code 75701 (Tyler, TX): 30.5% Hold a Bachelor's](educational-attainment-75701.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75701>
+- [Educational Attainment in ZIP Code 75705 (Tyler, TX): 4.8% Hold a Bachelor's](educational-attainment-75705.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75705>
+- [Educational Attainment in ZIP Code 75709 (Tyler, TX): 30.4% Hold a Bachelor's](educational-attainment-75709.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75709>
+- [Educational Attainment in ZIP Code 75755 (Big Sandy, TX)](educational-attainment-75755.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75755>
+- [Educational Attainment in ZIP Code 75758 (Chandler, TX)](educational-attainment-75758.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75758>
+- [Educational Attainment in ZIP Code 75765 (Hawkins, TX)](educational-attainment-75765.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75765>
+- [Educational Attainment in ZIP Code 75766 (Jacksonville, TX)](educational-attainment-75766.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75766>
+- [Educational Attainment in ZIP Code 75770 (Larue, TX): 23.8% Hold a Bachelor's](educational-attainment-75770.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75770>
+- [Educational Attainment in ZIP Code 75773 (Mineola, TX)](educational-attainment-75773.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75773>
+- [Educational Attainment in ZIP Code 75778 (Murchison, TX)](educational-attainment-75778.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75778>
+- [Educational Attainment in ZIP Code 75790 (Van, TX): 28.2% Hold a Bachelor's](educational-attainment-75790.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75790>
+- [Educational Attainment in ZIP Code 75801 (Palestine, TX)](educational-attainment-75801.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75801>
+- [Educational Attainment in ZIP Code 75840 (Fairfield, TX)](educational-attainment-75840.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75840>
+- [Educational Attainment in ZIP Code 75845 (Groveton, TX)](educational-attainment-75845.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75845>
+- [Educational Attainment in ZIP Code 75846 (Jewett, TX): 20.8% Hold a Bachelor's](educational-attainment-75846.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75846>
+- [Educational Attainment in ZIP Code 75850 (Leona, TX): 16.3% Hold a Bachelor's](educational-attainment-75850.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75850>
+- [Educational Attainment in ZIP Code 75852 (Midway, TX): 9.5% Hold a Bachelor's](educational-attainment-75852.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75852>
+- [Educational Attainment in ZIP Code 75853 (Montalba, TX)](educational-attainment-75853.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75853>
+- [Educational Attainment in ZIP Code 75884 (Tennessee Colony, TX)](educational-attainment-75884.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75884>
+- [Educational Attainment in ZIP Code 75926 (Apple Springs, TX)](educational-attainment-75926.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75926>
+- [Educational Attainment in ZIP Code 75928 (Bon Wier, TX)](educational-attainment-75928.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75928>
+- [Educational Attainment in ZIP Code 75930 (Bronson, TX)](educational-attainment-75930.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75930>
+- [Educational Attainment in ZIP Code 75932 (Burkeville, TX)](educational-attainment-75932.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75932>
+- [Educational Attainment in ZIP Code 75935 (Center, TX): 15.6% Hold a Bachelor's](educational-attainment-75935.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75935>
+- [Educational Attainment in ZIP Code 75937 (Chireno, TX)](educational-attainment-75937.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75937>
+- [Educational Attainment in ZIP Code 75938 (Colmesneil, TX)](educational-attainment-75938.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75938>
+- [Educational Attainment in ZIP Code 75941 (Diboll, TX): 15.8% Hold a Bachelor's](educational-attainment-75941.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75941>
+- [Educational Attainment in ZIP Code 75944 (Etoile, TX): 13.6% Hold a Bachelor's](educational-attainment-75944.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75944>
+- [Educational Attainment in ZIP Code 75951 (Jasper, TX): 14.5% Hold a Bachelor's](educational-attainment-75951.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75951>
+- [Educational Attainment in ZIP Code 75954 (Joaquin, TX)](educational-attainment-75954.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75954>
+- [Educational Attainment in ZIP Code 75959 (Milam, TX): 12.6% Hold a Bachelor's](educational-attainment-75959.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75959>
+- [Educational Attainment in ZIP Code 75961 (Nacogdoches, TX)](educational-attainment-75961.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75961>
+- [Educational Attainment in ZIP Code 75966 (Newton, TX): 7.7% Hold a Bachelor's](educational-attainment-75966.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75966>
+- [Educational Attainment in ZIP Code 75968 (Pineland, TX)](educational-attainment-75968.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75968>
+- [Educational Attainment in ZIP Code 75972 (San Augustine, TX)](educational-attainment-75972.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75972>
+- [Educational Attainment in ZIP Code 75973 (Shelbyville, TX)](educational-attainment-75973.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75973>
+- [Educational Attainment in ZIP Code 75974 (Tenaha, TX): 14.1% Hold a Bachelor's](educational-attainment-75974.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75974>
+- [Educational Attainment in ZIP Code 75979 (Woodville, TX)](educational-attainment-75979.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/75979>
+- [Educational Attainment in ZIP Code 76001 (Arlington, TX)](educational-attainment-76001.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76001>
+- [Educational Attainment in ZIP Code 76009 (Alvarado, TX)](educational-attainment-76009.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76009>
+- [Educational Attainment in ZIP Code 76010 (Arlington, TX)](educational-attainment-76010.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76010>
+- [Educational Attainment in ZIP Code 76012 (Arlington, TX)](educational-attainment-76012.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76012>
+- [Educational Attainment in ZIP Code 76017 (Arlington, TX)](educational-attainment-76017.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76017>
+- [Educational Attainment in ZIP Code 76022 (Bedford, TX)](educational-attainment-76022.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76022>
+- [Educational Attainment in ZIP Code 76033 (Cleburne, TX)](educational-attainment-76033.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76033>
+- [Educational Attainment in ZIP Code 76041 (Forreston, TX)](educational-attainment-76041.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76041>
+- [Educational Attainment in ZIP Code 76043 (Glen Rose, TX)](educational-attainment-76043.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76043>
+- [Educational Attainment in ZIP Code 76048 (Granbury, TX)](educational-attainment-76048.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76048>
+- [Educational Attainment in ZIP Code 76058 (Joshua, TX): 21.0% Hold a Bachelor's](educational-attainment-76058.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76058>
+- [Educational Attainment in ZIP Code 76059 (Keene, TX): 24.8% Hold a Bachelor's](educational-attainment-76059.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76059>
+- [Educational Attainment in ZIP Code 76064 (Maypearl, TX)](educational-attainment-76064.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76064>
+- [Educational Attainment in ZIP Code 76070 (Nemo, TX): 13.9% Hold a Bachelor's](educational-attainment-76070.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76070>
+- [Educational Attainment in ZIP Code 76077 (Rainbow, TX)](educational-attainment-76077.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76077>
+- [Educational Attainment in ZIP Code 76092 (Southlake, TX)](educational-attainment-76092.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76092>
+- [Educational Attainment in ZIP Code 76106 (Fort Worth, TX)](educational-attainment-76106.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76106>
+- [Educational Attainment in ZIP Code 76110 (Fort Worth, TX)](educational-attainment-76110.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76110>
+- [Educational Attainment in ZIP Code 76111 (Fort Worth, TX)](educational-attainment-76111.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76111>
+- [Educational Attainment in ZIP Code 76115 (Fort Worth, TX)](educational-attainment-76115.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76115>
+- [Educational Attainment in ZIP Code 76118 (Fort Worth, TX)](educational-attainment-76118.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76118>
+- [Educational Attainment in ZIP Code 76119 (Fort Worth, TX)](educational-attainment-76119.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76119>
+- [Educational Attainment in ZIP Code 76123 (Fort Worth, TX)](educational-attainment-76123.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76123>
+- [Educational Attainment in ZIP Code 76127 (Naval Air Station Jrb, TX)](educational-attainment-76127.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76127>
+- [Educational Attainment in ZIP Code 76135 (Fort Worth, TX)](educational-attainment-76135.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76135>
+- [Educational Attainment in ZIP Code 76140 (Fort Worth, TX)](educational-attainment-76140.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76140>
+- [Educational Attainment in ZIP Code 76155 (Fort Worth, TX)](educational-attainment-76155.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76155>
+- [Educational Attainment in ZIP Code 76177 (Fort Worth, TX)](educational-attainment-76177.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76177>
+- [Educational Attainment in ZIP Code 76182 (North Richland Hills, TX)](educational-attainment-76182.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76182>
+- [Educational Attainment in ZIP Code 76207 (Denton, TX): 45.7% Hold a Bachelor's](educational-attainment-76207.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76207>
+- [Educational Attainment in ZIP Code 76210 (Denton, TX): 43.5% Hold a Bachelor's](educational-attainment-76210.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76210>
+- [Educational Attainment in ZIP Code 76225 (Alvord, TX): 26.6% Hold a Bachelor's](educational-attainment-76225.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76225>
+- [Educational Attainment in ZIP Code 76230 (Bowie, TX): 17.2% Hold a Bachelor's](educational-attainment-76230.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76230>
+- [Educational Attainment in ZIP Code 76248 (Keller, TX): 60.2% Hold a Bachelor's](educational-attainment-76248.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76248>
+- [Educational Attainment in ZIP Code 76255 (Nocona, TX): 19.9% Hold a Bachelor's](educational-attainment-76255.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76255>
+- [Educational Attainment in ZIP Code 76258 (Pilot Point, TX)](educational-attainment-76258.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76258>
+- [Educational Attainment in ZIP Code 76262 (Roanoke, TX)](educational-attainment-76262.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76262>
+- [Educational Attainment in ZIP Code 76302 (Wichita Falls, TX)](educational-attainment-76302.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76302>
+- [Educational Attainment in ZIP Code 76309 (Wichita Falls, TX)](educational-attainment-76309.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76309>
+- [Educational Attainment in ZIP Code 76351 (Archer City, TX)](educational-attainment-76351.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76351>
+- [Educational Attainment in ZIP Code 76371 (Munday, TX): 11.6% Hold a Bachelor's](educational-attainment-76371.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76371>
+- [Educational Attainment in ZIP Code 76380 (Seymour, TX)](educational-attainment-76380.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76380>
+- [Educational Attainment in ZIP Code 76384 (Vernon, TX): 16.7% Hold a Bachelor's](educational-attainment-76384.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76384>
+- [Educational Attainment in ZIP Code 76401 (Stephenville, TX)](educational-attainment-76401.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76401>
+- [Educational Attainment in ZIP Code 76431 (Chico, TX): 19.3% Hold a Bachelor's](educational-attainment-76431.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76431>
+- [Educational Attainment in ZIP Code 76432 (Blanket, TX)](educational-attainment-76432.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76432>
+- [Educational Attainment in ZIP Code 76433 (Bluff Dale, TX)](educational-attainment-76433.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76433>
+- [Educational Attainment in ZIP Code 76437 (Cisco, TX): 21.5% Hold a Bachelor's](educational-attainment-76437.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76437>
+- [Educational Attainment in ZIP Code 76454 (Gorman, TX): 14.0% Hold a Bachelor's](educational-attainment-76454.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76454>
+- [Educational Attainment in ZIP Code 76455 (Gustine, TX)](educational-attainment-76455.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76455>
+- [Educational Attainment in ZIP Code 76462 (Lipan, TX): 39.6% Hold a Bachelor's](educational-attainment-76462.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76462>
+- [Educational Attainment in ZIP Code 76471 (Rising Star, TX)](educational-attainment-76471.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76471>
+- [Educational Attainment in ZIP Code 76472 (Santo, TX): 31.7% Hold a Bachelor's](educational-attainment-76472.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76472>
+- [Educational Attainment in ZIP Code 76475 (Strawn, TX): 25.5% Hold a Bachelor's](educational-attainment-76475.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76475>
+- [Educational Attainment in ZIP Code 76483 (Throckmorton, TX)](educational-attainment-76483.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76483>
+- [Educational Attainment in ZIP Code 76484 (Palo Pinto, TX)](educational-attainment-76484.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76484>
+- [Educational Attainment in ZIP Code 76520 (Cameron, TX)](educational-attainment-76520.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76520>
+- [Educational Attainment in ZIP Code 76525 (Evant, TX): 35.4% Hold a Bachelor's](educational-attainment-76525.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76525>
+- [Educational Attainment in ZIP Code 76531 (Hamilton, TX)](educational-attainment-76531.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76531>
+- [Educational Attainment in ZIP Code 76539 (Kempner, TX)](educational-attainment-76539.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76539>
+- [Educational Attainment in ZIP Code 76542 (Killeen, TX)](educational-attainment-76542.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76542>
+- [Educational Attainment in ZIP Code 76544 (Fort Hood, TX)](educational-attainment-76544.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76544>
+- [Educational Attainment in ZIP Code 76550 (Lampasas, TX)](educational-attainment-76550.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76550>
+- [Educational Attainment in ZIP Code 76557 (Moody, TX): 24.8% Hold a Bachelor's](educational-attainment-76557.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76557>
+- [Educational Attainment in ZIP Code 76561 (Oglesby, TX)](educational-attainment-76561.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76561>
+- [Educational Attainment in ZIP Code 76574 (Taylor, TX): 22.2% Hold a Bachelor's](educational-attainment-76574.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76574>
+- [Educational Attainment in ZIP Code 76599 (Gatesville, TX)](educational-attainment-76599.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76599>
+- [Educational Attainment in ZIP Code 76636 (Covington, TX)](educational-attainment-76636.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76636>
+- [Educational Attainment in ZIP Code 76638 (Crawford, TX)](educational-attainment-76638.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76638>
+- [Educational Attainment in ZIP Code 76639 (Dawson, TX): 15.8% Hold a Bachelor's](educational-attainment-76639.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76639>
+- [Educational Attainment in ZIP Code 76640 (Elm Mott, TX)](educational-attainment-76640.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76640>
+- [Educational Attainment in ZIP Code 76641 (Frost, TX): 14.7% Hold a Bachelor's](educational-attainment-76641.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76641>
+- [Educational Attainment in ZIP Code 76645 (Hillsboro, TX)](educational-attainment-76645.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76645>
+- [Educational Attainment in ZIP Code 76653 (Kosse, TX): 15.0% Hold a Bachelor's](educational-attainment-76653.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76653>
+- [Educational Attainment in ZIP Code 76661 (Marlin, TX): 13.5% Hold a Bachelor's](educational-attainment-76661.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76661>
+- [Educational Attainment in ZIP Code 76670 (Milford, TX)](educational-attainment-76670.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76670>
+- [Educational Attainment in ZIP Code 76673 (Mount Calm, TX)](educational-attainment-76673.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76673>
+- [Educational Attainment in ZIP Code 76689 (Valley Mills, TX)](educational-attainment-76689.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76689>
+- [Educational Attainment in ZIP Code 76690 (Walnut Springs, TX)](educational-attainment-76690.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76690>
+- [Educational Attainment in ZIP Code 76701 (Waco, TX): 35.5% Hold a Bachelor's](educational-attainment-76701.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76701>
+- [Educational Attainment in ZIP Code 76707 (Waco, TX): 15.4% Hold a Bachelor's](educational-attainment-76707.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76707>
+- [Educational Attainment in ZIP Code 76708 (Waco, TX): 22.7% Hold a Bachelor's](educational-attainment-76708.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76708>
+- [Educational Attainment in ZIP Code 76711 (Waco, TX): 15.9% Hold a Bachelor's](educational-attainment-76711.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76711>
+- [Educational Attainment in ZIP Code 76823 (Bangs, TX): 24.4% Hold a Bachelor's](educational-attainment-76823.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76823>
+- [Educational Attainment in ZIP Code 76825 (Brady, TX): 23.5% Hold a Bachelor's](educational-attainment-76825.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76825>
+- [Educational Attainment in ZIP Code 76827 (Brookesmith, TX)](educational-attainment-76827.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76827>
+- [Educational Attainment in ZIP Code 76856 (Mason, TX): 41.2% Hold a Bachelor's](educational-attainment-76856.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76856>
+- [Educational Attainment in ZIP Code 76877 (San Saba, TX)](educational-attainment-76877.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76877>
+- [Educational Attainment in ZIP Code 76903 (San Angelo, TX)](educational-attainment-76903.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76903>
+- [Educational Attainment in ZIP Code 76932 (Big Lake, TX)](educational-attainment-76932.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76932>
+- [Educational Attainment in ZIP Code 76934 (Carlsbad, TX)](educational-attainment-76934.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76934>
+- [Educational Attainment in ZIP Code 76945 (Robert Lee, TX)](educational-attainment-76945.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/76945>
+- [Educational Attainment in ZIP Code 77003 (Houston, TX)](educational-attainment-77003.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77003>
+- [Educational Attainment in ZIP Code 77004 (Houston, TX)](educational-attainment-77004.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77004>
+- [Educational Attainment in ZIP Code 77007 (Houston, TX)](educational-attainment-77007.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77007>
+- [Educational Attainment in ZIP Code 77009 (Houston, TX)](educational-attainment-77009.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77009>
+- [Educational Attainment in ZIP Code 77010 (Houston, TX)](educational-attainment-77010.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77010>
+- [Educational Attainment in ZIP Code 77011 (Houston, TX): 9.8% Hold a Bachelor's](educational-attainment-77011.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77011>
+- [Educational Attainment in ZIP Code 77012 (Houston, TX): 8.7% Hold a Bachelor's](educational-attainment-77012.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77012>
+- [Educational Attainment in ZIP Code 77016 (Houston, TX)](educational-attainment-77016.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77016>
+- [Educational Attainment in ZIP Code 77019 (Houston, TX)](educational-attainment-77019.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77019>
+- [Educational Attainment in ZIP Code 77021 (Houston, TX)](educational-attainment-77021.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77021>
+- [Educational Attainment in ZIP Code 77023 (Houston, TX)](educational-attainment-77023.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77023>
+- [Educational Attainment in ZIP Code 77024 (Houston, TX)](educational-attainment-77024.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77024>
+- [Educational Attainment in ZIP Code 77025 (Houston, TX)](educational-attainment-77025.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77025>
+- [Educational Attainment in ZIP Code 77028 (Houston, TX): 7.5% Hold a Bachelor's](educational-attainment-77028.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77028>
+- [Educational Attainment in ZIP Code 77034 (Houston, TX)](educational-attainment-77034.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77034>
+- [Educational Attainment in ZIP Code 77035 (Houston, TX)](educational-attainment-77035.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77035>
+- [Educational Attainment in ZIP Code 77037 (Houston, TX): 8.0% Hold a Bachelor's](educational-attainment-77037.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77037>
+- [Educational Attainment in ZIP Code 77039 (Houston, TX): 8.0% Hold a Bachelor's](educational-attainment-77039.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77039>
+- [Educational Attainment in ZIP Code 77042 (Houston, TX)](educational-attainment-77042.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77042>
+- [Educational Attainment in ZIP Code 77043 (Houston, TX)](educational-attainment-77043.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77043>
+- [Educational Attainment in ZIP Code 77049 (Houston, TX)](educational-attainment-77049.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77049>
+- [Educational Attainment in ZIP Code 77058 (Houston, TX)](educational-attainment-77058.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77058>
+- [Educational Attainment in ZIP Code 77061 (Houston, TX)](educational-attainment-77061.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77061>
+- [Educational Attainment in ZIP Code 77062 (Houston, TX)](educational-attainment-77062.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77062>
+- [Educational Attainment in ZIP Code 77065 (Houston, TX)](educational-attainment-77065.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77065>
+- [Educational Attainment in ZIP Code 77067 (Houston, TX)](educational-attainment-77067.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77067>
+- [Educational Attainment in ZIP Code 77069 (Houston, TX)](educational-attainment-77069.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77069>
+- [Educational Attainment in ZIP Code 77073 (Houston, TX)](educational-attainment-77073.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77073>
+- [Educational Attainment in ZIP Code 77074 (Houston, TX)](educational-attainment-77074.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77074>
+- [Educational Attainment in ZIP Code 77076 (Houston, TX): 6.4% Hold a Bachelor's](educational-attainment-77076.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77076>
+- [Educational Attainment in ZIP Code 77081 (Houston, TX)](educational-attainment-77081.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77081>
+- [Educational Attainment in ZIP Code 77085 (Houston, TX)](educational-attainment-77085.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77085>
+- [Educational Attainment in ZIP Code 77087 (Houston, TX)](educational-attainment-77087.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77087>
+- [Educational Attainment in ZIP Code 77090 (Houston, TX)](educational-attainment-77090.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77090>
+- [Educational Attainment in ZIP Code 77093 (Houston, TX): 6.6% Hold a Bachelor's](educational-attainment-77093.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77093>
+- [Educational Attainment in ZIP Code 77098 (Houston, TX)](educational-attainment-77098.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77098>
+- [Educational Attainment in ZIP Code 77303 (Conroe, TX): 17.1% Hold a Bachelor's](educational-attainment-77303.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77303>
+- [Educational Attainment in ZIP Code 77318 (Willis, TX): 29.0% Hold a Bachelor's](educational-attainment-77318.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77318>
+- [Educational Attainment in ZIP Code 77320 (Huntsville, TX)](educational-attainment-77320.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77320>
+- [Educational Attainment in ZIP Code 77338 (Humble, TX): 21.2% Hold a Bachelor's](educational-attainment-77338.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77338>
+- [Educational Attainment in ZIP Code 77339 (Kingwood, TX)](educational-attainment-77339.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77339>
+- [Educational Attainment in ZIP Code 77340 (Huntsville, TX)](educational-attainment-77340.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77340>
+- [Educational Attainment in ZIP Code 77362 (Pinehurst, TX)](educational-attainment-77362.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77362>
+- [Educational Attainment in ZIP Code 77365 (Porter, TX): 25.7% Hold a Bachelor's](educational-attainment-77365.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77365>
+- [Educational Attainment in ZIP Code 77372 (Splendora, TX)](educational-attainment-77372.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77372>
+- [Educational Attainment in ZIP Code 77377 (Tomball, TX)](educational-attainment-77377.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77377>
+- [Educational Attainment in ZIP Code 77385 (Conroe, TX): 41.9% Hold a Bachelor's](educational-attainment-77385.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77385>
+- [Educational Attainment in ZIP Code 77401 (Bellaire, TX)](educational-attainment-77401.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77401>
+- [Educational Attainment in ZIP Code 77418 (Bellville, TX)](educational-attainment-77418.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77418>
+- [Educational Attainment in ZIP Code 77426 (Chappell Hill, TX)](educational-attainment-77426.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77426>
+- [Educational Attainment in ZIP Code 77435 (East Bernard, TX)](educational-attainment-77435.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77435>
+- [Educational Attainment in ZIP Code 77437 (El Campo, TX)](educational-attainment-77437.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77437>
+- [Educational Attainment in ZIP Code 77456 (Markham, TX)](educational-attainment-77456.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77456>
+- [Educational Attainment in ZIP Code 77465 (Palacios, TX)](educational-attainment-77465.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77465>
+- [Educational Attainment in ZIP Code 77474 (Sealy, TX): 19.2% Hold a Bachelor's](educational-attainment-77474.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77474>
+- [Educational Attainment in ZIP Code 77478 (Sugar Land, TX)](educational-attainment-77478.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77478>
+- [Educational Attainment in ZIP Code 77480 (Sweeny, TX): 19.6% Hold a Bachelor's](educational-attainment-77480.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77480>
+- [Educational Attainment in ZIP Code 77485 (Wallis, TX): 13.2% Hold a Bachelor's](educational-attainment-77485.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77485>
+- [Educational Attainment in ZIP Code 77488 (Wharton, TX)](educational-attainment-77488.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77488>
+- [Educational Attainment in ZIP Code 77489 (Missouri City, TX)](educational-attainment-77489.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77489>
+- [Educational Attainment in ZIP Code 77503 (Pasadena, TX)](educational-attainment-77503.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77503>
+- [Educational Attainment in ZIP Code 77504 (Pasadena, TX)](educational-attainment-77504.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77504>
+- [Educational Attainment in ZIP Code 77506 (Pasadena, TX)](educational-attainment-77506.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77506>
+- [Educational Attainment in ZIP Code 77507 (Pasadena, TX)](educational-attainment-77507.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77507>
+- [Educational Attainment in ZIP Code 77518 (Bacliff, TX)](educational-attainment-77518.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77518>
+- [Educational Attainment in ZIP Code 77530 (Channelview, TX)](educational-attainment-77530.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77530>
+- [Educational Attainment in ZIP Code 77538 (Devers, TX): 4.5% Hold a Bachelor's](educational-attainment-77538.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77538>
+- [Educational Attainment in ZIP Code 77547 (Galena Park, TX)](educational-attainment-77547.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77547>
+- [Educational Attainment in ZIP Code 77564 (Hull, TX): 6.7% Hold a Bachelor's](educational-attainment-77564.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77564>
+- [Educational Attainment in ZIP Code 77587 (South Houston, TX)](educational-attainment-77587.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77587>
+- [Educational Attainment in ZIP Code 77598 (Webster, TX)](educational-attainment-77598.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77598>
+- [Educational Attainment in ZIP Code 77612 (Buna, TX): 13.4% Hold a Bachelor's](educational-attainment-77612.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77612>
+- [Educational Attainment in ZIP Code 77616 (Fred, TX): 0.0% Hold a Bachelor's](educational-attainment-77616.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77616>
+- [Educational Attainment in ZIP Code 77619 (Groves, TX): 14.9% Hold a Bachelor's](educational-attainment-77619.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77619>
+- [Educational Attainment in ZIP Code 77630 (Orange, TX): 15.7% Hold a Bachelor's](educational-attainment-77630.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77630>
+- [Educational Attainment in ZIP Code 77651 (Port Neches, TX)](educational-attainment-77651.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77651>
+- [Educational Attainment in ZIP Code 77657 (Lumberton, TX)](educational-attainment-77657.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77657>
+- [Educational Attainment in ZIP Code 77659 (Sour Lake, TX)](educational-attainment-77659.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77659>
+- [Educational Attainment in ZIP Code 77662 (Vidor, TX): 14.6% Hold a Bachelor's](educational-attainment-77662.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77662>
+- [Educational Attainment in ZIP Code 77664 (Warren, TX): 20.9% Hold a Bachelor's](educational-attainment-77664.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77664>
+- [Educational Attainment in ZIP Code 77713 (Beaumont, TX)](educational-attainment-77713.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77713>
+- [Educational Attainment in ZIP Code 77801 (Bryan, TX): 25.7% Hold a Bachelor's](educational-attainment-77801.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77801>
+- [Educational Attainment in ZIP Code 77802 (Bryan, TX): 43.2% Hold a Bachelor's](educational-attainment-77802.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77802>
+- [Educational Attainment in ZIP Code 77803 (Bryan, TX): 11.9% Hold a Bachelor's](educational-attainment-77803.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77803>
+- [Educational Attainment in ZIP Code 77807 (Bryan, TX): 34.3% Hold a Bachelor's](educational-attainment-77807.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77807>
+- [Educational Attainment in ZIP Code 77836 (Caldwell, TX)](educational-attainment-77836.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77836>
+- [Educational Attainment in ZIP Code 77857 (Gause, TX): 27.9% Hold a Bachelor's](educational-attainment-77857.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77857>
+- [Educational Attainment in ZIP Code 77864 (Madisonville, TX)](educational-attainment-77864.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77864>
+- [Educational Attainment in ZIP Code 77873 (Richards, TX)](educational-attainment-77873.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77873>
+- [Educational Attainment in ZIP Code 77951 (Bloomington, TX)](educational-attainment-77951.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77951>
+- [Educational Attainment in ZIP Code 77962 (Ganado, TX): 12.6% Hold a Bachelor's](educational-attainment-77962.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77962>
+- [Educational Attainment in ZIP Code 77964 (Hallettsville, TX)](educational-attainment-77964.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77964>
+- [Educational Attainment in ZIP Code 77983 (Seadrift, TX)](educational-attainment-77983.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77983>
+- [Educational Attainment in ZIP Code 77995 (Yoakum, TX): 13.9% Hold a Bachelor's](educational-attainment-77995.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/77995>
+- [Educational Attainment in ZIP Code 78006 (Boerne, TX): 51.4% Hold a Bachelor's](educational-attainment-78006.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78006>
+- [Educational Attainment in ZIP Code 78010 (Center Point, TX)](educational-attainment-78010.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78010>
+- [Educational Attainment in ZIP Code 78011 (Charlotte, TX)](educational-attainment-78011.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78011>
+- [Educational Attainment in ZIP Code 78015 (Boerne, TX): 62.1% Hold a Bachelor's](educational-attainment-78015.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78015>
+- [Educational Attainment in ZIP Code 78016 (Devine, TX): 22.1% Hold a Bachelor's](educational-attainment-78016.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78016>
+- [Educational Attainment in ZIP Code 78022 (George West, TX)](educational-attainment-78022.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78022>
+- [Educational Attainment in ZIP Code 78024 (Hunt, TX): 42.5% Hold a Bachelor's](educational-attainment-78024.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78024>
+- [Educational Attainment in ZIP Code 78039 (La Coste, TX)](educational-attainment-78039.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78039>
+- [Educational Attainment in ZIP Code 78043 (Laredo, TX): 13.1% Hold a Bachelor's](educational-attainment-78043.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78043>
+- [Educational Attainment in ZIP Code 78059 (Natalia, TX)](educational-attainment-78059.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78059>
+- [Educational Attainment in ZIP Code 78061 (Pearsall, TX)](educational-attainment-78061.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78061>
+- [Educational Attainment in ZIP Code 78063 (Pipe Creek, TX)](educational-attainment-78063.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78063>
+- [Educational Attainment in ZIP Code 78071 (Three Rivers, TX)](educational-attainment-78071.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78071>
+- [Educational Attainment in ZIP Code 78073 (Von Ormy, TX)](educational-attainment-78073.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78073>
+- [Educational Attainment in ZIP Code 78076 (Zapata, TX): 15.5% Hold a Bachelor's](educational-attainment-78076.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78076>
+- [Educational Attainment in ZIP Code 78102 (Beeville, TX)](educational-attainment-78102.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78102>
+- [Educational Attainment in ZIP Code 78119 (Kenedy, TX): 9.6% Hold a Bachelor's](educational-attainment-78119.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78119>
+- [Educational Attainment in ZIP Code 78132 (New Braunfels, TX)](educational-attainment-78132.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78132>
+- [Educational Attainment in ZIP Code 78133 (Canyon Lake, TX)](educational-attainment-78133.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78133>
+- [Educational Attainment in ZIP Code 78151 (Runge, TX): 26.2% Hold a Bachelor's](educational-attainment-78151.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78151>
+- [Educational Attainment in ZIP Code 78163 (Bulverde, TX)](educational-attainment-78163.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78163>
+- [Educational Attainment in ZIP Code 78164 (Yorktown, TX)](educational-attainment-78164.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78164>
+- [Educational Attainment in ZIP Code 78211 (San Antonio, TX)](educational-attainment-78211.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78211>
+- [Educational Attainment in ZIP Code 78212 (San Antonio, TX)](educational-attainment-78212.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78212>
+- [Educational Attainment in ZIP Code 78215 (San Antonio, TX)](educational-attainment-78215.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78215>
+- [Educational Attainment in ZIP Code 78220 (San Antonio, TX)](educational-attainment-78220.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78220>
+- [Educational Attainment in ZIP Code 78221 (San Antonio, TX)](educational-attainment-78221.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78221>
+- [Educational Attainment in ZIP Code 78222 (San Antonio, TX)](educational-attainment-78222.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78222>
+- [Educational Attainment in ZIP Code 78224 (San Antonio, TX)](educational-attainment-78224.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78224>
+- [Educational Attainment in ZIP Code 78225 (San Antonio, TX)](educational-attainment-78225.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78225>
+- [Educational Attainment in ZIP Code 78228 (San Antonio, TX)](educational-attainment-78228.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78228>
+- [Educational Attainment in ZIP Code 78229 (San Antonio, TX)](educational-attainment-78229.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78229>
+- [Educational Attainment in ZIP Code 78232 (San Antonio, TX)](educational-attainment-78232.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78232>
+- [Educational Attainment in ZIP Code 78233 (San Antonio, TX)](educational-attainment-78233.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78233>
+- [Educational Attainment in ZIP Code 78237 (San Antonio, TX)](educational-attainment-78237.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78237>
+- [Educational Attainment in ZIP Code 78238 (San Antonio, TX)](educational-attainment-78238.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78238>
+- [Educational Attainment in ZIP Code 78239 (San Antonio, TX)](educational-attainment-78239.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78239>
+- [Educational Attainment in ZIP Code 78248 (San Antonio, TX)](educational-attainment-78248.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78248>
+- [Educational Attainment in ZIP Code 78252 (San Antonio, TX)](educational-attainment-78252.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78252>
+- [Educational Attainment in ZIP Code 78255 (San Antonio, TX)](educational-attainment-78255.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78255>
+- [Educational Attainment in ZIP Code 78256 (San Antonio, TX)](educational-attainment-78256.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78256>
+- [Educational Attainment in ZIP Code 78359 (Gregory, TX): 5.0% Hold a Bachelor's](educational-attainment-78359.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78359>
+- [Educational Attainment in ZIP Code 78368 (Mathis, TX): 13.7% Hold a Bachelor's](educational-attainment-78368.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78368>
+- [Educational Attainment in ZIP Code 78373 (Port Aransas, TX)](educational-attainment-78373.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78373>
+- [Educational Attainment in ZIP Code 78375 (Premont, TX): 9.8% Hold a Bachelor's](educational-attainment-78375.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78375>
+- [Educational Attainment in ZIP Code 78382 (Rockport, TX)](educational-attainment-78382.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78382>
+- [Educational Attainment in ZIP Code 78383 (Sandia, TX): 46.5% Hold a Bachelor's](educational-attainment-78383.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78383>
+- [Educational Attainment in ZIP Code 78384 (San Diego, TX)](educational-attainment-78384.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78384>
+- [Educational Attainment in ZIP Code 78407 (Corpus Christi, TX)](educational-attainment-78407.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78407>
+- [Educational Attainment in ZIP Code 78409 (Corpus Christi, TX)](educational-attainment-78409.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78409>
+- [Educational Attainment in ZIP Code 78414 (Corpus Christi, TX)](educational-attainment-78414.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78414>
+- [Educational Attainment in ZIP Code 78415 (Corpus Christi, TX)](educational-attainment-78415.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78415>
+- [Educational Attainment in ZIP Code 78417 (Corpus Christi, TX)](educational-attainment-78417.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78417>
+- [Educational Attainment in ZIP Code 78539 (Edinburg, TX)](educational-attainment-78539.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78539>
+- [Educational Attainment in ZIP Code 78541 (Edinburg, TX)](educational-attainment-78541.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78541>
+- [Educational Attainment in ZIP Code 78552 (Harlingen, TX)](educational-attainment-78552.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78552>
+- [Educational Attainment in ZIP Code 78559 (La Feria, TX)](educational-attainment-78559.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78559>
+- [Educational Attainment in ZIP Code 78562 (La Villa, TX)](educational-attainment-78562.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78562>
+- [Educational Attainment in ZIP Code 78570 (Mercedes, TX)](educational-attainment-78570.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78570>
+- [Educational Attainment in ZIP Code 78573 (Mission, TX)](educational-attainment-78573.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78573>
+- [Educational Attainment in ZIP Code 78578 (Port Isabel, TX)](educational-attainment-78578.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78578>
+- [Educational Attainment in ZIP Code 78583 (Rio Hondo, TX)](educational-attainment-78583.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78583>
+- [Educational Attainment in ZIP Code 78589 (San Juan, TX)](educational-attainment-78589.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78589>
+- [Educational Attainment in ZIP Code 78593 (Santa Rosa, TX)](educational-attainment-78593.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78593>
+- [Educational Attainment in ZIP Code 78595 (Sullivan City, TX)](educational-attainment-78595.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78595>
+- [Educational Attainment in ZIP Code 78596 (Weslaco, TX)](educational-attainment-78596.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78596>
+- [Educational Attainment in ZIP Code 78616 (Dale, TX): 11.9% Hold a Bachelor's](educational-attainment-78616.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78616>
+- [Educational Attainment in ZIP Code 78619 (Driftwood, TX)](educational-attainment-78619.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78619>
+- [Educational Attainment in ZIP Code 78620 (Dripping Springs, TX)](educational-attainment-78620.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78620>
+- [Educational Attainment in ZIP Code 78623 (Fischer, TX)](educational-attainment-78623.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78623>
+- [Educational Attainment in ZIP Code 78624 (Fredericksburg, TX)](educational-attainment-78624.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78624>
+- [Educational Attainment in ZIP Code 78628 (Georgetown, TX)](educational-attainment-78628.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78628>
+- [Educational Attainment in ZIP Code 78629 (Gonzales, TX)](educational-attainment-78629.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78629>
+- [Educational Attainment in ZIP Code 78632 (Harwood, TX)](educational-attainment-78632.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78632>
+- [Educational Attainment in ZIP Code 78633 (Georgetown, TX)](educational-attainment-78633.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78633>
+- [Educational Attainment in ZIP Code 78636 (Johnson City, TX)](educational-attainment-78636.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78636>
+- [Educational Attainment in ZIP Code 78638 (Kingsbury, TX)](educational-attainment-78638.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78638>
+- [Educational Attainment in ZIP Code 78639 (Kingsland, TX)](educational-attainment-78639.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78639>
+- [Educational Attainment in ZIP Code 78642 (Liberty Hill, TX)](educational-attainment-78642.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78642>
+- [Educational Attainment in ZIP Code 78648 (Luling, TX): 12.2% Hold a Bachelor's](educational-attainment-78648.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78648>
+- [Educational Attainment in ZIP Code 78657 (Horseshoe Bay, TX)](educational-attainment-78657.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78657>
+- [Educational Attainment in ZIP Code 78659 (Paige, TX): 36.2% Hold a Bachelor's](educational-attainment-78659.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78659>
+- [Educational Attainment in ZIP Code 78662 (Red Rock, TX)](educational-attainment-78662.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78662>
+- [Educational Attainment in ZIP Code 78669 (Spicewood, TX)](educational-attainment-78669.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78669>
+- [Educational Attainment in ZIP Code 78681 (Round Rock, TX)](educational-attainment-78681.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78681>
+- [Educational Attainment in ZIP Code 78703 (Austin, TX): 86.0% Hold a Bachelor's](educational-attainment-78703.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78703>
+- [Educational Attainment in ZIP Code 78722 (Austin, TX): 73.0% Hold a Bachelor's](educational-attainment-78722.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78722>
+- [Educational Attainment in ZIP Code 78725 (Austin, TX): 34.7% Hold a Bachelor's](educational-attainment-78725.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78725>
+- [Educational Attainment in ZIP Code 78727 (Austin, TX): 64.3% Hold a Bachelor's](educational-attainment-78727.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78727>
+- [Educational Attainment in ZIP Code 78733 (Austin, TX): 77.0% Hold a Bachelor's](educational-attainment-78733.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78733>
+- [Educational Attainment in ZIP Code 78736 (Austin, TX): 57.2% Hold a Bachelor's](educational-attainment-78736.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78736>
+- [Educational Attainment in ZIP Code 78737 (Austin, TX): 66.9% Hold a Bachelor's](educational-attainment-78737.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78737>
+- [Educational Attainment in ZIP Code 78738 (Austin, TX): 75.0% Hold a Bachelor's](educational-attainment-78738.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78738>
+- [Educational Attainment in ZIP Code 78739 (Austin, TX): 82.1% Hold a Bachelor's](educational-attainment-78739.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78739>
+- [Educational Attainment in ZIP Code 78744 (Austin, TX): 36.6% Hold a Bachelor's](educational-attainment-78744.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78744>
+- [Educational Attainment in ZIP Code 78748 (Austin, TX): 56.5% Hold a Bachelor's](educational-attainment-78748.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78748>
+- [Educational Attainment in ZIP Code 78749 (Austin, TX): 67.3% Hold a Bachelor's](educational-attainment-78749.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78749>
+- [Educational Attainment in ZIP Code 78753 (Austin, TX): 39.1% Hold a Bachelor's](educational-attainment-78753.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78753>
+- [Educational Attainment in ZIP Code 78756 (Austin, TX): 72.7% Hold a Bachelor's](educational-attainment-78756.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78756>
+- [Educational Attainment in ZIP Code 78757 (Austin, TX): 67.8% Hold a Bachelor's](educational-attainment-78757.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78757>
+- [Educational Attainment in ZIP Code 78801 (Uvalde, TX): 19.2% Hold a Bachelor's](educational-attainment-78801.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78801>
+- [Educational Attainment in ZIP Code 78829 (Batesville, TX)](educational-attainment-78829.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78829>
+- [Educational Attainment in ZIP Code 78833 (Camp Wood, TX)](educational-attainment-78833.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78833>
+- [Educational Attainment in ZIP Code 78861 (Hondo, TX): 18.7% Hold a Bachelor's](educational-attainment-78861.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78861>
+- [Educational Attainment in ZIP Code 78870 (Knippa, TX): 23.3% Hold a Bachelor's](educational-attainment-78870.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78870>
+- [Educational Attainment in ZIP Code 78880 (Rocksprings, TX)](educational-attainment-78880.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78880>
+- [Educational Attainment in ZIP Code 78884 (Utopia, TX): 33.5% Hold a Bachelor's](educational-attainment-78884.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78884>
+- [Educational Attainment in ZIP Code 78934 (Columbus, TX)](educational-attainment-78934.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78934>
+- [Educational Attainment in ZIP Code 78941 (Flatonia, TX)](educational-attainment-78941.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78941>
+- [Educational Attainment in ZIP Code 78945 (La Grange, TX)](educational-attainment-78945.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78945>
+- [Educational Attainment in ZIP Code 78947 (Lexington, TX)](educational-attainment-78947.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78947>
+- [Educational Attainment in ZIP Code 78953 (Rosanky, TX)](educational-attainment-78953.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78953>
+- [Educational Attainment in ZIP Code 78963 (West Point, TX)](educational-attainment-78963.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/78963>
+- [Educational Attainment in ZIP Code 79005 (Booker, TX): 16.2% Hold a Bachelor's](educational-attainment-79005.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/79005>
+- [Educational Attainment in ZIP Code 79007 (Borger, TX): 17.4% Hold a Bachelor's](educational-attainment-79007.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/79007>
+- [Educational Attainment in ZIP Code 79013 (Cactus, TX): 2.8% Hold a Bachelor's](educational-attainment-79013.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/79013>
+- [Educational Attainment in ZIP Code 79014 (Canadian, TX)](educational-attainment-79014.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/79014>
+- [Educational Attainment in ZIP Code 79019 (Claude, TX): 26.6% Hold a Bachelor's](educational-attainment-79019.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/79019>
+- [Educational Attainment in ZIP Code 79022 (Dalhart, TX)](educational-attainment-79022.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/79022>
+- [Educational Attainment in ZIP Code 79036 (Fritch, TX): 13.8% Hold a Bachelor's](educational-attainment-79036.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/79036>
+- [Educational Attainment in ZIP Code 79041 (Hale Center, TX)](educational-attainment-79041.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/79041>
+- [Educational Attainment in ZIP Code 79068 (Panhandle, TX)](educational-attainment-79068.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/79068>
+- [Educational Attainment in ZIP Code 79070 (Perryton, TX)](educational-attainment-79070.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/79070>
+- [Educational Attainment in ZIP Code 79072 (Plainview, TX)](educational-attainment-79072.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/79072>
+- [Educational Attainment in ZIP Code 79079 (Shamrock, TX)](educational-attainment-79079.md) — source: <https://www.aptologia.com/us/studies/educational-attainment/79079>
