@@ -30001,3 +30001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Employment and Unemployment in ZIP Code 01060 (Northampton, MA)](employment-status-01060.md) — source: <https://www.aptologia.com/us/studies/employment-status/01060>
 - [Employment and Unemployment in ZIP Code 01062 (Florence, MA): 4.6% Unemployed](employment-status-01062.md) — source: <https://www.aptologia.com/us/studies/employment-status/01062>
 - [Employment and Unemployment in ZIP Code 01071 (Russell, MA): 1.9% Unemployed](employment-status-01071.md) — source: <https://www.aptologia.com/us/studies/employment-status/01071>
+- [Employment and Unemployment in ZIP Code 01089 (West Springfield, MA)](employment-status-01089.md) — source: <https://www.aptologia.com/us/studies/employment-status/01089>
+- [Employment and Unemployment in ZIP Code 01092 (West Warren, MA)](employment-status-01092.md) — source: <https://www.aptologia.com/us/studies/employment-status/01092>
+- [Employment and Unemployment in ZIP Code 01098 (Worthington, MA)](employment-status-01098.md) — source: <https://www.aptologia.com/us/studies/employment-status/01098>
+- [Employment and Unemployment in ZIP Code 01109 (Springfield, MA)](employment-status-01109.md) — source: <https://www.aptologia.com/us/studies/employment-status/01109>
+- [Employment and Unemployment in ZIP Code 01201 (Pittsfield, MA)](employment-status-01201.md) — source: <https://www.aptologia.com/us/studies/employment-status/01201>
+- [Employment and Unemployment in ZIP Code 01220 (Adams, MA): 5.6% Unemployed](employment-status-01220.md) — source: <https://www.aptologia.com/us/studies/employment-status/01220>
+- [Employment and Unemployment in ZIP Code 01223 (Becket, MA): 3.0% Unemployed](employment-status-01223.md) — source: <https://www.aptologia.com/us/studies/employment-status/01223>
+- [Employment and Unemployment in ZIP Code 01235 (Hinsdale, MA): 4.8% Unemployed](employment-status-01235.md) — source: <https://www.aptologia.com/us/studies/employment-status/01235>
+- [Employment and Unemployment in ZIP Code 01245 (Monterey, MA): 12.3% Unemployed](employment-status-01245.md) — source: <https://www.aptologia.com/us/studies/employment-status/01245>
+- [Employment and Unemployment in ZIP Code 01247 (North Adams, MA)](employment-status-01247.md) — source: <https://www.aptologia.com/us/studies/employment-status/01247>
+- [Employment and Unemployment in ZIP Code 01255 (Sandisfield, MA)](employment-status-01255.md) — source: <https://www.aptologia.com/us/studies/employment-status/01255>
+- [Employment and Unemployment in ZIP Code 01256 (Savoy, MA): 7.2% Unemployed](employment-status-01256.md) — source: <https://www.aptologia.com/us/studies/employment-status/01256>
+- [Employment and Unemployment in ZIP Code 01267 (Williamstown, MA)](employment-status-01267.md) — source: <https://www.aptologia.com/us/studies/employment-status/01267>
+- [Employment and Unemployment in ZIP Code 01301 (Greenfield, MA)](employment-status-01301.md) — source: <https://www.aptologia.com/us/studies/employment-status/01301>
+- [Employment and Unemployment in ZIP Code 01331 (Athol, MA): 7.4% Unemployed](employment-status-01331.md) — source: <https://www.aptologia.com/us/studies/employment-status/01331>
+- [Employment and Unemployment in ZIP Code 01342 (Deerfield, MA): 3.3% Unemployed](employment-status-01342.md) — source: <https://www.aptologia.com/us/studies/employment-status/01342>
+- [Employment and Unemployment in ZIP Code 01344 (Erving, MA): 3.7% Unemployed](employment-status-01344.md) — source: <https://www.aptologia.com/us/studies/employment-status/01344>
+- [Employment and Unemployment in ZIP Code 01351 (Montague, MA): 5.7% Unemployed](employment-status-01351.md) — source: <https://www.aptologia.com/us/studies/employment-status/01351>
+- [Employment and Unemployment in ZIP Code 01355 (New Salem, MA): 2.0% Unemployed](employment-status-01355.md) — source: <https://www.aptologia.com/us/studies/employment-status/01355>
+- [Employment and Unemployment in ZIP Code 01364 (Orange, MA): 8.6% Unemployed](employment-status-01364.md) — source: <https://www.aptologia.com/us/studies/employment-status/01364>
+- [Employment and Unemployment in ZIP Code 01375 (Sunderland, MA)](employment-status-01375.md) — source: <https://www.aptologia.com/us/studies/employment-status/01375>
+- [Employment and Unemployment in ZIP Code 01431 (Ashby, MA): 4.5% Unemployed](employment-status-01431.md) — source: <https://www.aptologia.com/us/studies/employment-status/01431>
+- [Employment and Unemployment in ZIP Code 01436 (Baldwinville, MA)](employment-status-01436.md) — source: <https://www.aptologia.com/us/studies/employment-status/01436>
+- [Employment and Unemployment in ZIP Code 01440 (Gardner, MA): 7.0% Unemployed](employment-status-01440.md) — source: <https://www.aptologia.com/us/studies/employment-status/01440>
+- [Employment and Unemployment in ZIP Code 01462 (Lunenburg, MA): 5.0% Unemployed](employment-status-01462.md) — source: <https://www.aptologia.com/us/studies/employment-status/01462>
+- [Employment and Unemployment in ZIP Code 01469 (Townsend, MA): 5.1% Unemployed](employment-status-01469.md) — source: <https://www.aptologia.com/us/studies/employment-status/01469>
+- [Employment and Unemployment in ZIP Code 01473 (Westminster, MA)](employment-status-01473.md) — source: <https://www.aptologia.com/us/studies/employment-status/01473>
+- [Employment and Unemployment in ZIP Code 01474 (West Townsend, MA)](employment-status-01474.md) — source: <https://www.aptologia.com/us/studies/employment-status/01474>
+- [Employment and Unemployment in ZIP Code 01503 (Berlin, MA): 4.5% Unemployed](employment-status-01503.md) — source: <https://www.aptologia.com/us/studies/employment-status/01503>
+- [Employment and Unemployment in ZIP Code 01507 (Charlton, MA): 2.0% Unemployed](employment-status-01507.md) — source: <https://www.aptologia.com/us/studies/employment-status/01507>
+- [Employment and Unemployment in ZIP Code 01518 (Fiskdale, MA): 6.8% Unemployed](employment-status-01518.md) — source: <https://www.aptologia.com/us/studies/employment-status/01518>
+- [Employment and Unemployment in ZIP Code 01521 (Holland, MA): 3.9% Unemployed](employment-status-01521.md) — source: <https://www.aptologia.com/us/studies/employment-status/01521>
+- [Employment and Unemployment in ZIP Code 01527 (Millbury, MA): 2.4% Unemployed](employment-status-01527.md) — source: <https://www.aptologia.com/us/studies/employment-status/01527>
+- [Employment and Unemployment in ZIP Code 01529 (Millville, MA): 3.0% Unemployed](employment-status-01529.md) — source: <https://www.aptologia.com/us/studies/employment-status/01529>
+- [Employment and Unemployment in ZIP Code 01535 (North Brookfield, MA)](employment-status-01535.md) — source: <https://www.aptologia.com/us/studies/employment-status/01535>
+- [Employment and Unemployment in ZIP Code 01536 (North Grafton, MA)](employment-status-01536.md) — source: <https://www.aptologia.com/us/studies/employment-status/01536>
+- [Employment and Unemployment in ZIP Code 01541 (Princeton, MA): 0.4% Unemployed](employment-status-01541.md) — source: <https://www.aptologia.com/us/studies/employment-status/01541>
+- [Employment and Unemployment in ZIP Code 01560 (South Grafton, MA)](employment-status-01560.md) — source: <https://www.aptologia.com/us/studies/employment-status/01560>
+- [Employment and Unemployment in ZIP Code 01569 (Uxbridge, MA): 4.9% Unemployed](employment-status-01569.md) — source: <https://www.aptologia.com/us/studies/employment-status/01569>
+- [Employment and Unemployment in ZIP Code 01570 (Webster, MA): 7.7% Unemployed](employment-status-01570.md) — source: <https://www.aptologia.com/us/studies/employment-status/01570>
+- [Employment and Unemployment in ZIP Code 01571 (Dudley, MA): 4.9% Unemployed](employment-status-01571.md) — source: <https://www.aptologia.com/us/studies/employment-status/01571>
+- [Employment and Unemployment in ZIP Code 01602 (Worcester, MA): 6.1% Unemployed](employment-status-01602.md) — source: <https://www.aptologia.com/us/studies/employment-status/01602>
+- [Employment and Unemployment in ZIP Code 01603 (Worcester, MA): 7.1% Unemployed](employment-status-01603.md) — source: <https://www.aptologia.com/us/studies/employment-status/01603>
+- [Employment and Unemployment in ZIP Code 01606 (Worcester, MA): 3.4% Unemployed](employment-status-01606.md) — source: <https://www.aptologia.com/us/studies/employment-status/01606>
+- [Employment and Unemployment in ZIP Code 01612 (Paxton, MA): 4.0% Unemployed](employment-status-01612.md) — source: <https://www.aptologia.com/us/studies/employment-status/01612>
+- [Employment and Unemployment in ZIP Code 01701 (Framingham, MA)](employment-status-01701.md) — source: <https://www.aptologia.com/us/studies/employment-status/01701>
+- [Employment and Unemployment in ZIP Code 01702 (Framingham, MA)](employment-status-01702.md) — source: <https://www.aptologia.com/us/studies/employment-status/01702>
+- [Employment and Unemployment in ZIP Code 01721 (Ashland, MA): 5.4% Unemployed](employment-status-01721.md) — source: <https://www.aptologia.com/us/studies/employment-status/01721>
+- [Employment and Unemployment in ZIP Code 01731 (Hanscom Afb, MA)](employment-status-01731.md) — source: <https://www.aptologia.com/us/studies/employment-status/01731>
+- [Employment and Unemployment in ZIP Code 01747 (Hopedale, MA): 1.6% Unemployed](employment-status-01747.md) — source: <https://www.aptologia.com/us/studies/employment-status/01747>
+- [Employment and Unemployment in ZIP Code 01749 (Hudson, MA): 4.8% Unemployed](employment-status-01749.md) — source: <https://www.aptologia.com/us/studies/employment-status/01749>
+- [Employment and Unemployment in ZIP Code 01754 (Maynard, MA): 5.5% Unemployed](employment-status-01754.md) — source: <https://www.aptologia.com/us/studies/employment-status/01754>
+- [Employment and Unemployment in ZIP Code 01756 (Mendon, MA): 4.1% Unemployed](employment-status-01756.md) — source: <https://www.aptologia.com/us/studies/employment-status/01756>
+- [Employment and Unemployment in ZIP Code 01827 (Dunstable, MA): 5.6% Unemployed](employment-status-01827.md) — source: <https://www.aptologia.com/us/studies/employment-status/01827>
+- [Employment and Unemployment in ZIP Code 01833 (Georgetown, MA)](employment-status-01833.md) — source: <https://www.aptologia.com/us/studies/employment-status/01833>
+- [Employment and Unemployment in ZIP Code 01843 (Lawrence, MA): 6.7% Unemployed](employment-status-01843.md) — source: <https://www.aptologia.com/us/studies/employment-status/01843>
+- [Employment and Unemployment in ZIP Code 01844 (Methuen, MA): 5.9% Unemployed](employment-status-01844.md) — source: <https://www.aptologia.com/us/studies/employment-status/01844>
+- [Employment and Unemployment in ZIP Code 01864 (North Reading, MA)](employment-status-01864.md) — source: <https://www.aptologia.com/us/studies/employment-status/01864>
+- [Employment and Unemployment in ZIP Code 01901 (Lynn, MA): 7.4% Unemployed](employment-status-01901.md) — source: <https://www.aptologia.com/us/studies/employment-status/01901>
+- [Employment and Unemployment in ZIP Code 01907 (Swampscott, MA)](employment-status-01907.md) — source: <https://www.aptologia.com/us/studies/employment-status/01907>
+- [Employment and Unemployment in ZIP Code 01913 (Amesbury, MA): 3.6% Unemployed](employment-status-01913.md) — source: <https://www.aptologia.com/us/studies/employment-status/01913>
+- [Employment and Unemployment in ZIP Code 01952 (Salisbury, MA): 6.9% Unemployed](employment-status-01952.md) — source: <https://www.aptologia.com/us/studies/employment-status/01952>
+- [Employment and Unemployment in ZIP Code 01960 (Peabody, MA): 4.9% Unemployed](employment-status-01960.md) — source: <https://www.aptologia.com/us/studies/employment-status/01960>
+- [Employment and Unemployment in ZIP Code 01965 (Prides Crossing, MA)](employment-status-01965.md) — source: <https://www.aptologia.com/us/studies/employment-status/01965>
+- [Employment and Unemployment in ZIP Code 01969 (Rowley, MA): 3.3% Unemployed](employment-status-01969.md) — source: <https://www.aptologia.com/us/studies/employment-status/01969>
+- [Employment and Unemployment in ZIP Code 01983 (Topsfield, MA): 1.6% Unemployed](employment-status-01983.md) — source: <https://www.aptologia.com/us/studies/employment-status/01983>
+- [Employment and Unemployment in ZIP Code 01985 (West Newbury, MA)](employment-status-01985.md) — source: <https://www.aptologia.com/us/studies/employment-status/01985>
+- [Employment and Unemployment in ZIP Code 02025 (Cohasset, MA): 4.6% Unemployed](employment-status-02025.md) — source: <https://www.aptologia.com/us/studies/employment-status/02025>
+- [Employment and Unemployment in ZIP Code 02030 (Dover, MA): 8.2% Unemployed](employment-status-02030.md) — source: <https://www.aptologia.com/us/studies/employment-status/02030>
+- [Employment and Unemployment in ZIP Code 02032 (East Walpole, MA)](employment-status-02032.md) — source: <https://www.aptologia.com/us/studies/employment-status/02032>
+- [Employment and Unemployment in ZIP Code 02043 (Hingham, MA): 2.4% Unemployed](employment-status-02043.md) — source: <https://www.aptologia.com/us/studies/employment-status/02043>
+- [Employment and Unemployment in ZIP Code 02056 (Norfolk, MA): 4.6% Unemployed](employment-status-02056.md) — source: <https://www.aptologia.com/us/studies/employment-status/02056>
+- [Employment and Unemployment in ZIP Code 02108 (Boston, MA): 6.8% Unemployed](employment-status-02108.md) — source: <https://www.aptologia.com/us/studies/employment-status/02108>
+- [Employment and Unemployment in ZIP Code 02120 (Roxbury Crossing, MA)](employment-status-02120.md) — source: <https://www.aptologia.com/us/studies/employment-status/02120>
+- [Employment and Unemployment in ZIP Code 02122 (Dorchester, MA)](employment-status-02122.md) — source: <https://www.aptologia.com/us/studies/employment-status/02122>
+- [Employment and Unemployment in ZIP Code 02124 (Dorchester Center, MA)](employment-status-02124.md) — source: <https://www.aptologia.com/us/studies/employment-status/02124>
+- [Employment and Unemployment in ZIP Code 02129 (Charlestown, MA)](employment-status-02129.md) — source: <https://www.aptologia.com/us/studies/employment-status/02129>
+- [Employment and Unemployment in ZIP Code 02140 (Cambridge, MA): 2.6% Unemployed](employment-status-02140.md) — source: <https://www.aptologia.com/us/studies/employment-status/02140>
+- [Employment and Unemployment in ZIP Code 02142 (Cambridge, MA): 2.2% Unemployed](employment-status-02142.md) — source: <https://www.aptologia.com/us/studies/employment-status/02142>
+- [Employment and Unemployment in ZIP Code 02149 (Everett, MA): 5.5% Unemployed](employment-status-02149.md) — source: <https://www.aptologia.com/us/studies/employment-status/02149>
+- [Employment and Unemployment in ZIP Code 02150 (Chelsea, MA): 9.2% Unemployed](employment-status-02150.md) — source: <https://www.aptologia.com/us/studies/employment-status/02150>
+- [Employment and Unemployment in ZIP Code 02151 (Revere, MA): 7.0% Unemployed](employment-status-02151.md) — source: <https://www.aptologia.com/us/studies/employment-status/02151>
+- [Employment and Unemployment in ZIP Code 02155 (Medford, MA): 4.4% Unemployed](employment-status-02155.md) — source: <https://www.aptologia.com/us/studies/employment-status/02155>
+- [Employment and Unemployment in ZIP Code 02215 (Boston, MA): 8.4% Unemployed](employment-status-02215.md) — source: <https://www.aptologia.com/us/studies/employment-status/02215>
+- [Employment and Unemployment in ZIP Code 02325 (Bridgewater, MA)](employment-status-02325.md) — source: <https://www.aptologia.com/us/studies/employment-status/02325>
+- [Employment and Unemployment in ZIP Code 02330 (Carver, MA): 4.4% Unemployed](employment-status-02330.md) — source: <https://www.aptologia.com/us/studies/employment-status/02330>
+- [Employment and Unemployment in ZIP Code 02339 (Hanover, MA): 6.5% Unemployed](employment-status-02339.md) — source: <https://www.aptologia.com/us/studies/employment-status/02339>
+- [Employment and Unemployment in ZIP Code 02343 (Holbrook, MA): 2.9% Unemployed](employment-status-02343.md) — source: <https://www.aptologia.com/us/studies/employment-status/02343>
+- [Employment and Unemployment in ZIP Code 02356 (North Easton, MA)](employment-status-02356.md) — source: <https://www.aptologia.com/us/studies/employment-status/02356>
+- [Employment and Unemployment in ZIP Code 02359 (Pembroke, MA): 3.4% Unemployed](employment-status-02359.md) — source: <https://www.aptologia.com/us/studies/employment-status/02359>
+- [Employment and Unemployment in ZIP Code 02446 (Brookline, MA): 4.2% Unemployed](employment-status-02446.md) — source: <https://www.aptologia.com/us/studies/employment-status/02446>
+- [Employment and Unemployment in ZIP Code 02453 (Waltham, MA): 3.9% Unemployed](employment-status-02453.md) — source: <https://www.aptologia.com/us/studies/employment-status/02453>
+- [Employment and Unemployment in ZIP Code 02458 (Newton, MA): 3.9% Unemployed](employment-status-02458.md) — source: <https://www.aptologia.com/us/studies/employment-status/02458>
+- [Employment and Unemployment in ZIP Code 02460 (Newtonville, MA)](employment-status-02460.md) — source: <https://www.aptologia.com/us/studies/employment-status/02460>
+- [Employment and Unemployment in ZIP Code 02462 (Newton Lower Falls, MA)](employment-status-02462.md) — source: <https://www.aptologia.com/us/studies/employment-status/02462>
+- [Employment and Unemployment in ZIP Code 02465 (West Newton, MA)](employment-status-02465.md) — source: <https://www.aptologia.com/us/studies/employment-status/02465>
+- [Employment and Unemployment in ZIP Code 02466 (Auburndale, MA)](employment-status-02466.md) — source: <https://www.aptologia.com/us/studies/employment-status/02466>
+- [Employment and Unemployment in ZIP Code 02468 (Waban, MA): 4.2% Unemployed](employment-status-02468.md) — source: <https://www.aptologia.com/us/studies/employment-status/02468>
+- [Employment and Unemployment in ZIP Code 02476 (Arlington, MA): 2.1% Unemployed](employment-status-02476.md) — source: <https://www.aptologia.com/us/studies/employment-status/02476>
+- [Employment and Unemployment in ZIP Code 02539 (Edgartown, MA): 5.4% Unemployed](employment-status-02539.md) — source: <https://www.aptologia.com/us/studies/employment-status/02539>
+- [Employment and Unemployment in ZIP Code 02542 (Buzzards Bay, MA)](employment-status-02542.md) — source: <https://www.aptologia.com/us/studies/employment-status/02542>
+- [Employment and Unemployment in ZIP Code 02557 (Oak Bluffs, MA)](employment-status-02557.md) — source: <https://www.aptologia.com/us/studies/employment-status/02557>
+- [Employment and Unemployment in ZIP Code 02558 (Onset, MA): 10.9% Unemployed](employment-status-02558.md) — source: <https://www.aptologia.com/us/studies/employment-status/02558>
+- [Employment and Unemployment in ZIP Code 02559 (Pocasset, MA): 4.7% Unemployed](employment-status-02559.md) — source: <https://www.aptologia.com/us/studies/employment-status/02559>
+- [Employment and Unemployment in ZIP Code 02562 (Sagamore Beach, MA)](employment-status-02562.md) — source: <https://www.aptologia.com/us/studies/employment-status/02562>
+- [Employment and Unemployment in ZIP Code 02571 (Wareham, MA): 4.0% Unemployed](employment-status-02571.md) — source: <https://www.aptologia.com/us/studies/employment-status/02571>
+- [Employment and Unemployment in ZIP Code 02575 (West Tisbury, MA)](employment-status-02575.md) — source: <https://www.aptologia.com/us/studies/employment-status/02575>
+- [Employment and Unemployment in ZIP Code 02635 (Cotuit, MA): 3.3% Unemployed](employment-status-02635.md) — source: <https://www.aptologia.com/us/studies/employment-status/02635>
+- [Employment and Unemployment in ZIP Code 02649 (Mashpee, MA): 4.7% Unemployed](employment-status-02649.md) — source: <https://www.aptologia.com/us/studies/employment-status/02649>
+- [Employment and Unemployment in ZIP Code 02652 (North Truro, MA)](employment-status-02652.md) — source: <https://www.aptologia.com/us/studies/employment-status/02652>
+- [Employment and Unemployment in ZIP Code 02653 (Orleans, MA): 3.2% Unemployed](employment-status-02653.md) — source: <https://www.aptologia.com/us/studies/employment-status/02653>
+- [Employment and Unemployment in ZIP Code 02666 (Truro, MA): 0.0% Unemployed](employment-status-02666.md) — source: <https://www.aptologia.com/us/studies/employment-status/02666>
+- [Employment and Unemployment in ZIP Code 02667 (Wellfleet, MA): 9.7% Unemployed](employment-status-02667.md) — source: <https://www.aptologia.com/us/studies/employment-status/02667>
+- [Employment and Unemployment in ZIP Code 02670 (West Dennis, MA)](employment-status-02670.md) — source: <https://www.aptologia.com/us/studies/employment-status/02670>
+- [Employment and Unemployment in ZIP Code 02675 (Yarmouth Port, MA)](employment-status-02675.md) — source: <https://www.aptologia.com/us/studies/employment-status/02675>
+- [Employment and Unemployment in ZIP Code 02718 (East Taunton, MA)](employment-status-02718.md) — source: <https://www.aptologia.com/us/studies/employment-status/02718>
+- [Employment and Unemployment in ZIP Code 02724 (Fall River, MA)](employment-status-02724.md) — source: <https://www.aptologia.com/us/studies/employment-status/02724>
+- [Employment and Unemployment in ZIP Code 02725 (Somerset, MA): 1.5% Unemployed](employment-status-02725.md) — source: <https://www.aptologia.com/us/studies/employment-status/02725>
+- [Employment and Unemployment in ZIP Code 02739 (Mattapoisett, MA)](employment-status-02739.md) — source: <https://www.aptologia.com/us/studies/employment-status/02739>
+- [Employment and Unemployment in ZIP Code 02740 (New Bedford, MA)](employment-status-02740.md) — source: <https://www.aptologia.com/us/studies/employment-status/02740>
+- [Employment and Unemployment in ZIP Code 02743 (Acushnet, MA): 2.9% Unemployed](employment-status-02743.md) — source: <https://www.aptologia.com/us/studies/employment-status/02743>
+- [Employment and Unemployment in ZIP Code 02745 (New Bedford, MA)](employment-status-02745.md) — source: <https://www.aptologia.com/us/studies/employment-status/02745>
+- [Employment and Unemployment in ZIP Code 02746 (New Bedford, MA)](employment-status-02746.md) — source: <https://www.aptologia.com/us/studies/employment-status/02746>
+- [Employment and Unemployment in ZIP Code 02747 (North Dartmouth, MA)](employment-status-02747.md) — source: <https://www.aptologia.com/us/studies/employment-status/02747>
+- [Employment and Unemployment in ZIP Code 02748 (South Dartmouth, MA)](employment-status-02748.md) — source: <https://www.aptologia.com/us/studies/employment-status/02748>
+- [Employment and Unemployment in ZIP Code 02760 (North Attleboro, MA)](employment-status-02760.md) — source: <https://www.aptologia.com/us/studies/employment-status/02760>
+- [Employment and Unemployment in ZIP Code 02767 (Raynham, MA): 3.9% Unemployed](employment-status-02767.md) — source: <https://www.aptologia.com/us/studies/employment-status/02767>
+- [Employment and Unemployment in ZIP Code 02771 (Seekonk, MA): 5.8% Unemployed](employment-status-02771.md) — source: <https://www.aptologia.com/us/studies/employment-status/02771>
+- [Employment and Unemployment in ZIP Code 02790 (Westport, MA): 3.0% Unemployed](employment-status-02790.md) — source: <https://www.aptologia.com/us/studies/employment-status/02790>
+- [Employment and Unemployment in ZIP Code 02808 (Bradford, RI): 4.0% Unemployed](employment-status-02808.md) — source: <https://www.aptologia.com/us/studies/employment-status/02808>
+- [Employment and Unemployment in ZIP Code 02825 (Foster, RI): 1.1% Unemployed](employment-status-02825.md) — source: <https://www.aptologia.com/us/studies/employment-status/02825>
+- [Employment and Unemployment in ZIP Code 02826 (Glendale, RI): 11.8% Unemployed](employment-status-02826.md) — source: <https://www.aptologia.com/us/studies/employment-status/02826>
+- [Employment and Unemployment in ZIP Code 02827 (Greene, RI): 3.3% Unemployed](employment-status-02827.md) — source: <https://www.aptologia.com/us/studies/employment-status/02827>
+- [Employment and Unemployment in ZIP Code 02830 (Harrisville, RI)](employment-status-02830.md) — source: <https://www.aptologia.com/us/studies/employment-status/02830>
+- [Employment and Unemployment in ZIP Code 02832 (Hope Valley, RI)](employment-status-02832.md) — source: <https://www.aptologia.com/us/studies/employment-status/02832>
+- [Employment and Unemployment in ZIP Code 02837 (Little Compton, RI)](employment-status-02837.md) — source: <https://www.aptologia.com/us/studies/employment-status/02837>
+- [Employment and Unemployment in ZIP Code 02842 (Middletown, RI)](employment-status-02842.md) — source: <https://www.aptologia.com/us/studies/employment-status/02842>
+- [Employment and Unemployment in ZIP Code 02852 (North Kingstown, RI)](employment-status-02852.md) — source: <https://www.aptologia.com/us/studies/employment-status/02852>
+- [Employment and Unemployment in ZIP Code 02857 (North Scituate, RI)](employment-status-02857.md) — source: <https://www.aptologia.com/us/studies/employment-status/02857>
+- [Employment and Unemployment in ZIP Code 02859 (Pascoag, RI): 8.6% Unemployed](employment-status-02859.md) — source: <https://www.aptologia.com/us/studies/employment-status/02859>
+- [Employment and Unemployment in ZIP Code 02864 (Cumberland, RI)](employment-status-02864.md) — source: <https://www.aptologia.com/us/studies/employment-status/02864>
+- [Employment and Unemployment in ZIP Code 02878 (Tiverton, RI): 4.5% Unemployed](employment-status-02878.md) — source: <https://www.aptologia.com/us/studies/employment-status/02878>
+- [Employment and Unemployment in ZIP Code 02885 (Warren, RI): 4.2% Unemployed](employment-status-02885.md) — source: <https://www.aptologia.com/us/studies/employment-status/02885>
+- [Employment and Unemployment in ZIP Code 02886 (Warwick, RI): 4.0% Unemployed](employment-status-02886.md) — source: <https://www.aptologia.com/us/studies/employment-status/02886>
+- [Employment and Unemployment in ZIP Code 02892 (West Kingston, RI)](employment-status-02892.md) — source: <https://www.aptologia.com/us/studies/employment-status/02892>
+- [Employment and Unemployment in ZIP Code 02904 (Providence, RI)](employment-status-02904.md) — source: <https://www.aptologia.com/us/studies/employment-status/02904>
+- [Employment and Unemployment in ZIP Code 02914 (East Providence, RI)](employment-status-02914.md) — source: <https://www.aptologia.com/us/studies/employment-status/02914>
+- [Employment and Unemployment in ZIP Code 02918 (Providence, RI)](employment-status-02918.md) — source: <https://www.aptologia.com/us/studies/employment-status/02918>
+- [Employment and Unemployment in ZIP Code 03037 (Deerfield, NH): 2.6% Unemployed](employment-status-03037.md) — source: <https://www.aptologia.com/us/studies/employment-status/03037>
+- [Employment and Unemployment in ZIP Code 03043 (Francestown, NH)](employment-status-03043.md) — source: <https://www.aptologia.com/us/studies/employment-status/03043>
+- [Employment and Unemployment in ZIP Code 03051 (Hudson, NH): 5.0% Unemployed](employment-status-03051.md) — source: <https://www.aptologia.com/us/studies/employment-status/03051>
+- [Employment and Unemployment in ZIP Code 03057 (Mont Vernon, NH)](employment-status-03057.md) — source: <https://www.aptologia.com/us/studies/employment-status/03057>
+- [Employment and Unemployment in ZIP Code 03063 (Nashua, NH): 1.9% Unemployed](employment-status-03063.md) — source: <https://www.aptologia.com/us/studies/employment-status/03063>
+- [Employment and Unemployment in ZIP Code 03071 (New Ipswich, NH)](employment-status-03071.md) — source: <https://www.aptologia.com/us/studies/employment-status/03071>
+- [Employment and Unemployment in ZIP Code 03077 (Raymond, NH): 3.0% Unemployed](employment-status-03077.md) — source: <https://www.aptologia.com/us/studies/employment-status/03077>
+- [Employment and Unemployment in ZIP Code 03079 (Salem, NH): 2.8% Unemployed](employment-status-03079.md) — source: <https://www.aptologia.com/us/studies/employment-status/03079>
+- [Employment and Unemployment in ZIP Code 03084 (Temple, NH): 2.5% Unemployed](employment-status-03084.md) — source: <https://www.aptologia.com/us/studies/employment-status/03084>
+- [Employment and Unemployment in ZIP Code 03101 (Manchester, NH)](employment-status-03101.md) — source: <https://www.aptologia.com/us/studies/employment-status/03101>
+- [Employment and Unemployment in ZIP Code 03110 (Bedford, NH): 1.7% Unemployed](employment-status-03110.md) — source: <https://www.aptologia.com/us/studies/employment-status/03110>
+- [Employment and Unemployment in ZIP Code 03216 (Andover, NH): 2.1% Unemployed](employment-status-03216.md) — source: <https://www.aptologia.com/us/studies/employment-status/03216>
+- [Employment and Unemployment in ZIP Code 03218 (Barnstead, NH): 5.5% Unemployed](employment-status-03218.md) — source: <https://www.aptologia.com/us/studies/employment-status/03218>
+- [Employment and Unemployment in ZIP Code 03220 (Belmont, NH): 3.3% Unemployed](employment-status-03220.md) — source: <https://www.aptologia.com/us/studies/employment-status/03220>
+- [Employment and Unemployment in ZIP Code 03221 (Bradford, NH): 3.2% Unemployed](employment-status-03221.md) — source: <https://www.aptologia.com/us/studies/employment-status/03221>
+- [Employment and Unemployment in ZIP Code 03223 (Campton, NH): 0.9% Unemployed](employment-status-03223.md) — source: <https://www.aptologia.com/us/studies/employment-status/03223>
+- [Employment and Unemployment in ZIP Code 03224 (Canterbury, NH)](employment-status-03224.md) — source: <https://www.aptologia.com/us/studies/employment-status/03224>
+- [Employment and Unemployment in ZIP Code 03225 (Center Barnstead, NH)](employment-status-03225.md) — source: <https://www.aptologia.com/us/studies/employment-status/03225>
+- [Employment and Unemployment in ZIP Code 03226 (Center Harbor, NH)](employment-status-03226.md) — source: <https://www.aptologia.com/us/studies/employment-status/03226>
+- [Employment and Unemployment in ZIP Code 03240 (Grafton, NH): 4.7% Unemployed](employment-status-03240.md) — source: <https://www.aptologia.com/us/studies/employment-status/03240>
+- [Employment and Unemployment in ZIP Code 03242 (Henniker, NH): 1.2% Unemployed](employment-status-03242.md) — source: <https://www.aptologia.com/us/studies/employment-status/03242>
+- [Employment and Unemployment in ZIP Code 03255 (Newbury, NH): 1.3% Unemployed](employment-status-03255.md) — source: <https://www.aptologia.com/us/studies/employment-status/03255>
+- [Employment and Unemployment in ZIP Code 03256 (New Hampton, NH)](employment-status-03256.md) — source: <https://www.aptologia.com/us/studies/employment-status/03256>
+- [Employment and Unemployment in ZIP Code 03257 (New London, NH)](employment-status-03257.md) — source: <https://www.aptologia.com/us/studies/employment-status/03257>
+- [Employment and Unemployment in ZIP Code 03260 (North Sutton, NH)](employment-status-03260.md) — source: <https://www.aptologia.com/us/studies/employment-status/03260>
+- [Employment and Unemployment in ZIP Code 03264 (Plymouth, NH): 5.6% Unemployed](employment-status-03264.md) — source: <https://www.aptologia.com/us/studies/employment-status/03264>
+- [Employment and Unemployment in ZIP Code 03266 (Rumney, NH): 4.6% Unemployed](employment-status-03266.md) — source: <https://www.aptologia.com/us/studies/employment-status/03266>
+- [Employment and Unemployment in ZIP Code 03275 (Suncook, NH): 2.8% Unemployed](employment-status-03275.md) — source: <https://www.aptologia.com/us/studies/employment-status/03275>
+- [Employment and Unemployment in ZIP Code 03278 (Warner, NH): 1.3% Unemployed](employment-status-03278.md) — source: <https://www.aptologia.com/us/studies/employment-status/03278>
+- [Employment and Unemployment in ZIP Code 03287 (Wilmot, NH): 1.6% Unemployed](employment-status-03287.md) — source: <https://www.aptologia.com/us/studies/employment-status/03287>
+- [Employment and Unemployment in ZIP Code 03290 (Nottingham, NH)](employment-status-03290.md) — source: <https://www.aptologia.com/us/studies/employment-status/03290>
+- [Employment and Unemployment in ZIP Code 03301 (Concord, NH): 4.5% Unemployed](employment-status-03301.md) — source: <https://www.aptologia.com/us/studies/employment-status/03301>
+- [Employment and Unemployment in ZIP Code 03307 (Loudon, NH): 1.8% Unemployed](employment-status-03307.md) — source: <https://www.aptologia.com/us/studies/employment-status/03307>
+- [Employment and Unemployment in ZIP Code 03444 (Dublin, NH): 1.7% Unemployed](employment-status-03444.md) — source: <https://www.aptologia.com/us/studies/employment-status/03444>
+- [Employment and Unemployment in ZIP Code 03455 (Marlborough, NH)](employment-status-03455.md) — source: <https://www.aptologia.com/us/studies/employment-status/03455>
+- [Employment and Unemployment in ZIP Code 03456 (Marlow, NH): 0.8% Unemployed](employment-status-03456.md) — source: <https://www.aptologia.com/us/studies/employment-status/03456>
+- [Employment and Unemployment in ZIP Code 03462 (Spofford, NH): 3.6% Unemployed](employment-status-03462.md) — source: <https://www.aptologia.com/us/studies/employment-status/03462>
+- [Employment and Unemployment in ZIP Code 03582 (Groveton, NH): 2.3% Unemployed](employment-status-03582.md) — source: <https://www.aptologia.com/us/studies/employment-status/03582>
+- [Employment and Unemployment in ZIP Code 03584 (Lancaster, NH): 1.7% Unemployed](employment-status-03584.md) — source: <https://www.aptologia.com/us/studies/employment-status/03584>
+- [Employment and Unemployment in ZIP Code 03590 (North Stratford, NH)](employment-status-03590.md) — source: <https://www.aptologia.com/us/studies/employment-status/03590>
+- [Employment and Unemployment in ZIP Code 03592 (Pittsburg, NH): 9.1% Unemployed](employment-status-03592.md) — source: <https://www.aptologia.com/us/studies/employment-status/03592>
+- [Employment and Unemployment in ZIP Code 03598 (Whitefield, NH)](employment-status-03598.md) — source: <https://www.aptologia.com/us/studies/employment-status/03598>
+- [Employment and Unemployment in ZIP Code 03608 (Walpole, NH): 0.9% Unemployed](employment-status-03608.md) — source: <https://www.aptologia.com/us/studies/employment-status/03608>
+- [Employment and Unemployment in ZIP Code 03743 (Claremont, NH): 4.2% Unemployed](employment-status-03743.md) — source: <https://www.aptologia.com/us/studies/employment-status/03743>
+- [Employment and Unemployment in ZIP Code 03745 (Cornish, NH): 4.8% Unemployed](employment-status-03745.md) — source: <https://www.aptologia.com/us/studies/employment-status/03745>
+- [Employment and Unemployment in ZIP Code 03768 (Lyme, NH): 4.9% Unemployed](employment-status-03768.md) — source: <https://www.aptologia.com/us/studies/employment-status/03768>
+- [Employment and Unemployment in ZIP Code 03782 (Sunapee, NH): 0.0% Unemployed](employment-status-03782.md) — source: <https://www.aptologia.com/us/studies/employment-status/03782>
+- [Employment and Unemployment in ZIP Code 03809 (Alton, NH): 3.1% Unemployed](employment-status-03809.md) — source: <https://www.aptologia.com/us/studies/employment-status/03809>
+- [Employment and Unemployment in ZIP Code 03816 (Center Tuftonboro, NH)](employment-status-03816.md) — source: <https://www.aptologia.com/us/studies/employment-status/03816>
+- [Employment and Unemployment in ZIP Code 03827 (East Kingston, NH)](employment-status-03827.md) — source: <https://www.aptologia.com/us/studies/employment-status/03827>
+- [Employment and Unemployment in ZIP Code 03839 (Rochester, NH): 1.7% Unemployed](employment-status-03839.md) — source: <https://www.aptologia.com/us/studies/employment-status/03839>
+- [Employment and Unemployment in ZIP Code 03840 (Greenland, NH): 2.3% Unemployed](employment-status-03840.md) — source: <https://www.aptologia.com/us/studies/employment-status/03840>
+- [Employment and Unemployment in ZIP Code 03841 (Hampstead, NH): 5.6% Unemployed](employment-status-03841.md) — source: <https://www.aptologia.com/us/studies/employment-status/03841>
+- [Employment and Unemployment in ZIP Code 03846 (Jackson, NH): 4.2% Unemployed](employment-status-03846.md) — source: <https://www.aptologia.com/us/studies/employment-status/03846>
+- [Employment and Unemployment in ZIP Code 03854 (New Castle, NH)](employment-status-03854.md) — source: <https://www.aptologia.com/us/studies/employment-status/03854>
+- [Employment and Unemployment in ZIP Code 03856 (Newfields, NH): 1.7% Unemployed](employment-status-03856.md) — source: <https://www.aptologia.com/us/studies/employment-status/03856>
+- [Employment and Unemployment in ZIP Code 03858 (Newton, NH): 2.9% Unemployed](employment-status-03858.md) — source: <https://www.aptologia.com/us/studies/employment-status/03858>
+- [Employment and Unemployment in ZIP Code 03861 (Lee, NH): 3.3% Unemployed](employment-status-03861.md) — source: <https://www.aptologia.com/us/studies/employment-status/03861>
+- [Employment and Unemployment in ZIP Code 03862 (North Hampton, NH)](employment-status-03862.md) — source: <https://www.aptologia.com/us/studies/employment-status/03862>
+- [Employment and Unemployment in ZIP Code 03864 (Ossipee, NH): 1.6% Unemployed](employment-status-03864.md) — source: <https://www.aptologia.com/us/studies/employment-status/03864>
+- [Employment and Unemployment in ZIP Code 03874 (Seabrook, NH): 7.8% Unemployed](employment-status-03874.md) — source: <https://www.aptologia.com/us/studies/employment-status/03874>
+- [Employment and Unemployment in ZIP Code 03886 (Tamworth, NH): 3.6% Unemployed](employment-status-03886.md) — source: <https://www.aptologia.com/us/studies/employment-status/03886>
+- [Employment and Unemployment in ZIP Code 03907 (Ogunquit, ME): 0.0% Unemployed](employment-status-03907.md) — source: <https://www.aptologia.com/us/studies/employment-status/03907>
+- [Employment and Unemployment in ZIP Code 04001 (Acton, ME): 4.6% Unemployed](employment-status-04001.md) — source: <https://www.aptologia.com/us/studies/employment-status/04001>
+- [Employment and Unemployment in ZIP Code 04015 (Casco, ME): 1.5% Unemployed](employment-status-04015.md) — source: <https://www.aptologia.com/us/studies/employment-status/04015>
+- [Employment and Unemployment in ZIP Code 04020 (Cornish, ME): 3.8% Unemployed](employment-status-04020.md) — source: <https://www.aptologia.com/us/studies/employment-status/04020>
+- [Employment and Unemployment in ZIP Code 04021 (Cumberland Center, ME)](employment-status-04021.md) — source: <https://www.aptologia.com/us/studies/employment-status/04021>
+- [Employment and Unemployment in ZIP Code 04027 (Lebanon, ME): 2.6% Unemployed](employment-status-04027.md) — source: <https://www.aptologia.com/us/studies/employment-status/04027>
+- [Employment and Unemployment in ZIP Code 04032 (Freeport, ME): 4.8% Unemployed](employment-status-04032.md) — source: <https://www.aptologia.com/us/studies/employment-status/04032>
+- [Employment and Unemployment in ZIP Code 04037 (Fryeburg, ME): 2.6% Unemployed](employment-status-04037.md) — source: <https://www.aptologia.com/us/studies/employment-status/04037>
+- [Employment and Unemployment in ZIP Code 04038 (Gorham, ME): 2.6% Unemployed](employment-status-04038.md) — source: <https://www.aptologia.com/us/studies/employment-status/04038>
+- [Employment and Unemployment in ZIP Code 04043 (Kennebunk, ME): 4.4% Unemployed](employment-status-04043.md) — source: <https://www.aptologia.com/us/studies/employment-status/04043>
+- [Employment and Unemployment in ZIP Code 04051 (Lovell, ME): 3.1% Unemployed](employment-status-04051.md) — source: <https://www.aptologia.com/us/studies/employment-status/04051>
+- [Employment and Unemployment in ZIP Code 04063 (Ocean Park, ME)](employment-status-04063.md) — source: <https://www.aptologia.com/us/studies/employment-status/04063>
+- [Employment and Unemployment in ZIP Code 04066 (Orrs Island, ME)](employment-status-04066.md) — source: <https://www.aptologia.com/us/studies/employment-status/04066>
+- [Employment and Unemployment in ZIP Code 04068 (Porter, ME): 3.1% Unemployed](employment-status-04068.md) — source: <https://www.aptologia.com/us/studies/employment-status/04068>
+- [Employment and Unemployment in ZIP Code 04072 (Saco, ME): 2.1% Unemployed](employment-status-04072.md) — source: <https://www.aptologia.com/us/studies/employment-status/04072>
+- [Employment and Unemployment in ZIP Code 04073 (Sanford, ME): 4.1% Unemployed](employment-status-04073.md) — source: <https://www.aptologia.com/us/studies/employment-status/04073>
+- [Employment and Unemployment in ZIP Code 04076 (Shapleigh, ME): 2.9% Unemployed](employment-status-04076.md) — source: <https://www.aptologia.com/us/studies/employment-status/04076>
+- [Employment and Unemployment in ZIP Code 04084 (Standish, ME): 3.0% Unemployed](employment-status-04084.md) — source: <https://www.aptologia.com/us/studies/employment-status/04084>
+- [Employment and Unemployment in ZIP Code 04087 (Waterboro, ME): 6.2% Unemployed](employment-status-04087.md) — source: <https://www.aptologia.com/us/studies/employment-status/04087>
+- [Employment and Unemployment in ZIP Code 04097 (North Yarmouth, ME)](employment-status-04097.md) — source: <https://www.aptologia.com/us/studies/employment-status/04097>
+- [Employment and Unemployment in ZIP Code 04102 (Portland, ME): 3.7% Unemployed](employment-status-04102.md) — source: <https://www.aptologia.com/us/studies/employment-status/04102>
+- [Employment and Unemployment in ZIP Code 04108 (Peaks Island, ME)](employment-status-04108.md) — source: <https://www.aptologia.com/us/studies/employment-status/04108>
+- [Employment and Unemployment in ZIP Code 04216 (Andover, ME): 8.9% Unemployed](employment-status-04216.md) — source: <https://www.aptologia.com/us/studies/employment-status/04216>
+- [Employment and Unemployment in ZIP Code 04217 (Bethel, ME): 5.1% Unemployed](employment-status-04217.md) — source: <https://www.aptologia.com/us/studies/employment-status/04217>
+- [Employment and Unemployment in ZIP Code 04224 (Dixfield, ME): 3.2% Unemployed](employment-status-04224.md) — source: <https://www.aptologia.com/us/studies/employment-status/04224>
+- [Employment and Unemployment in ZIP Code 04236 (Greene, ME): 0.1% Unemployed](employment-status-04236.md) — source: <https://www.aptologia.com/us/studies/employment-status/04236>
+- [Employment and Unemployment in ZIP Code 04239 (Jay, ME): 2.8% Unemployed](employment-status-04239.md) — source: <https://www.aptologia.com/us/studies/employment-status/04239>
+- [Employment and Unemployment in ZIP Code 04250 (Lisbon, ME): 1.0% Unemployed](employment-status-04250.md) — source: <https://www.aptologia.com/us/studies/employment-status/04250>
+- [Employment and Unemployment in ZIP Code 04253 (Livermore, ME): 2.0% Unemployed](employment-status-04253.md) — source: <https://www.aptologia.com/us/studies/employment-status/04253>
+- [Employment and Unemployment in ZIP Code 04274 (Poland, ME): 2.3% Unemployed](employment-status-04274.md) — source: <https://www.aptologia.com/us/studies/employment-status/04274>
+- [Employment and Unemployment in ZIP Code 04281 (South Paris, ME)](employment-status-04281.md) — source: <https://www.aptologia.com/us/studies/employment-status/04281>
+- [Employment and Unemployment in ZIP Code 04284 (Wayne, ME): 1.3% Unemployed](employment-status-04284.md) — source: <https://www.aptologia.com/us/studies/employment-status/04284>
+- [Employment and Unemployment in ZIP Code 04292 (Sumner, ME): 2.4% Unemployed](employment-status-04292.md) — source: <https://www.aptologia.com/us/studies/employment-status/04292>
+- [Employment and Unemployment in ZIP Code 04330 (Augusta, ME): 5.3% Unemployed](employment-status-04330.md) — source: <https://www.aptologia.com/us/studies/employment-status/04330>
+- [Employment and Unemployment in ZIP Code 04348 (Jefferson, ME): 5.9% Unemployed](employment-status-04348.md) — source: <https://www.aptologia.com/us/studies/employment-status/04348>
+- [Employment and Unemployment in ZIP Code 04351 (Manchester, ME)](employment-status-04351.md) — source: <https://www.aptologia.com/us/studies/employment-status/04351>
+- [Employment and Unemployment in ZIP Code 04352 (Mount Vernon, ME)](employment-status-04352.md) — source: <https://www.aptologia.com/us/studies/employment-status/04352>
+- [Employment and Unemployment in ZIP Code 04363 (Windsor, ME): 3.5% Unemployed](employment-status-04363.md) — source: <https://www.aptologia.com/us/studies/employment-status/04363>
+- [Employment and Unemployment in ZIP Code 04364 (Winthrop, ME): 3.1% Unemployed](employment-status-04364.md) — source: <https://www.aptologia.com/us/studies/employment-status/04364>
+- [Employment and Unemployment in ZIP Code 04401 (Bangor, ME): 3.3% Unemployed](employment-status-04401.md) — source: <https://www.aptologia.com/us/studies/employment-status/04401>
+- [Employment and Unemployment in ZIP Code 04406 (Abbot, ME): 2.5% Unemployed](employment-status-04406.md) — source: <https://www.aptologia.com/us/studies/employment-status/04406>
+- [Employment and Unemployment in ZIP Code 04410 (Bradford, ME): 2.7% Unemployed](employment-status-04410.md) — source: <https://www.aptologia.com/us/studies/employment-status/04410>
+- [Employment and Unemployment in ZIP Code 04419 (Carmel, ME): 1.9% Unemployed](employment-status-04419.md) — source: <https://www.aptologia.com/us/studies/employment-status/04419>
+- [Employment and Unemployment in ZIP Code 04424 (Danforth, ME): 12.7% Unemployed](employment-status-04424.md) — source: <https://www.aptologia.com/us/studies/employment-status/04424>
+- [Employment and Unemployment in ZIP Code 04428 (Eddington, ME): 1.8% Unemployed](employment-status-04428.md) — source: <https://www.aptologia.com/us/studies/employment-status/04428>
+- [Employment and Unemployment in ZIP Code 04429 (Holden, ME): 4.2% Unemployed](employment-status-04429.md) — source: <https://www.aptologia.com/us/studies/employment-status/04429>
+- [Employment and Unemployment in ZIP Code 04448 (Howland, ME): 8.5% Unemployed](employment-status-04448.md) — source: <https://www.aptologia.com/us/studies/employment-status/04448>
+- [Employment and Unemployment in ZIP Code 04450 (Kenduskeag, ME)](employment-status-04450.md) — source: <https://www.aptologia.com/us/studies/employment-status/04450>
+- [Employment and Unemployment in ZIP Code 04457 (Lincoln, ME): 5.7% Unemployed](employment-status-04457.md) — source: <https://www.aptologia.com/us/studies/employment-status/04457>
+- [Employment and Unemployment in ZIP Code 04462 (Millinocket, ME)](employment-status-04462.md) — source: <https://www.aptologia.com/us/studies/employment-status/04462>
+- [Employment and Unemployment in ZIP Code 04468 (Old Town, ME): 2.2% Unemployed](employment-status-04468.md) — source: <https://www.aptologia.com/us/studies/employment-status/04468>
+- [Employment and Unemployment in ZIP Code 04474 (Orrington, ME): 1.7% Unemployed](employment-status-04474.md) — source: <https://www.aptologia.com/us/studies/employment-status/04474>
+- [Employment and Unemployment in ZIP Code 04476 (Penobscot, ME): 4.2% Unemployed](employment-status-04476.md) — source: <https://www.aptologia.com/us/studies/employment-status/04476>
+- [Employment and Unemployment in ZIP Code 04479 (Sangerville, ME)](employment-status-04479.md) — source: <https://www.aptologia.com/us/studies/employment-status/04479>
+- [Employment and Unemployment in ZIP Code 04493 (West Enfield, ME)](employment-status-04493.md) — source: <https://www.aptologia.com/us/studies/employment-status/04493>
+- [Employment and Unemployment in ZIP Code 04530 (Bath, ME): 5.4% Unemployed](employment-status-04530.md) — source: <https://www.aptologia.com/us/studies/employment-status/04530>
+- [Employment and Unemployment in ZIP Code 04535 (Alna, ME): 0.3% Unemployed](employment-status-04535.md) — source: <https://www.aptologia.com/us/studies/employment-status/04535>
+- [Employment and Unemployment in ZIP Code 04538 (Boothbay Harbor, ME)](employment-status-04538.md) — source: <https://www.aptologia.com/us/studies/employment-status/04538>
+- [Employment and Unemployment in ZIP Code 04539 (Bristol, ME): 13.1% Unemployed](employment-status-04539.md) — source: <https://www.aptologia.com/us/studies/employment-status/04539>
+- [Employment and Unemployment in ZIP Code 04543 (Damariscotta, ME)](employment-status-04543.md) — source: <https://www.aptologia.com/us/studies/employment-status/04543>
+- [Employment and Unemployment in ZIP Code 04544 (East Boothbay, ME)](employment-status-04544.md) — source: <https://www.aptologia.com/us/studies/employment-status/04544>
+- [Employment and Unemployment in ZIP Code 04547 (Friendship, ME)](employment-status-04547.md) — source: <https://www.aptologia.com/us/studies/employment-status/04547>
+- [Employment and Unemployment in ZIP Code 04553 (Newcastle, ME): 0.0% Unemployed](employment-status-04553.md) — source: <https://www.aptologia.com/us/studies/employment-status/04553>
+- [Employment and Unemployment in ZIP Code 04555 (Nobleboro, ME): 4.2% Unemployed](employment-status-04555.md) — source: <https://www.aptologia.com/us/studies/employment-status/04555>
+- [Employment and Unemployment in ZIP Code 04576 (Southport, ME): 6.7% Unemployed](employment-status-04576.md) — source: <https://www.aptologia.com/us/studies/employment-status/04576>
+- [Employment and Unemployment in ZIP Code 04578 (Wiscasset, ME): 2.5% Unemployed](employment-status-04578.md) — source: <https://www.aptologia.com/us/studies/employment-status/04578>
+- [Employment and Unemployment in ZIP Code 04579 (Woolwich, ME): 1.8% Unemployed](employment-status-04579.md) — source: <https://www.aptologia.com/us/studies/employment-status/04579>
+- [Employment and Unemployment in ZIP Code 04606 (Addison, ME): 3.0% Unemployed](employment-status-04606.md) — source: <https://www.aptologia.com/us/studies/employment-status/04606>
+- [Employment and Unemployment in ZIP Code 04614 (Blue Hill, ME): 5.4% Unemployed](employment-status-04614.md) — source: <https://www.aptologia.com/us/studies/employment-status/04614>
+- [Employment and Unemployment in ZIP Code 04630 (East Machias, ME)](employment-status-04630.md) — source: <https://www.aptologia.com/us/studies/employment-status/04630>
+- [Employment and Unemployment in ZIP Code 04640 (Hancock, ME): 4.6% Unemployed](employment-status-04640.md) — source: <https://www.aptologia.com/us/studies/employment-status/04640>
+- [Employment and Unemployment in ZIP Code 04643 (Harrington, ME)](employment-status-04643.md) — source: <https://www.aptologia.com/us/studies/employment-status/04643>
+- [Employment and Unemployment in ZIP Code 04652 (Lubec, ME): 2.4% Unemployed](employment-status-04652.md) — source: <https://www.aptologia.com/us/studies/employment-status/04652>
+- [Employment and Unemployment in ZIP Code 04666 (Pembroke, ME): 8.6% Unemployed](employment-status-04666.md) — source: <https://www.aptologia.com/us/studies/employment-status/04666>
+- [Employment and Unemployment in ZIP Code 04676 (Sedgwick, ME): 1.6% Unemployed](employment-status-04676.md) — source: <https://www.aptologia.com/us/studies/employment-status/04676>
+- [Employment and Unemployment in ZIP Code 04681 (Stonington, ME)](employment-status-04681.md) — source: <https://www.aptologia.com/us/studies/employment-status/04681>
+- [Employment and Unemployment in ZIP Code 04684 (Surry, ME): 4.8% Unemployed](employment-status-04684.md) — source: <https://www.aptologia.com/us/studies/employment-status/04684>
+- [Employment and Unemployment in ZIP Code 04732 (Ashland, ME): 1.3% Unemployed](employment-status-04732.md) — source: <https://www.aptologia.com/us/studies/employment-status/04732>
+- [Employment and Unemployment in ZIP Code 04734 (Blaine, ME): 1.9% Unemployed](employment-status-04734.md) — source: <https://www.aptologia.com/us/studies/employment-status/04734>
+- [Employment and Unemployment in ZIP Code 04739 (Eagle Lake, ME)](employment-status-04739.md) — source: <https://www.aptologia.com/us/studies/employment-status/04739>
+- [Employment and Unemployment in ZIP Code 04740 (Easton, ME): 5.7% Unemployed](employment-status-04740.md) — source: <https://www.aptologia.com/us/studies/employment-status/04740>
+- [Employment and Unemployment in ZIP Code 04742 (Fort Fairfield, ME)](employment-status-04742.md) — source: <https://www.aptologia.com/us/studies/employment-status/04742>
+- [Employment and Unemployment in ZIP Code 04743 (Fort Kent, ME): 2.3% Unemployed](employment-status-04743.md) — source: <https://www.aptologia.com/us/studies/employment-status/04743>
+- [Employment and Unemployment in ZIP Code 04757 (Mapleton, ME): 3.5% Unemployed](employment-status-04757.md) — source: <https://www.aptologia.com/us/studies/employment-status/04757>
+- [Employment and Unemployment in ZIP Code 04760 (Monticello, ME)](employment-status-04760.md) — source: <https://www.aptologia.com/us/studies/employment-status/04760>
+- [Employment and Unemployment in ZIP Code 04769 (Presque Isle, ME)](employment-status-04769.md) — source: <https://www.aptologia.com/us/studies/employment-status/04769>
+- [Employment and Unemployment in ZIP Code 04772 (Saint Agatha, ME)](employment-status-04772.md) — source: <https://www.aptologia.com/us/studies/employment-status/04772>
+- [Employment and Unemployment in ZIP Code 04774 (Saint Francis, ME)](employment-status-04774.md) — source: <https://www.aptologia.com/us/studies/employment-status/04774>
+- [Employment and Unemployment in ZIP Code 04841 (Rockland, ME): 6.6% Unemployed](employment-status-04841.md) — source: <https://www.aptologia.com/us/studies/employment-status/04841>
+- [Employment and Unemployment in ZIP Code 04843 (Camden, ME): 8.3% Unemployed](employment-status-04843.md) — source: <https://www.aptologia.com/us/studies/employment-status/04843>
+- [Employment and Unemployment in ZIP Code 04848 (Islesboro, ME)](employment-status-04848.md) — source: <https://www.aptologia.com/us/studies/employment-status/04848>
+- [Employment and Unemployment in ZIP Code 04849 (Lincolnville, ME)](employment-status-04849.md) — source: <https://www.aptologia.com/us/studies/employment-status/04849>
+- [Employment and Unemployment in ZIP Code 04858 (South Thomaston, ME)](employment-status-04858.md) — source: <https://www.aptologia.com/us/studies/employment-status/04858>
+- [Employment and Unemployment in ZIP Code 04917 (Belgrade, ME): 7.9% Unemployed](employment-status-04917.md) — source: <https://www.aptologia.com/us/studies/employment-status/04917>
+- [Employment and Unemployment in ZIP Code 04927 (Clinton, ME): 2.7% Unemployed](employment-status-04927.md) — source: <https://www.aptologia.com/us/studies/employment-status/04927>
+- [Employment and Unemployment in ZIP Code 04929 (Detroit, ME): 0.8% Unemployed](employment-status-04929.md) — source: <https://www.aptologia.com/us/studies/employment-status/04929>
+- [Employment and Unemployment in ZIP Code 04937 (Fairfield, ME): 2.8% Unemployed](employment-status-04937.md) — source: <https://www.aptologia.com/us/studies/employment-status/04937>
+- [Employment and Unemployment in ZIP Code 04939 (Garland, ME): 5.6% Unemployed](employment-status-04939.md) — source: <https://www.aptologia.com/us/studies/employment-status/04939>
+- [Employment and Unemployment in ZIP Code 04942 (Harmony, ME): 3.9% Unemployed](employment-status-04942.md) — source: <https://www.aptologia.com/us/studies/employment-status/04942>
+- [Employment and Unemployment in ZIP Code 04943 (Hartland, ME): 3.9% Unemployed](employment-status-04943.md) — source: <https://www.aptologia.com/us/studies/employment-status/04943>
+- [Employment and Unemployment in ZIP Code 04949 (Liberty, ME): 10.9% Unemployed](employment-status-04949.md) — source: <https://www.aptologia.com/us/studies/employment-status/04949>
+- [Employment and Unemployment in ZIP Code 04955 (New Sharon, ME)](employment-status-04955.md) — source: <https://www.aptologia.com/us/studies/employment-status/04955>
+- [Employment and Unemployment in ZIP Code 04970 (Rangeley, ME): 11.9% Unemployed](employment-status-04970.md) — source: <https://www.aptologia.com/us/studies/employment-status/04970>
+- [Employment and Unemployment in ZIP Code 04971 (Saint Albans, ME)](employment-status-04971.md) — source: <https://www.aptologia.com/us/studies/employment-status/04971>
+- [Employment and Unemployment in ZIP Code 04984 (Temple, ME): 3.6% Unemployed](employment-status-04984.md) — source: <https://www.aptologia.com/us/studies/employment-status/04984>
+- [Employment and Unemployment in ZIP Code 04987 (Troy, ME): 3.8% Unemployed](employment-status-04987.md) — source: <https://www.aptologia.com/us/studies/employment-status/04987>
+- [Employment and Unemployment in ZIP Code 05032 (Bethel, VT): 1.9% Unemployed](employment-status-05032.md) — source: <https://www.aptologia.com/us/studies/employment-status/05032>
+- [Employment and Unemployment in ZIP Code 05040 (East Corinth, VT)](employment-status-05040.md) — source: <https://www.aptologia.com/us/studies/employment-status/05040>
+- [Employment and Unemployment in ZIP Code 05042 (East Ryegate, VT)](employment-status-05042.md) — source: <https://www.aptologia.com/us/studies/employment-status/05042>
+- [Employment and Unemployment in ZIP Code 05043 (East Thetford, VT)](employment-status-05043.md) — source: <https://www.aptologia.com/us/studies/employment-status/05043>
+- [Employment and Unemployment in ZIP Code 05046 (Groton, VT): 3.9% Unemployed](employment-status-05046.md) — source: <https://www.aptologia.com/us/studies/employment-status/05046>
+- [Employment and Unemployment in ZIP Code 05048 (Hartland, VT): 3.1% Unemployed](employment-status-05048.md) — source: <https://www.aptologia.com/us/studies/employment-status/05048>
+- [Employment and Unemployment in ZIP Code 05051 (Newbury, VT): 2.4% Unemployed](employment-status-05051.md) — source: <https://www.aptologia.com/us/studies/employment-status/05051>
+- [Employment and Unemployment in ZIP Code 05062 (Reading, VT): 2.0% Unemployed](employment-status-05062.md) — source: <https://www.aptologia.com/us/studies/employment-status/05062>
+- [Employment and Unemployment in ZIP Code 05065 (Sharon, VT): 3.8% Unemployed](employment-status-05065.md) — source: <https://www.aptologia.com/us/studies/employment-status/05065>
+- [Employment and Unemployment in ZIP Code 05072 (Strafford, VT): 2.0% Unemployed](employment-status-05072.md) — source: <https://www.aptologia.com/us/studies/employment-status/05072>
+- [Employment and Unemployment in ZIP Code 05077 (Tunbridge, VT): 0.5% Unemployed](employment-status-05077.md) — source: <https://www.aptologia.com/us/studies/employment-status/05077>
+- [Employment and Unemployment in ZIP Code 05088 (Wilder, VT): 0.0% Unemployed](employment-status-05088.md) — source: <https://www.aptologia.com/us/studies/employment-status/05088>
+- [Employment and Unemployment in ZIP Code 05146 (Grafton, VT): 0.7% Unemployed](employment-status-05146.md) — source: <https://www.aptologia.com/us/studies/employment-status/05146>
+- [Employment and Unemployment in ZIP Code 05153 (Proctorsville, VT)](employment-status-05153.md) — source: <https://www.aptologia.com/us/studies/employment-status/05153>
+- [Employment and Unemployment in ZIP Code 05161 (Weston, VT): 0.0% Unemployed](employment-status-05161.md) — source: <https://www.aptologia.com/us/studies/employment-status/05161>
+- [Employment and Unemployment in ZIP Code 05250 (Arlington, VT): 6.3% Unemployed](employment-status-05250.md) — source: <https://www.aptologia.com/us/studies/employment-status/05250>
+- [Employment and Unemployment in ZIP Code 05257 (North Bennington, VT)](employment-status-05257.md) — source: <https://www.aptologia.com/us/studies/employment-status/05257>
+- [Employment and Unemployment in ZIP Code 05261 (Pownal, VT): 5.9% Unemployed](employment-status-05261.md) — source: <https://www.aptologia.com/us/studies/employment-status/05261>
+- [Employment and Unemployment in ZIP Code 05301 (Brattleboro, VT)](employment-status-05301.md) — source: <https://www.aptologia.com/us/studies/employment-status/05301>
+- [Employment and Unemployment in ZIP Code 05341 (East Dover, VT)](employment-status-05341.md) — source: <https://www.aptologia.com/us/studies/employment-status/05341>
+- [Employment and Unemployment in ZIP Code 05343 (Jamaica, VT): 2.0% Unemployed](employment-status-05343.md) — source: <https://www.aptologia.com/us/studies/employment-status/05343>
+- [Employment and Unemployment in ZIP Code 05345 (Newfane, VT): 4.2% Unemployed](employment-status-05345.md) — source: <https://www.aptologia.com/us/studies/employment-status/05345>
+- [Employment and Unemployment in ZIP Code 05355 (Wardsboro, VT): 6.2% Unemployed](employment-status-05355.md) — source: <https://www.aptologia.com/us/studies/employment-status/05355>
+- [Employment and Unemployment in ZIP Code 05356 (West Dover, VT)](employment-status-05356.md) — source: <https://www.aptologia.com/us/studies/employment-status/05356>
+- [Employment and Unemployment in ZIP Code 05401 (Burlington, VT)](employment-status-05401.md) — source: <https://www.aptologia.com/us/studies/employment-status/05401>
+- [Employment and Unemployment in ZIP Code 05403 (South Burlington, VT)](employment-status-05403.md) — source: <https://www.aptologia.com/us/studies/employment-status/05403>
+- [Employment and Unemployment in ZIP Code 05404 (Winooski, VT): 1.2% Unemployed](employment-status-05404.md) — source: <https://www.aptologia.com/us/studies/employment-status/05404>
+- [Employment and Unemployment in ZIP Code 05461 (Hinesburg, VT): 0.7% Unemployed](employment-status-05461.md) — source: <https://www.aptologia.com/us/studies/employment-status/05461>
+- [Employment and Unemployment in ZIP Code 05462 (Huntington, VT)](employment-status-05462.md) — source: <https://www.aptologia.com/us/studies/employment-status/05462>
+- [Employment and Unemployment in ZIP Code 05468 (Milton, VT): 5.6% Unemployed](employment-status-05468.md) — source: <https://www.aptologia.com/us/studies/employment-status/05468>
+- [Employment and Unemployment in ZIP Code 05471 (Montgomery Center, VT)](employment-status-05471.md) — source: <https://www.aptologia.com/us/studies/employment-status/05471>
+- [Employment and Unemployment in ZIP Code 05474 (North Hero, VT)](employment-status-05474.md) — source: <https://www.aptologia.com/us/studies/employment-status/05474>
+- [Employment and Unemployment in ZIP Code 05487 (Starksboro, VT)](employment-status-05487.md) — source: <https://www.aptologia.com/us/studies/employment-status/05487>
+- [Employment and Unemployment in ZIP Code 05492 (Waterville, VT)](employment-status-05492.md) — source: <https://www.aptologia.com/us/studies/employment-status/05492>
+- [Employment and Unemployment in ZIP Code 05602 (Montpelier, VT)](employment-status-05602.md) — source: <https://www.aptologia.com/us/studies/employment-status/05602>
+- [Employment and Unemployment in ZIP Code 05647 (Cabot, VT): 1.9% Unemployed](employment-status-05647.md) — source: <https://www.aptologia.com/us/studies/employment-status/05647>
+- [Employment and Unemployment in ZIP Code 05654 (Graniteville, VT)](employment-status-05654.md) — source: <https://www.aptologia.com/us/studies/employment-status/05654>
+- [Employment and Unemployment in ZIP Code 05660 (Moretown, VT): 5.8% Unemployed](employment-status-05660.md) — source: <https://www.aptologia.com/us/studies/employment-status/05660>
+- [Employment and Unemployment in ZIP Code 05672 (Stowe, VT): 4.6% Unemployed](employment-status-05672.md) — source: <https://www.aptologia.com/us/studies/employment-status/05672>
+- [Employment and Unemployment in ZIP Code 05677 (Waterbury Center, VT)](employment-status-05677.md) — source: <https://www.aptologia.com/us/studies/employment-status/05677>
+- [Employment and Unemployment in ZIP Code 05701 (Rutland, VT): 4.1% Unemployed](employment-status-05701.md) — source: <https://www.aptologia.com/us/studies/employment-status/05701>
+- [Employment and Unemployment in ZIP Code 05732 (Bomoseen, VT): 0.2% Unemployed](employment-status-05732.md) — source: <https://www.aptologia.com/us/studies/employment-status/05732>
+- [Employment and Unemployment in ZIP Code 05735 (Castleton, VT): 5.7% Unemployed](employment-status-05735.md) — source: <https://www.aptologia.com/us/studies/employment-status/05735>
+- [Employment and Unemployment in ZIP Code 05738 (Cuttingsville, VT)](employment-status-05738.md) — source: <https://www.aptologia.com/us/studies/employment-status/05738>
+- [Employment and Unemployment in ZIP Code 05739 (Danby, VT): 0.3% Unemployed](employment-status-05739.md) — source: <https://www.aptologia.com/us/studies/employment-status/05739>
+- [Employment and Unemployment in ZIP Code 05742 (East Wallingford, VT)](employment-status-05742.md) — source: <https://www.aptologia.com/us/studies/employment-status/05742>
+- [Employment and Unemployment in ZIP Code 05759 (North Clarendon, VT)](employment-status-05759.md) — source: <https://www.aptologia.com/us/studies/employment-status/05759>
+- [Employment and Unemployment in ZIP Code 05769 (Salisbury, VT): 5.7% Unemployed](employment-status-05769.md) — source: <https://www.aptologia.com/us/studies/employment-status/05769>
+- [Employment and Unemployment in ZIP Code 05770 (Shoreham, VT): 1.6% Unemployed](employment-status-05770.md) — source: <https://www.aptologia.com/us/studies/employment-status/05770>
+- [Employment and Unemployment in ZIP Code 05772 (Stockbridge, VT)](employment-status-05772.md) — source: <https://www.aptologia.com/us/studies/employment-status/05772>
+- [Employment and Unemployment in ZIP Code 05778 (Whiting, VT): 2.3% Unemployed](employment-status-05778.md) — source: <https://www.aptologia.com/us/studies/employment-status/05778>
+- [Employment and Unemployment in ZIP Code 05828 (Danville, VT): 0.0% Unemployed](employment-status-05828.md) — source: <https://www.aptologia.com/us/studies/employment-status/05828>
+- [Employment and Unemployment in ZIP Code 05830 (Derby Line, VT)](employment-status-05830.md) — source: <https://www.aptologia.com/us/studies/employment-status/05830>
+- [Employment and Unemployment in ZIP Code 05836 (East Hardwick, VT)](employment-status-05836.md) — source: <https://www.aptologia.com/us/studies/employment-status/05836>
+- [Employment and Unemployment in ZIP Code 05839 (Glover, VT): 4.0% Unemployed](employment-status-05839.md) — source: <https://www.aptologia.com/us/studies/employment-status/05839>
+- [Employment and Unemployment in ZIP Code 05843 (Hardwick, VT): 4.0% Unemployed](employment-status-05843.md) — source: <https://www.aptologia.com/us/studies/employment-status/05843>
+- [Employment and Unemployment in ZIP Code 05845 (Irasburg, VT): 0.5% Unemployed](employment-status-05845.md) — source: <https://www.aptologia.com/us/studies/employment-status/05845>
+- [Employment and Unemployment in ZIP Code 05847 (Lowell, VT): 14.5% Unemployed](employment-status-05847.md) — source: <https://www.aptologia.com/us/studies/employment-status/05847>
+- [Employment and Unemployment in ZIP Code 05871 (West Burke, VT)](employment-status-05871.md) — source: <https://www.aptologia.com/us/studies/employment-status/05871>
+- [Employment and Unemployment in ZIP Code 05872 (West Charleston, VT)](employment-status-05872.md) — source: <https://www.aptologia.com/us/studies/employment-status/05872>
+- [Employment and Unemployment in ZIP Code 06001 (Avon, CT): 3.8% Unemployed](employment-status-06001.md) — source: <https://www.aptologia.com/us/studies/employment-status/06001>
+- [Employment and Unemployment in ZIP Code 06018 (Canaan, CT): 7.0% Unemployed](employment-status-06018.md) — source: <https://www.aptologia.com/us/studies/employment-status/06018>
+- [Employment and Unemployment in ZIP Code 06026 (East Granby, CT)](employment-status-06026.md) — source: <https://www.aptologia.com/us/studies/employment-status/06026>
+- [Employment and Unemployment in ZIP Code 06029 (Ellington, CT): 2.7% Unemployed](employment-status-06029.md) — source: <https://www.aptologia.com/us/studies/employment-status/06029>
+- [Employment and Unemployment in ZIP Code 06035 (Granby, CT): 2.7% Unemployed](employment-status-06035.md) — source: <https://www.aptologia.com/us/studies/employment-status/06035>
+- [Employment and Unemployment in ZIP Code 06058 (Norfolk, CT): 3.6% Unemployed](employment-status-06058.md) — source: <https://www.aptologia.com/us/studies/employment-status/06058>
+- [Employment and Unemployment in ZIP Code 06066 (Vernon Rockville, CT)](employment-status-06066.md) — source: <https://www.aptologia.com/us/studies/employment-status/06066>
+- [Employment and Unemployment in ZIP Code 06067 (Rocky Hill, CT)](employment-status-06067.md) — source: <https://www.aptologia.com/us/studies/employment-status/06067>
+- [Employment and Unemployment in ZIP Code 06071 (Somers, CT): 3.3% Unemployed](employment-status-06071.md) — source: <https://www.aptologia.com/us/studies/employment-status/06071>
+- [Employment and Unemployment in ZIP Code 06076 (Stafford Springs, CT)](employment-status-06076.md) — source: <https://www.aptologia.com/us/studies/employment-status/06076>
+- [Employment and Unemployment in ZIP Code 06088 (East Windsor, CT)](employment-status-06088.md) — source: <https://www.aptologia.com/us/studies/employment-status/06088>
+- [Employment and Unemployment in ZIP Code 06096 (Windsor Locks, CT)](employment-status-06096.md) — source: <https://www.aptologia.com/us/studies/employment-status/06096>
+- [Employment and Unemployment in ZIP Code 06098 (Winsted, CT): 4.4% Unemployed](employment-status-06098.md) — source: <https://www.aptologia.com/us/studies/employment-status/06098>
+- [Employment and Unemployment in ZIP Code 06103 (Hartford, CT): 6.9% Unemployed](employment-status-06103.md) — source: <https://www.aptologia.com/us/studies/employment-status/06103>
+- [Employment and Unemployment in ZIP Code 06106 (Hartford, CT): 11.2% Unemployed](employment-status-06106.md) — source: <https://www.aptologia.com/us/studies/employment-status/06106>
+- [Employment and Unemployment in ZIP Code 06114 (Hartford, CT): 8.4% Unemployed](employment-status-06114.md) — source: <https://www.aptologia.com/us/studies/employment-status/06114>
+- [Employment and Unemployment in ZIP Code 06120 (Hartford, CT): 16.8% Unemployed](employment-status-06120.md) — source: <https://www.aptologia.com/us/studies/employment-status/06120>
+- [Employment and Unemployment in ZIP Code 06231 (Amston, CT): 4.9% Unemployed](employment-status-06231.md) — source: <https://www.aptologia.com/us/studies/employment-status/06231>
+- [Employment and Unemployment in ZIP Code 06237 (Columbia, CT): 6.0% Unemployed](employment-status-06237.md) — source: <https://www.aptologia.com/us/studies/employment-status/06237>
+- [Employment and Unemployment in ZIP Code 06238 (Coventry, CT): 3.0% Unemployed](employment-status-06238.md) — source: <https://www.aptologia.com/us/studies/employment-status/06238>
+- [Employment and Unemployment in ZIP Code 06248 (Hebron, CT): 2.8% Unemployed](employment-status-06248.md) — source: <https://www.aptologia.com/us/studies/employment-status/06248>
+- [Employment and Unemployment in ZIP Code 06259 (Pomfret Center, CT)](employment-status-06259.md) — source: <https://www.aptologia.com/us/studies/employment-status/06259>
+- [Employment and Unemployment in ZIP Code 06268 (Storrs Mansfield, CT)](employment-status-06268.md) — source: <https://www.aptologia.com/us/studies/employment-status/06268>
+- [Employment and Unemployment in ZIP Code 06269 (Storrs Mansfield, CT)](employment-status-06269.md) — source: <https://www.aptologia.com/us/studies/employment-status/06269>
+- [Employment and Unemployment in ZIP Code 06280 (Windham, CT): 2.7% Unemployed](employment-status-06280.md) — source: <https://www.aptologia.com/us/studies/employment-status/06280>
+- [Employment and Unemployment in ZIP Code 06330 (Baltic, CT): 2.6% Unemployed](employment-status-06330.md) — source: <https://www.aptologia.com/us/studies/employment-status/06330>
+- [Employment and Unemployment in ZIP Code 06339 (Ledyard, CT): 1.1% Unemployed](employment-status-06339.md) — source: <https://www.aptologia.com/us/studies/employment-status/06339>
+- [Employment and Unemployment in ZIP Code 06351 (Jewett City, CT)](employment-status-06351.md) — source: <https://www.aptologia.com/us/studies/employment-status/06351>
+- [Employment and Unemployment in ZIP Code 06355 (Mystic, CT): 3.4% Unemployed](employment-status-06355.md) — source: <https://www.aptologia.com/us/studies/employment-status/06355>
+- [Employment and Unemployment in ZIP Code 06365 (Preston, CT): 5.4% Unemployed](employment-status-06365.md) — source: <https://www.aptologia.com/us/studies/employment-status/06365>
+- [Employment and Unemployment in ZIP Code 06374 (Plainfield, CT)](employment-status-06374.md) — source: <https://www.aptologia.com/us/studies/employment-status/06374>
+- [Employment and Unemployment in ZIP Code 06375 (Quaker Hill, CT)](employment-status-06375.md) — source: <https://www.aptologia.com/us/studies/employment-status/06375>
+- [Employment and Unemployment in ZIP Code 06378 (Stonington, CT)](employment-status-06378.md) — source: <https://www.aptologia.com/us/studies/employment-status/06378>
+- [Employment and Unemployment in ZIP Code 06401 (Ansonia, CT): 9.0% Unemployed](employment-status-06401.md) — source: <https://www.aptologia.com/us/studies/employment-status/06401>
+- [Employment and Unemployment in ZIP Code 06403 (Beacon Falls, CT)](employment-status-06403.md) — source: <https://www.aptologia.com/us/studies/employment-status/06403>
+- [Employment and Unemployment in ZIP Code 06405 (Branford, CT): 4.2% Unemployed](employment-status-06405.md) — source: <https://www.aptologia.com/us/studies/employment-status/06405>
+- [Employment and Unemployment in ZIP Code 06409 (Centerbrook, CT)](employment-status-06409.md) — source: <https://www.aptologia.com/us/studies/employment-status/06409>
+- [Employment and Unemployment in ZIP Code 06412 (Chester, CT): 4.8% Unemployed](employment-status-06412.md) — source: <https://www.aptologia.com/us/studies/employment-status/06412>
+- [Employment and Unemployment in ZIP Code 06419 (Killingworth, CT)](employment-status-06419.md) — source: <https://www.aptologia.com/us/studies/employment-status/06419>
+- [Employment and Unemployment in ZIP Code 06442 (Ivoryton, CT): 1.8% Unemployed](employment-status-06442.md) — source: <https://www.aptologia.com/us/studies/employment-status/06442>
+- [Employment and Unemployment in ZIP Code 06457 (Middletown, CT)](employment-status-06457.md) — source: <https://www.aptologia.com/us/studies/employment-status/06457>
+- [Employment and Unemployment in ZIP Code 06459 (Middletown, CT)](employment-status-06459.md) — source: <https://www.aptologia.com/us/studies/employment-status/06459>
+- [Employment and Unemployment in ZIP Code 06475 (Old Saybrook, CT)](employment-status-06475.md) — source: <https://www.aptologia.com/us/studies/employment-status/06475>
+- [Employment and Unemployment in ZIP Code 06479 (Plantsville, CT)](employment-status-06479.md) — source: <https://www.aptologia.com/us/studies/employment-status/06479>
+- [Employment and Unemployment in ZIP Code 06480 (Portland, CT): 3.3% Unemployed](employment-status-06480.md) — source: <https://www.aptologia.com/us/studies/employment-status/06480>
+- [Employment and Unemployment in ZIP Code 06484 (Shelton, CT): 4.9% Unemployed](employment-status-06484.md) — source: <https://www.aptologia.com/us/studies/employment-status/06484>
+- [Employment and Unemployment in ZIP Code 06488 (Southbury, CT): 3.0% Unemployed](employment-status-06488.md) — source: <https://www.aptologia.com/us/studies/employment-status/06488>
+- [Employment and Unemployment in ZIP Code 06604 (Bridgeport, CT)](employment-status-06604.md) — source: <https://www.aptologia.com/us/studies/employment-status/06604>
+- [Employment and Unemployment in ZIP Code 06608 (Bridgeport, CT)](employment-status-06608.md) — source: <https://www.aptologia.com/us/studies/employment-status/06608>
+- [Employment and Unemployment in ZIP Code 06610 (Bridgeport, CT)](employment-status-06610.md) — source: <https://www.aptologia.com/us/studies/employment-status/06610>
+- [Employment and Unemployment in ZIP Code 06612 (Easton, CT): 4.8% Unemployed](employment-status-06612.md) — source: <https://www.aptologia.com/us/studies/employment-status/06612>
+- [Employment and Unemployment in ZIP Code 06702 (Waterbury, CT): 9.7% Unemployed](employment-status-06702.md) — source: <https://www.aptologia.com/us/studies/employment-status/06702>
+- [Employment and Unemployment in ZIP Code 06712 (Prospect, CT): 3.3% Unemployed](employment-status-06712.md) — source: <https://www.aptologia.com/us/studies/employment-status/06712>
+- [Employment and Unemployment in ZIP Code 06716 (Wolcott, CT): 3.2% Unemployed](employment-status-06716.md) — source: <https://www.aptologia.com/us/studies/employment-status/06716>
+- [Employment and Unemployment in ZIP Code 06752 (Bridgewater, CT)](employment-status-06752.md) — source: <https://www.aptologia.com/us/studies/employment-status/06752>
+- [Employment and Unemployment in ZIP Code 06754 (Cornwall Bridge, CT)](employment-status-06754.md) — source: <https://www.aptologia.com/us/studies/employment-status/06754>
+- [Employment and Unemployment in ZIP Code 06763 (Morris, CT): 8.2% Unemployed](employment-status-06763.md) — source: <https://www.aptologia.com/us/studies/employment-status/06763>
+- [Employment and Unemployment in ZIP Code 06777 (New Preston Marble Dale, CT)](employment-status-06777.md) — source: <https://www.aptologia.com/us/studies/employment-status/06777>
+- [Employment and Unemployment in ZIP Code 06779 (Oakville, CT): 1.7% Unemployed](employment-status-06779.md) — source: <https://www.aptologia.com/us/studies/employment-status/06779>
+- [Employment and Unemployment in ZIP Code 06793 (Washington, CT)](employment-status-06793.md) — source: <https://www.aptologia.com/us/studies/employment-status/06793>
+- [Employment and Unemployment in ZIP Code 06795 (Watertown, CT): 3.9% Unemployed](employment-status-06795.md) — source: <https://www.aptologia.com/us/studies/employment-status/06795>
+- [Employment and Unemployment in ZIP Code 06801 (Bethel, CT): 3.8% Unemployed](employment-status-06801.md) — source: <https://www.aptologia.com/us/studies/employment-status/06801>
+- [Employment and Unemployment in ZIP Code 06804 (Brookfield, CT)](employment-status-06804.md) — source: <https://www.aptologia.com/us/studies/employment-status/06804>
+- [Employment and Unemployment in ZIP Code 06807 (Cos Cob, CT): 5.6% Unemployed](employment-status-06807.md) — source: <https://www.aptologia.com/us/studies/employment-status/06807>
+- [Employment and Unemployment in ZIP Code 06820 (Darien, CT): 5.1% Unemployed](employment-status-06820.md) — source: <https://www.aptologia.com/us/studies/employment-status/06820>
+- [Employment and Unemployment in ZIP Code 06840 (New Canaan, CT)](employment-status-06840.md) — source: <https://www.aptologia.com/us/studies/employment-status/06840>
+- [Employment and Unemployment in ZIP Code 06850 (Norwalk, CT): 6.0% Unemployed](employment-status-06850.md) — source: <https://www.aptologia.com/us/studies/employment-status/06850>
+- [Employment and Unemployment in ZIP Code 06870 (Old Greenwich, CT)](employment-status-06870.md) — source: <https://www.aptologia.com/us/studies/employment-status/06870>
+- [Employment and Unemployment in ZIP Code 06890 (Southport, CT): 3.5% Unemployed](employment-status-06890.md) — source: <https://www.aptologia.com/us/studies/employment-status/06890>
+- [Employment and Unemployment in ZIP Code 06903 (Stamford, CT): 4.2% Unemployed](employment-status-06903.md) — source: <https://www.aptologia.com/us/studies/employment-status/06903>
+- [Employment and Unemployment in ZIP Code 06905 (Stamford, CT): 3.3% Unemployed](employment-status-06905.md) — source: <https://www.aptologia.com/us/studies/employment-status/06905>
+- [Employment and Unemployment in ZIP Code 06906 (Stamford, CT): 2.8% Unemployed](employment-status-06906.md) — source: <https://www.aptologia.com/us/studies/employment-status/06906>
+- [Employment and Unemployment in ZIP Code 07001 (Avenel, NJ): 5.3% Unemployed](employment-status-07001.md) — source: <https://www.aptologia.com/us/studies/employment-status/07001>
+- [Employment and Unemployment in ZIP Code 07010 (Cliffside Park, NJ)](employment-status-07010.md) — source: <https://www.aptologia.com/us/studies/employment-status/07010>
+- [Employment and Unemployment in ZIP Code 07013 (Clifton, NJ): 7.7% Unemployed](employment-status-07013.md) — source: <https://www.aptologia.com/us/studies/employment-status/07013>
+- [Employment and Unemployment in ZIP Code 07014 (Clifton, NJ): 12.3% Unemployed](employment-status-07014.md) — source: <https://www.aptologia.com/us/studies/employment-status/07014>
+- [Employment and Unemployment in ZIP Code 07018 (East Orange, NJ)](employment-status-07018.md) — source: <https://www.aptologia.com/us/studies/employment-status/07018>
+- [Employment and Unemployment in ZIP Code 07022 (Fairview, NJ): 9.4% Unemployed](employment-status-07022.md) — source: <https://www.aptologia.com/us/studies/employment-status/07022>
+- [Employment and Unemployment in ZIP Code 07023 (Fanwood, NJ): 2.7% Unemployed](employment-status-07023.md) — source: <https://www.aptologia.com/us/studies/employment-status/07023>
+- [Employment and Unemployment in ZIP Code 07024 (Fort Lee, NJ): 5.9% Unemployed](employment-status-07024.md) — source: <https://www.aptologia.com/us/studies/employment-status/07024>
+- [Employment and Unemployment in ZIP Code 07027 (Garwood, NJ): 7.1% Unemployed](employment-status-07027.md) — source: <https://www.aptologia.com/us/studies/employment-status/07027>
+- [Employment and Unemployment in ZIP Code 07034 (Lake Hiawatha, NJ)](employment-status-07034.md) — source: <https://www.aptologia.com/us/studies/employment-status/07034>
+- [Employment and Unemployment in ZIP Code 07036 (Linden, NJ): 9.4% Unemployed](employment-status-07036.md) — source: <https://www.aptologia.com/us/studies/employment-status/07036>
+- [Employment and Unemployment in ZIP Code 07041 (Millburn, NJ): 6.9% Unemployed](employment-status-07041.md) — source: <https://www.aptologia.com/us/studies/employment-status/07041>
+- [Employment and Unemployment in ZIP Code 07050 (Orange, NJ): 14.4% Unemployed](employment-status-07050.md) — source: <https://www.aptologia.com/us/studies/employment-status/07050>
+- [Employment and Unemployment in ZIP Code 07052 (West Orange, NJ)](employment-status-07052.md) — source: <https://www.aptologia.com/us/studies/employment-status/07052>
+- [Employment and Unemployment in ZIP Code 07058 (Pine Brook, NJ)](employment-status-07058.md) — source: <https://www.aptologia.com/us/studies/employment-status/07058>
+- [Employment and Unemployment in ZIP Code 07064 (Port Reading, NJ)](employment-status-07064.md) — source: <https://www.aptologia.com/us/studies/employment-status/07064>
+- [Employment and Unemployment in ZIP Code 07066 (Clark, NJ): 3.7% Unemployed](employment-status-07066.md) — source: <https://www.aptologia.com/us/studies/employment-status/07066>
+- [Employment and Unemployment in ZIP Code 07074 (Moonachie, NJ): 5.3% Unemployed](employment-status-07074.md) — source: <https://www.aptologia.com/us/studies/employment-status/07074>
+- [Employment and Unemployment in ZIP Code 07075 (Wood Ridge, NJ)](employment-status-07075.md) — source: <https://www.aptologia.com/us/studies/employment-status/07075>
+- [Employment and Unemployment in ZIP Code 07076 (Scotch Plains, NJ)](employment-status-07076.md) — source: <https://www.aptologia.com/us/studies/employment-status/07076>
+- [Employment and Unemployment in ZIP Code 07105 (Newark, NJ): 9.3% Unemployed](employment-status-07105.md) — source: <https://www.aptologia.com/us/studies/employment-status/07105>
+- [Employment and Unemployment in ZIP Code 07109 (Belleville, NJ)](employment-status-07109.md) — source: <https://www.aptologia.com/us/studies/employment-status/07109>
+- [Employment and Unemployment in ZIP Code 07110 (Nutley, NJ): 6.0% Unemployed](employment-status-07110.md) — source: <https://www.aptologia.com/us/studies/employment-status/07110>
+- [Employment and Unemployment in ZIP Code 07111 (Irvington, NJ): 9.7% Unemployed](employment-status-07111.md) — source: <https://www.aptologia.com/us/studies/employment-status/07111>
+- [Employment and Unemployment in ZIP Code 07201 (Elizabeth, NJ)](employment-status-07201.md) — source: <https://www.aptologia.com/us/studies/employment-status/07201>
+- [Employment and Unemployment in ZIP Code 07206 (Elizabethport, NJ)](employment-status-07206.md) — source: <https://www.aptologia.com/us/studies/employment-status/07206>
+- [Employment and Unemployment in ZIP Code 07208 (Elizabeth, NJ): 9.4% Unemployed](employment-status-07208.md) — source: <https://www.aptologia.com/us/studies/employment-status/07208>
+- [Employment and Unemployment in ZIP Code 07302 (Jersey City, NJ)](employment-status-07302.md) — source: <https://www.aptologia.com/us/studies/employment-status/07302>
+- [Employment and Unemployment in ZIP Code 07306 (Jersey City, NJ)](employment-status-07306.md) — source: <https://www.aptologia.com/us/studies/employment-status/07306>
+- [Employment and Unemployment in ZIP Code 07311 (Jersey City, NJ)](employment-status-07311.md) — source: <https://www.aptologia.com/us/studies/employment-status/07311>
+- [Employment and Unemployment in ZIP Code 07401 (Allendale, NJ): 4.1% Unemployed](employment-status-07401.md) — source: <https://www.aptologia.com/us/studies/employment-status/07401>
+- [Employment and Unemployment in ZIP Code 07423 (Ho Ho Kus, NJ): 1.7% Unemployed](employment-status-07423.md) — source: <https://www.aptologia.com/us/studies/employment-status/07423>
+- [Employment and Unemployment in ZIP Code 07463 (Waldwick, NJ): 2.2% Unemployed](employment-status-07463.md) — source: <https://www.aptologia.com/us/studies/employment-status/07463>
+- [Employment and Unemployment in ZIP Code 07481 (Wyckoff, NJ): 5.0% Unemployed](employment-status-07481.md) — source: <https://www.aptologia.com/us/studies/employment-status/07481>
+- [Employment and Unemployment in ZIP Code 07503 (Paterson, NJ): 6.4% Unemployed](employment-status-07503.md) — source: <https://www.aptologia.com/us/studies/employment-status/07503>
+- [Employment and Unemployment in ZIP Code 07505 (Paterson, NJ): 23.3% Unemployed](employment-status-07505.md) — source: <https://www.aptologia.com/us/studies/employment-status/07505>
+- [Employment and Unemployment in ZIP Code 07514 (Paterson, NJ): 5.8% Unemployed](employment-status-07514.md) — source: <https://www.aptologia.com/us/studies/employment-status/07514>
+- [Employment and Unemployment in ZIP Code 07604 (Hasbrouck Heights, NJ)](employment-status-07604.md) — source: <https://www.aptologia.com/us/studies/employment-status/07604>
+- [Employment and Unemployment in ZIP Code 07606 (South Hackensack, NJ)](employment-status-07606.md) — source: <https://www.aptologia.com/us/studies/employment-status/07606>
+- [Employment and Unemployment in ZIP Code 07607 (Maywood, NJ): 8.1% Unemployed](employment-status-07607.md) — source: <https://www.aptologia.com/us/studies/employment-status/07607>
+- [Employment and Unemployment in ZIP Code 07621 (Bergenfield, NJ)](employment-status-07621.md) — source: <https://www.aptologia.com/us/studies/employment-status/07621>
+- [Employment and Unemployment in ZIP Code 07624 (Closter, NJ): 3.3% Unemployed](employment-status-07624.md) — source: <https://www.aptologia.com/us/studies/employment-status/07624>
+- [Employment and Unemployment in ZIP Code 07630 (Emerson, NJ): 5.6% Unemployed](employment-status-07630.md) — source: <https://www.aptologia.com/us/studies/employment-status/07630>
+- [Employment and Unemployment in ZIP Code 07642 (Hillsdale, NJ): 3.4% Unemployed](employment-status-07642.md) — source: <https://www.aptologia.com/us/studies/employment-status/07642>
+- [Employment and Unemployment in ZIP Code 07645 (Montvale, NJ): 5.9% Unemployed](employment-status-07645.md) — source: <https://www.aptologia.com/us/studies/employment-status/07645>
+- [Employment and Unemployment in ZIP Code 07650 (Palisades Park, NJ)](employment-status-07650.md) — source: <https://www.aptologia.com/us/studies/employment-status/07650>
+- [Employment and Unemployment in ZIP Code 07652 (Paramus, NJ): 7.7% Unemployed](employment-status-07652.md) — source: <https://www.aptologia.com/us/studies/employment-status/07652>
+- [Employment and Unemployment in ZIP Code 07660 (Ridgefield Park, NJ)](employment-status-07660.md) — source: <https://www.aptologia.com/us/studies/employment-status/07660>
+- [Employment and Unemployment in ZIP Code 07661 (River Edge, NJ)](employment-status-07661.md) — source: <https://www.aptologia.com/us/studies/employment-status/07661>
+- [Employment and Unemployment in ZIP Code 07662 (Rochelle Park, NJ)](employment-status-07662.md) — source: <https://www.aptologia.com/us/studies/employment-status/07662>
+- [Employment and Unemployment in ZIP Code 07663 (Saddle Brook, NJ)](employment-status-07663.md) — source: <https://www.aptologia.com/us/studies/employment-status/07663>
+- [Employment and Unemployment in ZIP Code 07675 (Westwood, NJ): 2.9% Unemployed](employment-status-07675.md) — source: <https://www.aptologia.com/us/studies/employment-status/07675>
+- [Employment and Unemployment in ZIP Code 07677 (Woodcliff Lake, NJ)](employment-status-07677.md) — source: <https://www.aptologia.com/us/studies/employment-status/07677>
+- [Employment and Unemployment in ZIP Code 07701 (Red Bank, NJ): 4.3% Unemployed](employment-status-07701.md) — source: <https://www.aptologia.com/us/studies/employment-status/07701>
+- [Employment and Unemployment in ZIP Code 07704 (Fair Haven, NJ)](employment-status-07704.md) — source: <https://www.aptologia.com/us/studies/employment-status/07704>
+- [Employment and Unemployment in ZIP Code 07712 (Asbury Park, NJ)](employment-status-07712.md) — source: <https://www.aptologia.com/us/studies/employment-status/07712>
+- [Employment and Unemployment in ZIP Code 07718 (Belford, NJ): 7.9% Unemployed](employment-status-07718.md) — source: <https://www.aptologia.com/us/studies/employment-status/07718>
+- [Employment and Unemployment in ZIP Code 07719 (Belmar, NJ): 4.4% Unemployed](employment-status-07719.md) — source: <https://www.aptologia.com/us/studies/employment-status/07719>
+- [Employment and Unemployment in ZIP Code 07720 (Bradley Beach, NJ)](employment-status-07720.md) — source: <https://www.aptologia.com/us/studies/employment-status/07720>
+- [Employment and Unemployment in ZIP Code 07723 (Deal, NJ): 1.9% Unemployed](employment-status-07723.md) — source: <https://www.aptologia.com/us/studies/employment-status/07723>
+- [Employment and Unemployment in ZIP Code 07724 (Eatontown, NJ): 6.2% Unemployed](employment-status-07724.md) — source: <https://www.aptologia.com/us/studies/employment-status/07724>
+- [Employment and Unemployment in ZIP Code 07730 (Hazlet, NJ): 3.3% Unemployed](employment-status-07730.md) — source: <https://www.aptologia.com/us/studies/employment-status/07730>
+- [Employment and Unemployment in ZIP Code 07735 (Keyport, NJ): 8.4% Unemployed](employment-status-07735.md) — source: <https://www.aptologia.com/us/studies/employment-status/07735>
+- [Employment and Unemployment in ZIP Code 07756 (Ocean Grove, NJ)](employment-status-07756.md) — source: <https://www.aptologia.com/us/studies/employment-status/07756>
+- [Employment and Unemployment in ZIP Code 07764 (West Long Branch, NJ)](employment-status-07764.md) — source: <https://www.aptologia.com/us/studies/employment-status/07764>
+- [Employment and Unemployment in ZIP Code 07803 (Mine Hill, NJ): 4.8% Unemployed](employment-status-07803.md) — source: <https://www.aptologia.com/us/studies/employment-status/07803>
+- [Employment and Unemployment in ZIP Code 07821 (Andover, NJ): 4.0% Unemployed](employment-status-07821.md) — source: <https://www.aptologia.com/us/studies/employment-status/07821>
+- [Employment and Unemployment in ZIP Code 07822 (Augusta, NJ): 4.2% Unemployed](employment-status-07822.md) — source: <https://www.aptologia.com/us/studies/employment-status/07822>
+- [Employment and Unemployment in ZIP Code 07823 (Belvidere, NJ): 2.6% Unemployed](employment-status-07823.md) — source: <https://www.aptologia.com/us/studies/employment-status/07823>
+- [Employment and Unemployment in ZIP Code 07825 (Blairstown, NJ)](employment-status-07825.md) — source: <https://www.aptologia.com/us/studies/employment-status/07825>
+- [Employment and Unemployment in ZIP Code 07826 (Branchville, NJ)](employment-status-07826.md) — source: <https://www.aptologia.com/us/studies/employment-status/07826>
+- [Employment and Unemployment in ZIP Code 07827 (Montague, NJ): 5.8% Unemployed](employment-status-07827.md) — source: <https://www.aptologia.com/us/studies/employment-status/07827>
+- [Employment and Unemployment in ZIP Code 07830 (Califon, NJ): 5.2% Unemployed](employment-status-07830.md) — source: <https://www.aptologia.com/us/studies/employment-status/07830>
+- [Employment and Unemployment in ZIP Code 07834 (Denville, NJ): 4.8% Unemployed](employment-status-07834.md) — source: <https://www.aptologia.com/us/studies/employment-status/07834>
+- [Employment and Unemployment in ZIP Code 07838 (Great Meadows, NJ)](employment-status-07838.md) — source: <https://www.aptologia.com/us/studies/employment-status/07838>
+- [Employment and Unemployment in ZIP Code 07840 (Hackettstown, NJ)](employment-status-07840.md) — source: <https://www.aptologia.com/us/studies/employment-status/07840>
+- [Employment and Unemployment in ZIP Code 07843 (Hopatcong, NJ): 3.0% Unemployed](employment-status-07843.md) — source: <https://www.aptologia.com/us/studies/employment-status/07843>
+- [Employment and Unemployment in ZIP Code 07847 (Kenvil, NJ): 3.1% Unemployed](employment-status-07847.md) — source: <https://www.aptologia.com/us/studies/employment-status/07847>
+- [Employment and Unemployment in ZIP Code 07853 (Long Valley, NJ)](employment-status-07853.md) — source: <https://www.aptologia.com/us/studies/employment-status/07853>
+- [Employment and Unemployment in ZIP Code 07856 (Mount Arlington, NJ)](employment-status-07856.md) — source: <https://www.aptologia.com/us/studies/employment-status/07856>
+- [Employment and Unemployment in ZIP Code 07863 (Oxford, NJ): 4.9% Unemployed](employment-status-07863.md) — source: <https://www.aptologia.com/us/studies/employment-status/07863>
+- [Employment and Unemployment in ZIP Code 07869 (Randolph, NJ): 4.7% Unemployed](employment-status-07869.md) — source: <https://www.aptologia.com/us/studies/employment-status/07869>
+- [Employment and Unemployment in ZIP Code 07876 (Succasunna, NJ)](employment-status-07876.md) — source: <https://www.aptologia.com/us/studies/employment-status/07876>
+- [Employment and Unemployment in ZIP Code 07878 (Mount Tabor, NJ)](employment-status-07878.md) — source: <https://www.aptologia.com/us/studies/employment-status/07878>
+- [Employment and Unemployment in ZIP Code 07885 (Wharton, NJ): 6.6% Unemployed](employment-status-07885.md) — source: <https://www.aptologia.com/us/studies/employment-status/07885>
+- [Employment and Unemployment in ZIP Code 07901 (Summit, NJ): 5.2% Unemployed](employment-status-07901.md) — source: <https://www.aptologia.com/us/studies/employment-status/07901>
+- [Employment and Unemployment in ZIP Code 07932 (Florham Park, NJ)](employment-status-07932.md) — source: <https://www.aptologia.com/us/studies/employment-status/07932>
+- [Employment and Unemployment in ZIP Code 07933 (Gillette, NJ): 3.1% Unemployed](employment-status-07933.md) — source: <https://www.aptologia.com/us/studies/employment-status/07933>
+- [Employment and Unemployment in ZIP Code 07934 (Gladstone, NJ): 4.2% Unemployed](employment-status-07934.md) — source: <https://www.aptologia.com/us/studies/employment-status/07934>
+- [Employment and Unemployment in ZIP Code 07940 (Madison, NJ): 6.4% Unemployed](employment-status-07940.md) — source: <https://www.aptologia.com/us/studies/employment-status/07940>
+- [Employment and Unemployment in ZIP Code 07945 (Mendham, NJ): 3.1% Unemployed](employment-status-07945.md) — source: <https://www.aptologia.com/us/studies/employment-status/07945>
+- [Employment and Unemployment in ZIP Code 07946 (Millington, NJ)](employment-status-07946.md) — source: <https://www.aptologia.com/us/studies/employment-status/07946>
+- [Employment and Unemployment in ZIP Code 08003 (Cherry Hill, NJ)](employment-status-08003.md) — source: <https://www.aptologia.com/us/studies/employment-status/08003>
+- [Employment and Unemployment in ZIP Code 08004 (Atco, NJ): 5.1% Unemployed](employment-status-08004.md) — source: <https://www.aptologia.com/us/studies/employment-status/08004>
+- [Employment and Unemployment in ZIP Code 08012 (Blackwood, NJ): 6.1% Unemployed](employment-status-08012.md) — source: <https://www.aptologia.com/us/studies/employment-status/08012>
+- [Employment and Unemployment in ZIP Code 08015 (Browns Mills, NJ)](employment-status-08015.md) — source: <https://www.aptologia.com/us/studies/employment-status/08015>
+- [Employment and Unemployment in ZIP Code 08020 (Clarksboro, NJ)](employment-status-08020.md) — source: <https://www.aptologia.com/us/studies/employment-status/08020>
+- [Employment and Unemployment in ZIP Code 08021 (Clementon, NJ): 6.1% Unemployed](employment-status-08021.md) — source: <https://www.aptologia.com/us/studies/employment-status/08021>
+- [Employment and Unemployment in ZIP Code 08030 (Gloucester City, NJ)](employment-status-08030.md) — source: <https://www.aptologia.com/us/studies/employment-status/08030>
+- [Employment and Unemployment in ZIP Code 08031 (Bellmawr, NJ): 4.0% Unemployed](employment-status-08031.md) — source: <https://www.aptologia.com/us/studies/employment-status/08031>
+- [Employment and Unemployment in ZIP Code 08034 (Cherry Hill, NJ)](employment-status-08034.md) — source: <https://www.aptologia.com/us/studies/employment-status/08034>
+- [Employment and Unemployment in ZIP Code 08041 (Jobstown, NJ): 8.7% Unemployed](employment-status-08041.md) — source: <https://www.aptologia.com/us/studies/employment-status/08041>
+- [Employment and Unemployment in ZIP Code 08043 (Voorhees, NJ): 4.8% Unemployed](employment-status-08043.md) — source: <https://www.aptologia.com/us/studies/employment-status/08043>
+- [Employment and Unemployment in ZIP Code 08045 (Lawnside, NJ): 11.5% Unemployed](employment-status-08045.md) — source: <https://www.aptologia.com/us/studies/employment-status/08045>
+- [Employment and Unemployment in ZIP Code 08050 (Manahawkin, NJ)](employment-status-08050.md) — source: <https://www.aptologia.com/us/studies/employment-status/08050>
+- [Employment and Unemployment in ZIP Code 08052 (Maple Shade, NJ)](employment-status-08052.md) — source: <https://www.aptologia.com/us/studies/employment-status/08052>
+- [Employment and Unemployment in ZIP Code 08056 (Mickleton, NJ): 3.4% Unemployed](employment-status-08056.md) — source: <https://www.aptologia.com/us/studies/employment-status/08056>
+- [Employment and Unemployment in ZIP Code 08063 (National Park, NJ)](employment-status-08063.md) — source: <https://www.aptologia.com/us/studies/employment-status/08063>
+- [Employment and Unemployment in ZIP Code 08068 (Pemberton, NJ): 5.5% Unemployed](employment-status-08068.md) — source: <https://www.aptologia.com/us/studies/employment-status/08068>
+- [Employment and Unemployment in ZIP Code 08070 (Pennsville, NJ)](employment-status-08070.md) — source: <https://www.aptologia.com/us/studies/employment-status/08070>
+- [Employment and Unemployment in ZIP Code 08071 (Pitman, NJ): 5.3% Unemployed](employment-status-08071.md) — source: <https://www.aptologia.com/us/studies/employment-status/08071>
+- [Employment and Unemployment in ZIP Code 08078 (Runnemede, NJ): 6.2% Unemployed](employment-status-08078.md) — source: <https://www.aptologia.com/us/studies/employment-status/08078>
+- [Employment and Unemployment in ZIP Code 08080 (Sewell, NJ): 3.3% Unemployed](employment-status-08080.md) — source: <https://www.aptologia.com/us/studies/employment-status/08080>
+- [Employment and Unemployment in ZIP Code 08084 (Stratford, NJ): 4.7% Unemployed](employment-status-08084.md) — source: <https://www.aptologia.com/us/studies/employment-status/08084>
+- [Employment and Unemployment in ZIP Code 08086 (Thorofare, NJ): 3.9% Unemployed](employment-status-08086.md) — source: <https://www.aptologia.com/us/studies/employment-status/08086>
+- [Employment and Unemployment in ZIP Code 08088 (Vincentown, NJ)](employment-status-08088.md) — source: <https://www.aptologia.com/us/studies/employment-status/08088>
+- [Employment and Unemployment in ZIP Code 08093 (Westville, NJ): 7.6% Unemployed](employment-status-08093.md) — source: <https://www.aptologia.com/us/studies/employment-status/08093>
+- [Employment and Unemployment in ZIP Code 08103 (Camden, NJ): 13.5% Unemployed](employment-status-08103.md) — source: <https://www.aptologia.com/us/studies/employment-status/08103>
+- [Employment and Unemployment in ZIP Code 08108 (Collingswood, NJ)](employment-status-08108.md) — source: <https://www.aptologia.com/us/studies/employment-status/08108>
+- [Employment and Unemployment in ZIP Code 08109 (Merchantville, NJ)](employment-status-08109.md) — source: <https://www.aptologia.com/us/studies/employment-status/08109>
+- [Employment and Unemployment in ZIP Code 08202 (Avalon, NJ): 3.5% Unemployed](employment-status-08202.md) — source: <https://www.aptologia.com/us/studies/employment-status/08202>
+- [Employment and Unemployment in ZIP Code 08210 (Cape May Court House, NJ)](employment-status-08210.md) — source: <https://www.aptologia.com/us/studies/employment-status/08210>
+- [Employment and Unemployment in ZIP Code 08221 (Linwood, NJ): 7.4% Unemployed](employment-status-08221.md) — source: <https://www.aptologia.com/us/studies/employment-status/08221>
+- [Employment and Unemployment in ZIP Code 08234 (Egg Harbor Township, NJ)](employment-status-08234.md) — source: <https://www.aptologia.com/us/studies/employment-status/08234>
+- [Employment and Unemployment in ZIP Code 08247 (Stone Harbor, NJ)](employment-status-08247.md) — source: <https://www.aptologia.com/us/studies/employment-status/08247>
+- [Employment and Unemployment in ZIP Code 08311 (Cedarville, NJ)](employment-status-08311.md) — source: <https://www.aptologia.com/us/studies/employment-status/08311>
+- [Employment and Unemployment in ZIP Code 08322 (Franklinville, NJ)](employment-status-08322.md) — source: <https://www.aptologia.com/us/studies/employment-status/08322>
+- [Employment and Unemployment in ZIP Code 08326 (Landisville, NJ)](employment-status-08326.md) — source: <https://www.aptologia.com/us/studies/employment-status/08326>
+- [Employment and Unemployment in ZIP Code 08327 (Leesburg, NJ): 4.3% Unemployed](employment-status-08327.md) — source: <https://www.aptologia.com/us/studies/employment-status/08327>
+- [Employment and Unemployment in ZIP Code 08328 (Malaga, NJ): 7.5% Unemployed](employment-status-08328.md) — source: <https://www.aptologia.com/us/studies/employment-status/08328>
+- [Employment and Unemployment in ZIP Code 08344 (Newfield, NJ): 8.0% Unemployed](employment-status-08344.md) — source: <https://www.aptologia.com/us/studies/employment-status/08344>
+- [Employment and Unemployment in ZIP Code 08402 (Margate City, NJ)](employment-status-08402.md) — source: <https://www.aptologia.com/us/studies/employment-status/08402>
+- [Employment and Unemployment in ZIP Code 08502 (Belle Mead, NJ)](employment-status-08502.md) — source: <https://www.aptologia.com/us/studies/employment-status/08502>
+- [Employment and Unemployment in ZIP Code 08511 (Cookstown, NJ): 4.7% Unemployed](employment-status-08511.md) — source: <https://www.aptologia.com/us/studies/employment-status/08511>
+- [Employment and Unemployment in ZIP Code 08512 (Cranbury, NJ): 5.0% Unemployed](employment-status-08512.md) — source: <https://www.aptologia.com/us/studies/employment-status/08512>
+- [Employment and Unemployment in ZIP Code 08514 (Cream Ridge, NJ)](employment-status-08514.md) — source: <https://www.aptologia.com/us/studies/employment-status/08514>
+- [Employment and Unemployment in ZIP Code 08515 (Chesterfield, NJ)](employment-status-08515.md) — source: <https://www.aptologia.com/us/studies/employment-status/08515>
+- [Employment and Unemployment in ZIP Code 08525 (Hopewell, NJ): 1.0% Unemployed](employment-status-08525.md) — source: <https://www.aptologia.com/us/studies/employment-status/08525>
+- [Employment and Unemployment in ZIP Code 08527 (Jackson, NJ): 4.7% Unemployed](employment-status-08527.md) — source: <https://www.aptologia.com/us/studies/employment-status/08527>
+- [Employment and Unemployment in ZIP Code 08540 (Princeton, NJ): 4.1% Unemployed](employment-status-08540.md) — source: <https://www.aptologia.com/us/studies/employment-status/08540>
+- [Employment and Unemployment in ZIP Code 08542 (Princeton, NJ): 5.0% Unemployed](employment-status-08542.md) — source: <https://www.aptologia.com/us/studies/employment-status/08542>
+- [Employment and Unemployment in ZIP Code 08550 (Princeton Junction, NJ)](employment-status-08550.md) — source: <https://www.aptologia.com/us/studies/employment-status/08550>
+- [Employment and Unemployment in ZIP Code 08559 (Stockton, NJ): 1.4% Unemployed](employment-status-08559.md) — source: <https://www.aptologia.com/us/studies/employment-status/08559>
+- [Employment and Unemployment in ZIP Code 08562 (Wrightstown, NJ)](employment-status-08562.md) — source: <https://www.aptologia.com/us/studies/employment-status/08562>
+- [Employment and Unemployment in ZIP Code 08608 (Trenton, NJ): 0.0% Unemployed](employment-status-08608.md) — source: <https://www.aptologia.com/us/studies/employment-status/08608>
+- [Employment and Unemployment in ZIP Code 08609 (Trenton, NJ): 10.2% Unemployed](employment-status-08609.md) — source: <https://www.aptologia.com/us/studies/employment-status/08609>
+- [Employment and Unemployment in ZIP Code 08628 (Trenton, NJ): 6.4% Unemployed](employment-status-08628.md) — source: <https://www.aptologia.com/us/studies/employment-status/08628>
+- [Employment and Unemployment in ZIP Code 08629 (Trenton, NJ): 10.2% Unemployed](employment-status-08629.md) — source: <https://www.aptologia.com/us/studies/employment-status/08629>
+- [Employment and Unemployment in ZIP Code 08640 (Joint Base Mdl, NJ)](employment-status-08640.md) — source: <https://www.aptologia.com/us/studies/employment-status/08640>
+- [Employment and Unemployment in ZIP Code 08690 (Trenton, NJ): 5.2% Unemployed](employment-status-08690.md) — source: <https://www.aptologia.com/us/studies/employment-status/08690>
+- [Employment and Unemployment in ZIP Code 08691 (Trenton, NJ): 6.0% Unemployed](employment-status-08691.md) — source: <https://www.aptologia.com/us/studies/employment-status/08691>
+- [Employment and Unemployment in ZIP Code 08701 (Lakewood, NJ): 5.8% Unemployed](employment-status-08701.md) — source: <https://www.aptologia.com/us/studies/employment-status/08701>
+- [Employment and Unemployment in ZIP Code 08721 (Bayville, NJ): 7.9% Unemployed](employment-status-08721.md) — source: <https://www.aptologia.com/us/studies/employment-status/08721>
+- [Employment and Unemployment in ZIP Code 08722 (Beachwood, NJ): 3.1% Unemployed](employment-status-08722.md) — source: <https://www.aptologia.com/us/studies/employment-status/08722>
+- [Employment and Unemployment in ZIP Code 08733 (Lakehurst, NJ): 5.6% Unemployed](employment-status-08733.md) — source: <https://www.aptologia.com/us/studies/employment-status/08733>
+- [Employment and Unemployment in ZIP Code 08735 (Lavallette, NJ)](employment-status-08735.md) — source: <https://www.aptologia.com/us/studies/employment-status/08735>
+- [Employment and Unemployment in ZIP Code 08742 (Point Pleasant Beach, NJ)](employment-status-08742.md) — source: <https://www.aptologia.com/us/studies/employment-status/08742>
+- [Employment and Unemployment in ZIP Code 08751 (Seaside Heights, NJ)](employment-status-08751.md) — source: <https://www.aptologia.com/us/studies/employment-status/08751>
+- [Employment and Unemployment in ZIP Code 08753 (Toms River, NJ)](employment-status-08753.md) — source: <https://www.aptologia.com/us/studies/employment-status/08753>
+- [Employment and Unemployment in ZIP Code 08755 (Toms River, NJ)](employment-status-08755.md) — source: <https://www.aptologia.com/us/studies/employment-status/08755>
+- [Employment and Unemployment in ZIP Code 08758 (Waretown, NJ): 8.7% Unemployed](employment-status-08758.md) — source: <https://www.aptologia.com/us/studies/employment-status/08758>
+- [Employment and Unemployment in ZIP Code 08801 (Annandale, NJ): 3.9% Unemployed](employment-status-08801.md) — source: <https://www.aptologia.com/us/studies/employment-status/08801>
+- [Employment and Unemployment in ZIP Code 08805 (Bound Brook, NJ)](employment-status-08805.md) — source: <https://www.aptologia.com/us/studies/employment-status/08805>
+- [Employment and Unemployment in ZIP Code 08823 (Franklin Park, NJ)](employment-status-08823.md) — source: <https://www.aptologia.com/us/studies/employment-status/08823>
+- [Employment and Unemployment in ZIP Code 08824 (Kendall Park, NJ)](employment-status-08824.md) — source: <https://www.aptologia.com/us/studies/employment-status/08824>
+- [Employment and Unemployment in ZIP Code 08825 (Frenchtown, NJ)](employment-status-08825.md) — source: <https://www.aptologia.com/us/studies/employment-status/08825>
+- [Employment and Unemployment in ZIP Code 08827 (Hampton, NJ): 7.2% Unemployed](employment-status-08827.md) — source: <https://www.aptologia.com/us/studies/employment-status/08827>
+- [Employment and Unemployment in ZIP Code 08836 (Martinsville, NJ)](employment-status-08836.md) — source: <https://www.aptologia.com/us/studies/employment-status/08836>
+- [Employment and Unemployment in ZIP Code 08837 (Edison, NJ): 6.5% Unemployed](employment-status-08837.md) — source: <https://www.aptologia.com/us/studies/employment-status/08837>
+- [Employment and Unemployment in ZIP Code 08844 (Hillsborough, NJ)](employment-status-08844.md) — source: <https://www.aptologia.com/us/studies/employment-status/08844>
+- [Employment and Unemployment in ZIP Code 08853 (Neshanic Station, NJ)](employment-status-08853.md) — source: <https://www.aptologia.com/us/studies/employment-status/08853>
+- [Employment and Unemployment in ZIP Code 08861 (Perth Amboy, NJ)](employment-status-08861.md) — source: <https://www.aptologia.com/us/studies/employment-status/08861>
+- [Employment and Unemployment in ZIP Code 08863 (Fords, NJ): 4.3% Unemployed](employment-status-08863.md) — source: <https://www.aptologia.com/us/studies/employment-status/08863>
+- [Employment and Unemployment in ZIP Code 08880 (South Bound Brook, NJ)](employment-status-08880.md) — source: <https://www.aptologia.com/us/studies/employment-status/08880>
+- [Employment and Unemployment in ZIP Code 08889 (Whitehouse Station, NJ)](employment-status-08889.md) — source: <https://www.aptologia.com/us/studies/employment-status/08889>
+- [Employment and Unemployment in ZIP Code 08904 (Highland Park, NJ)](employment-status-08904.md) — source: <https://www.aptologia.com/us/studies/employment-status/08904>
+- [Employment and Unemployment in ZIP Code 10002 (New York, NY): 8.1% Unemployed](employment-status-10002.md) — source: <https://www.aptologia.com/us/studies/employment-status/10002>
+- [Employment and Unemployment in ZIP Code 10004 (New York, NY): 0.7% Unemployed](employment-status-10004.md) — source: <https://www.aptologia.com/us/studies/employment-status/10004>
+- [Employment and Unemployment in ZIP Code 10005 (New York, NY): 4.6% Unemployed](employment-status-10005.md) — source: <https://www.aptologia.com/us/studies/employment-status/10005>
+- [Employment and Unemployment in ZIP Code 10006 (New York, NY): 0.9% Unemployed](employment-status-10006.md) — source: <https://www.aptologia.com/us/studies/employment-status/10006>
+- [Employment and Unemployment in ZIP Code 10011 (New York, NY): 5.3% Unemployed](employment-status-10011.md) — source: <https://www.aptologia.com/us/studies/employment-status/10011>
+- [Employment and Unemployment in ZIP Code 10012 (New York, NY): 5.1% Unemployed](employment-status-10012.md) — source: <https://www.aptologia.com/us/studies/employment-status/10012>
+- [Employment and Unemployment in ZIP Code 10023 (New York, NY): 5.6% Unemployed](employment-status-10023.md) — source: <https://www.aptologia.com/us/studies/employment-status/10023>
+- [Employment and Unemployment in ZIP Code 10024 (New York, NY): 2.9% Unemployed](employment-status-10024.md) — source: <https://www.aptologia.com/us/studies/employment-status/10024>
+- [Employment and Unemployment in ZIP Code 10028 (New York, NY): 5.4% Unemployed](employment-status-10028.md) — source: <https://www.aptologia.com/us/studies/employment-status/10028>
+- [Employment and Unemployment in ZIP Code 10029 (New York, NY): 11.6% Unemployed](employment-status-10029.md) — source: <https://www.aptologia.com/us/studies/employment-status/10029>
+- [Employment and Unemployment in ZIP Code 10031 (New York, NY): 10.6% Unemployed](employment-status-10031.md) — source: <https://www.aptologia.com/us/studies/employment-status/10031>
+- [Employment and Unemployment in ZIP Code 10034 (New York, NY): 9.6% Unemployed](employment-status-10034.md) — source: <https://www.aptologia.com/us/studies/employment-status/10034>
+- [Employment and Unemployment in ZIP Code 10037 (New York, NY): 11.1% Unemployed](employment-status-10037.md) — source: <https://www.aptologia.com/us/studies/employment-status/10037>
+- [Employment and Unemployment in ZIP Code 10039 (New York, NY): 17.5% Unemployed](employment-status-10039.md) — source: <https://www.aptologia.com/us/studies/employment-status/10039>
+- [Employment and Unemployment in ZIP Code 10280 (New York, NY): 1.6% Unemployed](employment-status-10280.md) — source: <https://www.aptologia.com/us/studies/employment-status/10280>
+- [Employment and Unemployment in ZIP Code 10301 (Staten Island, NY)](employment-status-10301.md) — source: <https://www.aptologia.com/us/studies/employment-status/10301>
+- [Employment and Unemployment in ZIP Code 10303 (Staten Island, NY)](employment-status-10303.md) — source: <https://www.aptologia.com/us/studies/employment-status/10303>
+- [Employment and Unemployment in ZIP Code 10306 (Staten Island, NY)](employment-status-10306.md) — source: <https://www.aptologia.com/us/studies/employment-status/10306>
+- [Employment and Unemployment in ZIP Code 10307 (Staten Island, NY)](employment-status-10307.md) — source: <https://www.aptologia.com/us/studies/employment-status/10307>
+- [Employment and Unemployment in ZIP Code 10310 (Staten Island, NY)](employment-status-10310.md) — source: <https://www.aptologia.com/us/studies/employment-status/10310>
+- [Employment and Unemployment in ZIP Code 10454 (Bronx, NY): 18.1% Unemployed](employment-status-10454.md) — source: <https://www.aptologia.com/us/studies/employment-status/10454>
+- [Employment and Unemployment in ZIP Code 10456 (Bronx, NY): 12.0% Unemployed](employment-status-10456.md) — source: <https://www.aptologia.com/us/studies/employment-status/10456>
+- [Employment and Unemployment in ZIP Code 10458 (Bronx, NY): 13.4% Unemployed](employment-status-10458.md) — source: <https://www.aptologia.com/us/studies/employment-status/10458>
+- [Employment and Unemployment in ZIP Code 10460 (Bronx, NY): 16.1% Unemployed](employment-status-10460.md) — source: <https://www.aptologia.com/us/studies/employment-status/10460>
+- [Employment and Unemployment in ZIP Code 10461 (Bronx, NY): 7.3% Unemployed](employment-status-10461.md) — source: <https://www.aptologia.com/us/studies/employment-status/10461>
+- [Employment and Unemployment in ZIP Code 10465 (Bronx, NY): 8.5% Unemployed](employment-status-10465.md) — source: <https://www.aptologia.com/us/studies/employment-status/10465>
+- [Employment and Unemployment in ZIP Code 10470 (Bronx, NY): 8.4% Unemployed](employment-status-10470.md) — source: <https://www.aptologia.com/us/studies/employment-status/10470>
+- [Employment and Unemployment in ZIP Code 10471 (Bronx, NY): 7.4% Unemployed](employment-status-10471.md) — source: <https://www.aptologia.com/us/studies/employment-status/10471>
+- [Employment and Unemployment in ZIP Code 10472 (Bronx, NY): 9.5% Unemployed](employment-status-10472.md) — source: <https://www.aptologia.com/us/studies/employment-status/10472>
+- [Employment and Unemployment in ZIP Code 10473 (Bronx, NY): 11.6% Unemployed](employment-status-10473.md) — source: <https://www.aptologia.com/us/studies/employment-status/10473>
+- [Employment and Unemployment in ZIP Code 10475 (Bronx, NY): 6.8% Unemployed](employment-status-10475.md) — source: <https://www.aptologia.com/us/studies/employment-status/10475>
+- [Employment and Unemployment in ZIP Code 10510 (Briarcliff Manor, NY)](employment-status-10510.md) — source: <https://www.aptologia.com/us/studies/employment-status/10510>
+- [Employment and Unemployment in ZIP Code 10511 (Buchanan, NY): 1.1% Unemployed](employment-status-10511.md) — source: <https://www.aptologia.com/us/studies/employment-status/10511>
+- [Employment and Unemployment in ZIP Code 10516 (Cold Spring, NY)](employment-status-10516.md) — source: <https://www.aptologia.com/us/studies/employment-status/10516>
+- [Employment and Unemployment in ZIP Code 10520 (Croton On Hudson, NY)](employment-status-10520.md) — source: <https://www.aptologia.com/us/studies/employment-status/10520>
+- [Employment and Unemployment in ZIP Code 10528 (Harrison, NY): 3.9% Unemployed](employment-status-10528.md) — source: <https://www.aptologia.com/us/studies/employment-status/10528>
+- [Employment and Unemployment in ZIP Code 10536 (Katonah, NY): 2.7% Unemployed](employment-status-10536.md) — source: <https://www.aptologia.com/us/studies/employment-status/10536>
+- [Employment and Unemployment in ZIP Code 10541 (Mahopac, NY): 4.7% Unemployed](employment-status-10541.md) — source: <https://www.aptologia.com/us/studies/employment-status/10541>
+- [Employment and Unemployment in ZIP Code 10543 (Mamaroneck, NY)](employment-status-10543.md) — source: <https://www.aptologia.com/us/studies/employment-status/10543>
+- [Employment and Unemployment in ZIP Code 10546 (Millwood, NY): 0.0% Unemployed](employment-status-10546.md) — source: <https://www.aptologia.com/us/studies/employment-status/10546>
+- [Employment and Unemployment in ZIP Code 10566 (Peekskill, NY): 6.7% Unemployed](employment-status-10566.md) — source: <https://www.aptologia.com/us/studies/employment-status/10566>
+- [Employment and Unemployment in ZIP Code 10573 (Port Chester, NY)](employment-status-10573.md) — source: <https://www.aptologia.com/us/studies/employment-status/10573>
+- [Employment and Unemployment in ZIP Code 10595 (Valhalla, NY): 5.0% Unemployed](employment-status-10595.md) — source: <https://www.aptologia.com/us/studies/employment-status/10595>
+- [Employment and Unemployment in ZIP Code 10597 (Waccabuc, NY): 4.5% Unemployed](employment-status-10597.md) — source: <https://www.aptologia.com/us/studies/employment-status/10597>
+- [Employment and Unemployment in ZIP Code 10601 (White Plains, NY)](employment-status-10601.md) — source: <https://www.aptologia.com/us/studies/employment-status/10601>
+- [Employment and Unemployment in ZIP Code 10603 (White Plains, NY)](employment-status-10603.md) — source: <https://www.aptologia.com/us/studies/employment-status/10603>
+- [Employment and Unemployment in ZIP Code 10604 (West Harrison, NY)](employment-status-10604.md) — source: <https://www.aptologia.com/us/studies/employment-status/10604>
+- [Employment and Unemployment in ZIP Code 10706 (Hastings On Hudson, NY)](employment-status-10706.md) — source: <https://www.aptologia.com/us/studies/employment-status/10706>
+- [Employment and Unemployment in ZIP Code 10707 (Tuckahoe, NY): 3.1% Unemployed](employment-status-10707.md) — source: <https://www.aptologia.com/us/studies/employment-status/10707>
+- [Employment and Unemployment in ZIP Code 10709 (Eastchester, NY)](employment-status-10709.md) — source: <https://www.aptologia.com/us/studies/employment-status/10709>
+- [Employment and Unemployment in ZIP Code 10803 (Pelham, NY): 5.3% Unemployed](employment-status-10803.md) — source: <https://www.aptologia.com/us/studies/employment-status/10803>
+- [Employment and Unemployment in ZIP Code 10804 (New Rochelle, NY)](employment-status-10804.md) — source: <https://www.aptologia.com/us/studies/employment-status/10804>
+- [Employment and Unemployment in ZIP Code 10805 (New Rochelle, NY)](employment-status-10805.md) — source: <https://www.aptologia.com/us/studies/employment-status/10805>
+- [Employment and Unemployment in ZIP Code 10901 (Suffern, NY): 4.3% Unemployed](employment-status-10901.md) — source: <https://www.aptologia.com/us/studies/employment-status/10901>
+- [Employment and Unemployment in ZIP Code 10916 (Campbell Hall, NY)](employment-status-10916.md) — source: <https://www.aptologia.com/us/studies/employment-status/10916>
+- [Employment and Unemployment in ZIP Code 10918 (Chester, NY): 3.5% Unemployed](employment-status-10918.md) — source: <https://www.aptologia.com/us/studies/employment-status/10918>
+- [Employment and Unemployment in ZIP Code 10920 (Congers, NY): 3.7% Unemployed](employment-status-10920.md) — source: <https://www.aptologia.com/us/studies/employment-status/10920>
+- [Employment and Unemployment in ZIP Code 10924 (Goshen, NY): 7.0% Unemployed](employment-status-10924.md) — source: <https://www.aptologia.com/us/studies/employment-status/10924>
+- [Employment and Unemployment in ZIP Code 10925 (Greenwood Lake, NY)](employment-status-10925.md) — source: <https://www.aptologia.com/us/studies/employment-status/10925>
+- [Employment and Unemployment in ZIP Code 10930 (Highland Mills, NY)](employment-status-10930.md) — source: <https://www.aptologia.com/us/studies/employment-status/10930>
+- [Employment and Unemployment in ZIP Code 10952 (Monsey, NY): 7.0% Unemployed](employment-status-10952.md) — source: <https://www.aptologia.com/us/studies/employment-status/10952>
+- [Employment and Unemployment in ZIP Code 10956 (New City, NY): 6.9% Unemployed](employment-status-10956.md) — source: <https://www.aptologia.com/us/studies/employment-status/10956>
+- [Employment and Unemployment in ZIP Code 10960 (Nyack, NY): 6.9% Unemployed](employment-status-10960.md) — source: <https://www.aptologia.com/us/studies/employment-status/10960>
+- [Employment and Unemployment in ZIP Code 10963 (Otisville, NY): 1.3% Unemployed](employment-status-10963.md) — source: <https://www.aptologia.com/us/studies/employment-status/10963>
+- [Employment and Unemployment in ZIP Code 10974 (Sloatsburg, NY)](employment-status-10974.md) — source: <https://www.aptologia.com/us/studies/employment-status/10974>
+- [Employment and Unemployment in ZIP Code 10986 (Tomkins Cove, NY)](employment-status-10986.md) — source: <https://www.aptologia.com/us/studies/employment-status/10986>
+- [Employment and Unemployment in ZIP Code 10988 (Unionville, NY)](employment-status-10988.md) — source: <https://www.aptologia.com/us/studies/employment-status/10988>
+- [Employment and Unemployment in ZIP Code 11001 (Floral Park, NY)](employment-status-11001.md) — source: <https://www.aptologia.com/us/studies/employment-status/11001>
+- [Employment and Unemployment in ZIP Code 11003 (Elmont, NY): 6.9% Unemployed](employment-status-11003.md) — source: <https://www.aptologia.com/us/studies/employment-status/11003>
+- [Employment and Unemployment in ZIP Code 11004 (Glen Oaks, NY): 4.3% Unemployed](employment-status-11004.md) — source: <https://www.aptologia.com/us/studies/employment-status/11004>
+- [Employment and Unemployment in ZIP Code 11010 (Franklin Square, NY)](employment-status-11010.md) — source: <https://www.aptologia.com/us/studies/employment-status/11010>
+- [Employment and Unemployment in ZIP Code 11020 (Great Neck, NY)](employment-status-11020.md) — source: <https://www.aptologia.com/us/studies/employment-status/11020>
+- [Employment and Unemployment in ZIP Code 11023 (Great Neck, NY)](employment-status-11023.md) — source: <https://www.aptologia.com/us/studies/employment-status/11023>
+- [Employment and Unemployment in ZIP Code 11030 (Manhasset, NY): 2.9% Unemployed](employment-status-11030.md) — source: <https://www.aptologia.com/us/studies/employment-status/11030>
+- [Employment and Unemployment in ZIP Code 11050 (Port Washington, NY)](employment-status-11050.md) — source: <https://www.aptologia.com/us/studies/employment-status/11050>
+- [Employment and Unemployment in ZIP Code 11096 (Inwood, NY): 6.2% Unemployed](employment-status-11096.md) — source: <https://www.aptologia.com/us/studies/employment-status/11096>
+- [Employment and Unemployment in ZIP Code 11103 (Astoria, NY): 7.1% Unemployed](employment-status-11103.md) — source: <https://www.aptologia.com/us/studies/employment-status/11103>
+- [Employment and Unemployment in ZIP Code 11105 (Astoria, NY): 8.7% Unemployed](employment-status-11105.md) — source: <https://www.aptologia.com/us/studies/employment-status/11105>
+- [Employment and Unemployment in ZIP Code 11204 (Brooklyn, NY): 7.5% Unemployed](employment-status-11204.md) — source: <https://www.aptologia.com/us/studies/employment-status/11204>
+- [Employment and Unemployment in ZIP Code 11206 (Brooklyn, NY): 9.2% Unemployed](employment-status-11206.md) — source: <https://www.aptologia.com/us/studies/employment-status/11206>
+- [Employment and Unemployment in ZIP Code 11208 (Brooklyn, NY): 7.6% Unemployed](employment-status-11208.md) — source: <https://www.aptologia.com/us/studies/employment-status/11208>
+- [Employment and Unemployment in ZIP Code 11213 (Brooklyn, NY): 10.3% Unemployed](employment-status-11213.md) — source: <https://www.aptologia.com/us/studies/employment-status/11213>
+- [Employment and Unemployment in ZIP Code 11214 (Brooklyn, NY): 7.2% Unemployed](employment-status-11214.md) — source: <https://www.aptologia.com/us/studies/employment-status/11214>
+- [Employment and Unemployment in ZIP Code 11217 (Brooklyn, NY): 6.2% Unemployed](employment-status-11217.md) — source: <https://www.aptologia.com/us/studies/employment-status/11217>
+- [Employment and Unemployment in ZIP Code 11222 (Brooklyn, NY): 7.0% Unemployed](employment-status-11222.md) — source: <https://www.aptologia.com/us/studies/employment-status/11222>
+- [Employment and Unemployment in ZIP Code 11226 (Brooklyn, NY): 7.3% Unemployed](employment-status-11226.md) — source: <https://www.aptologia.com/us/studies/employment-status/11226>
+- [Employment and Unemployment in ZIP Code 11228 (Brooklyn, NY): 6.3% Unemployed](employment-status-11228.md) — source: <https://www.aptologia.com/us/studies/employment-status/11228>
+- [Employment and Unemployment in ZIP Code 11233 (Brooklyn, NY): 9.0% Unemployed](employment-status-11233.md) — source: <https://www.aptologia.com/us/studies/employment-status/11233>
+- [Employment and Unemployment in ZIP Code 11237 (Brooklyn, NY): 9.2% Unemployed](employment-status-11237.md) — source: <https://www.aptologia.com/us/studies/employment-status/11237>
+- [Employment and Unemployment in ZIP Code 11249 (Brooklyn, NY): 6.8% Unemployed](employment-status-11249.md) — source: <https://www.aptologia.com/us/studies/employment-status/11249>
+- [Employment and Unemployment in ZIP Code 11364 (Oakland Gardens, NY)](employment-status-11364.md) — source: <https://www.aptologia.com/us/studies/employment-status/11364>
+- [Employment and Unemployment in ZIP Code 11365 (Fresh Meadows, NY)](employment-status-11365.md) — source: <https://www.aptologia.com/us/studies/employment-status/11365>
+- [Employment and Unemployment in ZIP Code 11366 (Fresh Meadows, NY)](employment-status-11366.md) — source: <https://www.aptologia.com/us/studies/employment-status/11366>
+- [Employment and Unemployment in ZIP Code 11367 (Flushing, NY): 5.1% Unemployed](employment-status-11367.md) — source: <https://www.aptologia.com/us/studies/employment-status/11367>
+- [Employment and Unemployment in ZIP Code 11369 (East Elmhurst, NY)](employment-status-11369.md) — source: <https://www.aptologia.com/us/studies/employment-status/11369>
+- [Employment and Unemployment in ZIP Code 11374 (Rego Park, NY): 5.3% Unemployed](employment-status-11374.md) — source: <https://www.aptologia.com/us/studies/employment-status/11374>
+- [Employment and Unemployment in ZIP Code 11375 (Forest Hills, NY)](employment-status-11375.md) — source: <https://www.aptologia.com/us/studies/employment-status/11375>
+- [Employment and Unemployment in ZIP Code 11378 (Maspeth, NY): 7.1% Unemployed](employment-status-11378.md) — source: <https://www.aptologia.com/us/studies/employment-status/11378>
+- [Employment and Unemployment in ZIP Code 11385 (Ridgewood, NY): 7.0% Unemployed](employment-status-11385.md) — source: <https://www.aptologia.com/us/studies/employment-status/11385>
+- [Employment and Unemployment in ZIP Code 11413 (Springfield Gardens, NY)](employment-status-11413.md) — source: <https://www.aptologia.com/us/studies/employment-status/11413>
+- [Employment and Unemployment in ZIP Code 11414 (Howard Beach, NY)](employment-status-11414.md) — source: <https://www.aptologia.com/us/studies/employment-status/11414>
+- [Employment and Unemployment in ZIP Code 11415 (Kew Gardens, NY)](employment-status-11415.md) — source: <https://www.aptologia.com/us/studies/employment-status/11415>
+- [Employment and Unemployment in ZIP Code 11423 (Hollis, NY): 9.0% Unemployed](employment-status-11423.md) — source: <https://www.aptologia.com/us/studies/employment-status/11423>
+- [Employment and Unemployment in ZIP Code 11428 (Queens Village, NY)](employment-status-11428.md) — source: <https://www.aptologia.com/us/studies/employment-status/11428>
+- [Employment and Unemployment in ZIP Code 11436 (Jamaica, NY): 6.9% Unemployed](employment-status-11436.md) — source: <https://www.aptologia.com/us/studies/employment-status/11436>
+- [Employment and Unemployment in ZIP Code 11439 (Jamaica, NY): 24.8% Unemployed](employment-status-11439.md) — source: <https://www.aptologia.com/us/studies/employment-status/11439>
+- [Employment and Unemployment in ZIP Code 11501 (Mineola, NY): 3.3% Unemployed](employment-status-11501.md) — source: <https://www.aptologia.com/us/studies/employment-status/11501>
+- [Employment and Unemployment in ZIP Code 11509 (Atlantic Beach, NY)](employment-status-11509.md) — source: <https://www.aptologia.com/us/studies/employment-status/11509>
+- [Employment and Unemployment in ZIP Code 11514 (Carle Place, NY)](employment-status-11514.md) — source: <https://www.aptologia.com/us/studies/employment-status/11514>
+- [Employment and Unemployment in ZIP Code 11545 (Glen Head, NY): 2.4% Unemployed](employment-status-11545.md) — source: <https://www.aptologia.com/us/studies/employment-status/11545>
+- [Employment and Unemployment in ZIP Code 11547 (Glenwood Landing, NY)](employment-status-11547.md) — source: <https://www.aptologia.com/us/studies/employment-status/11547>
+- [Employment and Unemployment in ZIP Code 11548 (Greenvale, NY)](employment-status-11548.md) — source: <https://www.aptologia.com/us/studies/employment-status/11548>
+- [Employment and Unemployment in ZIP Code 11549 (Hempstead, NY): 6.9% Unemployed](employment-status-11549.md) — source: <https://www.aptologia.com/us/studies/employment-status/11549>
+- [Employment and Unemployment in ZIP Code 11552 (West Hempstead, NY)](employment-status-11552.md) — source: <https://www.aptologia.com/us/studies/employment-status/11552>
+- [Employment and Unemployment in ZIP Code 11558 (Island Park, NY)](employment-status-11558.md) — source: <https://www.aptologia.com/us/studies/employment-status/11558>
+- [Employment and Unemployment in ZIP Code 11560 (Locust Valley, NY)](employment-status-11560.md) — source: <https://www.aptologia.com/us/studies/employment-status/11560>
+- [Employment and Unemployment in ZIP Code 11561 (Long Beach, NY)](employment-status-11561.md) — source: <https://www.aptologia.com/us/studies/employment-status/11561>
+- [Employment and Unemployment in ZIP Code 11563 (Lynbrook, NY): 4.1% Unemployed](employment-status-11563.md) — source: <https://www.aptologia.com/us/studies/employment-status/11563>
+- [Employment and Unemployment in ZIP Code 11565 (Malverne, NY): 2.1% Unemployed](employment-status-11565.md) — source: <https://www.aptologia.com/us/studies/employment-status/11565>
+- [Employment and Unemployment in ZIP Code 11568 (Old Westbury, NY)](employment-status-11568.md) — source: <https://www.aptologia.com/us/studies/employment-status/11568>
+- [Employment and Unemployment in ZIP Code 11569 (Point Lookout, NY)](employment-status-11569.md) — source: <https://www.aptologia.com/us/studies/employment-status/11569>
+- [Employment and Unemployment in ZIP Code 11570 (Rockville Centre, NY)](employment-status-11570.md) — source: <https://www.aptologia.com/us/studies/employment-status/11570>
+- [Employment and Unemployment in ZIP Code 11576 (Roslyn, NY): 4.2% Unemployed](employment-status-11576.md) — source: <https://www.aptologia.com/us/studies/employment-status/11576>
+- [Employment and Unemployment in ZIP Code 11579 (Sea Cliff, NY)](employment-status-11579.md) — source: <https://www.aptologia.com/us/studies/employment-status/11579>
+- [Employment and Unemployment in ZIP Code 11580 (Valley Stream, NY)](employment-status-11580.md) — source: <https://www.aptologia.com/us/studies/employment-status/11580>
+- [Employment and Unemployment in ZIP Code 11596 (Williston Park, NY)](employment-status-11596.md) — source: <https://www.aptologia.com/us/studies/employment-status/11596>
+- [Employment and Unemployment in ZIP Code 11691 (Far Rockaway, NY)](employment-status-11691.md) — source: <https://www.aptologia.com/us/studies/employment-status/11691>
+- [Employment and Unemployment in ZIP Code 11694 (Rockaway Park, NY)](employment-status-11694.md) — source: <https://www.aptologia.com/us/studies/employment-status/11694>
+- [Employment and Unemployment in ZIP Code 11697 (Breezy Point, NY)](employment-status-11697.md) — source: <https://www.aptologia.com/us/studies/employment-status/11697>
+- [Employment and Unemployment in ZIP Code 11703 (North Babylon, NY)](employment-status-11703.md) — source: <https://www.aptologia.com/us/studies/employment-status/11703>
+- [Employment and Unemployment in ZIP Code 11704 (West Babylon, NY)](employment-status-11704.md) — source: <https://www.aptologia.com/us/studies/employment-status/11704>
+- [Employment and Unemployment in ZIP Code 11719 (Brookhaven, NY)](employment-status-11719.md) — source: <https://www.aptologia.com/us/studies/employment-status/11719>
+- [Employment and Unemployment in ZIP Code 11725 (Commack, NY): 4.6% Unemployed](employment-status-11725.md) — source: <https://www.aptologia.com/us/studies/employment-status/11725>
+- [Employment and Unemployment in ZIP Code 11729 (Deer Park, NY): 2.3% Unemployed](employment-status-11729.md) — source: <https://www.aptologia.com/us/studies/employment-status/11729>
+- [Employment and Unemployment in ZIP Code 11731 (East Northport, NY)](employment-status-11731.md) — source: <https://www.aptologia.com/us/studies/employment-status/11731>
+- [Employment and Unemployment in ZIP Code 11733 (East Setauket, NY)](employment-status-11733.md) — source: <https://www.aptologia.com/us/studies/employment-status/11733>
+- [Employment and Unemployment in ZIP Code 11738 (Farmingville, NY)](employment-status-11738.md) — source: <https://www.aptologia.com/us/studies/employment-status/11738>
+- [Employment and Unemployment in ZIP Code 11741 (Holbrook, NY): 4.8% Unemployed](employment-status-11741.md) — source: <https://www.aptologia.com/us/studies/employment-status/11741>
+- [Employment and Unemployment in ZIP Code 11747 (Melville, NY): 9.1% Unemployed](employment-status-11747.md) — source: <https://www.aptologia.com/us/studies/employment-status/11747>
+- [Employment and Unemployment in ZIP Code 11755 (Lake Grove, NY)](employment-status-11755.md) — source: <https://www.aptologia.com/us/studies/employment-status/11755>
+- [Employment and Unemployment in ZIP Code 11757 (Lindenhurst, NY)](employment-status-11757.md) — source: <https://www.aptologia.com/us/studies/employment-status/11757>
+- [Employment and Unemployment in ZIP Code 11758 (Massapequa, NY)](employment-status-11758.md) — source: <https://www.aptologia.com/us/studies/employment-status/11758>
+- [Employment and Unemployment in ZIP Code 11762 (Massapequa Park, NY)](employment-status-11762.md) — source: <https://www.aptologia.com/us/studies/employment-status/11762>
+- [Employment and Unemployment in ZIP Code 11764 (Miller Place, NY)](employment-status-11764.md) — source: <https://www.aptologia.com/us/studies/employment-status/11764>
+- [Employment and Unemployment in ZIP Code 11776 (Port Jefferson Station, NY)](employment-status-11776.md) — source: <https://www.aptologia.com/us/studies/employment-status/11776>
+- [Employment and Unemployment in ZIP Code 11787 (Smithtown, NY): 3.4% Unemployed](employment-status-11787.md) — source: <https://www.aptologia.com/us/studies/employment-status/11787>
+- [Employment and Unemployment in ZIP Code 11788 (Hauppauge, NY): 5.8% Unemployed](employment-status-11788.md) — source: <https://www.aptologia.com/us/studies/employment-status/11788>
+- [Employment and Unemployment in ZIP Code 11790 (Stony Brook, NY)](employment-status-11790.md) — source: <https://www.aptologia.com/us/studies/employment-status/11790>
+- [Employment and Unemployment in ZIP Code 11795 (West Islip, NY)](employment-status-11795.md) — source: <https://www.aptologia.com/us/studies/employment-status/11795>
+- [Employment and Unemployment in ZIP Code 11796 (West Sayville, NY)](employment-status-11796.md) — source: <https://www.aptologia.com/us/studies/employment-status/11796>
+- [Employment and Unemployment in ZIP Code 11797 (Woodbury, NY): 2.1% Unemployed](employment-status-11797.md) — source: <https://www.aptologia.com/us/studies/employment-status/11797>
+- [Employment and Unemployment in ZIP Code 11930 (Amagansett, NY)](employment-status-11930.md) — source: <https://www.aptologia.com/us/studies/employment-status/11930>
+- [Employment and Unemployment in ZIP Code 11934 (Center Moriches, NY)](employment-status-11934.md) — source: <https://www.aptologia.com/us/studies/employment-status/11934>
+- [Employment and Unemployment in ZIP Code 11935 (Cutchogue, NY): 0.1% Unemployed](employment-status-11935.md) — source: <https://www.aptologia.com/us/studies/employment-status/11935>
+- [Employment and Unemployment in ZIP Code 11937 (East Hampton, NY)](employment-status-11937.md) — source: <https://www.aptologia.com/us/studies/employment-status/11937>
+- [Employment and Unemployment in ZIP Code 11940 (East Moriches, NY)](employment-status-11940.md) — source: <https://www.aptologia.com/us/studies/employment-status/11940>
+- [Employment and Unemployment in ZIP Code 11941 (Eastport, NY): 2.9% Unemployed](employment-status-11941.md) — source: <https://www.aptologia.com/us/studies/employment-status/11941>
+- [Employment and Unemployment in ZIP Code 11942 (East Quogue, NY)](employment-status-11942.md) — source: <https://www.aptologia.com/us/studies/employment-status/11942>
+- [Employment and Unemployment in ZIP Code 11952 (Mattituck, NY)](employment-status-11952.md) — source: <https://www.aptologia.com/us/studies/employment-status/11952>
+- [Employment and Unemployment in ZIP Code 11954 (Montauk, NY): 5.5% Unemployed](employment-status-11954.md) — source: <https://www.aptologia.com/us/studies/employment-status/11954>
+- [Employment and Unemployment in ZIP Code 11955 (Moriches, NY): 4.1% Unemployed](employment-status-11955.md) — source: <https://www.aptologia.com/us/studies/employment-status/11955>
+- [Employment and Unemployment in ZIP Code 11957 (Orient, NY): 7.6% Unemployed](employment-status-11957.md) — source: <https://www.aptologia.com/us/studies/employment-status/11957>
+- [Employment and Unemployment in ZIP Code 11961 (Ridge, NY): 5.4% Unemployed](employment-status-11961.md) — source: <https://www.aptologia.com/us/studies/employment-status/11961>
+- [Employment and Unemployment in ZIP Code 11962 (Sagaponack, NY)](employment-status-11962.md) — source: <https://www.aptologia.com/us/studies/employment-status/11962>
+- [Employment and Unemployment in ZIP Code 11967 (Shirley, NY): 6.4% Unemployed](employment-status-11967.md) — source: <https://www.aptologia.com/us/studies/employment-status/11967>
+- [Employment and Unemployment in ZIP Code 11968 (Southampton, NY)](employment-status-11968.md) — source: <https://www.aptologia.com/us/studies/employment-status/11968>
+- [Employment and Unemployment in ZIP Code 11977 (Westhampton, NY)](employment-status-11977.md) — source: <https://www.aptologia.com/us/studies/employment-status/11977>
+- [Employment and Unemployment in ZIP Code 11978 (Westhampton Beach, NY)](employment-status-11978.md) — source: <https://www.aptologia.com/us/studies/employment-status/11978>
+- [Employment and Unemployment in ZIP Code 12010 (Amsterdam, NY): 6.2% Unemployed](employment-status-12010.md) — source: <https://www.aptologia.com/us/studies/employment-status/12010>
+- [Employment and Unemployment in ZIP Code 12015 (Athens, NY): 5.2% Unemployed](employment-status-12015.md) — source: <https://www.aptologia.com/us/studies/employment-status/12015>
+- [Employment and Unemployment in ZIP Code 12020 (Ballston Spa, NY)](employment-status-12020.md) — source: <https://www.aptologia.com/us/studies/employment-status/12020>
+- [Employment and Unemployment in ZIP Code 12022 (Berlin, NY): 2.0% Unemployed](employment-status-12022.md) — source: <https://www.aptologia.com/us/studies/employment-status/12022>
+- [Employment and Unemployment in ZIP Code 12025 (Broadalbin, NY)](employment-status-12025.md) — source: <https://www.aptologia.com/us/studies/employment-status/12025>
+- [Employment and Unemployment in ZIP Code 12032 (Caroga Lake, NY)](employment-status-12032.md) — source: <https://www.aptologia.com/us/studies/employment-status/12032>
+- [Employment and Unemployment in ZIP Code 12043 (Cobleskill, NY)](employment-status-12043.md) — source: <https://www.aptologia.com/us/studies/employment-status/12043>
+- [Employment and Unemployment in ZIP Code 12056 (Duanesburg, NY)](employment-status-12056.md) — source: <https://www.aptologia.com/us/studies/employment-status/12056>
+- [Employment and Unemployment in ZIP Code 12065 (Clifton Park, NY)](employment-status-12065.md) — source: <https://www.aptologia.com/us/studies/employment-status/12065>
+- [Employment and Unemployment in ZIP Code 12066 (Esperance, NY): 8.4% Unemployed](employment-status-12066.md) — source: <https://www.aptologia.com/us/studies/employment-status/12066>
+- [Employment and Unemployment in ZIP Code 12067 (Feura Bush, NY)](employment-status-12067.md) — source: <https://www.aptologia.com/us/studies/employment-status/12067>
+- [Employment and Unemployment in ZIP Code 12070 (Fort Johnson, NY)](employment-status-12070.md) — source: <https://www.aptologia.com/us/studies/employment-status/12070>
+- [Employment and Unemployment in ZIP Code 12072 (Fultonville, NY)](employment-status-12072.md) — source: <https://www.aptologia.com/us/studies/employment-status/12072>
+- [Employment and Unemployment in ZIP Code 12077 (Glenmont, NY): 6.6% Unemployed](employment-status-12077.md) — source: <https://www.aptologia.com/us/studies/employment-status/12077>
+- [Employment and Unemployment in ZIP Code 12078 (Gloversville, NY)](employment-status-12078.md) — source: <https://www.aptologia.com/us/studies/employment-status/12078>
+- [Employment and Unemployment in ZIP Code 12087 (Hannacroix, NY)](employment-status-12087.md) — source: <https://www.aptologia.com/us/studies/employment-status/12087>
+- [Employment and Unemployment in ZIP Code 12106 (Kinderhook, NY)](employment-status-12106.md) — source: <https://www.aptologia.com/us/studies/employment-status/12106>
+- [Employment and Unemployment in ZIP Code 12116 (Maryland, NY): 3.2% Unemployed](employment-status-12116.md) — source: <https://www.aptologia.com/us/studies/employment-status/12116>
+- [Employment and Unemployment in ZIP Code 12123 (Nassau, NY): 2.2% Unemployed](employment-status-12123.md) — source: <https://www.aptologia.com/us/studies/employment-status/12123>
+- [Employment and Unemployment in ZIP Code 12136 (Old Chatham, NY)](employment-status-12136.md) — source: <https://www.aptologia.com/us/studies/employment-status/12136>
+- [Employment and Unemployment in ZIP Code 12140 (Poestenkill, NY)](employment-status-12140.md) — source: <https://www.aptologia.com/us/studies/employment-status/12140>
+- [Employment and Unemployment in ZIP Code 12154 (Schaghticoke, NY)](employment-status-12154.md) — source: <https://www.aptologia.com/us/studies/employment-status/12154>
+- [Employment and Unemployment in ZIP Code 12158 (Selkirk, NY): 0.3% Unemployed](employment-status-12158.md) — source: <https://www.aptologia.com/us/studies/employment-status/12158>
+- [Employment and Unemployment in ZIP Code 12160 (Sloansville, NY)](employment-status-12160.md) — source: <https://www.aptologia.com/us/studies/employment-status/12160>
+- [Employment and Unemployment in ZIP Code 12175 (Summit, NY): 15.8% Unemployed](employment-status-12175.md) — source: <https://www.aptologia.com/us/studies/employment-status/12175>
+- [Employment and Unemployment in ZIP Code 12180 (Troy, NY): 7.1% Unemployed](employment-status-12180.md) — source: <https://www.aptologia.com/us/studies/employment-status/12180>
+- [Employment and Unemployment in ZIP Code 12184 (Valatie, NY): 7.7% Unemployed](employment-status-12184.md) — source: <https://www.aptologia.com/us/studies/employment-status/12184>
+- [Employment and Unemployment in ZIP Code 12189 (Watervliet, NY)](employment-status-12189.md) — source: <https://www.aptologia.com/us/studies/employment-status/12189>
+- [Employment and Unemployment in ZIP Code 12190 (Wells, NY): 7.9% Unemployed](employment-status-12190.md) — source: <https://www.aptologia.com/us/studies/employment-status/12190>
+- [Employment and Unemployment in ZIP Code 12198 (Wynantskill, NY)](employment-status-12198.md) — source: <https://www.aptologia.com/us/studies/employment-status/12198>
+- [Employment and Unemployment in ZIP Code 12203 (Albany, NY): 4.1% Unemployed](employment-status-12203.md) — source: <https://www.aptologia.com/us/studies/employment-status/12203>
+- [Employment and Unemployment in ZIP Code 12204 (Albany, NY): 5.7% Unemployed](employment-status-12204.md) — source: <https://www.aptologia.com/us/studies/employment-status/12204>
+- [Employment and Unemployment in ZIP Code 12205 (Albany, NY): 2.4% Unemployed](employment-status-12205.md) — source: <https://www.aptologia.com/us/studies/employment-status/12205>
+- [Employment and Unemployment in ZIP Code 12210 (Albany, NY): 6.1% Unemployed](employment-status-12210.md) — source: <https://www.aptologia.com/us/studies/employment-status/12210>
+- [Employment and Unemployment in ZIP Code 12222 (Albany, NY): 17.2% Unemployed](employment-status-12222.md) — source: <https://www.aptologia.com/us/studies/employment-status/12222>
+- [Employment and Unemployment in ZIP Code 12303 (Schenectady, NY)](employment-status-12303.md) — source: <https://www.aptologia.com/us/studies/employment-status/12303>
+- [Employment and Unemployment in ZIP Code 12305 (Schenectady, NY)](employment-status-12305.md) — source: <https://www.aptologia.com/us/studies/employment-status/12305>
+- [Employment and Unemployment in ZIP Code 12308 (Schenectady, NY)](employment-status-12308.md) — source: <https://www.aptologia.com/us/studies/employment-status/12308>
+- [Employment and Unemployment in ZIP Code 12401 (Kingston, NY): 6.4% Unemployed](employment-status-12401.md) — source: <https://www.aptologia.com/us/studies/employment-status/12401>
+- [Employment and Unemployment in ZIP Code 12406 (Arkville, NY): 0.6% Unemployed](employment-status-12406.md) — source: <https://www.aptologia.com/us/studies/employment-status/12406>
+- [Employment and Unemployment in ZIP Code 12419 (Cottekill, NY): 5.6% Unemployed](employment-status-12419.md) — source: <https://www.aptologia.com/us/studies/employment-status/12419>
+- [Employment and Unemployment in ZIP Code 12436 (Haines Falls, NY)](employment-status-12436.md) — source: <https://www.aptologia.com/us/studies/employment-status/12436>
+- [Employment and Unemployment in ZIP Code 12446 (Kerhonkson, NY)](employment-status-12446.md) — source: <https://www.aptologia.com/us/studies/employment-status/12446>
+- [Employment and Unemployment in ZIP Code 12451 (Leeds, NY): 0.0% Unemployed](employment-status-12451.md) — source: <https://www.aptologia.com/us/studies/employment-status/12451>
+- [Employment and Unemployment in ZIP Code 12468 (Prattsville, NY)](employment-status-12468.md) — source: <https://www.aptologia.com/us/studies/employment-status/12468>
+- [Employment and Unemployment in ZIP Code 12469 (Preston Hollow, NY)](employment-status-12469.md) — source: <https://www.aptologia.com/us/studies/employment-status/12469>
+- [Employment and Unemployment in ZIP Code 12477 (Saugerties, NY)](employment-status-12477.md) — source: <https://www.aptologia.com/us/studies/employment-status/12477>
+- [Employment and Unemployment in ZIP Code 12481 (Shokan, NY): 22.2% Unemployed](employment-status-12481.md) — source: <https://www.aptologia.com/us/studies/employment-status/12481>
+- [Employment and Unemployment in ZIP Code 12484 (Stone Ridge, NY)](employment-status-12484.md) — source: <https://www.aptologia.com/us/studies/employment-status/12484>
+- [Employment and Unemployment in ZIP Code 12486 (Tillson, NY): 0.0% Unemployed](employment-status-12486.md) — source: <https://www.aptologia.com/us/studies/employment-status/12486>
+- [Employment and Unemployment in ZIP Code 12487 (Ulster Park, NY)](employment-status-12487.md) — source: <https://www.aptologia.com/us/studies/employment-status/12487>
+- [Employment and Unemployment in ZIP Code 12491 (West Hurley, NY)](employment-status-12491.md) — source: <https://www.aptologia.com/us/studies/employment-status/12491>
+- [Employment and Unemployment in ZIP Code 12493 (West Park, NY): 0.0% Unemployed](employment-status-12493.md) — source: <https://www.aptologia.com/us/studies/employment-status/12493>
+- [Employment and Unemployment in ZIP Code 12502 (Ancram, NY): 10.9% Unemployed](employment-status-12502.md) — source: <https://www.aptologia.com/us/studies/employment-status/12502>
+- [Employment and Unemployment in ZIP Code 12504 (Annandale On Hudson, NY)](employment-status-12504.md) — source: <https://www.aptologia.com/us/studies/employment-status/12504>
+- [Employment and Unemployment in ZIP Code 12518 (Cornwall, NY): 2.5% Unemployed](employment-status-12518.md) — source: <https://www.aptologia.com/us/studies/employment-status/12518>
+- [Employment and Unemployment in ZIP Code 12522 (Dover Plains, NY)](employment-status-12522.md) — source: <https://www.aptologia.com/us/studies/employment-status/12522>
+- [Employment and Unemployment in ZIP Code 12523 (Elizaville, NY)](employment-status-12523.md) — source: <https://www.aptologia.com/us/studies/employment-status/12523>
+- [Employment and Unemployment in ZIP Code 12528 (Highland, NY): 6.3% Unemployed](employment-status-12528.md) — source: <https://www.aptologia.com/us/studies/employment-status/12528>
+- [Employment and Unemployment in ZIP Code 12529 (Hillsdale, NY): 5.2% Unemployed](employment-status-12529.md) — source: <https://www.aptologia.com/us/studies/employment-status/12529>
+- [Employment and Unemployment in ZIP Code 12531 (Holmes, NY): 11.1% Unemployed](employment-status-12531.md) — source: <https://www.aptologia.com/us/studies/employment-status/12531>
+- [Employment and Unemployment in ZIP Code 12534 (Hudson, NY): 5.7% Unemployed](employment-status-12534.md) — source: <https://www.aptologia.com/us/studies/employment-status/12534>
+- [Employment and Unemployment in ZIP Code 12540 (Lagrangeville, NY)](employment-status-12540.md) — source: <https://www.aptologia.com/us/studies/employment-status/12540>
+- [Employment and Unemployment in ZIP Code 12543 (Maybrook, NY): 3.1% Unemployed](employment-status-12543.md) — source: <https://www.aptologia.com/us/studies/employment-status/12543>
+- [Employment and Unemployment in ZIP Code 12546 (Millerton, NY): 3.1% Unemployed](employment-status-12546.md) — source: <https://www.aptologia.com/us/studies/employment-status/12546>
+- [Employment and Unemployment in ZIP Code 12547 (Milton, NY): 3.0% Unemployed](employment-status-12547.md) — source: <https://www.aptologia.com/us/studies/employment-status/12547>
+- [Employment and Unemployment in ZIP Code 12563 (Patterson, NY): 7.8% Unemployed](employment-status-12563.md) — source: <https://www.aptologia.com/us/studies/employment-status/12563>
+- [Employment and Unemployment in ZIP Code 12564 (Pawling, NY): 3.9% Unemployed](employment-status-12564.md) — source: <https://www.aptologia.com/us/studies/employment-status/12564>
+- [Employment and Unemployment in ZIP Code 12565 (Philmont, NY): 7.1% Unemployed](employment-status-12565.md) — source: <https://www.aptologia.com/us/studies/employment-status/12565>
+- [Employment and Unemployment in ZIP Code 12566 (Pine Bush, NY): 6.1% Unemployed](employment-status-12566.md) — source: <https://www.aptologia.com/us/studies/employment-status/12566>
+- [Employment and Unemployment in ZIP Code 12569 (Pleasant Valley, NY)](employment-status-12569.md) — source: <https://www.aptologia.com/us/studies/employment-status/12569>
+- [Employment and Unemployment in ZIP Code 12571 (Red Hook, NY): 3.1% Unemployed](employment-status-12571.md) — source: <https://www.aptologia.com/us/studies/employment-status/12571>
+- [Employment and Unemployment in ZIP Code 12572 (Rhinebeck, NY): 6.8% Unemployed](employment-status-12572.md) — source: <https://www.aptologia.com/us/studies/employment-status/12572>
+- [Employment and Unemployment in ZIP Code 12574 (Rhinecliff, NY)](employment-status-12574.md) — source: <https://www.aptologia.com/us/studies/employment-status/12574>
+- [Employment and Unemployment in ZIP Code 12577 (Salisbury Mills, NY)](employment-status-12577.md) — source: <https://www.aptologia.com/us/studies/employment-status/12577>
+- [Employment and Unemployment in ZIP Code 12583 (Tivoli, NY): 4.8% Unemployed](employment-status-12583.md) — source: <https://www.aptologia.com/us/studies/employment-status/12583>
+- [Employment and Unemployment in ZIP Code 12589 (Wallkill, NY): 4.0% Unemployed](employment-status-12589.md) — source: <https://www.aptologia.com/us/studies/employment-status/12589>
+- [Employment and Unemployment in ZIP Code 12592 (Wassaic, NY): 15.5% Unemployed](employment-status-12592.md) — source: <https://www.aptologia.com/us/studies/employment-status/12592>
+- [Employment and Unemployment in ZIP Code 12594 (Wingdale, NY): 1.3% Unemployed](employment-status-12594.md) — source: <https://www.aptologia.com/us/studies/employment-status/12594>
+- [Employment and Unemployment in ZIP Code 12601 (Poughkeepsie, NY)](employment-status-12601.md) — source: <https://www.aptologia.com/us/studies/employment-status/12601>
+- [Employment and Unemployment in ZIP Code 12719 (Barryville, NY)](employment-status-12719.md) — source: <https://www.aptologia.com/us/studies/employment-status/12719>
+- [Employment and Unemployment in ZIP Code 12721 (Bloomingburg, NY)](employment-status-12721.md) — source: <https://www.aptologia.com/us/studies/employment-status/12721>
+- [Employment and Unemployment in ZIP Code 12729 (Cuddebackville, NY)](employment-status-12729.md) — source: <https://www.aptologia.com/us/studies/employment-status/12729>
+- [Employment and Unemployment in ZIP Code 12733 (Fallsburg, NY): 7.3% Unemployed](employment-status-12733.md) — source: <https://www.aptologia.com/us/studies/employment-status/12733>
+- [Employment and Unemployment in ZIP Code 12737 (Glen Spey, NY): 2.5% Unemployed](employment-status-12737.md) — source: <https://www.aptologia.com/us/studies/employment-status/12737>
+- [Employment and Unemployment in ZIP Code 12746 (Huguenot, NY): 6.0% Unemployed](employment-status-12746.md) — source: <https://www.aptologia.com/us/studies/employment-status/12746>
+- [Employment and Unemployment in ZIP Code 12754 (Liberty, NY): 8.9% Unemployed](employment-status-12754.md) — source: <https://www.aptologia.com/us/studies/employment-status/12754>
+- [Employment and Unemployment in ZIP Code 12763 (Mountain Dale, NY)](employment-status-12763.md) — source: <https://www.aptologia.com/us/studies/employment-status/12763>
+- [Employment and Unemployment in ZIP Code 12768 (Parksville, NY)](employment-status-12768.md) — source: <https://www.aptologia.com/us/studies/employment-status/12768>
+- [Employment and Unemployment in ZIP Code 12771 (Port Jervis, NY)](employment-status-12771.md) — source: <https://www.aptologia.com/us/studies/employment-status/12771>
+- [Employment and Unemployment in ZIP Code 12775 (Rock Hill, NY): 5.4% Unemployed](employment-status-12775.md) — source: <https://www.aptologia.com/us/studies/employment-status/12775>
+- [Employment and Unemployment in ZIP Code 12778 (Smallwood, NY)](employment-status-12778.md) — source: <https://www.aptologia.com/us/studies/employment-status/12778>
+- [Employment and Unemployment in ZIP Code 12779 (South Fallsburg, NY)](employment-status-12779.md) — source: <https://www.aptologia.com/us/studies/employment-status/12779>
+- [Employment and Unemployment in ZIP Code 12783 (Swan Lake, NY): 0.4% Unemployed](employment-status-12783.md) — source: <https://www.aptologia.com/us/studies/employment-status/12783>
+- [Employment and Unemployment in ZIP Code 12788 (Woodbourne, NY)](employment-status-12788.md) — source: <https://www.aptologia.com/us/studies/employment-status/12788>
+- [Employment and Unemployment in ZIP Code 12790 (Wurtsboro, NY): 3.8% Unemployed](employment-status-12790.md) — source: <https://www.aptologia.com/us/studies/employment-status/12790>
+- [Employment and Unemployment in ZIP Code 12791 (Youngsville, NY)](employment-status-12791.md) — source: <https://www.aptologia.com/us/studies/employment-status/12791>
+- [Employment and Unemployment in ZIP Code 12804 (Queensbury, NY)](employment-status-12804.md) — source: <https://www.aptologia.com/us/studies/employment-status/12804>
+- [Employment and Unemployment in ZIP Code 12809 (Argyle, NY): 2.5% Unemployed](employment-status-12809.md) — source: <https://www.aptologia.com/us/studies/employment-status/12809>
+- [Employment and Unemployment in ZIP Code 12821 (Comstock, NY): 0.0% Unemployed](employment-status-12821.md) — source: <https://www.aptologia.com/us/studies/employment-status/12821>
+- [Employment and Unemployment in ZIP Code 12822 (Corinth, NY): 9.3% Unemployed](employment-status-12822.md) — source: <https://www.aptologia.com/us/studies/employment-status/12822>
+- [Employment and Unemployment in ZIP Code 12824 (Diamond Point, NY)](employment-status-12824.md) — source: <https://www.aptologia.com/us/studies/employment-status/12824>
+- [Employment and Unemployment in ZIP Code 12827 (Fort Ann, NY): 6.5% Unemployed](employment-status-12827.md) — source: <https://www.aptologia.com/us/studies/employment-status/12827>
+- [Employment and Unemployment in ZIP Code 12835 (Hadley, NY): 8.2% Unemployed](employment-status-12835.md) — source: <https://www.aptologia.com/us/studies/employment-status/12835>
+- [Employment and Unemployment in ZIP Code 12838 (Hartford, NY): 4.8% Unemployed](employment-status-12838.md) — source: <https://www.aptologia.com/us/studies/employment-status/12838>
+- [Employment and Unemployment in ZIP Code 12842 (Indian Lake, NY)](employment-status-12842.md) — source: <https://www.aptologia.com/us/studies/employment-status/12842>
+- [Employment and Unemployment in ZIP Code 12846 (Lake Luzerne, NY)](employment-status-12846.md) — source: <https://www.aptologia.com/us/studies/employment-status/12846>
+- [Employment and Unemployment in ZIP Code 12850 (Middle Grove, NY)](employment-status-12850.md) — source: <https://www.aptologia.com/us/studies/employment-status/12850>
+- [Employment and Unemployment in ZIP Code 12863 (Rock City Falls, NY)](employment-status-12863.md) — source: <https://www.aptologia.com/us/studies/employment-status/12863>
+- [Employment and Unemployment in ZIP Code 12865 (Salem, NY): 9.9% Unemployed](employment-status-12865.md) — source: <https://www.aptologia.com/us/studies/employment-status/12865>
+- [Employment and Unemployment in ZIP Code 12870 (Schroon Lake, NY)](employment-status-12870.md) — source: <https://www.aptologia.com/us/studies/employment-status/12870>
+- [Employment and Unemployment in ZIP Code 12871 (Schuylerville, NY)](employment-status-12871.md) — source: <https://www.aptologia.com/us/studies/employment-status/12871>
+- [Employment and Unemployment in ZIP Code 12873 (Shushan, NY): 0.0% Unemployed](employment-status-12873.md) — source: <https://www.aptologia.com/us/studies/employment-status/12873>
+- [Employment and Unemployment in ZIP Code 12885 (Warrensburg, NY)](employment-status-12885.md) — source: <https://www.aptologia.com/us/studies/employment-status/12885>
+- [Employment and Unemployment in ZIP Code 12901 (Plattsburgh, NY)](employment-status-12901.md) — source: <https://www.aptologia.com/us/studies/employment-status/12901>
+- [Employment and Unemployment in ZIP Code 12903 (Plattsburgh, NY)](employment-status-12903.md) — source: <https://www.aptologia.com/us/studies/employment-status/12903>
+- [Employment and Unemployment in ZIP Code 12910 (Altona, NY): 10.3% Unemployed](employment-status-12910.md) — source: <https://www.aptologia.com/us/studies/employment-status/12910>
+- [Employment and Unemployment in ZIP Code 12912 (Au Sable Forks, NY)](employment-status-12912.md) — source: <https://www.aptologia.com/us/studies/employment-status/12912>
+- [Employment and Unemployment in ZIP Code 12920 (Chateaugay, NY)](employment-status-12920.md) — source: <https://www.aptologia.com/us/studies/employment-status/12920>
+- [Employment and Unemployment in ZIP Code 12926 (Constable, NY): 3.6% Unemployed](employment-status-12926.md) — source: <https://www.aptologia.com/us/studies/employment-status/12926>
+- [Employment and Unemployment in ZIP Code 12929 (Dannemora, NY): 9.5% Unemployed](employment-status-12929.md) — source: <https://www.aptologia.com/us/studies/employment-status/12929>
+- [Employment and Unemployment in ZIP Code 12932 (Elizabethtown, NY)](employment-status-12932.md) — source: <https://www.aptologia.com/us/studies/employment-status/12932>
+- [Employment and Unemployment in ZIP Code 12934 (Ellenburg Center, NY)](employment-status-12934.md) — source: <https://www.aptologia.com/us/studies/employment-status/12934>
+- [Employment and Unemployment in ZIP Code 12936 (Essex, NY): 4.4% Unemployed](employment-status-12936.md) — source: <https://www.aptologia.com/us/studies/employment-status/12936>
+- [Employment and Unemployment in ZIP Code 12937 (Fort Covington, NY)](employment-status-12937.md) — source: <https://www.aptologia.com/us/studies/employment-status/12937>
+- [Employment and Unemployment in ZIP Code 12946 (Lake Placid, NY)](employment-status-12946.md) — source: <https://www.aptologia.com/us/studies/employment-status/12946>
+- [Employment and Unemployment in ZIP Code 12950 (Lewis, NY): 3.5% Unemployed](employment-status-12950.md) — source: <https://www.aptologia.com/us/studies/employment-status/12950>
+- [Employment and Unemployment in ZIP Code 12957 (Moira, NY): 9.3% Unemployed](employment-status-12957.md) — source: <https://www.aptologia.com/us/studies/employment-status/12957>
+- [Employment and Unemployment in ZIP Code 12972 (Peru, NY): 1.4% Unemployed](employment-status-12972.md) — source: <https://www.aptologia.com/us/studies/employment-status/12972>
+- [Employment and Unemployment in ZIP Code 12974 (Port Henry, NY)](employment-status-12974.md) — source: <https://www.aptologia.com/us/studies/employment-status/12974>
+- [Employment and Unemployment in ZIP Code 12977 (Ray Brook, NY): 0.0% Unemployed](employment-status-12977.md) — source: <https://www.aptologia.com/us/studies/employment-status/12977>
+- [Employment and Unemployment in ZIP Code 12980 (Saint Regis Falls, NY)](employment-status-12980.md) — source: <https://www.aptologia.com/us/studies/employment-status/12980>
+- [Employment and Unemployment in ZIP Code 12981 (Saranac, NY): 0.0% Unemployed](employment-status-12981.md) — source: <https://www.aptologia.com/us/studies/employment-status/12981>
+- [Employment and Unemployment in ZIP Code 12985 (Schuyler Falls, NY)](employment-status-12985.md) — source: <https://www.aptologia.com/us/studies/employment-status/12985>
+- [Employment and Unemployment in ZIP Code 12989 (Vermontville, NY)](employment-status-12989.md) — source: <https://www.aptologia.com/us/studies/employment-status/12989>
+- [Employment and Unemployment in ZIP Code 12992 (West Chazy, NY)](employment-status-12992.md) — source: <https://www.aptologia.com/us/studies/employment-status/12992>
+- [Employment and Unemployment in ZIP Code 12996 (Willsboro, NY): 2.0% Unemployed](employment-status-12996.md) — source: <https://www.aptologia.com/us/studies/employment-status/12996>
+- [Employment and Unemployment in ZIP Code 12997 (Wilmington, NY)](employment-status-12997.md) — source: <https://www.aptologia.com/us/studies/employment-status/12997>
+- [Employment and Unemployment in ZIP Code 13029 (Brewerton, NY): 6.1% Unemployed](employment-status-13029.md) — source: <https://www.aptologia.com/us/studies/employment-status/13029>
+- [Employment and Unemployment in ZIP Code 13032 (Canastota, NY): 4.7% Unemployed](employment-status-13032.md) — source: <https://www.aptologia.com/us/studies/employment-status/13032>
+- [Employment and Unemployment in ZIP Code 13039 (Cicero, NY): 3.3% Unemployed](employment-status-13039.md) — source: <https://www.aptologia.com/us/studies/employment-status/13039>
+- [Employment and Unemployment in ZIP Code 13040 (Cincinnatus, NY)](employment-status-13040.md) — source: <https://www.aptologia.com/us/studies/employment-status/13040>
+- [Employment and Unemployment in ZIP Code 13042 (Cleveland, NY): 6.8% Unemployed](employment-status-13042.md) — source: <https://www.aptologia.com/us/studies/employment-status/13042>
+- [Employment and Unemployment in ZIP Code 13045 (Cortland, NY): 4.0% Unemployed](employment-status-13045.md) — source: <https://www.aptologia.com/us/studies/employment-status/13045>
+- [Employment and Unemployment in ZIP Code 13060 (Elbridge, NY): 2.5% Unemployed](employment-status-13060.md) — source: <https://www.aptologia.com/us/studies/employment-status/13060>
+- [Employment and Unemployment in ZIP Code 13069 (Fulton, NY): 4.8% Unemployed](employment-status-13069.md) — source: <https://www.aptologia.com/us/studies/employment-status/13069>
+- [Employment and Unemployment in ZIP Code 13072 (Georgetown, NY)](employment-status-13072.md) — source: <https://www.aptologia.com/us/studies/employment-status/13072>
+- [Employment and Unemployment in ZIP Code 13101 (Mc Graw, NY): 1.8% Unemployed](employment-status-13101.md) — source: <https://www.aptologia.com/us/studies/employment-status/13101>
+- [Employment and Unemployment in ZIP Code 13112 (Memphis, NY): 0.8% Unemployed](employment-status-13112.md) — source: <https://www.aptologia.com/us/studies/employment-status/13112>
+- [Employment and Unemployment in ZIP Code 13131 (Parish, NY): 8.6% Unemployed](employment-status-13131.md) — source: <https://www.aptologia.com/us/studies/employment-status/13131>
+- [Employment and Unemployment in ZIP Code 13135 (Phoenix, NY): 4.9% Unemployed](employment-status-13135.md) — source: <https://www.aptologia.com/us/studies/employment-status/13135>
+- [Employment and Unemployment in ZIP Code 13144 (Richland, NY): 6.1% Unemployed](employment-status-13144.md) — source: <https://www.aptologia.com/us/studies/employment-status/13144>
+- [Employment and Unemployment in ZIP Code 13148 (Seneca Falls, NY)](employment-status-13148.md) — source: <https://www.aptologia.com/us/studies/employment-status/13148>
+- [Employment and Unemployment in ZIP Code 13155 (South Otselic, NY)](employment-status-13155.md) — source: <https://www.aptologia.com/us/studies/employment-status/13155>
+- [Employment and Unemployment in ZIP Code 13156 (Sterling, NY): 3.1% Unemployed](employment-status-13156.md) — source: <https://www.aptologia.com/us/studies/employment-status/13156>
+- [Employment and Unemployment in ZIP Code 13157 (Sylvan Beach, NY)](employment-status-13157.md) — source: <https://www.aptologia.com/us/studies/employment-status/13157>
+- [Employment and Unemployment in ZIP Code 13158 (Truxton, NY): 3.2% Unemployed](employment-status-13158.md) — source: <https://www.aptologia.com/us/studies/employment-status/13158>
+- [Employment and Unemployment in ZIP Code 13164 (Warners, NY): 1.5% Unemployed](employment-status-13164.md) — source: <https://www.aptologia.com/us/studies/employment-status/13164>
+- [Employment and Unemployment in ZIP Code 13167 (West Monroe, NY)](employment-status-13167.md) — source: <https://www.aptologia.com/us/studies/employment-status/13167>
+- [Employment and Unemployment in ZIP Code 13204 (Syracuse, NY): 8.1% Unemployed](employment-status-13204.md) — source: <https://www.aptologia.com/us/studies/employment-status/13204>
+- [Employment and Unemployment in ZIP Code 13205 (Syracuse, NY): 9.4% Unemployed](employment-status-13205.md) — source: <https://www.aptologia.com/us/studies/employment-status/13205>
+- [Employment and Unemployment in ZIP Code 13210 (Syracuse, NY): 5.8% Unemployed](employment-status-13210.md) — source: <https://www.aptologia.com/us/studies/employment-status/13210>
+- [Employment and Unemployment in ZIP Code 13215 (Syracuse, NY): 4.1% Unemployed](employment-status-13215.md) — source: <https://www.aptologia.com/us/studies/employment-status/13215>
+- [Employment and Unemployment in ZIP Code 13224 (Syracuse, NY): 5.8% Unemployed](employment-status-13224.md) — source: <https://www.aptologia.com/us/studies/employment-status/13224>
+- [Employment and Unemployment in ZIP Code 13302 (Altmar, NY): 11.2% Unemployed](employment-status-13302.md) — source: <https://www.aptologia.com/us/studies/employment-status/13302>
+- [Employment and Unemployment in ZIP Code 13303 (Ava, NY): 3.4% Unemployed](employment-status-13303.md) — source: <https://www.aptologia.com/us/studies/employment-status/13303>
+- [Employment and Unemployment in ZIP Code 13309 (Boonville, NY): 5.3% Unemployed](employment-status-13309.md) — source: <https://www.aptologia.com/us/studies/employment-status/13309>
+- [Employment and Unemployment in ZIP Code 13316 (Camden, NY): 5.2% Unemployed](employment-status-13316.md) — source: <https://www.aptologia.com/us/studies/employment-status/13316>
+- [Employment and Unemployment in ZIP Code 13321 (Clark Mills, NY)](employment-status-13321.md) — source: <https://www.aptologia.com/us/studies/employment-status/13321>
+- [Employment and Unemployment in ZIP Code 13326 (Cooperstown, NY)](employment-status-13326.md) — source: <https://www.aptologia.com/us/studies/employment-status/13326>
+- [Employment and Unemployment in ZIP Code 13327 (Croghan, NY): 4.0% Unemployed](employment-status-13327.md) — source: <https://www.aptologia.com/us/studies/employment-status/13327>
+- [Employment and Unemployment in ZIP Code 13328 (Deansboro, NY): 0.7% Unemployed](employment-status-13328.md) — source: <https://www.aptologia.com/us/studies/employment-status/13328>
+- [Employment and Unemployment in ZIP Code 13346 (Hamilton, NY): 3.3% Unemployed](employment-status-13346.md) — source: <https://www.aptologia.com/us/studies/employment-status/13346>
+- [Employment and Unemployment in ZIP Code 13355 (Hubbardsville, NY)](employment-status-13355.md) — source: <https://www.aptologia.com/us/studies/employment-status/13355>
+- [Employment and Unemployment in ZIP Code 13368 (Lyons Falls, NY)](employment-status-13368.md) — source: <https://www.aptologia.com/us/studies/employment-status/13368>
+- [Employment and Unemployment in ZIP Code 13413 (New Hartford, NY)](employment-status-13413.md) — source: <https://www.aptologia.com/us/studies/employment-status/13413>
+- [Employment and Unemployment in ZIP Code 13424 (Oriskany, NY): 2.9% Unemployed](employment-status-13424.md) — source: <https://www.aptologia.com/us/studies/employment-status/13424>
+- [Employment and Unemployment in ZIP Code 13433 (Port Leyden, NY)](employment-status-13433.md) — source: <https://www.aptologia.com/us/studies/employment-status/13433>
+- [Employment and Unemployment in ZIP Code 13461 (Sherrill, NY): 2.0% Unemployed](employment-status-13461.md) — source: <https://www.aptologia.com/us/studies/employment-status/13461>
+- [Employment and Unemployment in ZIP Code 13469 (Stittville, NY)](employment-status-13469.md) — source: <https://www.aptologia.com/us/studies/employment-status/13469>
+- [Employment and Unemployment in ZIP Code 13470 (Stratford, NY): 2.4% Unemployed](employment-status-13470.md) — source: <https://www.aptologia.com/us/studies/employment-status/13470>
+- [Employment and Unemployment in ZIP Code 13471 (Taberg, NY): 5.6% Unemployed](employment-status-13471.md) — source: <https://www.aptologia.com/us/studies/employment-status/13471>
+- [Employment and Unemployment in ZIP Code 13476 (Vernon, NY): 2.1% Unemployed](employment-status-13476.md) — source: <https://www.aptologia.com/us/studies/employment-status/13476>
+- [Employment and Unemployment in ZIP Code 13485 (West Edmeston, NY)](employment-status-13485.md) — source: <https://www.aptologia.com/us/studies/employment-status/13485>
+- [Employment and Unemployment in ZIP Code 13486 (Westernville, NY)](employment-status-13486.md) — source: <https://www.aptologia.com/us/studies/employment-status/13486>
+- [Employment and Unemployment in ZIP Code 13602 (Fort Drum, NY): 0.0% Unemployed](employment-status-13602.md) — source: <https://www.aptologia.com/us/studies/employment-status/13602>
+- [Employment and Unemployment in ZIP Code 13603 (Watertown, NY): 9.1% Unemployed](employment-status-13603.md) — source: <https://www.aptologia.com/us/studies/employment-status/13603>
+- [Employment and Unemployment in ZIP Code 13605 (Adams, NY): 3.7% Unemployed](employment-status-13605.md) — source: <https://www.aptologia.com/us/studies/employment-status/13605>
+- [Employment and Unemployment in ZIP Code 13606 (Adams Center, NY)](employment-status-13606.md) — source: <https://www.aptologia.com/us/studies/employment-status/13606>
+- [Employment and Unemployment in ZIP Code 13608 (Antwerp, NY): 7.8% Unemployed](employment-status-13608.md) — source: <https://www.aptologia.com/us/studies/employment-status/13608>
+- [Employment and Unemployment in ZIP Code 13612 (Black River, NY)](employment-status-13612.md) — source: <https://www.aptologia.com/us/studies/employment-status/13612>
+- [Employment and Unemployment in ZIP Code 13613 (Brasher Falls, NY)](employment-status-13613.md) — source: <https://www.aptologia.com/us/studies/employment-status/13613>
+- [Employment and Unemployment in ZIP Code 13616 (Calcium, NY): 15.2% Unemployed](employment-status-13616.md) — source: <https://www.aptologia.com/us/studies/employment-status/13616>
+- [Employment and Unemployment in ZIP Code 13619 (Carthage, NY): 8.4% Unemployed](employment-status-13619.md) — source: <https://www.aptologia.com/us/studies/employment-status/13619>
+- [Employment and Unemployment in ZIP Code 13625 (Colton, NY): 4.9% Unemployed](employment-status-13625.md) — source: <https://www.aptologia.com/us/studies/employment-status/13625>
+- [Employment and Unemployment in ZIP Code 13648 (Harrisville, NY)](employment-status-13648.md) — source: <https://www.aptologia.com/us/studies/employment-status/13648>
+- [Employment and Unemployment in ZIP Code 13655 (Hogansburg, NY)](employment-status-13655.md) — source: <https://www.aptologia.com/us/studies/employment-status/13655>
+- [Employment and Unemployment in ZIP Code 13656 (La Fargeville, NY)](employment-status-13656.md) — source: <https://www.aptologia.com/us/studies/employment-status/13656>
+- [Employment and Unemployment in ZIP Code 13668 (Norwood, NY): 5.8% Unemployed](employment-status-13668.md) — source: <https://www.aptologia.com/us/studies/employment-status/13668>
+- [Employment and Unemployment in ZIP Code 13676 (Potsdam, NY): 4.9% Unemployed](employment-status-13676.md) — source: <https://www.aptologia.com/us/studies/employment-status/13676>
+- [Employment and Unemployment in ZIP Code 13694 (Waddington, NY)](employment-status-13694.md) — source: <https://www.aptologia.com/us/studies/employment-status/13694>
+- [Employment and Unemployment in ZIP Code 13697 (Winthrop, NY): 0.4% Unemployed](employment-status-13697.md) — source: <https://www.aptologia.com/us/studies/employment-status/13697>
+- [Employment and Unemployment in ZIP Code 13730 (Afton, NY): 10.0% Unemployed](employment-status-13730.md) — source: <https://www.aptologia.com/us/studies/employment-status/13730>
+- [Employment and Unemployment in ZIP Code 13731 (Andes, NY): 10.3% Unemployed](employment-status-13731.md) — source: <https://www.aptologia.com/us/studies/employment-status/13731>
+- [Employment and Unemployment in ZIP Code 13733 (Bainbridge, NY)](employment-status-13733.md) — source: <https://www.aptologia.com/us/studies/employment-status/13733>
+- [Employment and Unemployment in ZIP Code 13734 (Barton, NY): 12.0% Unemployed](employment-status-13734.md) — source: <https://www.aptologia.com/us/studies/employment-status/13734>
+- [Employment and Unemployment in ZIP Code 13740 (Bovina Center, NY)](employment-status-13740.md) — source: <https://www.aptologia.com/us/studies/employment-status/13740>
+- [Employment and Unemployment in ZIP Code 13748 (Conklin, NY): 2.7% Unemployed](employment-status-13748.md) — source: <https://www.aptologia.com/us/studies/employment-status/13748>
