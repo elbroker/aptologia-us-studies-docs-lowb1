@@ -1,0 +1,104 @@
+---
+title: "Educational Attainment in ZIP Code 29678 (Seneca, SC): 24.3% Hold a Bachelor's"
+description: "In ZIP Code 29678 (Seneca, SC), 24.3% of adults hold a bachelor's degree or higher. That is 11.4 percentage points below the U.S. share (35.7%). It al"
+---
+
+# Educational Attainment in ZIP Code 29678 (Seneca, SC): 24.3% Hold a Bachelor's
+
+In ZIP Code 29678 (Seneca, SC), 24.3% of adults hold a bachelor's degree or higher. That is 11.4 percentage points below the U.S. share (35.7%). It also…
+
+## Educational Attainment in ZIP Code 29678 (Seneca, SC)
+
+In ZIP Code 29678 (Seneca, SC), 24.3% of adults hold a bachelor's degree or higher. That is 11.4 percentage points below the U.S. share (35.7%).
+
+It also stands out on “Bachelor's”: 15.4%, against 21.6% nationwide.
+
+ZIP 29678 has the 147th highest share of 358 South Carolina ZIP codes.
+
+## How it compares
+
+ZIP 29678 24.3% Oconee County 28.7% South Carolina 32.1% United States 35.7%
+
+## The full picture in ZIP 29678
+
+The dark line marks the U.S. share.
+
+No high school diploma 13.9% High school or GED 30.2% Some college, no degree 19.7% Associate's 11.9% Bachelor's 15.4% Master's 6.6% Professional or doctorate 2.3% Group Adults Share South Carolina U.S.
+
+No high school diploma 2,256 13.9% 9.9% 10.4%
+
+High school or GED 4,887 30.2% 28.2% 26.0%
+
+Some college, no degree 3,197 19.7% 19.8% 19.1%
+
+Associate's 1,922 11.9% 10.0% 8.8%
+
+Bachelor's 2,497 15.4% 19.8% 21.6%
+
+Master's 1,062 6.6% 9.1% 10.1%
+
+Professional or doctorate 374 2.3% 3.2% 4.0%
+
+## Where ZIP 29678 falls among South Carolina ZIP codes
+
+Each bar counts South Carolina ZIP codes. The purple bar is where ZIP 29678 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 345 South Carolina ZIP codes with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.82). ZIP 29678's share of workers in management, science and arts is 36.6%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 28.8%. It is 24.3%.
+
+↑ Share of adults with a bachelor's degree (4.5% to 67.8%) Share of workers in management, science and arts (12.1% to 63.0%) → Each dot is one of the South Carolina ZIP codes; 173 of 345 are drawn. The purple dot is ZIP 29678. Two things moving together does not mean one causes the other.
+
+## ZIP 29678's statistical twins
+
+We compared ZIP 29678 with 352 other South Carolina ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 29801.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 29678 23,767 24.3%
+
+ZIP 29801 31,108 29.7%
+
+ZIP 29341 20,647 26.9%
+
+ZIP 29301 36,278 24.0%
+
+ZIP 29649 26,275 33.7%
+
+ZIP 29625 28,012 24.0%
+
+## What else is unusual about ZIP 29678
+
+Measure ZIP 29678 Against U.S. ZIP codes
+
+Share of remote workers aged 25 to 44 65.8% higher than about 95%
+
+## Highest and lowest in Oconee County
+
+ZIP code Share of adults with a bachelor's degree
+
+ZIP 29676 50.4%
+
+ZIP 29672 46.3%
+
+ZIP 29664 43.4%
+
+ZIP 29643 30.1%
+
+ZIP 29696 27.8%
+
+ZIP 29678 24.3%
+
+ZIP 29686 18.9%
+
+ZIP 29691 18.1%
+
+ZIP 29693 16.9%
+
+9 ZIP codes in Oconee County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/29678](https://www.aptologia.com/us/studies/educational-attainment/29678)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

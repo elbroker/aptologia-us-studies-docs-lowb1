@@ -1,0 +1,114 @@
+---
+title: "Educational Attainment in ZIP Code 32580 (Valparaiso, FL)"
+description: "In ZIP Code 32580 (Valparaiso, FL), 45.6% of adults hold a bachelor's degree or higher. That is 9.9 percentage points above the U.S. share (35.7%). It"
+---
+
+# Educational Attainment in ZIP Code 32580 (Valparaiso, FL)
+
+In ZIP Code 32580 (Valparaiso, FL), 45.6% of adults hold a bachelor's degree or higher. That is 9.9 percentage points above the U.S. share (35.7%). It also
+
+In ZIP Code 32580 (Valparaiso, FL), 45.6% of adults hold a bachelor's degree or higher. That is 9.9 percentage points above the U.S. share (35.7%).
+
+It also stands out on “No high school diploma”: 0.3%, against 10.4% nationwide.
+
+ZIP 32580 has the 190th highest share of 923 Florida ZIP codes.
+
+## How it compares
+
+ZIP 32580 45.6% Okaloosa County 34.8% Florida 34.1% United States 35.7%
+
+## The full picture in ZIP 32580
+
+The dark line marks the U.S. share.
+
+No high school diploma 0.3% High school or GED 21.2% Some college, no degree 16.8% Associate's 16.1% Bachelor's 29.9% Master's 9.6% Professional or doctorate 6.1% Group Adults Share Florida U.S.
+
+No high school diploma 9 0.3% 10.1% 10.4%
+
+High school or GED 638 21.2% 27.2% 26.0%
+
+Some college, no degree 506 16.8% 18.5% 19.1%
+
+Associate's 485 16.1% 10.1% 8.8%
+
+Bachelor's 901 29.9% 21.3% 21.6%
+
+Master's 288 9.6% 9.0% 10.1%
+
+Professional or doctorate 184 6.1% 3.9% 4.0%
+
+## Where ZIP 32580 falls among Florida ZIP codes
+
+Each bar counts Florida ZIP codes. The purple bar is where ZIP 32580 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 905 Florida ZIP codes with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a higher share of adults with a bachelor's degree (correlation 0.87). ZIP 32580's share of workers in management, science and arts is 45.5%. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 39.8%. It is 45.6%.
+
+↑ Share of adults with a bachelor's degree (6.5% to 72.0%) Share of workers in management, science and arts (18.0% to 68.2%) → Each dot is one of the Florida ZIP codes; 227 of 905 are drawn. The purple dot is ZIP 32580. Two things moving together does not mean one causes the other.
+
+## ZIP 32580's statistical twins
+
+We compared ZIP 32580 with 914 other Florida ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 32578.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 32580 4,194 45.6%
+
+ZIP 32578 34,738 45.5%
+
+ZIP 32579 10,506 47.7%
+
+ZIP 32569 12,063 38.2%
+
+ZIP 32547 35,527 27.5%
+
+ZIP 32507 32,226 32.9%
+
+## What else is unusual about ZIP 32580
+
+Measure ZIP 32580 Against U.S. ZIP codes
+
+Share of adults who are veterans 22.8% higher than about 99%
+
+Share of remote workers aged 25 to 44 18.4% lower than about 99%
+
+Share of workers in education and health care 12.5% lower than about 97%
+
+Share of commuters traveling an hour or more 1.8% lower than about 95%
+
+Median age 31.3 years lower than about 94%
+
+Share of residents who came from another state 5.7% higher than about 94%
+
+## Highest and lowest in Okaloosa County
+
+ZIP code Share of adults with a bachelor's degree
+
+ZIP 32541 47.8%
+
+ZIP 32579 47.7%
+
+ZIP 32580 45.6%
+
+ZIP 32578 45.5%
+
+ZIP 32542 45.1%
+
+ZIP 32536 27.8%
+
+ZIP 32547 27.5%
+
+ZIP 32531 27.0%
+
+ZIP 32539 25.2%
+
+ZIP 32567 16.7%
+
+13 ZIP codes in Okaloosa County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/32580](https://www.aptologia.com/us/studies/educational-attainment/32580)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

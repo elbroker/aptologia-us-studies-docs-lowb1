@@ -1,0 +1,96 @@
+---
+title: "Educational Attainment in ZIP Code 38477 (Prospect, TN)"
+description: "In ZIP Code 38477 (Prospect, TN), 17.3% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands ou"
+---
+
+# Educational Attainment in ZIP Code 38477 (Prospect, TN)
+
+In ZIP Code 38477 (Prospect, TN), 17.3% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%). It also stands out on…
+
+In ZIP Code 38477 (Prospect, TN), 17.3% of adults hold a bachelor's degree or higher. That is less than half the U.S. share (35.7%).
+
+It also stands out on “High school or GED”: 39.6%, against 26.0% nationwide.
+
+ZIP 38477 has the 238th lowest share of 557 Tennessee ZIP codes.
+
+## How it compares
+
+ZIP 38477 17.3% Giles County 20.1% Tennessee 31.1% United States 35.7%
+
+## The full picture in ZIP 38477
+
+The dark line marks the U.S. share.
+
+No high school diploma 16.1% High school or GED 39.6% Some college, no degree 21.8% Associate's 5.2% Bachelor's 13.0% Master's 3.9% Professional or doctorate 0.4% Group Adults Share Tennessee U.S.
+
+No high school diploma 335 16.1% 10.0% 10.4%
+
+High school or GED 826 39.6% 31.2% 26.0%
+
+Some college, no degree 455 21.8% 19.9% 19.1%
+
+Associate's 109 5.2% 7.9% 8.8%
+
+Bachelor's 271 13.0% 19.4% 21.6%
+
+Master's 82 3.9% 8.3% 10.1%
+
+Professional or doctorate 9 0.4% 3.4% 4.0%
+
+## Where ZIP 38477 falls among Tennessee ZIP codes
+
+Each bar counts Tennessee ZIP codes. The purple bar is where ZIP 38477 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 528 Tennessee ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher share of adults with a bachelor's degree (correlation 0.84). ZIP 38477's median home value is $223,200. Going by that alone, you would expect its share of adults with a bachelor's degree to be about 21.4%. It is 17.3%, close to what you would expect.
+
+↑ Share of adults with a bachelor's degree (6.0% to 77.2%) Median home value ($82,000 to $907,500) → Each dot is one of the Tennessee ZIP codes; 176 of 528 are drawn. The purple dot is ZIP 38477. Two things moving together does not mean one causes the other.
+
+## ZIP 38477's statistical twins
+
+We compared ZIP 38477 with 536 other Tennessee ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 37327.
+
+ZIP code Residents Share of adults with a bachelor's degree
+
+ZIP 38477 2,821 17.3%
+
+ZIP 37327 13,480 20.9%
+
+ZIP 38068 10,427 20.7%
+
+ZIP 37397 10,488 12.6%
+
+ZIP 38315 3,631 10.2%
+
+ZIP 37743 24,548 18.1%
+
+## What else is unusual about ZIP 38477
+
+Measure ZIP 38477 Against U.S. ZIP codes
+
+Share of commuters who leave before 6 a.m. 40.0% higher than about 99%
+
+Share of workers in education and health care 14.7% lower than about 94%
+
+## Highest and lowest in Giles County
+
+ZIP code Share of adults with a bachelor's degree
+
+ZIP 38472 24.9%
+
+ZIP 38460 24.2%
+
+ZIP 38478 20.2%
+
+ZIP 38477 17.3%
+
+ZIP 38473 12.5%
+
+5 ZIP codes in Giles County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/educational-attainment/38477](https://www.aptologia.com/us/studies/educational-attainment/38477)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
