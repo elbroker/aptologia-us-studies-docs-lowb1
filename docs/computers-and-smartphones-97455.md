@@ -1,0 +1,114 @@
+---
+title: "Computers and Smartphones at Home in ZIP Code 97455 (Pleasant Hill, OR)"
+description: "In ZIP Code 97455 (Pleasant Hill, OR), 0.0% of households have a smartphone as their only computer, against 9.5% for the U.S. share. It is the lowest "
+---
+
+# Computers and Smartphones at Home in ZIP Code 97455 (Pleasant Hill, OR)
+
+In ZIP Code 97455 (Pleasant Hill, OR), 0.0% of households have a smartphone as their only computer, against 9.5% for the U.S. share. It is the lowest of th
+
+In ZIP Code 97455 (Pleasant Hill, OR), 0.0% of households have a smartphone as their only computer, against 9.5% for the U.S. share. It is the lowest of the…
+
+In ZIP Code 97455 (Pleasant Hill, OR), 0.0% of households have a smartphone as their only computer, against 9.5% for the U.S. share.
+
+It is the lowest of the 19 ZIP codes measured in Lane County.
+
+It is lower than in about 99% of U.S. ZIP codes.
+
+It also stands out on “Tablet”: 77.5%, against 64.2% nationwide.
+
+## How it compares
+
+ZIP 97455 0.0% Lane County 7.1% Oregon 7.1% United States 9.5%
+
+## The full picture in ZIP 97455
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Desktop or laptop 93.1% Smartphone 95.8% Tablet 77.5% Other computer 0.0% No computer at all 0.8% Group Households Share Oregon U.S.
+
+Desktop or laptop 911 93.1% 84.6% 80.3%
+
+Smartphone 937 95.8% 91.9% 91.0%
+
+Tablet 758 77.5% 65.8% 64.2%
+
+Other computer 0 0.0% 2.5% 2.6%
+
+No computer at all 8 0.8% 3.4% 4.5%
+
+## Where ZIP 97455 falls among Oregon ZIP codes
+
+Each bar counts Oregon ZIP codes. The purple bar is where ZIP 97455 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 275 Oregon ZIP codes with 1,000 or more residents, those with a higher share of workers in management, science and arts tend to have a lower share of households with only a smartphone (correlation -0.52). ZIP 97455's share of workers in management, science and arts is 56.3%. Going by that alone, you would expect its share of households with only a smartphone to be about 4.4%. It is 0.0%.
+
+↑ Share of households with only a smartphone (0.0% to 30.0%) Share of workers in management, science and arts (17.1% to 70.1%) → Each dot is one of the Oregon ZIP codes; 138 of 275 are drawn. The purple dot is ZIP 97455. Two things moving together does not mean one causes the other.
+
+## ZIP 97455's statistical twins
+
+We compared ZIP 97455 with 276 other Oregon ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 97106.
+
+ZIP code Residents Share of households with only a smartphone
+
+ZIP 97455 2,461 0.0%
+
+ZIP 97106 4,855 5.7%
+
+ZIP 97004 4,496 3.4%
+
+ZIP 97042 3,361 3.5%
+
+ZIP 97089 15,101 3.6%
+
+ZIP 97760 8,702 3.4%
+
+## What else is unusual about ZIP 97455
+
+Measure ZIP 97455 Against U.S. ZIP codes
+
+Share of homeowners spending 30% or more on housing 41.5% higher than about 99%
+
+Share of homeowners with no mortgage 20.6% lower than about 99%
+
+Share of remote workers aged 25 to 44 22.2% lower than about 97%
+
+Share of one-person households 13.4% lower than about 96%
+
+Share of households that rent 6.9% lower than about 96%
+
+Median home value $759,700 higher than about 94%
+
+## Highest and lowest in Lane County
+
+ZIP code Share of households with only a smartphone
+
+ZIP 97463 13.2%
+
+ZIP 97477 12.0%
+
+ZIP 97424 10.7%
+
+ZIP 97437 9.2%
+
+ZIP 97402 8.9%
+
+ZIP 97408 5.5%
+
+ZIP 97401 4.6%
+
+ZIP 97403 3.7%
+
+ZIP 97405 3.0%
+
+ZIP 97455 0.0%
+
+19 ZIP codes in Lane County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/computers-and-smartphones/97455](https://www.aptologia.com/us/studies/computers-and-smartphones/97455)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

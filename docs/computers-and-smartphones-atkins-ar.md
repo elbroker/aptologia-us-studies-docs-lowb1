@@ -1,0 +1,92 @@
+---
+title: "Computers and Smartphones at Home in Atkins, AR: 12.3% Only Have a Smartphone"
+description: "In Atkins, AR, 12.3% of households have a smartphone as their only computer. That is 2.8 percentage points above the U.S. share (9.5%). It also stands"
+---
+
+# Computers and Smartphones at Home in Atkins, AR: 12.3% Only Have a Smartphone
+
+In Atkins, AR, 12.3% of households have a smartphone as their only computer. That is 2.8 percentage points above the U.S. share (9.5%). It also stands out
+
+In Atkins, AR, 12.3% of households have a smartphone as their only computer. That is 2.8 percentage points above the U.S. share (9.5%). It also stands out on…
+
+## Computers and Smartphones at Home in Atkins, AR
+
+In Atkins, AR, 12.3% of households have a smartphone as their only computer. That is 2.8 percentage points above the U.S. share (9.5%).
+
+It also stands out on “Tablet”: 57.5%, against 64.2% nationwide.
+
+Atkins has the 54th lowest share of 186 Arkansas cities and towns.
+
+## How it compares
+
+Atkins 12.3% Pope County 17.3% Arkansas 16.3% United States 9.5%
+
+## The full picture in Atkins
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Desktop or laptop 73.9% Smartphone 91.9% Tablet 57.5% Other computer 0.0% No computer at all 3.6% Group Households Share Arkansas U.S.
+
+Desktop or laptop 768 73.9% 70.8% 80.3%
+
+Smartphone 955 91.9% 89.6% 91.0%
+
+Tablet 597 57.5% 55.8% 64.2%
+
+Other computer 0 0.0% 1.8% 2.6%
+
+No computer at all 37 3.6% 6.4% 4.5%
+
+## Where Atkins falls among Arkansas cities and towns
+
+Each bar counts Arkansas cities and towns. The purple bar is where Atkins falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 218 Arkansas cities and towns with 1,000 or more residents, those with a higher median household income tend to have a lower share of households with only a smartphone (correlation -0.61). Atkins's median household income is $61,908. Going by that alone, you would expect its share of households with only a smartphone to be about 17.5%. It is 12.3%.
+
+↑ Share of households with only a smartphone (3.0% to 40.6%) Median household income ($27,212 to $146,473) → Each dot is one of the Arkansas cities and towns. The purple dot is Atkins. Two things moving together does not mean one causes the other.
+
+## Atkins's statistical twins
+
+We compared Atkins with 217 other Arkansas cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Oppelo.
+
+City or town Residents Share of households with only a smartphone
+
+Atkins 2,877 12.3%
+
+Oppelo 1,118 17.3%
+
+Lavaca 2,489 7.9%
+
+Van Buren 23,763 23.4%
+
+Paragould 30,215 17.2%
+
+Charleston 2,646 20.3%
+
+## What else is unusual about Atkins
+
+Measure Atkins Against U.S. cities and towns
+
+Share of homeowners spending 30% or more on housing 8.3% lower than about 98%
+
+## Highest and lowest in Pope County
+
+City or town Share of households with only a smartphone
+
+Russellville 17.3%
+
+Atkins 12.3%
+
+Pottsville 12.2%
+
+Dover 9.6%
+
+4 cities and towns in Pope County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/computers-and-smartphones/atkins-ar](https://www.aptologia.com/us/studies/computers-and-smartphones/atkins-ar)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
