@@ -1,0 +1,96 @@
+---
+title: "Internet Access at Home in Wright County, IA: 10.6% Have No Internet"
+description: "In Wright County, IA, 10.6% of households have no internet access. That is 4.1 percentage points above the U.S. share (6.5%). It also stands out on…"
+---
+
+# Internet Access at Home in Wright County, IA: 10.6% Have No Internet
+
+In Wright County, IA, 10.6% of households have no internet access. That is 4.1 percentage points above the U.S. share (6.5%). It also stands out on…
+
+## Internet Access at Home in Wright County, IA
+
+In Wright County, IA, 10.6% of households have no internet access. That is 4.1 percentage points above the U.S. share (6.5%).
+
+It also stands out on “Satellite”: 14.6%, against 6.6% nationwide.
+
+Wright County has the 37th highest share of 99 Iowa counties.
+
+## How it compares
+
+Wright County 10.6% Iowa 7.5% United States 6.5%
+
+## The full picture in Wright County
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Cable, fiber or DSL 58.3% Cellular data plan 76.0% Cellular plan only 17.1% Satellite 14.6% Access without paying 2.9% No internet access 10.6% Group Households Share Iowa U.S.
+
+Cable, fiber or DSL 3,121 58.3% 71.4% 75.6%
+
+Cellular data plan 4,069 76.0% 83.0% 85.2%
+
+Cellular plan only 913 17.1% 12.5% 11.5%
+
+Satellite 784 14.6% 7.5% 6.6%
+
+Access without paying 154 2.9% 3.4% 2.4%
+
+No internet access 567 10.6% 7.5% 6.5%
+
+## Where Wright County falls among Iowa counties
+
+Each bar counts Iowa counties. The purple bar is where Wright County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 99 Iowa counties with 1,000 or more residents, those with a higher share of residents without health insurance tend to have a higher share of households without internet (correlation 0.64). Wright County's share of residents without health insurance is 5.8%. Going by that alone, you would expect its share of households without internet to be about 10.1%. It is 10.6%, close to what you would expect.
+
+↑ Share of households without internet (3.5% to 25.4%) Share of residents without health insurance (2.0% to 25.1%) → Each dot is one of the Iowa counties. The purple dot is Wright County. Two things moving together does not mean one causes the other.
+
+## Wright County's statistical twins
+
+We compared Wright County with 98 other Iowa counties across up to 35 measures of housing, income, work and daily life. The closest match is Henry County.
+
+County Residents Share of households without internet
+
+Wright County 12,791 10.6%
+
+Henry County 20,004 10.1%
+
+Taylor County 5,868 11.9%
+
+Hancock County 10,671 8.8%
+
+Tama County 16,868 9.6%
+
+Hamilton County 14,886 12.2%
+
+## What else is unusual about Wright County
+
+Measure Wright County Against U.S. counties
+
+Share of homes built since 2010 3.0% lower than about 95%
+
+Share of homeowners spending 30% or more on housing 12.7% lower than about 95%
+
+Share of remote workers aged 25 to 44 54.0% higher than about 94%
+
+## Cities and towns in Wright County
+
+City or town Residents Share of households without internet
+
+Eagle Grove 3,593 11.4%
+
+Clarion 2,770 10.4%
+
+Belmond 2,694 15.0%
+
+Goldfield 613 5.0%
+
+Dows 562 9.6%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/internet-access/wright-county-ia](https://www.aptologia.com/us/studies/internet-access/wright-county-ia)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

@@ -1,0 +1,96 @@
+---
+title: "Internet Access at Home in Twin Falls County, ID: 6.5% Have No Internet"
+description: "In Twin Falls County, ID, 6.5% of households have no internet access. That is about the same as the U.S. share (6.5%). It also stands out on “Cable, f"
+---
+
+# Internet Access at Home in Twin Falls County, ID: 6.5% Have No Internet
+
+In Twin Falls County, ID, 6.5% of households have no internet access. That is about the same as the U.S. share (6.5%). It also stands out on “Cable, fiber
+
+In Twin Falls County, ID, 6.5% of households have no internet access. That is about the same as the U.S. share (6.5%). It also stands out on “Cable, fiber or…
+
+## Internet Access at Home in Twin Falls County, ID
+
+In Twin Falls County, ID, 6.5% of households have no internet access. That is about the same as the U.S. share (6.5%).
+
+It also stands out on “Cable, fiber or DSL”: 69.9%, against 75.6% nationwide.
+
+Twin Falls County has the 16th lowest share of 42 Idaho counties.
+
+## How it compares
+
+Twin Falls County 6.5% Idaho 5.1% United States 6.5%
+
+## The full picture in Twin Falls County
+
+The dark line marks the U.S. share. A household can be in more than one group.
+
+Cable, fiber or DSL 69.9% Cellular data plan 85.7% Cellular plan only 14.2% Satellite 9.7% Access without paying 2.1% No internet access 6.5% Group Households Share Idaho U.S.
+
+Cable, fiber or DSL 24,284 69.9% 72.6% 75.6%
+
+Cellular data plan 29,775 85.7% 86.0% 85.2%
+
+Cellular plan only 4,919 14.2% 11.2% 11.5%
+
+Satellite 3,355 9.7% 10.6% 6.6%
+
+Access without paying 733 2.1% 2.8% 2.4%
+
+No internet access 2,264 6.5% 5.1% 6.5%
+
+## Where Twin Falls County falls among Idaho counties
+
+Each bar counts Idaho counties. The purple bar is where Twin Falls County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 43 Idaho counties with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a lower share of households without internet (correlation -0.67). Twin Falls County's share of adults with a bachelor's degree is 23.5%. Going by that alone, you would expect its share of households without internet to be about 7.8%. It is 6.5%.
+
+↑ Share of households without internet (0.9% to 15.7%) Share of adults with a bachelor's degree (11.1% to 49.9%) → Each dot is one of the Idaho counties. The purple dot is Twin Falls County. Two things moving together does not mean one causes the other.
+
+## Twin Falls County's statistical twins
+
+We compared Twin Falls County with 42 other Idaho counties across up to 35 measures of housing, income, work and daily life. The closest match is Payette County.
+
+County Residents Share of households without internet
+
+Twin Falls County 93,734 6.5%
+
+Payette County 26,771 7.4%
+
+Canyon County 250,790 4.5%
+
+Nez Perce County 42,697 8.5%
+
+Bannock County 89,454 6.3%
+
+Cassia County 25,483 9.5%
+
+## What else is unusual about Twin Falls County
+
+Measure Twin Falls County Against U.S. counties
+
+Share of commuters traveling an hour or more 3.1% lower than about 94%
+
+## Cities and towns in Twin Falls County
+
+City or town Residents Share of households without internet
+
+Twin Falls 54,164 7.6%
+
+Kimberly 5,111 3.7%
+
+Buhl 4,673 9.8%
+
+Filer 2,925 4.2%
+
+Hansen 1,225 10.9%
+
+Hollister 347 8.6%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/internet-access/twin-falls-county-id](https://www.aptologia.com/us/studies/internet-access/twin-falls-county-id)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
