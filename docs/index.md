@@ -52001,3 +52001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Home Heating Fuel in Carlstadt, NJ: 5.0% Heat With Electricity](home-heating-fuel-carlstadt-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carlstadt-nj>
 - [Home Heating Fuel in Carlton, OR: 85.2% Heat With Electricity](home-heating-fuel-carlton-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carlton-or>
 - [Home Heating Fuel in Carmi, IL: 18.7% Heat With Electricity](home-heating-fuel-carmi-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carmi-il>
+- [Home Heating Fuel in Carnegie, PA: 17.2% Heat With Electricity](home-heating-fuel-carnegie-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carnegie-pa>
+- [Home Heating Fuel in Carney, MD: 45.0% Heat With Electricity](home-heating-fuel-carney-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carney-md>
+- [Home Heating Fuel in Carneys Point, NJ: 17.4% Heat With Electricity](home-heating-fuel-carneys-point-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carneys-point-nj>
+- [Home Heating Fuel in Carol Stream, IL: 18.7% Heat With Electricity](home-heating-fuel-carol-stream-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carol-stream-il>
+- [Home Heating Fuel in Carolina Shores, NC: 92.2% Heat With Electricity](home-heating-fuel-carolina-shores-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carolina-shores-nc>
+- [Home Heating Fuel in Carrier Mills, IL: 48.2% Heat With Electricity](home-heating-fuel-carrier-mills-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carrier-mills-il>
+- [Home Heating Fuel in Carroll County, GA: 58.0% Heat With Electricity](home-heating-fuel-carroll-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carroll-county-ga>
+- [Home Heating Fuel in Carroll County, IL: 11.7% Heat With Electricity](home-heating-fuel-carroll-county-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carroll-county-il>
+- [Home Heating Fuel in Carroll County, KY: 53.4% Heat With Electricity](home-heating-fuel-carroll-county-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carroll-county-ky>
+- [Home Heating Fuel in Carroll County, MS: 38.4% Heat With Electricity](home-heating-fuel-carroll-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carroll-county-ms>
+- [Home Heating Fuel in Carrollton, GA: 60.9% Heat With Electricity](home-heating-fuel-carrollton-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carrollton-ga>
+- [Home Heating Fuel in Carrollton, MO: 17.6% Heat With Electricity](home-heating-fuel-carrollton-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carrollton-mo>
+- [Home Heating Fuel in Carrollwood, FL: 96.3% Heat With Electricity](home-heating-fuel-carrollwood-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carrollwood-fl>
+- [Home Heating Fuel in Carson City, MI: 11.1% Heat With Electricity](home-heating-fuel-carson-city-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carson-city-mi>
+- [Home Heating Fuel in Carteret County, NC: 86.5% Heat With Electricity](home-heating-fuel-carteret-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carteret-county-nc>
+- [Home Heating Fuel in Cartersville, GA: 56.4% Heat With Electricity](home-heating-fuel-cartersville-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cartersville-ga>
+- [Home Heating Fuel in Carthage, IL: 41.7% Heat With Electricity](home-heating-fuel-carthage-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carthage-il>
+- [Home Heating Fuel in Carthage, MS: 43.5% Heat With Electricity](home-heating-fuel-carthage-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/carthage-ms>
+- [Home Heating Fuel in Caruthers, CA: 26.8% Heat With Electricity](home-heating-fuel-caruthers-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/caruthers-ca>
+- [Home Heating Fuel in Caruthersville, MO: 37.3% Heat With Electricity](home-heating-fuel-caruthersville-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/caruthersville-mo>
+- [Home Heating Fuel in Casa de Oro-Mount Helix, CA: 25.5% Heat With Electricity](home-heating-fuel-casa-de-oro-mount-helix-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/casa-de-oro-mount-helix-ca>
+- [Home Heating Fuel in Casa Grande, AZ: 68.3% Heat With Electricity](home-heating-fuel-casa-grande-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/casa-grande-az>
+- [Home Heating Fuel in Caseyville, IL: 20.2% Heat With Electricity](home-heating-fuel-caseyville-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/caseyville-il>
+- [Home Heating Fuel in Cass City, MI: 11.6% Heat With Electricity](home-heating-fuel-cass-city-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cass-city-mi>
+- [Home Heating Fuel in Cass County, IL: 22.1% Heat With Electricity](home-heating-fuel-cass-county-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cass-county-il>
+- [Home Heating Fuel in Cass County, IN: 20.5% Heat With Electricity](home-heating-fuel-cass-county-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cass-county-in>
+- [Home Heating Fuel in Casselton, ND: 42.4% Heat With Electricity](home-heating-fuel-casselton-nd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/casselton-nd>
+- [Home Heating Fuel in Cassia County, ID: 61.3% Heat With Electricity](home-heating-fuel-cassia-county-id.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cassia-county-id>
+- [Home Heating Fuel in Cassville, MO: 28.3% Heat With Electricity](home-heating-fuel-cassville-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cassville-mo>
+- [Home Heating Fuel in Castaic, CA: 14.1% Heat With Electricity](home-heating-fuel-castaic-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/castaic-ca>
+- [Home Heating Fuel in Castle Pines, CO: 22.0% Heat With Electricity](home-heating-fuel-castle-pines-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/castle-pines-co>
+- [Home Heating Fuel in Castleton-on-Hudson, NY: 22.9% Heat With Electricity](home-heating-fuel-castleton-on-hudson-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/castleton-on-hudson-ny>
+- [Home Heating Fuel in Catalina, AZ: 34.6% Heat With Electricity](home-heating-fuel-catalina-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/catalina-az>
+- [Home Heating Fuel in Catawissa, PA: 27.7% Heat With Electricity](home-heating-fuel-catawissa-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/catawissa-pa>
+- [Home Heating Fuel in Catlettsburg, KY: 37.9% Heat With Electricity](home-heating-fuel-catlettsburg-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/catlettsburg-ky>
+- [Home Heating Fuel in Catlin, IL: 30.7% Heat With Electricity](home-heating-fuel-catlin-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/catlin-il>
+- [Home Heating Fuel in Catoosa County, GA: 80.7% Heat With Electricity](home-heating-fuel-catoosa-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/catoosa-county-ga>
+- [Home Heating Fuel in Cave City, AR: 63.3% Heat With Electricity](home-heating-fuel-cave-city-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cave-city-ar>
+- [Home Heating Fuel in Cave Junction, OR: 80.0% Heat With Electricity](home-heating-fuel-cave-junction-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cave-junction-or>
+- [Home Heating Fuel in Cayuga Heights, NY: 15.0% Heat With Electricity](home-heating-fuel-cayuga-heights-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cayuga-heights-ny>
+- [Home Heating Fuel in Cazenovia, NY: 22.0% Heat With Electricity](home-heating-fuel-cazenovia-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cazenovia-ny>
+- [Home Heating Fuel in Cecil-Bishop, PA: 22.5% Heat With Electricity](home-heating-fuel-cecil-bishop-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cecil-bishop-pa>
+- [Home Heating Fuel in Cecil County, MD: 39.4% Heat With Electricity](home-heating-fuel-cecil-county-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cecil-county-md>
+- [Home Heating Fuel in Cecilia, LA: 81.1% Heat With Electricity](home-heating-fuel-cecilia-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cecilia-la>
+- [Home Heating Fuel in Cedar Bluff, VA: 90.7% Heat With Electricity](home-heating-fuel-cedar-bluff-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cedar-bluff-va>
+- [Home Heating Fuel in Cedar Falls, IA: 33.3% Heat With Electricity](home-heating-fuel-cedar-falls-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cedar-falls-ia>
+- [Home Heating Fuel in Cedar Glen West, NJ: 13.7% Heat With Electricity](home-heating-fuel-cedar-glen-west-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cedar-glen-west-nj>
+- [Home Heating Fuel in Cedar Grove, WI: 20.4% Heat With Electricity](home-heating-fuel-cedar-grove-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cedar-grove-wi>
+- [Home Heating Fuel in Cedar Hill, TX: 75.0% Heat With Electricity](home-heating-fuel-cedar-hill-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cedar-hill-tx>
+- [Home Heating Fuel in Cedar Hills, OR: 31.8% Heat With Electricity](home-heating-fuel-cedar-hills-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cedar-hills-or>
+- [Home Heating Fuel in Cedar Ridge, CA: 9.9% Heat With Electricity](home-heating-fuel-cedar-ridge-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cedar-ridge-ca>
+- [Home Heating Fuel in Cedar Springs, MI: 6.2% Heat With Electricity](home-heating-fuel-cedar-springs-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cedar-springs-mi>
+- [Home Heating Fuel in Cedaredge, CO: 15.2% Heat With Electricity](home-heating-fuel-cedaredge-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cedaredge-co>
+- [Home Heating Fuel in Celina, OH: 28.7% Heat With Electricity](home-heating-fuel-celina-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/celina-oh>
+- [Home Heating Fuel in Center, CO: 15.2% Heat With Electricity](home-heating-fuel-center-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/center-co>
+- [Home Heating Fuel in Center Moriches, NY: 7.7% Heat With Electricity](home-heating-fuel-center-moriches-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/center-moriches-ny>
+- [Home Heating Fuel in Center Point, IA: 27.0% Heat With Electricity](home-heating-fuel-center-point-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/center-point-ia>
+- [Home Heating Fuel in Center Point, NM: 2.3% Heat With Electricity](home-heating-fuel-center-point-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/center-point-nm>
+- [Home Heating Fuel in Centerville borough (Washington County), PA](home-heating-fuel-centerville-borough-washington-county-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/centerville-borough-washington-county-pa>
+- [Home Heating Fuel in Centerville, IA: 33.7% Heat With Electricity](home-heating-fuel-centerville-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/centerville-ia>
+- [Home Heating Fuel in Centerville, OH: 38.6% Heat With Electricity](home-heating-fuel-centerville-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/centerville-oh>
+- [Home Heating Fuel in Centerville, SC: 60.5% Heat With Electricity](home-heating-fuel-centerville-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/centerville-sc>
+- [Home Heating Fuel in Centerville, TN: 53.5% Heat With Electricity](home-heating-fuel-centerville-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/centerville-tn>
+- [Home Heating Fuel in Centerville, UT: 10.0% Heat With Electricity](home-heating-fuel-centerville-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/centerville-ut>
+- [Home Heating Fuel in Central City, KY: 41.5% Heat With Electricity](home-heating-fuel-central-city-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/central-city-ky>
+- [Home Heating Fuel in Central Heights-Midland City, AZ](home-heating-fuel-central-heights-midland-city-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/central-heights-midland-city-az>
+- [Home Heating Fuel in Central High, OK: 64.3% Heat With Electricity](home-heating-fuel-central-high-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/central-high-ok>
+- [Home Heating Fuel in Centralia, IL: 30.9% Heat With Electricity](home-heating-fuel-centralia-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/centralia-il>
+- [Home Heating Fuel in Centre, AL: 66.4% Heat With Electricity](home-heating-fuel-centre-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/centre-al>
+- [Home Heating Fuel in Centreville, AL: 57.9% Heat With Electricity](home-heating-fuel-centreville-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/centreville-al>
+- [Home Heating Fuel in Century, FL: 78.5% Heat With Electricity](home-heating-fuel-century-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/century-fl>
+- [Home Heating Fuel in Ceredo, WV: 48.7% Heat With Electricity](home-heating-fuel-ceredo-wv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ceredo-wv>
+- [Home Heating Fuel in Cetronia, PA: 43.0% Heat With Electricity](home-heating-fuel-cetronia-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cetronia-pa>
+- [Home Heating Fuel in Chadbourn, NC: 81.0% Heat With Electricity](home-heating-fuel-chadbourn-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chadbourn-nc>
+- [Home Heating Fuel in Chain Lake, WA: 61.3% Heat With Electricity](home-heating-fuel-chain-lake-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chain-lake-wa>
+- [Home Heating Fuel in Champaign County, IL: 40.6% Heat With Electricity](home-heating-fuel-champaign-county-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/champaign-county-il>
+- [Home Heating Fuel in Champaign County, OH: 28.9% Heat With Electricity](home-heating-fuel-champaign-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/champaign-county-oh>
+- [Home Heating Fuel in Chandler, AZ: 63.9% Heat With Electricity](home-heating-fuel-chandler-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chandler-az>
+- [Home Heating Fuel in Chandler, IN: 35.5% Heat With Electricity](home-heating-fuel-chandler-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chandler-in>
+- [Home Heating Fuel in Channahon, IL: 5.5% Heat With Electricity](home-heating-fuel-channahon-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/channahon-il>
+- [Home Heating Fuel in Channelview, TX: 62.4% Heat With Electricity](home-heating-fuel-channelview-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/channelview-tx>
+- [Home Heating Fuel in Chapel Hill, TN: 72.4% Heat With Electricity](home-heating-fuel-chapel-hill-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chapel-hill-tn>
+- [Home Heating Fuel in Chapin, SC: 64.1% Heat With Electricity](home-heating-fuel-chapin-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chapin-sc>
+- [Home Heating Fuel in Chapman, KS: 14.0% Heat With Electricity](home-heating-fuel-chapman-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chapman-ks>
+- [Home Heating Fuel in Chardon, OH: 22.5% Heat With Electricity](home-heating-fuel-chardon-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chardon-oh>
+- [Home Heating Fuel in Charlack, MO: 14.8% Heat With Electricity](home-heating-fuel-charlack-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/charlack-mo>
+- [Home Heating Fuel in Charles County, MD: 55.4% Heat With Electricity](home-heating-fuel-charles-county-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/charles-county-md>
+- [Home Heating Fuel in Charleston, MO: 31.2% Heat With Electricity](home-heating-fuel-charleston-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/charleston-mo>
+- [Home Heating Fuel in Charleston, WV: 38.6% Heat With Electricity](home-heating-fuel-charleston-wv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/charleston-wv>
+- [Home Heating Fuel in Charlestown, MD: 45.5% Heat With Electricity](home-heating-fuel-charlestown-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/charlestown-md>
+- [Home Heating Fuel in Charlotte County, FL: 94.5% Heat With Electricity](home-heating-fuel-charlotte-county-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/charlotte-county-fl>
+- [Home Heating Fuel in Charlotte, MI: 19.0% Heat With Electricity](home-heating-fuel-charlotte-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/charlotte-mi>
+- [Home Heating Fuel in Charlotte, NC: 54.3% Heat With Electricity](home-heating-fuel-charlotte-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/charlotte-nc>
+- [Home Heating Fuel in Chase City, VA: 67.4% Heat With Electricity](home-heating-fuel-chase-city-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chase-city-va>
+- [Home Heating Fuel in Chase County, KS: 16.4% Heat With Electricity](home-heating-fuel-chase-county-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chase-county-ks>
+- [Home Heating Fuel in Chatham County, NC: 50.1% Heat With Electricity](home-heating-fuel-chatham-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chatham-county-nc>
+- [Home Heating Fuel in Chatham, NY: 14.9% Heat With Electricity](home-heating-fuel-chatham-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chatham-ny>
+- [Home Heating Fuel in Chatsworth, IL: 15.5% Heat With Electricity](home-heating-fuel-chatsworth-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chatsworth-il>
+- [Home Heating Fuel in Chattahoochee, FL: 75.0% Heat With Electricity](home-heating-fuel-chattahoochee-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chattahoochee-fl>
+- [Home Heating Fuel in Chattanooga, TN: 73.1% Heat With Electricity](home-heating-fuel-chattanooga-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chattanooga-tn>
+- [Home Heating Fuel in Chauvin, LA: 51.9% Heat With Electricity](home-heating-fuel-chauvin-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chauvin-la>
+- [Home Heating Fuel in Chaves County, NM: 52.1% Heat With Electricity](home-heating-fuel-chaves-county-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chaves-county-nm>
+- [Home Heating Fuel in Cheatham County, TN: 70.9% Heat With Electricity](home-heating-fuel-cheatham-county-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cheatham-county-tn>
+- [Home Heating Fuel in Cheboygan County, MI: 7.3% Heat With Electricity](home-heating-fuel-cheboygan-county-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cheboygan-county-mi>
+- [Home Heating Fuel in Chehalis, WA: 70.0% Heat With Electricity](home-heating-fuel-chehalis-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chehalis-wa>
+- [Home Heating Fuel in Chelsea, AL: 43.8% Heat With Electricity](home-heating-fuel-chelsea-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chelsea-al>
+- [Home Heating Fuel in Chelsea, OK: 31.6% Heat With Electricity](home-heating-fuel-chelsea-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chelsea-ok>
+- [Home Heating Fuel in Cheltenham Village, PA: 4.8% Heat With Electricity](home-heating-fuel-cheltenham-village-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cheltenham-village-pa>
+- [Home Heating Fuel in Chena Ridge, AK: 0.5% Heat With Electricity](home-heating-fuel-chena-ridge-ak.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chena-ridge-ak>
+- [Home Heating Fuel in Cheney, WA: 75.3% Heat With Electricity](home-heating-fuel-cheney-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cheney-wa>
+- [Home Heating Fuel in Cherokee County, AL: 67.5% Heat With Electricity](home-heating-fuel-cherokee-county-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cherokee-county-al>
+- [Home Heating Fuel in Cherokee County, IA: 24.4% Heat With Electricity](home-heating-fuel-cherokee-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cherokee-county-ia>
+- [Home Heating Fuel in Cherokee County, KS: 35.8% Heat With Electricity](home-heating-fuel-cherokee-county-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cherokee-county-ks>
+- [Home Heating Fuel in Cherokee, OK: 22.8% Heat With Electricity](home-heating-fuel-cherokee-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cherokee-ok>
+- [Home Heating Fuel in Cherry County, NE: 47.0% Heat With Electricity](home-heating-fuel-cherry-county-ne.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cherry-county-ne>
+- [Home Heating Fuel in Cherry Grove, OH: 45.0% Heat With Electricity](home-heating-fuel-cherry-grove-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cherry-grove-oh>
+- [Home Heating Fuel in Cherry Hills Village, CO: 15.3% Heat With Electricity](home-heating-fuel-cherry-hills-village-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cherry-hills-village-co>
+- [Home Heating Fuel in Cherry Valley, CA: 15.3% Heat With Electricity](home-heating-fuel-cherry-valley-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cherry-valley-ca>
+- [Home Heating Fuel in Cherryland, CA: 29.9% Heat With Electricity](home-heating-fuel-cherryland-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cherryland-ca>
+- [Home Heating Fuel in Cherryvale, SC: 88.2% Heat With Electricity](home-heating-fuel-cherryvale-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cherryvale-sc>
+- [Home Heating Fuel in Chester Center, CT: 19.5% Heat With Electricity](home-heating-fuel-chester-center-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chester-center-ct>
+- [Home Heating Fuel in Chester Heights, PA: 25.2% Heat With Electricity](home-heating-fuel-chester-heights-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chester-heights-pa>
+- [Home Heating Fuel in Chester, MD: 67.5% Heat With Electricity](home-heating-fuel-chester-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chester-md>
+- [Home Heating Fuel in Chester, NJ: 6.3% Heat With Electricity](home-heating-fuel-chester-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chester-nj>
+- [Home Heating Fuel in Chester, NY: 21.9% Heat With Electricity](home-heating-fuel-chester-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chester-ny>
+- [Home Heating Fuel in Chesterfield County, SC: 80.6% Heat With Electricity](home-heating-fuel-chesterfield-county-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chesterfield-county-sc>
+- [Home Heating Fuel in Chesterfield, SC: 83.4% Heat With Electricity](home-heating-fuel-chesterfield-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chesterfield-sc>
+- [Home Heating Fuel in Chesterland, OH: 12.1% Heat With Electricity](home-heating-fuel-chesterland-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chesterland-oh>
+- [Home Heating Fuel in Cheswold, DE: 16.2% Heat With Electricity](home-heating-fuel-cheswold-de.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cheswold-de>
+- [Home Heating Fuel in Cheviot, OH: 37.1% Heat With Electricity](home-heating-fuel-cheviot-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cheviot-oh>
+- [Home Heating Fuel in Chewelah, WA: 37.9% Heat With Electricity](home-heating-fuel-chewelah-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chewelah-wa>
+- [Home Heating Fuel in Chickasaw County, IA: 18.0% Heat With Electricity](home-heating-fuel-chickasaw-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chickasaw-county-ia>
+- [Home Heating Fuel in Chickasaw County, MS: 51.6% Heat With Electricity](home-heating-fuel-chickasaw-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chickasaw-county-ms>
+- [Home Heating Fuel in Chiefland, FL: 95.7% Heat With Electricity](home-heating-fuel-chiefland-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chiefland-fl>
+- [Home Heating Fuel in Childress County, TX: 43.1% Heat With Electricity](home-heating-fuel-childress-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/childress-county-tx>
+- [Home Heating Fuel in Chillicothe, OH: 29.2% Heat With Electricity](home-heating-fuel-chillicothe-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chillicothe-oh>
+- [Home Heating Fuel in Chilton, WI: 14.1% Heat With Electricity](home-heating-fuel-chilton-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chilton-wi>
+- [Home Heating Fuel in Chimayo, NM: 7.0% Heat With Electricity](home-heating-fuel-chimayo-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chimayo-nm>
+- [Home Heating Fuel in China Lake Acres, CA: 15.8% Heat With Electricity](home-heating-fuel-china-lake-acres-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/china-lake-acres-ca>
+- [Home Heating Fuel in Chincoteague, VA: 80.3% Heat With Electricity](home-heating-fuel-chincoteague-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chincoteague-va>
+- [Home Heating Fuel in Chino, CA: 17.4% Heat With Electricity](home-heating-fuel-chino-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chino-ca>
+- [Home Heating Fuel in Chippewa County, MI: 16.6% Heat With Electricity](home-heating-fuel-chippewa-county-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chippewa-county-mi>
+- [Home Heating Fuel in Chippewa County, MN: 20.9% Heat With Electricity](home-heating-fuel-chippewa-county-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chippewa-county-mn>
+- [Home Heating Fuel in Choctaw County, AL: 74.3% Heat With Electricity](home-heating-fuel-choctaw-county-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/choctaw-county-al>
+- [Home Heating Fuel in Chouteau, OK: 44.8% Heat With Electricity](home-heating-fuel-chouteau-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chouteau-ok>
+- [Home Heating Fuel in Christian County, IL: 18.8% Heat With Electricity](home-heating-fuel-christian-county-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/christian-county-il>
+- [Home Heating Fuel in Christian County, KY: 61.7% Heat With Electricity](home-heating-fuel-christian-county-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/christian-county-ky>
+- [Home Heating Fuel in Christiana, TN: 88.4% Heat With Electricity](home-heating-fuel-christiana-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/christiana-tn>
+- [Home Heating Fuel in Chuluota, FL: 97.6% Heat With Electricity](home-heating-fuel-chuluota-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/chuluota-fl>
+- [Home Heating Fuel in Churchill, OH: 13.9% Heat With Electricity](home-heating-fuel-churchill-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/churchill-oh>
+- [Home Heating Fuel in Churchville, PA: 28.5% Heat With Electricity](home-heating-fuel-churchville-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/churchville-pa>
+- [Home Heating Fuel in Churubusco, IN: 23.2% Heat With Electricity](home-heating-fuel-churubusco-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/churubusco-in>
+- [Home Heating Fuel in Cibolo, TX: 90.7% Heat With Electricity](home-heating-fuel-cibolo-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cibolo-tx>
+- [Home Heating Fuel in Cimarron Hills, CO: 26.3% Heat With Electricity](home-heating-fuel-cimarron-hills-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cimarron-hills-co>
+- [Home Heating Fuel in Cimarron, KS: 1.7% Heat With Electricity](home-heating-fuel-cimarron-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cimarron-ks>
+- [Home Heating Fuel in Cincinnati, OH: 39.5% Heat With Electricity](home-heating-fuel-cincinnati-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cincinnati-oh>
+- [Home Heating Fuel in Citrus City, TX: 83.7% Heat With Electricity](home-heating-fuel-citrus-city-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/citrus-city-tx>
+- [Home Heating Fuel in Citrus Heights, CA: 47.0% Heat With Electricity](home-heating-fuel-citrus-heights-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/citrus-heights-ca>
+- [Home Heating Fuel in Citrus Hills, FL: 92.3% Heat With Electricity](home-heating-fuel-citrus-hills-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/citrus-hills-fl>
+- [Home Heating Fuel in Citrus Springs, FL: 94.8% Heat With Electricity](home-heating-fuel-citrus-springs-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/citrus-springs-fl>
+- [Home Heating Fuel in Clanton, AL: 80.3% Heat With Electricity](home-heating-fuel-clanton-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clanton-al>
+- [Home Heating Fuel in Clare County, MI: 7.3% Heat With Electricity](home-heating-fuel-clare-county-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clare-county-mi>
+- [Home Heating Fuel in Claremore, OK: 31.7% Heat With Electricity](home-heating-fuel-claremore-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/claremore-ok>
+- [Home Heating Fuel in Clarendon County, SC: 89.6% Heat With Electricity](home-heating-fuel-clarendon-county-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clarendon-county-sc>
+- [Home Heating Fuel in Clarendon Hills, IL: 9.4% Heat With Electricity](home-heating-fuel-clarendon-hills-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clarendon-hills-il>
+- [Home Heating Fuel in Clark County, KS: 11.3% Heat With Electricity](home-heating-fuel-clark-county-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clark-county-ks>
+- [Home Heating Fuel in Clark County, OH: 18.7% Heat With Electricity](home-heating-fuel-clark-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clark-county-oh>
+- [Home Heating Fuel in Clark County, WI: 11.2% Heat With Electricity](home-heating-fuel-clark-county-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clark-county-wi>
+- [Home Heating Fuel in Clark Mills, NY: 10.9% Heat With Electricity](home-heating-fuel-clark-mills-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clark-mills-ny>
+- [Home Heating Fuel in Clark, SD: 31.4% Heat With Electricity](home-heating-fuel-clark-sd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clark-sd>
+- [Home Heating Fuel in Clarkdale, AZ: 32.7% Heat With Electricity](home-heating-fuel-clarkdale-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clarkdale-az>
+- [Home Heating Fuel in Clarks Green, PA: 11.4% Heat With Electricity](home-heating-fuel-clarks-green-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clarks-green-pa>
+- [Home Heating Fuel in Clarksville, AR: 54.5% Heat With Electricity](home-heating-fuel-clarksville-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clarksville-ar>
+- [Home Heating Fuel in Clarksville, IA: 26.0% Heat With Electricity](home-heating-fuel-clarksville-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clarksville-ia>
+- [Home Heating Fuel in Clarksville, TN: 74.9% Heat With Electricity](home-heating-fuel-clarksville-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clarksville-tn>
+- [Home Heating Fuel in Clarksville, TX: 44.8% Heat With Electricity](home-heating-fuel-clarksville-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clarksville-tx>
+- [Home Heating Fuel in Clarksville, VA: 81.6% Heat With Electricity](home-heating-fuel-clarksville-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clarksville-va>
+- [Home Heating Fuel in Claryville, KY: 52.9% Heat With Electricity](home-heating-fuel-claryville-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/claryville-ky>
+- [Home Heating Fuel in Clatskanie, OR: 91.4% Heat With Electricity](home-heating-fuel-clatskanie-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clatskanie-or>
+- [Home Heating Fuel in Claxton, GA: 79.2% Heat With Electricity](home-heating-fuel-claxton-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/claxton-ga>
+- [Home Heating Fuel in Clay County, AR: 31.9% Heat With Electricity](home-heating-fuel-clay-county-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clay-county-ar>
+- [Home Heating Fuel in Clay County, GA: 87.4% Heat With Electricity](home-heating-fuel-clay-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clay-county-ga>
+- [Home Heating Fuel in Clay County, IA: 33.8% Heat With Electricity](home-heating-fuel-clay-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clay-county-ia>
+- [Home Heating Fuel in Clay County, KS: 21.2% Heat With Electricity](home-heating-fuel-clay-county-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clay-county-ks>
+- [Home Heating Fuel in Clay County, MS: 57.5% Heat With Electricity](home-heating-fuel-clay-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clay-county-ms>
+- [Home Heating Fuel in Clay, PA: 42.2% Heat With Electricity](home-heating-fuel-clay-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clay-pa>
+- [Home Heating Fuel in Claypool Hill, VA: 92.1% Heat With Electricity](home-heating-fuel-claypool-hill-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/claypool-hill-va>
+- [Home Heating Fuel in Clayton, GA: 66.0% Heat With Electricity](home-heating-fuel-clayton-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clayton-ga>
+- [Home Heating Fuel in Clayton, OH: 34.8% Heat With Electricity](home-heating-fuel-clayton-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clayton-oh>
+- [Home Heating Fuel in Clearfield, UT: 17.8% Heat With Electricity](home-heating-fuel-clearfield-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clearfield-ut>
+- [Home Heating Fuel in Clearlake, CA: 54.8% Heat With Electricity](home-heating-fuel-clearlake-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clearlake-ca>
+- [Home Heating Fuel in Clearlake Riviera, CA: 31.9% Heat With Electricity](home-heating-fuel-clearlake-riviera-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clearlake-riviera-ca>
+- [Home Heating Fuel in Cleburne County, AR: 59.3% Heat With Electricity](home-heating-fuel-cleburne-county-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cleburne-county-ar>
+- [Home Heating Fuel in Cleburne, TX: 70.5% Heat With Electricity](home-heating-fuel-cleburne-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cleburne-tx>
+- [Home Heating Fuel in Clementon, NJ: 29.6% Heat With Electricity](home-heating-fuel-clementon-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clementon-nj>
+- [Home Heating Fuel in Clemson, SC: 72.1% Heat With Electricity](home-heating-fuel-clemson-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clemson-sc>
+- [Home Heating Fuel in Clermont County, OH: 48.6% Heat With Electricity](home-heating-fuel-clermont-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clermont-county-oh>
+- [Home Heating Fuel in Cleves, OH: 43.3% Heat With Electricity](home-heating-fuel-cleves-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cleves-oh>
+- [Home Heating Fuel in Cliffside Park, NJ: 33.8% Heat With Electricity](home-heating-fuel-cliffside-park-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cliffside-park-nj>
+- [Home Heating Fuel in Clifton, AZ: 22.2% Heat With Electricity](home-heating-fuel-clifton-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clifton-az>
+- [Home Heating Fuel in Clifton Gardens, NY: 15.4% Heat With Electricity](home-heating-fuel-clifton-gardens-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clifton-gardens-ny>
+- [Home Heating Fuel in Clifton, TX: 55.7% Heat With Electricity](home-heating-fuel-clifton-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clifton-tx>
+- [Home Heating Fuel in Clinch County, GA: 93.2% Heat With Electricity](home-heating-fuel-clinch-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clinch-county-ga>
+- [Home Heating Fuel in Clinton County, IN: 23.0% Heat With Electricity](home-heating-fuel-clinton-county-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clinton-county-in>
+- [Home Heating Fuel in Clinton County, KY: 73.2% Heat With Electricity](home-heating-fuel-clinton-county-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clinton-county-ky>
+- [Home Heating Fuel in Clinton County, OH: 44.1% Heat With Electricity](home-heating-fuel-clinton-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clinton-county-oh>
+- [Home Heating Fuel in Clinton County, PA: 28.3% Heat With Electricity](home-heating-fuel-clinton-county-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clinton-county-pa>
+- [Home Heating Fuel in Clinton, MI: 4.6% Heat With Electricity](home-heating-fuel-clinton-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clinton-mi>
+- [Home Heating Fuel in Clinton, MS: 49.1% Heat With Electricity](home-heating-fuel-clinton-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clinton-ms>
+- [Home Heating Fuel in Clinton, TN: 59.4% Heat With Electricity](home-heating-fuel-clinton-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clinton-tn>
+- [Home Heating Fuel in Clinton, WI: 16.0% Heat With Electricity](home-heating-fuel-clinton-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clinton-wi>
+- [Home Heating Fuel in Clintonville, WI: 19.1% Heat With Electricity](home-heating-fuel-clintonville-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clintonville-wi>
+- [Home Heating Fuel in Clio, AL: 88.4% Heat With Electricity](home-heating-fuel-clio-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clio-al>
+- [Home Heating Fuel in Clio, MI: 18.1% Heat With Electricity](home-heating-fuel-clio-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clio-mi>
+- [Home Heating Fuel in Cloquet, MN: 21.4% Heat With Electricity](home-heating-fuel-cloquet-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cloquet-mn>
+- [Home Heating Fuel in Clover, SC: 50.4% Heat With Electricity](home-heating-fuel-clover-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clover-sc>
+- [Home Heating Fuel in Cloverly, MD: 35.9% Heat With Electricity](home-heating-fuel-cloverly-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cloverly-md>
+- [Home Heating Fuel in Clute, TX: 59.1% Heat With Electricity](home-heating-fuel-clute-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clute-tx>
+- [Home Heating Fuel in Clyde Hill, WA: 14.5% Heat With Electricity](home-heating-fuel-clyde-hill-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clyde-hill-wa>
+- [Home Heating Fuel in Clyde, OH: 27.9% Heat With Electricity](home-heating-fuel-clyde-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clyde-oh>
+- [Home Heating Fuel in Clyde, TX: 60.3% Heat With Electricity](home-heating-fuel-clyde-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/clyde-tx>
+- [Home Heating Fuel in Coachella, CA: 46.1% Heat With Electricity](home-heating-fuel-coachella-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coachella-ca>
+- [Home Heating Fuel in Coal City, IL: 16.0% Heat With Electricity](home-heating-fuel-coal-city-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coal-city-il>
+- [Home Heating Fuel in Coalgate, OK: 44.1% Heat With Electricity](home-heating-fuel-coalgate-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coalgate-ok>
+- [Home Heating Fuel in Coalville, UT: 10.1% Heat With Electricity](home-heating-fuel-coalville-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coalville-ut>
+- [Home Heating Fuel in Coburg, OR: 39.6% Heat With Electricity](home-heating-fuel-coburg-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coburg-or>
+- [Home Heating Fuel in Cochran, GA: 72.9% Heat With Electricity](home-heating-fuel-cochran-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cochran-ga>
+- [Home Heating Fuel in Cockrell Hill, TX: 35.7% Heat With Electricity](home-heating-fuel-cockrell-hill-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cockrell-hill-tx>
+- [Home Heating Fuel in Cocoa Beach, FL: 92.0% Heat With Electricity](home-heating-fuel-cocoa-beach-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cocoa-beach-fl>
+- [Home Heating Fuel in Cocoa, FL: 88.2% Heat With Electricity](home-heating-fuel-cocoa-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cocoa-fl>
+- [Home Heating Fuel in Cocoa West, FL: 97.0% Heat With Electricity](home-heating-fuel-cocoa-west-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cocoa-west-fl>
+- [Home Heating Fuel in Codington County, SD: 35.0% Heat With Electricity](home-heating-fuel-codington-county-sd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/codington-county-sd>
+- [Home Heating Fuel in Coffee County, AL: 86.3% Heat With Electricity](home-heating-fuel-coffee-county-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coffee-county-al>
+- [Home Heating Fuel in Coffee County, TN: 68.1% Heat With Electricity](home-heating-fuel-coffee-county-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coffee-county-tn>
+- [Home Heating Fuel in Cohasset, MN: 12.3% Heat With Electricity](home-heating-fuel-cohasset-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cohasset-mn>
+- [Home Heating Fuel in Cohoe, AK: 6.6% Heat With Electricity](home-heating-fuel-cohoe-ak.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cohoe-ak>
+- [Home Heating Fuel in Cohoes, NY: 18.9% Heat With Electricity](home-heating-fuel-cohoes-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cohoes-ny>
+- [Home Heating Fuel in Coke County, TX: 65.1% Heat With Electricity](home-heating-fuel-coke-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coke-county-tx>
+- [Home Heating Fuel in Colchester, IL: 17.1% Heat With Electricity](home-heating-fuel-colchester-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/colchester-il>
+- [Home Heating Fuel in Cold Spring, KY: 49.6% Heat With Electricity](home-heating-fuel-cold-spring-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cold-spring-ky>
+- [Home Heating Fuel in Colebrook, NH: 3.4% Heat With Electricity](home-heating-fuel-colebrook-nh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/colebrook-nh>
+- [Home Heating Fuel in Coleman, TX: 36.0% Heat With Electricity](home-heating-fuel-coleman-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coleman-tx>
+- [Home Heating Fuel in Coles County, IL: 41.2% Heat With Electricity](home-heating-fuel-coles-county-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coles-county-il>
+- [Home Heating Fuel in Colesville, MD: 29.9% Heat With Electricity](home-heating-fuel-colesville-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/colesville-md>
+- [Home Heating Fuel in Colfax, LA: 56.1% Heat With Electricity](home-heating-fuel-colfax-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/colfax-la>
+- [Home Heating Fuel in Colfax, WA: 41.9% Heat With Electricity](home-heating-fuel-colfax-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/colfax-wa>
+- [Home Heating Fuel in College Station, TX: 64.6% Heat With Electricity](home-heating-fuel-college-station-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/college-station-tx>
+- [Home Heating Fuel in Collierville, CA: 17.5% Heat With Electricity](home-heating-fuel-collierville-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/collierville-ca>
+- [Home Heating Fuel in Collings Lakes, NJ: 12.9% Heat With Electricity](home-heating-fuel-collings-lakes-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/collings-lakes-nj>
+- [Home Heating Fuel in Collingsworth County, TX: 39.8% Heat With Electricity](home-heating-fuel-collingsworth-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/collingsworth-county-tx>
+- [Home Heating Fuel in Collinsburg, PA: 24.8% Heat With Electricity](home-heating-fuel-collinsburg-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/collinsburg-pa>
+- [Home Heating Fuel in Collinsville, TX: 71.9% Heat With Electricity](home-heating-fuel-collinsville-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/collinsville-tx>
+- [Home Heating Fuel in Cologne, MN: 17.1% Heat With Electricity](home-heating-fuel-cologne-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cologne-mn>
+- [Home Heating Fuel in Colona, IL: 10.9% Heat With Electricity](home-heating-fuel-colona-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/colona-il>
+- [Home Heating Fuel in Colonial Heights city, VA: 57.5% Heat With Electricity](home-heating-fuel-colonial-heights-city-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/colonial-heights-city-va>
+- [Home Heating Fuel in Colonial Heights, TN: 90.7% Heat With Electricity](home-heating-fuel-colonial-heights-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/colonial-heights-tn>
+- [Home Heating Fuel in Colonie, NY: 12.7% Heat With Electricity](home-heating-fuel-colonie-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/colonie-ny>
+- [Home Heating Fuel in Colony Park, PA: 7.2% Heat With Electricity](home-heating-fuel-colony-park-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/colony-park-pa>
+- [Home Heating Fuel in Colorado Springs, CO: 27.4% Heat With Electricity](home-heating-fuel-colorado-springs-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/colorado-springs-co>
+- [Home Heating Fuel in Colquitt, GA: 85.6% Heat With Electricity](home-heating-fuel-colquitt-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/colquitt-ga>
+- [Home Heating Fuel in Colstrip, MT: 38.4% Heat With Electricity](home-heating-fuel-colstrip-mt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/colstrip-mt>
+- [Home Heating Fuel in Colton, CA: 33.8% Heat With Electricity](home-heating-fuel-colton-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/colton-ca>
+- [Home Heating Fuel in Columbia City, OR: 36.8% Heat With Electricity](home-heating-fuel-columbia-city-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/columbia-city-or>
+- [Home Heating Fuel in Columbia County, WA: 77.8% Heat With Electricity](home-heating-fuel-columbia-county-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/columbia-county-wa>
+- [Home Heating Fuel in Columbia, IL: 41.2% Heat With Electricity](home-heating-fuel-columbia-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/columbia-il>
+- [Home Heating Fuel in Columbia, MS: 67.8% Heat With Electricity](home-heating-fuel-columbia-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/columbia-ms>
+- [Home Heating Fuel in Columbus Grove, OH: 16.2% Heat With Electricity](home-heating-fuel-columbus-grove-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/columbus-grove-oh>
+- [Home Heating Fuel in Columbus Junction, IA: 33.6% Heat With Electricity](home-heating-fuel-columbus-junction-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/columbus-junction-ia>
+- [Home Heating Fuel in Columbus, MT: 20.5% Heat With Electricity](home-heating-fuel-columbus-mt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/columbus-mt>
+- [Home Heating Fuel in Colwyn, PA: 35.8% Heat With Electricity](home-heating-fuel-colwyn-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/colwyn-pa>
+- [Home Heating Fuel in Comal County, TX: 76.4% Heat With Electricity](home-heating-fuel-comal-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/comal-county-tx>
+- [Home Heating Fuel in Comanche, OK: 37.6% Heat With Electricity](home-heating-fuel-comanche-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/comanche-ok>
+- [Home Heating Fuel in Combee Settlement, FL: 97.5% Heat With Electricity](home-heating-fuel-combee-settlement-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/combee-settlement-fl>
+- [Home Heating Fuel in Combes, TX: 97.6% Heat With Electricity](home-heating-fuel-combes-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/combes-tx>
+- [Home Heating Fuel in Combined Locks, WI: 13.3% Heat With Electricity](home-heating-fuel-combined-locks-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/combined-locks-wi>
+- [Home Heating Fuel in Comfort, TX: 70.2% Heat With Electricity](home-heating-fuel-comfort-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/comfort-tx>
+- [Home Heating Fuel in Commerce City, CO: 21.6% Heat With Electricity](home-heating-fuel-commerce-city-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/commerce-city-co>
+- [Home Heating Fuel in Commerce, GA: 62.0% Heat With Electricity](home-heating-fuel-commerce-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/commerce-ga>
+- [Home Heating Fuel in Commercial Point, OH: 21.1% Heat With Electricity](home-heating-fuel-commercial-point-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/commercial-point-oh>
+- [Home Heating Fuel in Como, MS: 51.7% Heat With Electricity](home-heating-fuel-como-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/como-ms>
+- [Home Heating Fuel in Compo, CT: 13.0% Heat With Electricity](home-heating-fuel-compo-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/compo-ct>
+- [Home Heating Fuel in Comstock Northwest, MI: 16.4% Heat With Electricity](home-heating-fuel-comstock-northwest-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/comstock-northwest-mi>
+- [Home Heating Fuel in Concord, AL: 32.0% Heat With Electricity](home-heating-fuel-concord-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/concord-al>
+- [Home Heating Fuel in Concordia, NJ: 86.0% Heat With Electricity](home-heating-fuel-concordia-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/concordia-nj>
+- [Home Heating Fuel in Conesus Lake, NY: 15.3% Heat With Electricity](home-heating-fuel-conesus-lake-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/conesus-lake-ny>
+- [Home Heating Fuel in Congress, AZ: 57.4% Heat With Electricity](home-heating-fuel-congress-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/congress-az>
+- [Home Heating Fuel in Connelly Springs, NC: 86.8% Heat With Electricity](home-heating-fuel-connelly-springs-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/connelly-springs-nc>
+- [Home Heating Fuel in Connersville, IN: 26.7% Heat With Electricity](home-heating-fuel-connersville-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/connersville-in>
+- [Home Heating Fuel in Conrad, IA: 34.7% Heat With Electricity](home-heating-fuel-conrad-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/conrad-ia>
+- [Home Heating Fuel in Conshohocken, PA: 25.3% Heat With Electricity](home-heating-fuel-conshohocken-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/conshohocken-pa>
+- [Home Heating Fuel in Constantine, MI: 11.9% Heat With Electricity](home-heating-fuel-constantine-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/constantine-mi>
+- [Home Heating Fuel in Converse County, WY: 18.6% Heat With Electricity](home-heating-fuel-converse-county-wy.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/converse-county-wy>
+- [Home Heating Fuel in Conway, AR: 61.5% Heat With Electricity](home-heating-fuel-conway-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/conway-ar>
+- [Home Heating Fuel in Conway, NH: 9.1% Heat With Electricity](home-heating-fuel-conway-nh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/conway-nh>
+- [Home Heating Fuel in Conyngham, PA: 45.9% Heat With Electricity](home-heating-fuel-conyngham-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/conyngham-pa>
+- [Home Heating Fuel in Cooke County, TX: 62.5% Heat With Electricity](home-heating-fuel-cooke-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cooke-county-tx>
+- [Home Heating Fuel in Coopersville, MI: 5.7% Heat With Electricity](home-heating-fuel-coopersville-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coopersville-mi>
+- [Home Heating Fuel in Coopertown, TN: 52.6% Heat With Electricity](home-heating-fuel-coopertown-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coopertown-tn>
+- [Home Heating Fuel in Coos County, OR: 72.4% Heat With Electricity](home-heating-fuel-coos-county-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coos-county-or>
+- [Home Heating Fuel in Copiah County, MS: 57.8% Heat With Electricity](home-heating-fuel-copiah-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/copiah-county-ms>
+- [Home Heating Fuel in Copperopolis, CA: 18.6% Heat With Electricity](home-heating-fuel-copperopolis-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/copperopolis-ca>
+- [Home Heating Fuel in Coral Terrace, FL: 90.9% Heat With Electricity](home-heating-fuel-coral-terrace-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coral-terrace-fl>
+- [Home Heating Fuel in Coralville, IA: 28.0% Heat With Electricity](home-heating-fuel-coralville-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coralville-ia>
+- [Home Heating Fuel in Coraopolis, PA: 26.3% Heat With Electricity](home-heating-fuel-coraopolis-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coraopolis-pa>
+- [Home Heating Fuel in Corcoran, MN: 14.4% Heat With Electricity](home-heating-fuel-corcoran-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/corcoran-mn>
+- [Home Heating Fuel in Cordova, AK: 2.1% Heat With Electricity](home-heating-fuel-cordova-ak.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cordova-ak>
+- [Home Heating Fuel in Corinth, NY: 19.6% Heat With Electricity](home-heating-fuel-corinth-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/corinth-ny>
+- [Home Heating Fuel in Cornelius, NC: 41.8% Heat With Electricity](home-heating-fuel-cornelius-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cornelius-nc>
+- [Home Heating Fuel in Cornelius, OR: 44.8% Heat With Electricity](home-heating-fuel-cornelius-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cornelius-or>
+- [Home Heating Fuel in Cornell, WI: 6.4% Heat With Electricity](home-heating-fuel-cornell-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cornell-wi>
+- [Home Heating Fuel in Corning, IA: 31.3% Heat With Electricity](home-heating-fuel-corning-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/corning-ia>
+- [Home Heating Fuel in Cornwells Heights, PA: 22.8% Heat With Electricity](home-heating-fuel-cornwells-heights-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cornwells-heights-pa>
+- [Home Heating Fuel in Coronado, CA: 31.9% Heat With Electricity](home-heating-fuel-coronado-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coronado-ca>
+- [Home Heating Fuel in Coronita, CA: 10.6% Heat With Electricity](home-heating-fuel-coronita-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coronita-ca>
+- [Home Heating Fuel in Corralitos, CA: 29.1% Heat With Electricity](home-heating-fuel-corralitos-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/corralitos-ca>
+- [Home Heating Fuel in Corsicana, TX: 54.3% Heat With Electricity](home-heating-fuel-corsicana-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/corsicana-tx>
+- [Home Heating Fuel in Cortland, OH: 15.9% Heat With Electricity](home-heating-fuel-cortland-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cortland-oh>
+- [Home Heating Fuel in Corydon, IA: 33.8% Heat With Electricity](home-heating-fuel-corydon-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/corydon-ia>
+- [Home Heating Fuel in Coryell County, TX: 71.8% Heat With Electricity](home-heating-fuel-coryell-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coryell-county-tx>
+- [Home Heating Fuel in Cos Cob, CT: 6.6% Heat With Electricity](home-heating-fuel-cos-cob-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cos-cob-ct>
+- [Home Heating Fuel in Coshocton, OH: 22.0% Heat With Electricity](home-heating-fuel-coshocton-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coshocton-oh>
+- [Home Heating Fuel in Costilla County, CO: 12.4% Heat With Electricity](home-heating-fuel-costilla-county-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/costilla-county-co>
+- [Home Heating Fuel in Cotati, CA: 29.3% Heat With Electricity](home-heating-fuel-cotati-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cotati-ca>
+- [Home Heating Fuel in Coto de Caza, CA: 12.7% Heat With Electricity](home-heating-fuel-coto-de-caza-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coto-de-caza-ca>
+- [Home Heating Fuel in Cottleville, MO: 28.2% Heat With Electricity](home-heating-fuel-cottleville-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cottleville-mo>
+- [Home Heating Fuel in Cotton County, OK: 55.6% Heat With Electricity](home-heating-fuel-cotton-county-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cotton-county-ok>
+- [Home Heating Fuel in Cottondale, AL: 59.3% Heat With Electricity](home-heating-fuel-cottondale-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cottondale-al>
+- [Home Heating Fuel in Cottonwood, AZ: 46.1% Heat With Electricity](home-heating-fuel-cottonwood-az-0416410.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cottonwood-az-0416410>
+- [Home Heating Fuel in Cottonwood Shores, TX: 87.0% Heat With Electricity](home-heating-fuel-cottonwood-shores-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cottonwood-shores-tx>
+- [Home Heating Fuel in Cotulla, TX: 79.0% Heat With Electricity](home-heating-fuel-cotulla-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cotulla-tx>
+- [Home Heating Fuel in Coudersport, PA: 10.2% Heat With Electricity](home-heating-fuel-coudersport-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coudersport-pa>
+- [Home Heating Fuel in Council Grove, KS: 18.3% Heat With Electricity](home-heating-fuel-council-grove-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/council-grove-ks>
+- [Home Heating Fuel in Country Club Estates, GA: 80.0% Heat With Electricity](home-heating-fuel-country-club-estates-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/country-club-estates-ga>
+- [Home Heating Fuel in Country Club Hills, IL: 8.9% Heat With Electricity](home-heating-fuel-country-club-hills-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/country-club-hills-il>
+- [Home Heating Fuel in Country Club, MO: 43.6% Heat With Electricity](home-heating-fuel-country-club-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/country-club-mo>
+- [Home Heating Fuel in Country Lake Estates, NJ: 23.9% Heat With Electricity](home-heating-fuel-country-lake-estates-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/country-lake-estates-nj>
+- [Home Heating Fuel in Countryside, IL: 21.1% Heat With Electricity](home-heating-fuel-countryside-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/countryside-il>
+- [Home Heating Fuel in Coushatta, LA: 57.4% Heat With Electricity](home-heating-fuel-coushatta-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coushatta-la>
+- [Home Heating Fuel in Covina, CA: 18.9% Heat With Electricity](home-heating-fuel-covina-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/covina-ca>
+- [Home Heating Fuel in Covington, IN: 27.4% Heat With Electricity](home-heating-fuel-covington-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/covington-in>
+- [Home Heating Fuel in Covington, KY: 37.7% Heat With Electricity](home-heating-fuel-covington-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/covington-ky>
+- [Home Heating Fuel in Covington, OH: 28.1% Heat With Electricity](home-heating-fuel-covington-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/covington-oh>
+- [Home Heating Fuel in Covington, TN: 54.7% Heat With Electricity](home-heating-fuel-covington-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/covington-tn>
+- [Home Heating Fuel in Covington, WA: 36.4% Heat With Electricity](home-heating-fuel-covington-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/covington-wa>
+- [Home Heating Fuel in Cowan, TN: 59.5% Heat With Electricity](home-heating-fuel-cowan-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cowan-tn>
+- [Home Heating Fuel in Coweta County, GA: 51.4% Heat With Electricity](home-heating-fuel-coweta-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coweta-county-ga>
+- [Home Heating Fuel in Cowley County, KS: 26.9% Heat With Electricity](home-heating-fuel-cowley-county-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cowley-county-ks>
+- [Home Heating Fuel in Cowlitz County, WA: 86.1% Heat With Electricity](home-heating-fuel-cowlitz-county-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cowlitz-county-wa>
+- [Home Heating Fuel in Cowpens, SC: 53.1% Heat With Electricity](home-heating-fuel-cowpens-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cowpens-sc>
+- [Home Heating Fuel in Coxsackie, NY: 25.0% Heat With Electricity](home-heating-fuel-coxsackie-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/coxsackie-ny>
+- [Home Heating Fuel in Crab Orchard, WV: 58.1% Heat With Electricity](home-heating-fuel-crab-orchard-wv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crab-orchard-wv>
+- [Home Heating Fuel in Cranbury, NJ: 18.6% Heat With Electricity](home-heating-fuel-cranbury-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cranbury-nj>
+- [Home Heating Fuel in Crandall, TX: 62.2% Heat With Electricity](home-heating-fuel-crandall-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crandall-tx>
+- [Home Heating Fuel in Crane, TX: 74.4% Heat With Electricity](home-heating-fuel-crane-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crane-tx>
+- [Home Heating Fuel in Cranford, NJ: 18.7% Heat With Electricity](home-heating-fuel-cranford-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cranford-nj>
+- [Home Heating Fuel in Cranston, RI: 9.5% Heat With Electricity](home-heating-fuel-cranston-ri.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cranston-ri>
+- [Home Heating Fuel in Craven County, NC: 75.3% Heat With Electricity](home-heating-fuel-craven-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/craven-county-nc>
+- [Home Heating Fuel in Crawford County, AR: 54.7% Heat With Electricity](home-heating-fuel-crawford-county-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crawford-county-ar>
+- [Home Heating Fuel in Crawford County, IL: 27.1% Heat With Electricity](home-heating-fuel-crawford-county-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crawford-county-il>
+- [Home Heating Fuel in Crawford County, OH: 20.2% Heat With Electricity](home-heating-fuel-crawford-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crawford-county-oh>
+- [Home Heating Fuel in Crawfordville, FL: 97.8% Heat With Electricity](home-heating-fuel-crawfordville-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crawfordville-fl>
+- [Home Heating Fuel in Crescent Springs, KY: 61.8% Heat With Electricity](home-heating-fuel-crescent-springs-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crescent-springs-ky>
+- [Home Heating Fuel in Cresco, IA: 8.1% Heat With Electricity](home-heating-fuel-cresco-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cresco-ia>
+- [Home Heating Fuel in Crest, CA: 34.8% Heat With Electricity](home-heating-fuel-crest-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crest-ca>
+- [Home Heating Fuel in Crestline, OH: 30.1% Heat With Electricity](home-heating-fuel-crestline-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crestline-oh>
+- [Home Heating Fuel in Crestview, FL: 80.5% Heat With Electricity](home-heating-fuel-crestview-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crestview-fl>
+- [Home Heating Fuel in Crestwood, IL: 19.3% Heat With Electricity](home-heating-fuel-crestwood-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crestwood-il>
+- [Home Heating Fuel in Crestwood, KY: 43.5% Heat With Electricity](home-heating-fuel-crestwood-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crestwood-ky>
+- [Home Heating Fuel in Creswell, OR: 57.9% Heat With Electricity](home-heating-fuel-creswell-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/creswell-or>
+- [Home Heating Fuel in Creve Coeur, IL: 17.1% Heat With Electricity](home-heating-fuel-creve-coeur-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/creve-coeur-il>
+- [Home Heating Fuel in Creve Coeur, MO: 43.9% Heat With Electricity](home-heating-fuel-creve-coeur-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/creve-coeur-mo>
+- [Home Heating Fuel in Cripple Creek, CO: 40.4% Heat With Electricity](home-heating-fuel-cripple-creek-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cripple-creek-co>
+- [Home Heating Fuel in Crittenden County, AR: 48.1% Heat With Electricity](home-heating-fuel-crittenden-county-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crittenden-county-ar>
+- [Home Heating Fuel in Crittenden County, KY: 39.1% Heat With Electricity](home-heating-fuel-crittenden-county-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crittenden-county-ky>
+- [Home Heating Fuel in Crooks, SD: 13.2% Heat With Electricity](home-heating-fuel-crooks-sd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crooks-sd>
+- [Home Heating Fuel in Crooksville, OH: 28.4% Heat With Electricity](home-heating-fuel-crooksville-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crooksville-oh>
+- [Home Heating Fuel in Crosby, ND: 56.3% Heat With Electricity](home-heating-fuel-crosby-nd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crosby-nd>
+- [Home Heating Fuel in Crosby, TX: 48.6% Heat With Electricity](home-heating-fuel-crosby-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crosby-tx>
+- [Home Heating Fuel in Crosbyton, TX: 40.9% Heat With Electricity](home-heating-fuel-crosbyton-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crosbyton-tx>
+- [Home Heating Fuel in Cross Lanes, WV: 66.8% Heat With Electricity](home-heating-fuel-cross-lanes-wv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cross-lanes-wv>
+- [Home Heating Fuel in Cross Mountain, TX: 59.0% Heat With Electricity](home-heating-fuel-cross-mountain-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cross-mountain-tx>
+- [Home Heating Fuel in Crossett, AR: 41.5% Heat With Electricity](home-heating-fuel-crossett-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crossett-ar>
+- [Home Heating Fuel in Crosslake, MN: 10.5% Heat With Electricity](home-heating-fuel-crosslake-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crosslake-mn>
+- [Home Heating Fuel in Crosspointe, VA: 20.3% Heat With Electricity](home-heating-fuel-crosspointe-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crosspointe-va>
+- [Home Heating Fuel in Crossville, AL: 75.6% Heat With Electricity](home-heating-fuel-crossville-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crossville-al>
+- [Home Heating Fuel in Croswell, MI: 10.2% Heat With Electricity](home-heating-fuel-croswell-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/croswell-mi>
+- [Home Heating Fuel in Crothersville, IN: 59.5% Heat With Electricity](home-heating-fuel-crothersville-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crothersville-in>
+- [Home Heating Fuel in Crow Wing County, MN: 21.1% Heat With Electricity](home-heating-fuel-crow-wing-county-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crow-wing-county-mn>
+- [Home Heating Fuel in Crown Heights, NY: 12.6% Heat With Electricity](home-heating-fuel-crown-heights-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crown-heights-ny>
+- [Home Heating Fuel in Crownpoint, NM: 20.0% Heat With Electricity](home-heating-fuel-crownpoint-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crownpoint-nm>
+- [Home Heating Fuel in Crownsville, MD: 49.4% Heat With Electricity](home-heating-fuel-crownsville-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crownsville-md>
+- [Home Heating Fuel in Crozet, VA: 67.9% Heat With Electricity](home-heating-fuel-crozet-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crozet-va>
+- [Home Heating Fuel in Crugers, NY: 17.2% Heat With Electricity](home-heating-fuel-crugers-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crugers-ny>
+- [Home Heating Fuel in Crystal Lake, FL: 97.2% Heat With Electricity](home-heating-fuel-crystal-lake-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crystal-lake-fl>
+- [Home Heating Fuel in Crystal Lake, IL: 15.6% Heat With Electricity](home-heating-fuel-crystal-lake-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crystal-lake-il>
+- [Home Heating Fuel in Crystal River, FL: 87.9% Heat With Electricity](home-heating-fuel-crystal-river-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/crystal-river-fl>
+- [Home Heating Fuel in Cuba City, WI: 15.5% Heat With Electricity](home-heating-fuel-cuba-city-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cuba-city-wi>
+- [Home Heating Fuel in Cudjoe Key, FL: 82.8% Heat With Electricity](home-heating-fuel-cudjoe-key-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cudjoe-key-fl>
+- [Home Heating Fuel in Cullman, AL: 78.7% Heat With Electricity](home-heating-fuel-cullman-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cullman-al>
+- [Home Heating Fuel in Cullowhee, NC: 94.0% Heat With Electricity](home-heating-fuel-cullowhee-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cullowhee-nc>
+- [Home Heating Fuel in Culpeper County, VA: 48.0% Heat With Electricity](home-heating-fuel-culpeper-county-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/culpeper-county-va>
+- [Home Heating Fuel in Culpeper, VA: 39.0% Heat With Electricity](home-heating-fuel-culpeper-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/culpeper-va>
+- [Home Heating Fuel in Culver, IN: 25.3% Heat With Electricity](home-heating-fuel-culver-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/culver-in>
+- [Home Heating Fuel in Culver, OR: 85.8% Heat With Electricity](home-heating-fuel-culver-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/culver-or>
+- [Home Heating Fuel in Cumberland Head, NY: 21.5% Heat With Electricity](home-heating-fuel-cumberland-head-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cumberland-head-ny>
+- [Home Heating Fuel in Cumberland Hill, RI: 9.1% Heat With Electricity](home-heating-fuel-cumberland-hill-ri.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cumberland-hill-ri>
+- [Home Heating Fuel in Cumberland, IN: 38.1% Heat With Electricity](home-heating-fuel-cumberland-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cumberland-in>
+- [Home Heating Fuel in Cuming County, NE: 28.9% Heat With Electricity](home-heating-fuel-cuming-county-ne.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cuming-county-ne>
+- [Home Heating Fuel in Cumming, GA: 48.9% Heat With Electricity](home-heating-fuel-cumming-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cumming-ga>
+- [Home Heating Fuel in Currituck County, NC: 84.9% Heat With Electricity](home-heating-fuel-currituck-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/currituck-county-nc>
+- [Home Heating Fuel in Custer County, MT: 22.4% Heat With Electricity](home-heating-fuel-custer-county-mt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/custer-county-mt>
+- [Home Heating Fuel in Cut Off, LA: 70.0% Heat With Electricity](home-heating-fuel-cut-off-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cut-off-la>
+- [Home Heating Fuel in Cutchogue, NY: 0.1% Heat With Electricity](home-heating-fuel-cutchogue-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cutchogue-ny>
+- [Home Heating Fuel in Cutler Bay, FL: 88.2% Heat With Electricity](home-heating-fuel-cutler-bay-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cutler-bay-fl>
+- [Home Heating Fuel in Cuyahoga Falls, OH: 16.1% Heat With Electricity](home-heating-fuel-cuyahoga-falls-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cuyahoga-falls-oh>
+- [Home Heating Fuel in Cypress Landing, NC: 73.0% Heat With Electricity](home-heating-fuel-cypress-landing-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/cypress-landing-nc>
+- [Home Heating Fuel in Dade City, FL: 94.7% Heat With Electricity](home-heating-fuel-dade-city-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dade-city-fl>
+- [Home Heating Fuel in Dade City North, FL: 97.4% Heat With Electricity](home-heating-fuel-dade-city-north-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dade-city-north-fl>
+- [Home Heating Fuel in Dagsboro, DE: 64.0% Heat With Electricity](home-heating-fuel-dagsboro-de.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dagsboro-de>
+- [Home Heating Fuel in Dahlgren, VA: 86.3% Heat With Electricity](home-heating-fuel-dahlgren-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dahlgren-va>
+- [Home Heating Fuel in Dakota County, MN: 16.2% Heat With Electricity](home-heating-fuel-dakota-county-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dakota-county-mn>
+- [Home Heating Fuel in Dakota Ridge, CO: 22.8% Heat With Electricity](home-heating-fuel-dakota-ridge-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dakota-ridge-co>
+- [Home Heating Fuel in Dale City, VA: 34.2% Heat With Electricity](home-heating-fuel-dale-city-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dale-city-va>
+- [Home Heating Fuel in Dale County, AL: 87.7% Heat With Electricity](home-heating-fuel-dale-county-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dale-county-al>
+- [Home Heating Fuel in Dale, IN: 32.6% Heat With Electricity](home-heating-fuel-dale-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dale-in>
+- [Home Heating Fuel in Dallam County, TX: 28.1% Heat With Electricity](home-heating-fuel-dallam-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dallam-county-tx>
+- [Home Heating Fuel in Dallas, PA: 28.9% Heat With Electricity](home-heating-fuel-dallas-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dallas-pa>
+- [Home Heating Fuel in Dalton, OH: 15.6% Heat With Electricity](home-heating-fuel-dalton-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dalton-oh>
+- [Home Heating Fuel in Dalton, PA: 14.5% Heat With Electricity](home-heating-fuel-dalton-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dalton-pa>
+- [Home Heating Fuel in Daly City, CA: 32.9% Heat With Electricity](home-heating-fuel-daly-city-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/daly-city-ca>
+- [Home Heating Fuel in Dalzell, SC: 91.6% Heat With Electricity](home-heating-fuel-dalzell-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dalzell-sc>
+- [Home Heating Fuel in Danbury, CT: 30.7% Heat With Electricity](home-heating-fuel-danbury-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/danbury-ct>
+- [Home Heating Fuel in Danbury, TX: 63.3% Heat With Electricity](home-heating-fuel-danbury-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/danbury-tx>
+- [Home Heating Fuel in Dania Beach, FL: 88.9% Heat With Electricity](home-heating-fuel-dania-beach-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dania-beach-fl>
+- [Home Heating Fuel in Daniels, WV: 36.5% Heat With Electricity](home-heating-fuel-daniels-wv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/daniels-wv>
+- [Home Heating Fuel in Danville, CA: 19.1% Heat With Electricity](home-heating-fuel-danville-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/danville-ca>
+- [Home Heating Fuel in Danville, IL: 42.3% Heat With Electricity](home-heating-fuel-danville-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/danville-il>
+- [Home Heating Fuel in Dardenne Prairie, MO: 16.2% Heat With Electricity](home-heating-fuel-dardenne-prairie-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dardenne-prairie-mo>
+- [Home Heating Fuel in Dare County, NC: 93.1% Heat With Electricity](home-heating-fuel-dare-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dare-county-nc>
+- [Home Heating Fuel in Darnestown, MD: 42.4% Heat With Electricity](home-heating-fuel-darnestown-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/darnestown-md>
+- [Home Heating Fuel in Darrington, WA: 72.6% Heat With Electricity](home-heating-fuel-darrington-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/darrington-wa>
+- [Home Heating Fuel in Davenport, FL: 88.2% Heat With Electricity](home-heating-fuel-davenport-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/davenport-fl>
+- [Home Heating Fuel in Davenport, IA: 23.5% Heat With Electricity](home-heating-fuel-davenport-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/davenport-ia>
+- [Home Heating Fuel in Davidson, NC: 40.7% Heat With Electricity](home-heating-fuel-davidson-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/davidson-nc>
+- [Home Heating Fuel in Davie County, NC: 72.5% Heat With Electricity](home-heating-fuel-davie-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/davie-county-nc>
+- [Home Heating Fuel in Daviess County, MO: 27.8% Heat With Electricity](home-heating-fuel-daviess-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/daviess-county-mo>
+- [Home Heating Fuel in Davis County, UT: 11.7% Heat With Electricity](home-heating-fuel-davis-county-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/davis-county-ut>
+- [Home Heating Fuel in Davis Junction, IL: 5.0% Heat With Electricity](home-heating-fuel-davis-junction-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/davis-junction-il>
+- [Home Heating Fuel in Davison, MI: 24.7% Heat With Electricity](home-heating-fuel-davison-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/davison-mi>
+- [Home Heating Fuel in Dawson, GA: 73.1% Heat With Electricity](home-heating-fuel-dawson-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dawson-ga>
+- [Home Heating Fuel in Day Heights, OH: 38.8% Heat With Electricity](home-heating-fuel-day-heights-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/day-heights-oh>
+- [Home Heating Fuel in Dayton, KY: 35.2% Heat With Electricity](home-heating-fuel-dayton-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dayton-ky>
+- [Home Heating Fuel in Dayton, OR: 80.0% Heat With Electricity](home-heating-fuel-dayton-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dayton-or>
+- [Home Heating Fuel in Dayton, TN: 56.4% Heat With Electricity](home-heating-fuel-dayton-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dayton-tn>
+- [Home Heating Fuel in Dayton, VA: 56.5% Heat With Electricity](home-heating-fuel-dayton-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dayton-va>
+- [Home Heating Fuel in De Pere, WI: 19.8% Heat With Electricity](home-heating-fuel-de-pere-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/de-pere-wi>
+- [Home Heating Fuel in De Soto Parish, LA: 66.3% Heat With Electricity](home-heating-fuel-de-soto-parish-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/de-soto-parish-la>
+- [Home Heating Fuel in De Witt, NY: 14.2% Heat With Electricity](home-heating-fuel-de-witt-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/de-witt-ny>
+- [Home Heating Fuel in Deadwood, SD: 24.6% Heat With Electricity](home-heating-fuel-deadwood-sd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/deadwood-sd>
+- [Home Heating Fuel in Dearborn County, IN: 38.6% Heat With Electricity](home-heating-fuel-dearborn-county-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dearborn-county-in>
+- [Home Heating Fuel in Decatur, AR: 53.7% Heat With Electricity](home-heating-fuel-decatur-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/decatur-ar>
+- [Home Heating Fuel in Decatur, IN: 26.1% Heat With Electricity](home-heating-fuel-decatur-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/decatur-in>
+- [Home Heating Fuel in Decatur, MI: 14.3% Heat With Electricity](home-heating-fuel-decatur-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/decatur-mi>
+- [Home Heating Fuel in Dedham, MA: 15.3% Heat With Electricity](home-heating-fuel-dedham-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dedham-ma>
+- [Home Heating Fuel in Deephaven, MN: 13.6% Heat With Electricity](home-heating-fuel-deephaven-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/deephaven-mn>
+- [Home Heating Fuel in Deer Lodge, MT: 28.3% Heat With Electricity](home-heating-fuel-deer-lodge-mt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/deer-lodge-mt>
+- [Home Heating Fuel in Deer Park, IL: 17.7% Heat With Electricity](home-heating-fuel-deer-park-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/deer-park-il>
+- [Home Heating Fuel in Deerfield Beach, FL: 89.9% Heat With Electricity](home-heating-fuel-deerfield-beach-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/deerfield-beach-fl>
+- [Home Heating Fuel in Defiance County, OH: 27.5% Heat With Electricity](home-heating-fuel-defiance-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/defiance-county-oh>
+- [Home Heating Fuel in Del Mar, CA: 39.9% Heat With Electricity](home-heating-fuel-del-mar-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/del-mar-ca>
+- [Home Heating Fuel in Del Rey Oaks, CA: 18.6% Heat With Electricity](home-heating-fuel-del-rey-oaks-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/del-rey-oaks-ca>
+- [Home Heating Fuel in Del Rio, CA: 9.5% Heat With Electricity](home-heating-fuel-del-rio-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/del-rio-ca>
+- [Home Heating Fuel in Delano, CA: 27.5% Heat With Electricity](home-heating-fuel-delano-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/delano-ca>
+- [Home Heating Fuel in Delavan, IL: 18.6% Heat With Electricity](home-heating-fuel-delavan-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/delavan-il>
+- [Home Heating Fuel in Delavan Lake, WI: 6.7% Heat With Electricity](home-heating-fuel-delavan-lake-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/delavan-lake-wi>
+- [Home Heating Fuel in Delavan, WI: 18.2% Heat With Electricity](home-heating-fuel-delavan-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/delavan-wi>
+- [Home Heating Fuel in Delaware City, DE: 24.2% Heat With Electricity](home-heating-fuel-delaware-city-de.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/delaware-city-de>
+- [Home Heating Fuel in Delhi, LA: 43.5% Heat With Electricity](home-heating-fuel-delhi-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/delhi-la>
+- [Home Heating Fuel in Delta, CO: 17.5% Heat With Electricity](home-heating-fuel-delta-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/delta-co>
+- [Home Heating Fuel in Deltana, AK: 0.0% Heat With Electricity](home-heating-fuel-deltana-ak.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/deltana-ak>
+- [Home Heating Fuel in Demarest, NJ: 5.2% Heat With Electricity](home-heating-fuel-demarest-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/demarest-nj>
+- [Home Heating Fuel in Denali Borough, AK: 14.9% Heat With Electricity](home-heating-fuel-denali-borough-ak.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/denali-borough-ak>
+- [Home Heating Fuel in Denison, TX: 48.9% Heat With Electricity](home-heating-fuel-denison-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/denison-tx>
+- [Home Heating Fuel in Denmark, WI: 17.8% Heat With Electricity](home-heating-fuel-denmark-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/denmark-wi>
+- [Home Heating Fuel in Dennis, MA: 8.3% Heat With Electricity](home-heating-fuel-dennis-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dennis-ma>
+- [Home Heating Fuel in Denton, TX: 58.5% Heat With Electricity](home-heating-fuel-denton-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/denton-tx>
+- [Home Heating Fuel in Denver City, TX: 45.3% Heat With Electricity](home-heating-fuel-denver-city-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/denver-city-tx>
+- [Home Heating Fuel in Denver, NC: 96.8% Heat With Electricity](home-heating-fuel-denver-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/denver-nc>
+- [Home Heating Fuel in Denver, PA: 41.0% Heat With Electricity](home-heating-fuel-denver-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/denver-pa>
+- [Home Heating Fuel in Depew, NY: 2.7% Heat With Electricity](home-heating-fuel-depew-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/depew-ny>
+- [Home Heating Fuel in Depoe Bay, OR: 51.4% Heat With Electricity](home-heating-fuel-depoe-bay-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/depoe-bay-or>
+- [Home Heating Fuel in Derby, CO: 22.3% Heat With Electricity](home-heating-fuel-derby-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/derby-co>
+- [Home Heating Fuel in Derby, CT: 11.2% Heat With Electricity](home-heating-fuel-derby-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/derby-ct>
+- [Home Heating Fuel in Dermott, AR: 38.5% Heat With Electricity](home-heating-fuel-dermott-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dermott-ar>
+- [Home Heating Fuel in Des Arc, AR: 60.3% Heat With Electricity](home-heating-fuel-des-arc-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/des-arc-ar>
+- [Home Heating Fuel in Des Moines County, IA: 19.4% Heat With Electricity](home-heating-fuel-des-moines-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/des-moines-county-ia>
+- [Home Heating Fuel in Deschutes County, OR: 47.5% Heat With Electricity](home-heating-fuel-deschutes-county-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/deschutes-county-or>
+- [Home Heating Fuel in Deschutes River Woods, OR: 51.7% Heat With Electricity](home-heating-fuel-deschutes-river-woods-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/deschutes-river-woods-or>
+- [Home Heating Fuel in Desert Aire, WA: 97.7% Heat With Electricity](home-heating-fuel-desert-aire-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/desert-aire-wa>
+- [Home Heating Fuel in Desert Hot Springs, CA: 18.5% Heat With Electricity](home-heating-fuel-desert-hot-springs-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/desert-hot-springs-ca>
+- [Home Heating Fuel in Desloge, MO: 58.4% Heat With Electricity](home-heating-fuel-desloge-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/desloge-mo>
+- [Home Heating Fuel in DeSoto County, MS: 38.2% Heat With Electricity](home-heating-fuel-desoto-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/desoto-county-ms>
+- [Home Heating Fuel in Desoto Lakes, FL: 93.9% Heat With Electricity](home-heating-fuel-desoto-lakes-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/desoto-lakes-fl>
+- [Home Heating Fuel in Detroit Beach, MI: 12.6% Heat With Electricity](home-heating-fuel-detroit-beach-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/detroit-beach-mi>
+- [Home Heating Fuel in Dewey County, SD: 19.9% Heat With Electricity](home-heating-fuel-dewey-county-sd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dewey-county-sd>
+- [Home Heating Fuel in Dewey-Humboldt, AZ: 36.8% Heat With Electricity](home-heating-fuel-dewey-humboldt-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dewey-humboldt-az>
+- [Home Heating Fuel in DeWitt, AR: 56.4% Heat With Electricity](home-heating-fuel-dewitt-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dewitt-ar>
+- [Home Heating Fuel in DeWitt County, TX: 68.0% Heat With Electricity](home-heating-fuel-dewitt-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dewitt-county-tx>
+- [Home Heating Fuel in DeWitt, MI: 13.9% Heat With Electricity](home-heating-fuel-dewitt-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dewitt-mi>
+- [Home Heating Fuel in Diamond Bar, CA: 20.1% Heat With Electricity](home-heating-fuel-diamond-bar-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/diamond-bar-ca>
+- [Home Heating Fuel in Diamond, IL: 14.7% Heat With Electricity](home-heating-fuel-diamond-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/diamond-il>
+- [Home Heating Fuel in Dickinson County, IA: 26.0% Heat With Electricity](home-heating-fuel-dickinson-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dickinson-county-ia>
+- [Home Heating Fuel in Dickson City, PA: 13.9% Heat With Electricity](home-heating-fuel-dickson-city-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dickson-city-pa>
+- [Home Heating Fuel in Dickson County, TN: 48.1% Heat With Electricity](home-heating-fuel-dickson-county-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dickson-county-tn>
+- [Home Heating Fuel in Dickson, TN: 48.4% Heat With Electricity](home-heating-fuel-dickson-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dickson-tn>
+- [Home Heating Fuel in Difficult Run, VA: 34.1% Heat With Electricity](home-heating-fuel-difficult-run-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/difficult-run-va>
+- [Home Heating Fuel in Dillsburg, PA: 44.8% Heat With Electricity](home-heating-fuel-dillsburg-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dillsburg-pa>
+- [Home Heating Fuel in Dilworth, MN: 21.2% Heat With Electricity](home-heating-fuel-dilworth-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dilworth-mn>
+- [Home Heating Fuel in Dimmitt, TX: 36.4% Heat With Electricity](home-heating-fuel-dimmitt-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dimmitt-tx>
+- [Home Heating Fuel in Dinuba, CA: 26.7% Heat With Electricity](home-heating-fuel-dinuba-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dinuba-ca>
+- [Home Heating Fuel in Discovery Harbour, HI: 6.2% Heat With Electricity](home-heating-fuel-discovery-harbour-hi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/discovery-harbour-hi>
+- [Home Heating Fuel in Divide County, ND: 45.8% Heat With Electricity](home-heating-fuel-divide-county-nd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/divide-county-nd>
+- [Home Heating Fuel in Dix Hills, NY: 2.8% Heat With Electricity](home-heating-fuel-dix-hills-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dix-hills-ny>
+- [Home Heating Fuel in Dixie County, FL: 91.6% Heat With Electricity](home-heating-fuel-dixie-county-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dixie-county-fl>
+- [Home Heating Fuel in Dixon, MO: 59.7% Heat With Electricity](home-heating-fuel-dixon-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dixon-mo>
+- [Home Heating Fuel in Dixon, NM: 11.2% Heat With Electricity](home-heating-fuel-dixon-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dixon-nm>
+- [Home Heating Fuel in Dobbs Ferry, NY: 12.7% Heat With Electricity](home-heating-fuel-dobbs-ferry-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dobbs-ferry-ny>
+- [Home Heating Fuel in Dobson, NC: 77.2% Heat With Electricity](home-heating-fuel-dobson-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dobson-nc>
+- [Home Heating Fuel in Doctor Phillips, FL: 90.4% Heat With Electricity](home-heating-fuel-doctor-phillips-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/doctor-phillips-fl>
+- [Home Heating Fuel in Dodge County, GA: 76.1% Heat With Electricity](home-heating-fuel-dodge-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dodge-county-ga>
+- [Home Heating Fuel in Dodge County, MN: 8.3% Heat With Electricity](home-heating-fuel-dodge-county-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dodge-county-mn>
+- [Home Heating Fuel in Dodgeville, WI: 18.1% Heat With Electricity](home-heating-fuel-dodgeville-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dodgeville-wi>
+- [Home Heating Fuel in Dolan Springs, AZ: 78.3% Heat With Electricity](home-heating-fuel-dolan-springs-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dolan-springs-az>
+- [Home Heating Fuel in Dolgeville, NY: 7.3% Heat With Electricity](home-heating-fuel-dolgeville-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dolgeville-ny>
+- [Home Heating Fuel in Donaldsonville, LA: 73.5% Heat With Electricity](home-heating-fuel-donaldsonville-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/donaldsonville-la>
+- [Home Heating Fuel in Doniphan County, KS: 19.8% Heat With Electricity](home-heating-fuel-doniphan-county-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/doniphan-county-ks>
+- [Home Heating Fuel in Donna, TX: 82.0% Heat With Electricity](home-heating-fuel-donna-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/donna-tx>
+- [Home Heating Fuel in Donora, PA: 9.9% Heat With Electricity](home-heating-fuel-donora-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/donora-pa>
+- [Home Heating Fuel in Doral, FL: 89.1% Heat With Electricity](home-heating-fuel-doral-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/doral-fl>
+- [Home Heating Fuel in Dorchester County, SC: 75.5% Heat With Electricity](home-heating-fuel-dorchester-county-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dorchester-county-sc>
+- [Home Heating Fuel in Dothan, AL: 90.9% Heat With Electricity](home-heating-fuel-dothan-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dothan-al>
+- [Home Heating Fuel in Double Oak, TX: 61.3% Heat With Electricity](home-heating-fuel-double-oak-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/double-oak-tx>
+- [Home Heating Fuel in Douglas County, CO: 22.8% Heat With Electricity](home-heating-fuel-douglas-county-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/douglas-county-co>
+- [Home Heating Fuel in Douglas County, MO: 26.1% Heat With Electricity](home-heating-fuel-douglas-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/douglas-county-mo>
+- [Home Heating Fuel in Douglas County, WA: 95.4% Heat With Electricity](home-heating-fuel-douglas-county-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/douglas-county-wa>
+- [Home Heating Fuel in Dousman, WI: 23.5% Heat With Electricity](home-heating-fuel-dousman-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dousman-wi>
+- [Home Heating Fuel in Dover, DE: 36.3% Heat With Electricity](home-heating-fuel-dover-de.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dover-de>
+- [Home Heating Fuel in Dover, FL: 95.5% Heat With Electricity](home-heating-fuel-dover-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dover-fl>
+- [Home Heating Fuel in Dover-Foxcroft, ME: 12.9% Heat With Electricity](home-heating-fuel-dover-foxcroft-me.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dover-foxcroft-me>
+- [Home Heating Fuel in Dover, MA: 10.7% Heat With Electricity](home-heating-fuel-dover-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dover-ma>
+- [Home Heating Fuel in Dover, NJ: 14.0% Heat With Electricity](home-heating-fuel-dover-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dover-nj>
+- [Home Heating Fuel in Downers Grove, IL: 15.1% Heat With Electricity](home-heating-fuel-downers-grove-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/downers-grove-il>
+- [Home Heating Fuel in Downingtown, PA: 38.1% Heat With Electricity](home-heating-fuel-downingtown-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/downingtown-pa>
+- [Home Heating Fuel in Dripping Springs, TX: 69.4% Heat With Electricity](home-heating-fuel-dripping-springs-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dripping-springs-tx>
+- [Home Heating Fuel in DuBois, PA: 9.0% Heat With Electricity](home-heating-fuel-dubois-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dubois-pa>
+- [Home Heating Fuel in Dubuque County, IA: 15.3% Heat With Electricity](home-heating-fuel-dubuque-county-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dubuque-county-ia>
+- [Home Heating Fuel in Duchesne, UT: 14.7% Heat With Electricity](home-heating-fuel-duchesne-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/duchesne-ut>
+- [Home Heating Fuel in Duenweg, MO: 60.1% Heat With Electricity](home-heating-fuel-duenweg-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/duenweg-mo>
+- [Home Heating Fuel in Dulles Town Center, VA: 40.3% Heat With Electricity](home-heating-fuel-dulles-town-center-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dulles-town-center-va>
+- [Home Heating Fuel in Duluth, WA: 89.3% Heat With Electricity](home-heating-fuel-duluth-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/duluth-wa>
+- [Home Heating Fuel in Dumas, AR: 61.4% Heat With Electricity](home-heating-fuel-dumas-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dumas-ar>
+- [Home Heating Fuel in Duncan Falls, OH: 15.5% Heat With Electricity](home-heating-fuel-duncan-falls-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/duncan-falls-oh>
+- [Home Heating Fuel in Dundee, FL: 92.8% Heat With Electricity](home-heating-fuel-dundee-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dundee-fl>
+- [Home Heating Fuel in Dundee, OR: 40.2% Heat With Electricity](home-heating-fuel-dundee-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dundee-or>
+- [Home Heating Fuel in Dunean, SC: 45.9% Heat With Electricity](home-heating-fuel-dunean-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dunean-sc>
+- [Home Heating Fuel in Dunkirk, MD: 59.7% Heat With Electricity](home-heating-fuel-dunkirk-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dunkirk-md>
+- [Home Heating Fuel in Dunlap, TN: 59.3% Heat With Electricity](home-heating-fuel-dunlap-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dunlap-tn>
+- [Home Heating Fuel in Dunn County, WI: 22.1% Heat With Electricity](home-heating-fuel-dunn-county-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dunn-county-wi>
+- [Home Heating Fuel in Dunnellon, FL: 97.4% Heat With Electricity](home-heating-fuel-dunnellon-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dunnellon-fl>
+- [Home Heating Fuel in Duquesne, MO: 60.4% Heat With Electricity](home-heating-fuel-duquesne-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/duquesne-mo>
+- [Home Heating Fuel in Durand, WI: 21.8% Heat With Electricity](home-heating-fuel-durand-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/durand-wi>
+- [Home Heating Fuel in Durant, MS: 36.9% Heat With Electricity](home-heating-fuel-durant-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/durant-ms>
+- [Home Heating Fuel in Duryea, PA: 20.2% Heat With Electricity](home-heating-fuel-duryea-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/duryea-pa>
+- [Home Heating Fuel in Dutchess County, NY: 17.2% Heat With Electricity](home-heating-fuel-dutchess-county-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dutchess-county-ny>
+- [Home Heating Fuel in Duval County, TX: 88.3% Heat With Electricity](home-heating-fuel-duval-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/duval-county-tx>
+- [Home Heating Fuel in Dyer, IN: 8.2% Heat With Electricity](home-heating-fuel-dyer-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dyer-in>
+- [Home Heating Fuel in Dysart, IA: 12.7% Heat With Electricity](home-heating-fuel-dysart-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/dysart-ia>
+- [Home Heating Fuel in Eagan, MN: 16.3% Heat With Electricity](home-heating-fuel-eagan-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eagan-mn>
+- [Home Heating Fuel in Eagle River, WI: 27.6% Heat With Electricity](home-heating-fuel-eagle-river-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eagle-river-wi>
+- [Home Heating Fuel in Earlston, PA: 22.8% Heat With Electricity](home-heating-fuel-earlston-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/earlston-pa>
+- [Home Heating Fuel in Early County, GA: 86.3% Heat With Electricity](home-heating-fuel-early-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/early-county-ga>
+- [Home Heating Fuel in East Alton, IL: 32.5% Heat With Electricity](home-heating-fuel-east-alton-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-alton-il>
+- [Home Heating Fuel in East Baton Rouge Parish, LA: 64.7% Heat With Electricity](home-heating-fuel-east-baton-rouge-parish-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-baton-rouge-parish-la>
+- [Home Heating Fuel in East Berlin, PA: 21.6% Heat With Electricity](home-heating-fuel-east-berlin-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-berlin-pa>
+- [Home Heating Fuel in East Brewton, AL: 88.7% Heat With Electricity](home-heating-fuel-east-brewton-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-brewton-al>
+- [Home Heating Fuel in East Brooklyn, CT: 5.3% Heat With Electricity](home-heating-fuel-east-brooklyn-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-brooklyn-ct>
+- [Home Heating Fuel in East Chicago, IN: 10.6% Heat With Electricity](home-heating-fuel-east-chicago-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-chicago-in>
+- [Home Heating Fuel in East Dennis, MA: 15.6% Heat With Electricity](home-heating-fuel-east-dennis-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-dennis-ma>
+- [Home Heating Fuel in East Douglas, MA: 15.5% Heat With Electricity](home-heating-fuel-east-douglas-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-douglas-ma>
+- [Home Heating Fuel in East Flat Rock, NC: 66.0% Heat With Electricity](home-heating-fuel-east-flat-rock-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-flat-rock-nc>
+- [Home Heating Fuel in East Glenville, NY: 20.9% Heat With Electricity](home-heating-fuel-east-glenville-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-glenville-ny>
+- [Home Heating Fuel in East Hampton, CT: 11.5% Heat With Electricity](home-heating-fuel-east-hampton-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-hampton-ct>
+- [Home Heating Fuel in East Hampton North, NY: 10.6% Heat With Electricity](home-heating-fuel-east-hampton-north-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-hampton-north-ny>
+- [Home Heating Fuel in East Hampton, NY: 11.5% Heat With Electricity](home-heating-fuel-east-hampton-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-hampton-ny>
+- [Home Heating Fuel in East Harwich, MA: 2.5% Heat With Electricity](home-heating-fuel-east-harwich-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-harwich-ma>
+- [Home Heating Fuel in East Helena, MT: 17.8% Heat With Electricity](home-heating-fuel-east-helena-mt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-helena-mt>
+- [Home Heating Fuel in East Hemet, CA: 21.6% Heat With Electricity](home-heating-fuel-east-hemet-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-hemet-ca>
+- [Home Heating Fuel in East Islip, NY: 11.2% Heat With Electricity](home-heating-fuel-east-islip-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-islip-ny>
+- [Home Heating Fuel in East Kapolei, HI: 56.5% Heat With Electricity](home-heating-fuel-east-kapolei-hi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-kapolei-hi>
+- [Home Heating Fuel in East Los Angeles, CA: 31.9% Heat With Electricity](home-heating-fuel-east-los-angeles-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-los-angeles-ca>
+- [Home Heating Fuel in East Massapequa, NY: 6.2% Heat With Electricity](home-heating-fuel-east-massapequa-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-massapequa-ny>
+- [Home Heating Fuel in East Moline, IL: 21.6% Heat With Electricity](home-heating-fuel-east-moline-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-moline-il>
+- [Home Heating Fuel in East Newark, NJ: 16.2% Heat With Electricity](home-heating-fuel-east-newark-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-newark-nj>
+- [Home Heating Fuel in East Pasadena, CA: 17.3% Heat With Electricity](home-heating-fuel-east-pasadena-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-pasadena-ca>
+- [Home Heating Fuel in East Petersburg, PA: 41.7% Heat With Electricity](home-heating-fuel-east-petersburg-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-petersburg-pa>
+- [Home Heating Fuel in East Port Orchard, WA: 49.7% Heat With Electricity](home-heating-fuel-east-port-orchard-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-port-orchard-wa>
+- [Home Heating Fuel in East Prairie, MO: 45.5% Heat With Electricity](home-heating-fuel-east-prairie-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-prairie-mo>
+- [Home Heating Fuel in East Providence, RI: 14.4% Heat With Electricity](home-heating-fuel-east-providence-ri.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-providence-ri>
+- [Home Heating Fuel in East Quincy, CA: 1.8% Heat With Electricity](home-heating-fuel-east-quincy-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-quincy-ca>
+- [Home Heating Fuel in East Richmond Heights, CA: 11.2% Heat With Electricity](home-heating-fuel-east-richmond-heights-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-richmond-heights-ca>
+- [Home Heating Fuel in East Rockingham, NC: 53.7% Heat With Electricity](home-heating-fuel-east-rockingham-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-rockingham-nc>
+- [Home Heating Fuel in East Setauket, NY: 7.2% Heat With Electricity](home-heating-fuel-east-setauket-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-setauket-ny>
+- [Home Heating Fuel in East Syracuse, NY: 27.2% Heat With Electricity](home-heating-fuel-east-syracuse-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-syracuse-ny>
+- [Home Heating Fuel in East Troy, WI: 22.7% Heat With Electricity](home-heating-fuel-east-troy-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-troy-wi>
+- [Home Heating Fuel in East Valley, NV: 17.0% Heat With Electricity](home-heating-fuel-east-valley-nv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-valley-nv>
+- [Home Heating Fuel in East Vineland, NJ: 2.4% Heat With Electricity](home-heating-fuel-east-vineland-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-vineland-nj>
+- [Home Heating Fuel in East Wenatchee, WA: 94.7% Heat With Electricity](home-heating-fuel-east-wenatchee-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-wenatchee-wa>
+- [Home Heating Fuel in East Whittier, CA: 15.8% Heat With Electricity](home-heating-fuel-east-whittier-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/east-whittier-ca>
+- [Home Heating Fuel in Eastern Goleta Valley, CA: 21.3% Heat With Electricity](home-heating-fuel-eastern-goleta-valley-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eastern-goleta-valley-ca>
+- [Home Heating Fuel in Easthampton, MA: 24.1% Heat With Electricity](home-heating-fuel-easthampton-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/easthampton-ma>
+- [Home Heating Fuel in Easton, CA: 27.2% Heat With Electricity](home-heating-fuel-easton-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/easton-ca>
+- [Home Heating Fuel in Easton, MD: 55.1% Heat With Electricity](home-heating-fuel-easton-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/easton-md>
+- [Home Heating Fuel in Eastpoint, FL: 86.1% Heat With Electricity](home-heating-fuel-eastpoint-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eastpoint-fl>
+- [Home Heating Fuel in Eastport, ME: 15.6% Heat With Electricity](home-heating-fuel-eastport-me.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eastport-me>
+- [Home Heating Fuel in Eastport, NY: 14.1% Heat With Electricity](home-heating-fuel-eastport-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eastport-ny>
+- [Home Heating Fuel in Eastvale, CA: 17.5% Heat With Electricity](home-heating-fuel-eastvale-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eastvale-ca>
+- [Home Heating Fuel in Eastwood, LA: 46.5% Heat With Electricity](home-heating-fuel-eastwood-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eastwood-la>
+- [Home Heating Fuel in Eatonville, FL: 98.1% Heat With Electricity](home-heating-fuel-eatonville-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eatonville-fl>
+- [Home Heating Fuel in Eatonville, WA: 88.4% Heat With Electricity](home-heating-fuel-eatonville-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eatonville-wa>
+- [Home Heating Fuel in Eau Claire County, WI: 26.8% Heat With Electricity](home-heating-fuel-eau-claire-county-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eau-claire-county-wi>
+- [Home Heating Fuel in Ecorse, MI: 14.7% Heat With Electricity](home-heating-fuel-ecorse-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ecorse-mi>
+- [Home Heating Fuel in Edgar County, IL: 22.8% Heat With Electricity](home-heating-fuel-edgar-county-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edgar-county-il>
+- [Home Heating Fuel in Edgecombe County, NC: 59.6% Heat With Electricity](home-heating-fuel-edgecombe-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edgecombe-county-nc>
+- [Home Heating Fuel in Edgefield, SC: 77.4% Heat With Electricity](home-heating-fuel-edgefield-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edgefield-sc>
+- [Home Heating Fuel in Edgemont Park, MI: 17.6% Heat With Electricity](home-heating-fuel-edgemont-park-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edgemont-park-mi>
+- [Home Heating Fuel in Edgerton, WI: 29.3% Heat With Electricity](home-heating-fuel-edgerton-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edgerton-wi>
+- [Home Heating Fuel in Edgewater, MD: 56.9% Heat With Electricity](home-heating-fuel-edgewater-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edgewater-md>
+- [Home Heating Fuel in Edgewood, KY: 48.7% Heat With Electricity](home-heating-fuel-edgewood-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edgewood-ky>
+- [Home Heating Fuel in Edgewood, NM: 10.1% Heat With Electricity](home-heating-fuel-edgewood-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edgewood-nm>
+- [Home Heating Fuel in Edgewood, PA: 26.1% Heat With Electricity](home-heating-fuel-edgewood-pa-4222528.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edgewood-pa-4222528>
+- [Home Heating Fuel in Edgeworth, PA: 8.2% Heat With Electricity](home-heating-fuel-edgeworth-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edgeworth-pa>
+- [Home Heating Fuel in Edina, MN: 18.2% Heat With Electricity](home-heating-fuel-edina-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edina-mn>
+- [Home Heating Fuel in Edinburg, IL: 9.2% Heat With Electricity](home-heating-fuel-edinburg-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edinburg-il>
+- [Home Heating Fuel in Edisto, SC: 84.2% Heat With Electricity](home-heating-fuel-edisto-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edisto-sc>
+- [Home Heating Fuel in Edmond, OK: 27.8% Heat With Electricity](home-heating-fuel-edmond-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edmond-ok>
+- [Home Heating Fuel in Edmund, SC: 79.0% Heat With Electricity](home-heating-fuel-edmund-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edmund-sc>
+- [Home Heating Fuel in Edna, TX: 61.8% Heat With Electricity](home-heating-fuel-edna-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edna-tx>
+- [Home Heating Fuel in Edneyville, NC: 75.6% Heat With Electricity](home-heating-fuel-edneyville-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edneyville-nc>
+- [Home Heating Fuel in Edwards County, IL: 28.6% Heat With Electricity](home-heating-fuel-edwards-county-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/edwards-county-il>
+- [Home Heating Fuel in Effingham County, GA: 91.0% Heat With Electricity](home-heating-fuel-effingham-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/effingham-county-ga>
+- [Home Heating Fuel in Efland, NC: 86.1% Heat With Electricity](home-heating-fuel-efland-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/efland-nc>
+- [Home Heating Fuel in Eggertsville, NY: 8.1% Heat With Electricity](home-heating-fuel-eggertsville-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eggertsville-ny>
+- [Home Heating Fuel in Eidson Road, TX: 91.7% Heat With Electricity](home-heating-fuel-eidson-road-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eidson-road-tx>
+- [Home Heating Fuel in Eielson AFB, AK: 58.8% Heat With Electricity](home-heating-fuel-eielson-afb-ak.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eielson-afb-ak>
+- [Home Heating Fuel in El Centro, CA: 70.4% Heat With Electricity](home-heating-fuel-el-centro-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/el-centro-ca>
+- [Home Heating Fuel in El Cerrito, CA: 21.4% Heat With Electricity](home-heating-fuel-el-cerrito-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/el-cerrito-ca>
+- [Home Heating Fuel in El Cerrito, CA: 17.7% Heat With Electricity](home-heating-fuel-el-cerrito-ca-0621810.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/el-cerrito-ca-0621810>
+- [Home Heating Fuel in El Cerro Mission, NM: 22.3% Heat With Electricity](home-heating-fuel-el-cerro-mission-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/el-cerro-mission-nm>
+- [Home Heating Fuel in El Granada, CA: 18.6% Heat With Electricity](home-heating-fuel-el-granada-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/el-granada-ca>
+- [Home Heating Fuel in El Lago, TX: 54.2% Heat With Electricity](home-heating-fuel-el-lago-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/el-lago-tx>
+- [Home Heating Fuel in El Mirage, AZ: 78.1% Heat With Electricity](home-heating-fuel-el-mirage-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/el-mirage-az>
+- [Home Heating Fuel in El Monte, CA: 27.5% Heat With Electricity](home-heating-fuel-el-monte-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/el-monte-ca>
+- [Home Heating Fuel in El Paso de Robles (Paso Robles), CA](home-heating-fuel-el-paso-de-robles-paso-robles-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/el-paso-de-robles-paso-robles-ca>
+- [Home Heating Fuel in El Paso, IL: 12.9% Heat With Electricity](home-heating-fuel-el-paso-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/el-paso-il>
+- [Home Heating Fuel in El Portal, FL: 96.2% Heat With Electricity](home-heating-fuel-el-portal-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/el-portal-fl>
+- [Home Heating Fuel in El Rancho, NM: 11.5% Heat With Electricity](home-heating-fuel-el-rancho-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/el-rancho-nm>
+- [Home Heating Fuel in Elba, AL: 76.7% Heat With Electricity](home-heating-fuel-elba-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elba-al>
+- [Home Heating Fuel in Eldorado, TX: 61.4% Heat With Electricity](home-heating-fuel-eldorado-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eldorado-tx>
+- [Home Heating Fuel in Elephant Butte, NM: 26.2% Heat With Electricity](home-heating-fuel-elephant-butte-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elephant-butte-nm>
+- [Home Heating Fuel in Elgin, OK: 62.5% Heat With Electricity](home-heating-fuel-elgin-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elgin-ok>
+- [Home Heating Fuel in Elgin, SC: 69.1% Heat With Electricity](home-heating-fuel-elgin-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elgin-sc>
+- [Home Heating Fuel in Elgin, TX: 61.9% Heat With Electricity](home-heating-fuel-elgin-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elgin-tx>
+- [Home Heating Fuel in Elizabeth Lake, CA: 8.3% Heat With Electricity](home-heating-fuel-elizabeth-lake-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elizabeth-lake-ca>
+- [Home Heating Fuel in Elizabeth, PA: 13.5% Heat With Electricity](home-heating-fuel-elizabeth-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elizabeth-pa>
+- [Home Heating Fuel in Elizabethtown, KY: 63.6% Heat With Electricity](home-heating-fuel-elizabethtown-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elizabethtown-ky>
+- [Home Heating Fuel in Elizabethtown, NC: 73.9% Heat With Electricity](home-heating-fuel-elizabethtown-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elizabethtown-nc>
+- [Home Heating Fuel in Elizabethville, PA: 31.9% Heat With Electricity](home-heating-fuel-elizabethville-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elizabethville-pa>
+- [Home Heating Fuel in Elk County, PA: 14.2% Heat With Electricity](home-heating-fuel-elk-county-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elk-county-pa>
+- [Home Heating Fuel in Elk Rapids, MI: 16.8% Heat With Electricity](home-heating-fuel-elk-rapids-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elk-rapids-mi>
+- [Home Heating Fuel in Elk Ridge, UT: 17.2% Heat With Electricity](home-heating-fuel-elk-ridge-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elk-ridge-ut>
+- [Home Heating Fuel in Elkhart, IN: 20.5% Heat With Electricity](home-heating-fuel-elkhart-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elkhart-in>
+- [Home Heating Fuel in Elkhart, TX: 54.4% Heat With Electricity](home-heating-fuel-elkhart-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elkhart-tx>
+- [Home Heating Fuel in Elkins Park, PA: 29.0% Heat With Electricity](home-heating-fuel-elkins-park-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elkins-park-pa>
+- [Home Heating Fuel in Elkins, WV: 35.8% Heat With Electricity](home-heating-fuel-elkins-wv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elkins-wv>
+- [Home Heating Fuel in Elkland, PA: 5.7% Heat With Electricity](home-heating-fuel-elkland-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elkland-pa>
+- [Home Heating Fuel in Elkton, KY: 58.9% Heat With Electricity](home-heating-fuel-elkton-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elkton-ky>
+- [Home Heating Fuel in Elkton, VA: 75.7% Heat With Electricity](home-heating-fuel-elkton-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elkton-va>
+- [Home Heating Fuel in Ellenville, NY: 31.9% Heat With Electricity](home-heating-fuel-ellenville-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ellenville-ny>
+- [Home Heating Fuel in Ellicott, CO: 36.7% Heat With Electricity](home-heating-fuel-ellicott-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ellicott-co>
+- [Home Heating Fuel in Ellijay, GA: 54.5% Heat With Electricity](home-heating-fuel-ellijay-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ellijay-ga>
+- [Home Heating Fuel in Ellisburg, NJ: 25.2% Heat With Electricity](home-heating-fuel-ellisburg-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ellisburg-nj>
+- [Home Heating Fuel in Ellsworth County, KS: 17.7% Heat With Electricity](home-heating-fuel-ellsworth-county-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ellsworth-county-ks>
+- [Home Heating Fuel in Elmendorf, TX: 80.3% Heat With Electricity](home-heating-fuel-elmendorf-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elmendorf-tx>
+- [Home Heating Fuel in Elmira, NY: 18.9% Heat With Electricity](home-heating-fuel-elmira-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elmira-ny>
+- [Home Heating Fuel in Elmwood, LA: 84.2% Heat With Electricity](home-heating-fuel-elmwood-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elmwood-la>
+- [Home Heating Fuel in Elmwood Park, IL: 8.6% Heat With Electricity](home-heating-fuel-elmwood-park-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elmwood-park-il>
+- [Home Heating Fuel in Elroy, WI: 7.8% Heat With Electricity](home-heating-fuel-elroy-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elroy-wi>
+- [Home Heating Fuel in Elsa, TX: 95.5% Heat With Electricity](home-heating-fuel-elsa-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elsa-tx>
+- [Home Heating Fuel in Elsberry, MO: 61.7% Heat With Electricity](home-heating-fuel-elsberry-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elsberry-mo>
+- [Home Heating Fuel in Elsmere, DE: 20.4% Heat With Electricity](home-heating-fuel-elsmere-de.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elsmere-de>
+- [Home Heating Fuel in Elwood, IN: 26.3% Heat With Electricity](home-heating-fuel-elwood-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elwood-in>
+- [Home Heating Fuel in Elysburg, PA: 65.4% Heat With Electricity](home-heating-fuel-elysburg-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/elysburg-pa>
+- [Home Heating Fuel in Emerson, GA: 71.1% Heat With Electricity](home-heating-fuel-emerson-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/emerson-ga>
+- [Home Heating Fuel in Emerson, NJ: 8.3% Heat With Electricity](home-heating-fuel-emerson-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/emerson-nj>
+- [Home Heating Fuel in Emeryville, CA: 66.3% Heat With Electricity](home-heating-fuel-emeryville-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/emeryville-ca>
+- [Home Heating Fuel in Emigsville, PA: 10.2% Heat With Electricity](home-heating-fuel-emigsville-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/emigsville-pa>
+- [Home Heating Fuel in Empire, CA: 23.2% Heat With Electricity](home-heating-fuel-empire-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/empire-ca>
+- [Home Heating Fuel in Empire, MN: 16.7% Heat With Electricity](home-heating-fuel-empire-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/empire-mn>
+- [Home Heating Fuel in Emporia city, VA: 79.6% Heat With Electricity](home-heating-fuel-emporia-city-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/emporia-city-va>
+- [Home Heating Fuel in Emporium, PA: 16.8% Heat With Electricity](home-heating-fuel-emporium-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/emporium-pa>
+- [Home Heating Fuel in Emsworth, PA: 14.7% Heat With Electricity](home-heating-fuel-emsworth-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/emsworth-pa>
+- [Home Heating Fuel in England, AR: 46.9% Heat With Electricity](home-heating-fuel-england-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/england-ar>
+- [Home Heating Fuel in Englewood Cliffs, NJ: 7.2% Heat With Electricity](home-heating-fuel-englewood-cliffs-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/englewood-cliffs-nj>
+- [Home Heating Fuel in Englewood, OH: 40.8% Heat With Electricity](home-heating-fuel-englewood-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/englewood-oh>
+- [Home Heating Fuel in Enon, OH: 26.7% Heat With Electricity](home-heating-fuel-enon-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/enon-oh>
+- [Home Heating Fuel in Enosburg Falls, VT: 4.9% Heat With Electricity](home-heating-fuel-enosburg-falls-vt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/enosburg-falls-vt>
+- [Home Heating Fuel in Ensley, FL: 75.8% Heat With Electricity](home-heating-fuel-ensley-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ensley-fl>
+- [Home Heating Fuel in Entiat, WA: 98.9% Heat With Electricity](home-heating-fuel-entiat-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/entiat-wa>
+- [Home Heating Fuel in Enumclaw, WA: 43.6% Heat With Electricity](home-heating-fuel-enumclaw-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/enumclaw-wa>
+- [Home Heating Fuel in Ephraim, UT: 12.3% Heat With Electricity](home-heating-fuel-ephraim-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ephraim-ut>
+- [Home Heating Fuel in Ephrata, PA: 49.4% Heat With Electricity](home-heating-fuel-ephrata-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ephrata-pa>
+- [Home Heating Fuel in Epworth, IA: 12.7% Heat With Electricity](home-heating-fuel-epworth-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/epworth-ia>
+- [Home Heating Fuel in Erath County, TX: 74.8% Heat With Electricity](home-heating-fuel-erath-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/erath-county-tx>
+- [Home Heating Fuel in Erda, UT: 9.9% Heat With Electricity](home-heating-fuel-erda-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/erda-ut>
+- [Home Heating Fuel in Erie, CO: 16.5% Heat With Electricity](home-heating-fuel-erie-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/erie-co>
+- [Home Heating Fuel in Erie County, OH: 25.9% Heat With Electricity](home-heating-fuel-erie-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/erie-county-oh>
+- [Home Heating Fuel in Erwin, NC: 59.3% Heat With Electricity](home-heating-fuel-erwin-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/erwin-nc>
+- [Home Heating Fuel in Erwinville, LA: 70.4% Heat With Electricity](home-heating-fuel-erwinville-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/erwinville-la>
+- [Home Heating Fuel in Escambia County, FL: 77.6% Heat With Electricity](home-heating-fuel-escambia-county-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/escambia-county-fl>
+- [Home Heating Fuel in Escatawpa, MS: 72.0% Heat With Electricity](home-heating-fuel-escatawpa-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/escatawpa-ms>
+- [Home Heating Fuel in Esmeralda County, NV: 15.9% Heat With Electricity](home-heating-fuel-esmeralda-county-nv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/esmeralda-county-nv>
+- [Home Heating Fuel in Española, NM: 11.7% Heat With Electricity](home-heating-fuel-espanola-nm.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/espanola-nm>
+- [Home Heating Fuel in Esparto, CA: 28.7% Heat With Electricity](home-heating-fuel-esparto-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/esparto-ca>
+- [Home Heating Fuel in Essex County, MA: 17.4% Heat With Electricity](home-heating-fuel-essex-county-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/essex-county-ma>
+- [Home Heating Fuel in Essexville, MI: 4.3% Heat With Electricity](home-heating-fuel-essexville-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/essexville-mi>
+- [Home Heating Fuel in Estelle, LA: 59.4% Heat With Electricity](home-heating-fuel-estelle-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/estelle-la>
+- [Home Heating Fuel in Ester, AK: 0.0% Heat With Electricity](home-heating-fuel-ester-ak.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ester-ak>
+- [Home Heating Fuel in Estero, FL: 88.4% Heat With Electricity](home-heating-fuel-estero-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/estero-fl>
+- [Home Heating Fuel in Estherville, IA: 14.1% Heat With Electricity](home-heating-fuel-estherville-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/estherville-ia>
+- [Home Heating Fuel in Estill County, KY: 52.3% Heat With Electricity](home-heating-fuel-estill-county-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/estill-county-ky>
+- [Home Heating Fuel in Estill, SC: 87.8% Heat With Electricity](home-heating-fuel-estill-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/estill-sc>
+- [Home Heating Fuel in Etowah, TN: 55.2% Heat With Electricity](home-heating-fuel-etowah-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/etowah-tn>
+- [Home Heating Fuel in Eucalyptus Hills, CA: 35.7% Heat With Electricity](home-heating-fuel-eucalyptus-hills-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eucalyptus-hills-ca>
+- [Home Heating Fuel in Eudora, KS: 19.1% Heat With Electricity](home-heating-fuel-eudora-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eudora-ks>
+- [Home Heating Fuel in Euless, TX: 71.6% Heat With Electricity](home-heating-fuel-euless-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/euless-tx>
+- [Home Heating Fuel in Eunice, LA: 67.5% Heat With Electricity](home-heating-fuel-eunice-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eunice-la>
+- [Home Heating Fuel in Eureka County, NV: 27.3% Heat With Electricity](home-heating-fuel-eureka-county-nv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eureka-county-nv>
+- [Home Heating Fuel in Eureka Mill, SC: 50.1% Heat With Electricity](home-heating-fuel-eureka-mill-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eureka-mill-sc>
+- [Home Heating Fuel in Eustis, FL: 91.0% Heat With Electricity](home-heating-fuel-eustis-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eustis-fl>
+- [Home Heating Fuel in Evans, CO: 18.2% Heat With Electricity](home-heating-fuel-evans-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/evans-co>
+- [Home Heating Fuel in Evans County, GA: 90.1% Heat With Electricity](home-heating-fuel-evans-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/evans-county-ga>
+- [Home Heating Fuel in Evansdale, IA: 33.2% Heat With Electricity](home-heating-fuel-evansdale-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/evansdale-ia>
+- [Home Heating Fuel in Evansville, WI: 11.7% Heat With Electricity](home-heating-fuel-evansville-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/evansville-wi>
+- [Home Heating Fuel in Evergreen, MT: 30.4% Heat With Electricity](home-heating-fuel-evergreen-mt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/evergreen-mt>
+- [Home Heating Fuel in Everman, TX: 55.8% Heat With Electricity](home-heating-fuel-everman-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/everman-tx>
+- [Home Heating Fuel in Everson, WA: 49.4% Heat With Electricity](home-heating-fuel-everson-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/everson-wa>
+- [Home Heating Fuel in Excelsior, MN: 27.8% Heat With Electricity](home-heating-fuel-excelsior-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/excelsior-mn>
+- [Home Heating Fuel in Exeter, CA: 16.0% Heat With Electricity](home-heating-fuel-exeter-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/exeter-ca>
+- [Home Heating Fuel in Exeter, NH: 21.3% Heat With Electricity](home-heating-fuel-exeter-nh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/exeter-nh>
+- [Home Heating Fuel in Exmore, VA: 76.6% Heat With Electricity](home-heating-fuel-exmore-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/exmore-va>
+- [Home Heating Fuel in Eyota, MN: 21.7% Heat With Electricity](home-heating-fuel-eyota-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/eyota-mn>
+- [Home Heating Fuel in Fair Plain, MI: 23.0% Heat With Electricity](home-heating-fuel-fair-plain-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fair-plain-mi>
+- [Home Heating Fuel in Fairburn, GA: 51.4% Heat With Electricity](home-heating-fuel-fairburn-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairburn-ga>
+- [Home Heating Fuel in Fairchance, PA: 37.8% Heat With Electricity](home-heating-fuel-fairchance-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairchance-pa>
+- [Home Heating Fuel in Fairfax, IA: 18.1% Heat With Electricity](home-heating-fuel-fairfax-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairfax-ia>
+- [Home Heating Fuel in Fairfax, OH: 21.4% Heat With Electricity](home-heating-fuel-fairfax-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairfax-oh>
+- [Home Heating Fuel in Fairfield Bay, AR: 71.7% Heat With Electricity](home-heating-fuel-fairfield-bay-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairfield-bay-ar>
+- [Home Heating Fuel in Fairfield, CA: 33.6% Heat With Electricity](home-heating-fuel-fairfield-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairfield-ca>
+- [Home Heating Fuel in Fairfield County, OH: 29.2% Heat With Electricity](home-heating-fuel-fairfield-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairfield-county-oh>
+- [Home Heating Fuel in Fairfield Harbour, NC: 86.5% Heat With Electricity](home-heating-fuel-fairfield-harbour-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairfield-harbour-nc>
+- [Home Heating Fuel in Fairfield, ME: 6.9% Heat With Electricity](home-heating-fuel-fairfield-me.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairfield-me>
+- [Home Heating Fuel in Fairfield, TX: 76.5% Heat With Electricity](home-heating-fuel-fairfield-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairfield-tx>
+- [Home Heating Fuel in Fairland, OK: 39.7% Heat With Electricity](home-heating-fuel-fairland-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairland-ok>
+- [Home Heating Fuel in Fairlawn, OH: 14.6% Heat With Electricity](home-heating-fuel-fairlawn-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairlawn-oh>
+- [Home Heating Fuel in Fairlawn, VA: 48.0% Heat With Electricity](home-heating-fuel-fairlawn-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairlawn-va>
+- [Home Heating Fuel in Fairlea, WV: 66.9% Heat With Electricity](home-heating-fuel-fairlea-wv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairlea-wv>
+- [Home Heating Fuel in Fairmont, IL: 9.5% Heat With Electricity](home-heating-fuel-fairmont-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairmont-il>
+- [Home Heating Fuel in Fairmont, NC: 81.1% Heat With Electricity](home-heating-fuel-fairmont-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairmont-nc>
+- [Home Heating Fuel in Fairmount, CO: 12.1% Heat With Electricity](home-heating-fuel-fairmount-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairmount-co>
+- [Home Heating Fuel in Fairmount Heights, MD: 45.8% Heat With Electricity](home-heating-fuel-fairmount-heights-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairmount-heights-md>
+- [Home Heating Fuel in Fairplay, GA: 60.0% Heat With Electricity](home-heating-fuel-fairplay-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairplay-ga>
+- [Home Heating Fuel in Fairport, NY: 30.0% Heat With Electricity](home-heating-fuel-fairport-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairport-ny>
+- [Home Heating Fuel in Fairview-Ferndale, PA: 25.2% Heat With Electricity](home-heating-fuel-fairview-ferndale-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairview-ferndale-pa>
+- [Home Heating Fuel in Fairview, GA: 77.2% Heat With Electricity](home-heating-fuel-fairview-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairview-ga>
+- [Home Heating Fuel in Fairview Heights, IL: 38.6% Heat With Electricity](home-heating-fuel-fairview-heights-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairview-heights-il>
+- [Home Heating Fuel in Fairview, NC: 67.6% Heat With Electricity](home-heating-fuel-fairview-nc-3722500.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairview-nc-3722500>
+- [Home Heating Fuel in Fairview, NJ: 16.6% Heat With Electricity](home-heating-fuel-fairview-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairview-nj>
+- [Home Heating Fuel in Fairview, NJ: 1.2% Heat With Electricity](home-heating-fuel-fairview-nj-3422740.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairview-nj-3422740>
+- [Home Heating Fuel in Fairview, OK: 23.1% Heat With Electricity](home-heating-fuel-fairview-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairview-ok>
+- [Home Heating Fuel in Fairview Park, OH: 16.2% Heat With Electricity](home-heating-fuel-fairview-park-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairview-park-oh>
+- [Home Heating Fuel in Fairview, TX: 43.2% Heat With Electricity](home-heating-fuel-fairview-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairview-tx>
+- [Home Heating Fuel in Fairwood CDP (King County), WA](home-heating-fuel-fairwood-cdp-king-county-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairwood-cdp-king-county-wa>
+- [Home Heating Fuel in Fairwood CDP (Spokane County), WA](home-heating-fuel-fairwood-cdp-spokane-county-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairwood-cdp-spokane-county-wa>
+- [Home Heating Fuel in Fairwood, MD: 21.4% Heat With Electricity](home-heating-fuel-fairwood-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fairwood-md>
+- [Home Heating Fuel in Falkville, AL: 70.5% Heat With Electricity](home-heating-fuel-falkville-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/falkville-al>
+- [Home Heating Fuel in Fallbrook, CA: 30.9% Heat With Electricity](home-heating-fuel-fallbrook-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fallbrook-ca>
+- [Home Heating Fuel in Falling Waters, WV: 92.7% Heat With Electricity](home-heating-fuel-falling-waters-wv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/falling-waters-wv>
+- [Home Heating Fuel in Fanwood, NJ: 10.8% Heat With Electricity](home-heating-fuel-fanwood-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fanwood-nj>
+- [Home Heating Fuel in Faribault, MN: 22.0% Heat With Electricity](home-heating-fuel-faribault-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/faribault-mn>
+- [Home Heating Fuel in Farmington, MS: 69.3% Heat With Electricity](home-heating-fuel-farmington-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/farmington-ms>
+- [Home Heating Fuel in Farrell, PA: 6.4% Heat With Electricity](home-heating-fuel-farrell-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/farrell-pa>
+- [Home Heating Fuel in Faulkner County, AR: 65.8% Heat With Electricity](home-heating-fuel-faulkner-county-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/faulkner-county-ar>
+- [Home Heating Fuel in Fayette County, IN: 25.7% Heat With Electricity](home-heating-fuel-fayette-county-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fayette-county-in>
+- [Home Heating Fuel in Fayette County, OH: 41.2% Heat With Electricity](home-heating-fuel-fayette-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fayette-county-oh>
+- [Home Heating Fuel in Fayette County, PA: 21.3% Heat With Electricity](home-heating-fuel-fayette-county-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fayette-county-pa>
+- [Home Heating Fuel in Fayette County, TN: 37.9% Heat With Electricity](home-heating-fuel-fayette-county-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fayette-county-tn>
+- [Home Heating Fuel in Fayette, MO: 18.0% Heat With Electricity](home-heating-fuel-fayette-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fayette-mo>
+- [Home Heating Fuel in Fearrington Village, NC: 38.4% Heat With Electricity](home-heating-fuel-fearrington-village-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fearrington-village-nc>
+- [Home Heating Fuel in Federalsburg, MD: 69.8% Heat With Electricity](home-heating-fuel-federalsburg-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/federalsburg-md>
+- [Home Heating Fuel in Fellsmere, FL: 86.1% Heat With Electricity](home-heating-fuel-fellsmere-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fellsmere-fl>
+- [Home Heating Fuel in Felton, CA: 16.5% Heat With Electricity](home-heating-fuel-felton-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/felton-ca>
+- [Home Heating Fuel in Felton, DE: 57.3% Heat With Electricity](home-heating-fuel-felton-de.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/felton-de>
+- [Home Heating Fuel in Fennimore, WI: 16.6% Heat With Electricity](home-heating-fuel-fennimore-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fennimore-wi>
+- [Home Heating Fuel in Fennville, MI: 10.0% Heat With Electricity](home-heating-fuel-fennville-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fennville-mi>
+- [Home Heating Fuel in Fern Prairie, WA: 76.2% Heat With Electricity](home-heating-fuel-fern-prairie-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fern-prairie-wa>
+- [Home Heating Fuel in Ferndale, MD: 47.0% Heat With Electricity](home-heating-fuel-ferndale-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ferndale-md>
+- [Home Heating Fuel in Ferriday, LA: 34.5% Heat With Electricity](home-heating-fuel-ferriday-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ferriday-la>
+- [Home Heating Fuel in Festus, MO: 48.6% Heat With Electricity](home-heating-fuel-festus-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/festus-mo>
+- [Home Heating Fuel in Fife, WA: 71.4% Heat With Electricity](home-heating-fuel-fife-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fife-wa>
+- [Home Heating Fuel in Fillmore, CA: 22.0% Heat With Electricity](home-heating-fuel-fillmore-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fillmore-ca>
+- [Home Heating Fuel in Fillmore, UT: 8.7% Heat With Electricity](home-heating-fuel-fillmore-ut.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fillmore-ut>
+- [Home Heating Fuel in Finderne, NJ: 25.0% Heat With Electricity](home-heating-fuel-finderne-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/finderne-nj>
+- [Home Heating Fuel in Firthcliffe, NY: 16.5% Heat With Electricity](home-heating-fuel-firthcliffe-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/firthcliffe-ny>
+- [Home Heating Fuel in Fishers, IN: 36.6% Heat With Electricity](home-heating-fuel-fishers-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fishers-in>
+- [Home Heating Fuel in Fishersville, VA: 58.3% Heat With Electricity](home-heating-fuel-fishersville-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fishersville-va>
+- [Home Heating Fuel in Five Points, OH: 37.3% Heat With Electricity](home-heating-fuel-five-points-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/five-points-oh>
+- [Home Heating Fuel in Flagler Beach, FL: 95.6% Heat With Electricity](home-heating-fuel-flagler-beach-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/flagler-beach-fl>
+- [Home Heating Fuel in Flat Rock, MI: 14.6% Heat With Electricity](home-heating-fuel-flat-rock-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/flat-rock-mi>
+- [Home Heating Fuel in Fleming County, KY: 66.6% Heat With Electricity](home-heating-fuel-fleming-county-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fleming-county-ky>
+- [Home Heating Fuel in Fletcher, NC: 42.8% Heat With Electricity](home-heating-fuel-fletcher-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fletcher-nc>
+- [Home Heating Fuel in Flint, MI: 11.9% Heat With Electricity](home-heating-fuel-flint-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/flint-mi>
+- [Home Heating Fuel in Flippin, AR: 42.1% Heat With Electricity](home-heating-fuel-flippin-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/flippin-ar>
+- [Home Heating Fuel in Flora, IL: 31.1% Heat With Electricity](home-heating-fuel-flora-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/flora-il>
+- [Home Heating Fuel in Flora, MS: 63.5% Heat With Electricity](home-heating-fuel-flora-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/flora-ms>
+- [Home Heating Fuel in Floral City, FL: 97.6% Heat With Electricity](home-heating-fuel-floral-city-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/floral-city-fl>
+- [Home Heating Fuel in Floral Park, NY: 2.8% Heat With Electricity](home-heating-fuel-floral-park-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/floral-park-ny>
+- [Home Heating Fuel in Florala, AL: 71.6% Heat With Electricity](home-heating-fuel-florala-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/florala-al>
+- [Home Heating Fuel in Florence, AL: 68.5% Heat With Electricity](home-heating-fuel-florence-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/florence-al>
+- [Home Heating Fuel in Florence, CO: 13.0% Heat With Electricity](home-heating-fuel-florence-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/florence-co>
+- [Home Heating Fuel in Florence, SC: 79.0% Heat With Electricity](home-heating-fuel-florence-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/florence-sc>
+- [Home Heating Fuel in Floresville, TX: 71.0% Heat With Electricity](home-heating-fuel-floresville-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/floresville-tx>
+- [Home Heating Fuel in Florida Ridge, FL: 94.8% Heat With Electricity](home-heating-fuel-florida-ridge-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/florida-ridge-fl>
+- [Home Heating Fuel in Flower Hill, NY: 5.2% Heat With Electricity](home-heating-fuel-flower-hill-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/flower-hill-ny>
+- [Home Heating Fuel in Flower Mound, TX: 30.6% Heat With Electricity](home-heating-fuel-flower-mound-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/flower-mound-tx>
+- [Home Heating Fuel in Flowery Branch, GA: 38.4% Heat With Electricity](home-heating-fuel-flowery-branch-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/flowery-branch-ga>
+- [Home Heating Fuel in Floyd County, GA: 55.1% Heat With Electricity](home-heating-fuel-floyd-county-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/floyd-county-ga>
+- [Home Heating Fuel in Floyd County, KY: 62.8% Heat With Electricity](home-heating-fuel-floyd-county-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/floyd-county-ky>
+- [Home Heating Fuel in Flushing, MI: 10.8% Heat With Electricity](home-heating-fuel-flushing-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/flushing-mi>
+- [Home Heating Fuel in Fobes Hill, WA: 73.5% Heat With Electricity](home-heating-fuel-fobes-hill-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fobes-hill-wa>
+- [Home Heating Fuel in Foley, AL: 90.9% Heat With Electricity](home-heating-fuel-foley-al.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/foley-al>
+- [Home Heating Fuel in Foley, MN: 20.2% Heat With Electricity](home-heating-fuel-foley-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/foley-mn>
+- [Home Heating Fuel in Foothill Farms, CA: 44.4% Heat With Electricity](home-heating-fuel-foothill-farms-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/foothill-farms-ca>
+- [Home Heating Fuel in Ford County, KS: 19.3% Heat With Electricity](home-heating-fuel-ford-county-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/ford-county-ks>
+- [Home Heating Fuel in Forest City, IA: 13.0% Heat With Electricity](home-heating-fuel-forest-city-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/forest-city-ia>
+- [Home Heating Fuel in Forest Heights, TX: 78.4% Heat With Electricity](home-heating-fuel-forest-heights-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/forest-heights-tx>
+- [Home Heating Fuel in Forest Hills, PA: 11.4% Heat With Electricity](home-heating-fuel-forest-hills-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/forest-hills-pa>
+- [Home Heating Fuel in Forest Hills, TN: 29.0% Heat With Electricity](home-heating-fuel-forest-hills-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/forest-hills-tn>
+- [Home Heating Fuel in Forest Lake, IL: 14.3% Heat With Electricity](home-heating-fuel-forest-lake-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/forest-lake-il>
+- [Home Heating Fuel in Forest, MS: 58.3% Heat With Electricity](home-heating-fuel-forest-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/forest-ms>
+- [Home Heating Fuel in Forest Oaks, NC: 37.5% Heat With Electricity](home-heating-fuel-forest-oaks-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/forest-oaks-nc>
+- [Home Heating Fuel in Forestbrook, SC: 70.7% Heat With Electricity](home-heating-fuel-forestbrook-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/forestbrook-sc>
+- [Home Heating Fuel in Forestville, CA: 20.5% Heat With Electricity](home-heating-fuel-forestville-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/forestville-ca>
+- [Home Heating Fuel in Forney, TX: 53.5% Heat With Electricity](home-heating-fuel-forney-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/forney-tx>
+- [Home Heating Fuel in Forsyth, MT: 28.7% Heat With Electricity](home-heating-fuel-forsyth-mt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/forsyth-mt>
+- [Home Heating Fuel in Fort Belvoir, VA: 54.6% Heat With Electricity](home-heating-fuel-fort-belvoir-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fort-belvoir-va>
+- [Home Heating Fuel in Fort Bliss, TX: 58.0% Heat With Electricity](home-heating-fuel-fort-bliss-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fort-bliss-tx>
+- [Home Heating Fuel in Fort Bragg, CA: 36.3% Heat With Electricity](home-heating-fuel-fort-bragg-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fort-bragg-ca>
+- [Home Heating Fuel in Fort Campbell North, KY: 83.4% Heat With Electricity](home-heating-fuel-fort-campbell-north-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fort-campbell-north-ky>
+- [Home Heating Fuel in Fort Defiance, AZ: 21.2% Heat With Electricity](home-heating-fuel-fort-defiance-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fort-defiance-az>
+- [Home Heating Fuel in Fort Dix, NJ: 65.0% Heat With Electricity](home-heating-fuel-fort-dix-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fort-dix-nj>
+- [Home Heating Fuel in Fort Dodge, IA: 26.0% Heat With Electricity](home-heating-fuel-fort-dodge-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fort-dodge-ia>
+- [Home Heating Fuel in Fort Knox, KY: 62.8% Heat With Electricity](home-heating-fuel-fort-knox-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fort-knox-ky>
+- [Home Heating Fuel in Fort Madison, IA: 22.7% Heat With Electricity](home-heating-fuel-fort-madison-ia.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fort-madison-ia>
+- [Home Heating Fuel in Fort Mill, SC: 34.7% Heat With Electricity](home-heating-fuel-fort-mill-sc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fort-mill-sc>
+- [Home Heating Fuel in Fort Myers Beach, FL: 94.2% Heat With Electricity](home-heating-fuel-fort-myers-beach-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fort-myers-beach-fl>
+- [Home Heating Fuel in Fort Oglethorpe, GA: 86.6% Heat With Electricity](home-heating-fuel-fort-oglethorpe-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fort-oglethorpe-ga>
+- [Home Heating Fuel in Fort Salonga, NY: 3.3% Heat With Electricity](home-heating-fuel-fort-salonga-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fort-salonga-ny>
+- [Home Heating Fuel in Fort Washington, PA: 19.9% Heat With Electricity](home-heating-fuel-fort-washington-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fort-washington-pa>
+- [Home Heating Fuel in Fortuna, CA: 23.8% Heat With Electricity](home-heating-fuel-fortuna-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fortuna-ca>
+- [Home Heating Fuel in Fortville, IN: 50.3% Heat With Electricity](home-heating-fuel-fortville-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fortville-in>
+- [Home Heating Fuel in Fostoria, OH: 20.3% Heat With Electricity](home-heating-fuel-fostoria-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fostoria-oh>
+- [Home Heating Fuel in Four Corners, OR: 49.8% Heat With Electricity](home-heating-fuel-four-corners-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/four-corners-or>
+- [Home Heating Fuel in Four Corners, TX: 44.8% Heat With Electricity](home-heating-fuel-four-corners-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/four-corners-tx>
+- [Home Heating Fuel in Four Oaks, NC: 93.8% Heat With Electricity](home-heating-fuel-four-oaks-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/four-oaks-nc>
+- [Home Heating Fuel in Fox Lake, IL: 21.3% Heat With Electricity](home-heating-fuel-fox-lake-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fox-lake-il>
+- [Home Heating Fuel in Fox Lake, WI: 33.8% Heat With Electricity](home-heating-fuel-fox-lake-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fox-lake-wi>
+- [Home Heating Fuel in Foxfire, NC: 95.4% Heat With Electricity](home-heating-fuel-foxfire-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/foxfire-nc>
+- [Home Heating Fuel in Francisville, KY: 29.1% Heat With Electricity](home-heating-fuel-francisville-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/francisville-ky>
+- [Home Heating Fuel in Frankenmuth, MI: 18.9% Heat With Electricity](home-heating-fuel-frankenmuth-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/frankenmuth-mi>
+- [Home Heating Fuel in Franklin city, VA: 85.1% Heat With Electricity](home-heating-fuel-franklin-city-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/franklin-city-va>
+- [Home Heating Fuel in Franklin County, IL: 49.1% Heat With Electricity](home-heating-fuel-franklin-county-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/franklin-county-il>
+- [Home Heating Fuel in Franklin County, ME: 10.7% Heat With Electricity](home-heating-fuel-franklin-county-me.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/franklin-county-me>
+- [Home Heating Fuel in Franklin County, MO: 67.6% Heat With Electricity](home-heating-fuel-franklin-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/franklin-county-mo>
+- [Home Heating Fuel in Franklin County, MS: 70.1% Heat With Electricity](home-heating-fuel-franklin-county-ms.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/franklin-county-ms>
+- [Home Heating Fuel in Franklin County, VT: 5.9% Heat With Electricity](home-heating-fuel-franklin-county-vt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/franklin-county-vt>
+- [Home Heating Fuel in Franklin, KY: 46.8% Heat With Electricity](home-heating-fuel-franklin-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/franklin-ky>
+- [Home Heating Fuel in Franklin, LA: 44.8% Heat With Electricity](home-heating-fuel-franklin-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/franklin-la>
+- [Home Heating Fuel in Franklin, NC: 76.3% Heat With Electricity](home-heating-fuel-franklin-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/franklin-nc>
+- [Home Heating Fuel in Franklin Park, IL: 11.9% Heat With Electricity](home-heating-fuel-franklin-park-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/franklin-park-il>
+- [Home Heating Fuel in Franklin Park, NJ: 18.5% Heat With Electricity](home-heating-fuel-franklin-park-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/franklin-park-nj>
+- [Home Heating Fuel in Franklin, TN: 48.8% Heat With Electricity](home-heating-fuel-franklin-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/franklin-tn>
+- [Home Heating Fuel in Franklinton, NC: 59.1% Heat With Electricity](home-heating-fuel-franklinton-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/franklinton-nc>
+- [Home Heating Fuel in Frederick, OK: 25.2% Heat With Electricity](home-heating-fuel-frederick-ok.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/frederick-ok>
+- [Home Heating Fuel in Fredericksburg, VA: 55.5% Heat With Electricity](home-heating-fuel-fredericksburg-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fredericksburg-va>
+- [Home Heating Fuel in Fredonia, KS: 21.9% Heat With Electricity](home-heating-fuel-fredonia-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fredonia-ks>
+- [Home Heating Fuel in Freeborn County, MN: 13.0% Heat With Electricity](home-heating-fuel-freeborn-county-mn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/freeborn-county-mn>
+- [Home Heating Fuel in Freeburg, IL: 31.2% Heat With Electricity](home-heating-fuel-freeburg-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/freeburg-il>
+- [Home Heating Fuel in Freemansburg, PA: 25.6% Heat With Electricity](home-heating-fuel-freemansburg-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/freemansburg-pa>
+- [Home Heating Fuel in Freeport, FL: 91.4% Heat With Electricity](home-heating-fuel-freeport-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/freeport-fl>
+- [Home Heating Fuel in Freeport, IL: 18.0% Heat With Electricity](home-heating-fuel-freeport-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/freeport-il>
+- [Home Heating Fuel in Freeport, ME: 18.8% Heat With Electricity](home-heating-fuel-freeport-me.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/freeport-me>
+- [Home Heating Fuel in Freeport, NY: 11.4% Heat With Electricity](home-heating-fuel-freeport-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/freeport-ny>
+- [Home Heating Fuel in Freeport, PA: 10.2% Heat With Electricity](home-heating-fuel-freeport-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/freeport-pa>
+- [Home Heating Fuel in Fremont County, ID: 30.1% Heat With Electricity](home-heating-fuel-fremont-county-id.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fremont-county-id>
+- [Home Heating Fuel in Fremont County, WY: 18.3% Heat With Electricity](home-heating-fuel-fremont-county-wy.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fremont-county-wy>
+- [Home Heating Fuel in Fremont, NE: 35.4% Heat With Electricity](home-heating-fuel-fremont-ne.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fremont-ne>
+- [Home Heating Fuel in French Lick, IN: 38.8% Heat With Electricity](home-heating-fuel-french-lick-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/french-lick-in>
+- [Home Heating Fuel in Fresno, CA: 39.6% Heat With Electricity](home-heating-fuel-fresno-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fresno-ca>
+- [Home Heating Fuel in Fresno County, CA: 35.8% Heat With Electricity](home-heating-fuel-fresno-county-ca.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fresno-county-ca>
+- [Home Heating Fuel in Fresno, TX: 45.3% Heat With Electricity](home-heating-fuel-fresno-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fresno-tx>
+- [Home Heating Fuel in Friedens, PA: 11.1% Heat With Electricity](home-heating-fuel-friedens-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/friedens-pa>
+- [Home Heating Fuel in Frio County, TX: 78.8% Heat With Electricity](home-heating-fuel-frio-county-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/frio-county-tx>
+- [Home Heating Fuel in Friona, TX: 23.7% Heat With Electricity](home-heating-fuel-friona-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/friona-tx>
+- [Home Heating Fuel in Frisco, CO: 46.0% Heat With Electricity](home-heating-fuel-frisco-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/frisco-co>
+- [Home Heating Fuel in Fritch, TX: 20.1% Heat With Electricity](home-heating-fuel-fritch-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fritch-tx>
+- [Home Heating Fuel in Front Royal, VA: 68.1% Heat With Electricity](home-heating-fuel-front-royal-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/front-royal-va>
+- [Home Heating Fuel in Frontenac, MO: 10.8% Heat With Electricity](home-heating-fuel-frontenac-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/frontenac-mo>
+- [Home Heating Fuel in Fruit Hill, OH: 33.6% Heat With Electricity](home-heating-fuel-fruit-hill-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fruit-hill-oh>
+- [Home Heating Fuel in Fruita, CO: 15.9% Heat With Electricity](home-heating-fuel-fruita-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fruita-co>
+- [Home Heating Fuel in Fruitland, MD: 44.9% Heat With Electricity](home-heating-fuel-fruitland-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fruitland-md>
+- [Home Heating Fuel in Fruitland Park, FL: 81.9% Heat With Electricity](home-heating-fuel-fruitland-park-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fruitland-park-fl>
+- [Home Heating Fuel in Fryeburg, ME: 12.1% Heat With Electricity](home-heating-fuel-fryeburg-me.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fryeburg-me>
+- [Home Heating Fuel in Fuller Heights, FL: 96.2% Heat With Electricity](home-heating-fuel-fuller-heights-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fuller-heights-fl>
+- [Home Heating Fuel in Fulton County, IL: 20.1% Heat With Electricity](home-heating-fuel-fulton-county-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fulton-county-il>
+- [Home Heating Fuel in Fulton, IL: 13.7% Heat With Electricity](home-heating-fuel-fulton-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fulton-il>
+- [Home Heating Fuel in Fulton, KY: 52.2% Heat With Electricity](home-heating-fuel-fulton-ky.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fulton-ky>
+- [Home Heating Fuel in Fulton, MD: 25.7% Heat With Electricity](home-heating-fuel-fulton-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fulton-md>
+- [Home Heating Fuel in Fulton, MO: 49.4% Heat With Electricity](home-heating-fuel-fulton-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/fulton-mo>
+- [Home Heating Fuel in Furnas County, NE: 27.1% Heat With Electricity](home-heating-fuel-furnas-county-ne.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/furnas-county-ne>
+- [Home Heating Fuel in Gainesville, VA: 19.0% Heat With Electricity](home-heating-fuel-gainesville-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gainesville-va>
+- [Home Heating Fuel in Galax, VA: 72.4% Heat With Electricity](home-heating-fuel-galax-va.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/galax-va>
+- [Home Heating Fuel in Galena, KS: 37.9% Heat With Electricity](home-heating-fuel-galena-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/galena-ks>
+- [Home Heating Fuel in Galena Park, TX: 62.9% Heat With Electricity](home-heating-fuel-galena-park-tx.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/galena-park-tx>
+- [Home Heating Fuel in Galesburg, IL: 25.7% Heat With Electricity](home-heating-fuel-galesburg-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/galesburg-il>
+- [Home Heating Fuel in Galesville, WI: 37.1% Heat With Electricity](home-heating-fuel-galesville-wi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/galesville-wi>
+- [Home Heating Fuel in Galion, OH: 18.5% Heat With Electricity](home-heating-fuel-galion-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/galion-oh>
+- [Home Heating Fuel in Gallatin County, MT: 31.1% Heat With Electricity](home-heating-fuel-gallatin-county-mt.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gallatin-county-mt>
+- [Home Heating Fuel in Gallatin, MO: 31.0% Heat With Electricity](home-heating-fuel-gallatin-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gallatin-mo>
+- [Home Heating Fuel in Gallia County, OH: 49.5% Heat With Electricity](home-heating-fuel-gallia-county-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gallia-county-oh>
+- [Home Heating Fuel in Gallipolis, OH: 34.8% Heat With Electricity](home-heating-fuel-gallipolis-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gallipolis-oh>
+- [Home Heating Fuel in Galveston, IN: 37.0% Heat With Electricity](home-heating-fuel-galveston-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/galveston-in>
+- [Home Heating Fuel in Gambrills, MD: 46.1% Heat With Electricity](home-heating-fuel-gambrills-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gambrills-md>
+- [Home Heating Fuel in Gamewell, NC: 81.1% Heat With Electricity](home-heating-fuel-gamewell-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gamewell-nc>
+- [Home Heating Fuel in Garden City, ID: 36.0% Heat With Electricity](home-heating-fuel-garden-city-id.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/garden-city-id>
+- [Home Heating Fuel in Garden City South, NY: 1.4% Heat With Electricity](home-heating-fuel-garden-city-south-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/garden-city-south-ny>
+- [Home Heating Fuel in Garden County, NE: 42.3% Heat With Electricity](home-heating-fuel-garden-county-ne.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/garden-county-ne>
+- [Home Heating Fuel in Garden View, PA: 37.1% Heat With Electricity](home-heating-fuel-garden-view-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/garden-view-pa>
+- [Home Heating Fuel in Gardere, LA: 84.7% Heat With Electricity](home-heating-fuel-gardere-la.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gardere-la>
+- [Home Heating Fuel in Gardiner, ME: 11.5% Heat With Electricity](home-heating-fuel-gardiner-me.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gardiner-me>
+- [Home Heating Fuel in Gardner, IL: 27.5% Heat With Electricity](home-heating-fuel-gardner-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gardner-il>
+- [Home Heating Fuel in Gardner, MA: 19.3% Heat With Electricity](home-heating-fuel-gardner-ma.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gardner-ma>
+- [Home Heating Fuel in Garland County, AR: 65.8% Heat With Electricity](home-heating-fuel-garland-county-ar.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/garland-county-ar>
+- [Home Heating Fuel in Garnett, KS: 23.5% Heat With Electricity](home-heating-fuel-garnett-ks.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/garnett-ks>
+- [Home Heating Fuel in Garrett County, MD: 25.8% Heat With Electricity](home-heating-fuel-garrett-county-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/garrett-county-md>
+- [Home Heating Fuel in Garrett, IN: 26.6% Heat With Electricity](home-heating-fuel-garrett-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/garrett-in>
+- [Home Heating Fuel in Garrett, WA: 41.4% Heat With Electricity](home-heating-fuel-garrett-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/garrett-wa>
+- [Home Heating Fuel in Garrettsville, OH: 18.2% Heat With Electricity](home-heating-fuel-garrettsville-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/garrettsville-oh>
+- [Home Heating Fuel in Garrison, MD: 56.8% Heat With Electricity](home-heating-fuel-garrison-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/garrison-md>
+- [Home Heating Fuel in Garrison, ND: 20.4% Heat With Electricity](home-heating-fuel-garrison-nd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/garrison-nd>
+- [Home Heating Fuel in Gary, IN: 11.7% Heat With Electricity](home-heating-fuel-gary-in.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gary-in>
+- [Home Heating Fuel in Gasconade County, MO: 45.1% Heat With Electricity](home-heating-fuel-gasconade-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gasconade-county-mo>
+- [Home Heating Fuel in Gaston County, NC: 57.3% Heat With Electricity](home-heating-fuel-gaston-county-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gaston-county-nc>
+- [Home Heating Fuel in Gatlinburg, TN: 77.8% Heat With Electricity](home-heating-fuel-gatlinburg-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gatlinburg-tn>
+- [Home Heating Fuel in Gearhart, OR: 12.3% Heat With Electricity](home-heating-fuel-gearhart-or.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gearhart-or>
+- [Home Heating Fuel in Geistown, PA: 14.1% Heat With Electricity](home-heating-fuel-geistown-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/geistown-pa>
+- [Home Heating Fuel in Genesee, CO: 19.0% Heat With Electricity](home-heating-fuel-genesee-co.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/genesee-co>
+- [Home Heating Fuel in Genesee County, MI: 13.2% Heat With Electricity](home-heating-fuel-genesee-county-mi.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/genesee-county-mi>
+- [Home Heating Fuel in Genesee County, NY: 13.4% Heat With Electricity](home-heating-fuel-genesee-county-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/genesee-county-ny>
+- [Home Heating Fuel in Geneseo, NY: 39.6% Heat With Electricity](home-heating-fuel-geneseo-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/geneseo-ny>
+- [Home Heating Fuel in Geneva, FL: 97.6% Heat With Electricity](home-heating-fuel-geneva-fl.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/geneva-fl>
+- [Home Heating Fuel in Genoa, NV: 2.4% Heat With Electricity](home-heating-fuel-genoa-nv.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/genoa-nv>
+- [Home Heating Fuel in Gentry County, MO: 28.4% Heat With Electricity](home-heating-fuel-gentry-county-mo.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gentry-county-mo>
+- [Home Heating Fuel in Georgetown CDP (Luzerne County), PA](home-heating-fuel-georgetown-cdp-luzerne-county-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/georgetown-cdp-luzerne-county-pa>
+- [Home Heating Fuel in Georgetown, CT: 13.4% Heat With Electricity](home-heating-fuel-georgetown-ct.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/georgetown-ct>
+- [Home Heating Fuel in Georgetown, GA: 76.7% Heat With Electricity](home-heating-fuel-georgetown-ga.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/georgetown-ga>
+- [Home Heating Fuel in Georgetown, OH: 60.2% Heat With Electricity](home-heating-fuel-georgetown-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/georgetown-oh>
+- [Home Heating Fuel in Germantown Hills, IL: 18.9% Heat With Electricity](home-heating-fuel-germantown-hills-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/germantown-hills-il>
+- [Home Heating Fuel in Germantown, MD: 56.2% Heat With Electricity](home-heating-fuel-germantown-md.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/germantown-md>
+- [Home Heating Fuel in Germantown, NY: 13.7% Heat With Electricity](home-heating-fuel-germantown-ny.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/germantown-ny>
+- [Home Heating Fuel in Germantown, OH: 21.8% Heat With Electricity](home-heating-fuel-germantown-oh.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/germantown-oh>
+- [Home Heating Fuel in Germantown, TN: 33.0% Heat With Electricity](home-heating-fuel-germantown-tn.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/germantown-tn>
+- [Home Heating Fuel in Gettysburg, PA: 25.2% Heat With Electricity](home-heating-fuel-gettysburg-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gettysburg-pa>
+- [Home Heating Fuel in Gettysburg, SD: 22.8% Heat With Electricity](home-heating-fuel-gettysburg-sd.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gettysburg-sd>
+- [Home Heating Fuel in Gibbon, NE: 39.1% Heat With Electricity](home-heating-fuel-gibbon-ne.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gibbon-ne>
+- [Home Heating Fuel in Gibbsboro, NJ: 5.0% Heat With Electricity](home-heating-fuel-gibbsboro-nj.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gibbsboro-nj>
+- [Home Heating Fuel in Gibsonville, NC: 39.3% Heat With Electricity](home-heating-fuel-gibsonville-nc.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gibsonville-nc>
+- [Home Heating Fuel in Gig Harbor, WA: 52.9% Heat With Electricity](home-heating-fuel-gig-harbor-wa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gig-harbor-wa>
+- [Home Heating Fuel in Gilbert, AZ: 54.5% Heat With Electricity](home-heating-fuel-gilbert-az.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gilbert-az>
+- [Home Heating Fuel in Gilberts, IL: 4.7% Heat With Electricity](home-heating-fuel-gilberts-il.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gilberts-il>
+- [Home Heating Fuel in Gilbertsville, PA: 29.1% Heat With Electricity](home-heating-fuel-gilbertsville-pa.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/gilbertsville-pa>
