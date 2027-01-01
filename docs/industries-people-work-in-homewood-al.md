@@ -1,0 +1,114 @@
+---
+title: "Industries People Work In in Homewood, AL: 31.9% In Education and Health"
+description: "In Homewood, AL, 31.9% of workers are in education, health care or social assistance. That is 8.4 percentage points above the U.S. share (23.5%). It a"
+---
+
+# Industries People Work In in Homewood, AL: 31.9% In Education and Health
+
+In Homewood, AL, 31.9% of workers are in education, health care or social assistance. That is 8.4 percentage points above the U.S. share (23.5%). It also…
+
+## Industries People Work In in Homewood, AL
+
+In Homewood, AL, 31.9% of workers are in education, health care or social assistance. That is 8.4 percentage points above the U.S. share (23.5%).
+
+It also stands out on “Finance and real estate”: 10.8%, against 6.7% nationwide.
+
+Homewood has the 23rd highest share of 285 Alabama cities and towns.
+
+## How it compares
+
+Homewood 31.9% Jefferson County 25.8% Alabama 22.7% United States 23.5%
+
+## The full picture in Homewood
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 0.1% Construction 3.8% Manufacturing 5.1% Wholesale 2.5% Retail 7.9% Transportation and utilities 3.0% Information 1.5% Finance and real estate 10.8% Professional and administrative 15.4% Education and health care 31.9% Arts, food and lodging 10.0% Other services 5.9% Public administration 2.1% Group Workers Share Alabama U.S.
+
+Farming, forestry and mining 14 0.1% 1.3% 1.6%
+
+Construction 539 3.8% 7.0% 6.9%
+
+Manufacturing 734 5.1% 14.1% 9.9%
+
+Wholesale 362 2.5% 2.1% 2.2%
+
+Retail 1,133 7.9% 11.6% 10.8%
+
+Transportation and utilities 435 3.0% 5.9% 5.9%
+
+Information 218 1.5% 1.2% 1.9%
+
+Finance and real estate 1,541 10.8% 5.7% 6.7%
+
+Professional and administrative 2,199 15.4% 10.1% 12.6%
+
+Education and health care 4,574 31.9% 22.7% 23.5%
+
+Arts, food and lodging 1,427 10.0% 8.1% 8.7%
+
+Other services 842 5.9% 4.8% 4.7%
+
+Public administration 300 2.1% 5.6% 4.7%
+
+## Where Homewood falls among Alabama cities and towns
+
+Each bar counts Alabama cities and towns. The purple bar is where Homewood falls. The ends group the lowest and highest 1%.
+
+## Homewood's statistical twins
+
+We compared Homewood with 319 other Alabama cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Hoover.
+
+City or town Residents Share of workers in education and health care
+
+Homewood 27,829 31.9%
+
+Hoover 92,642 27.6%
+
+Brook Highland 8,146 31.8%
+
+Vestavia Hills 38,616 27.5%
+
+Auburn 80,594 36.7%
+
+Irondale 13,464 33.9%
+
+## What else is unusual about Homewood
+
+Measure Homewood Against U.S. cities and towns
+
+Share of adults with a bachelor's degree 70.9% higher than about 97%
+
+Median age 29.0 years lower than about 95%
+
+## Highest and lowest in Jefferson County
+
+City or town Share of workers in education and health care
+
+Kimberly 35.3%
+
+Brighton 34.0%
+
+Irondale 33.9%
+
+Sylvan Springs 32.5%
+
+McCalla 32.1%
+
+Leeds 18.1%
+
+Concord 17.5%
+
+Hueytown 17.3%
+
+Lipscomb 13.0%
+
+Tarrant 11.7%
+
+32 cities and towns in Jefferson County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/homewood-al](https://www.aptologia.com/us/studies/industries-people-work-in/homewood-al)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
