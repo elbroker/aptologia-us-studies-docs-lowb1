@@ -44001,3 +44001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Employment and Unemployment in Tracyton, WA: 2.1% Unemployed](employment-status-tracyton-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/tracyton-wa>
 - [Employment and Unemployment in Trafalgar, IN: 4.3% Unemployed](employment-status-trafalgar-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/trafalgar-in>
 - [Employment and Unemployment in Trappe, MD: 9.0% Unemployed](employment-status-trappe-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/trappe-md>
+- [Employment and Unemployment in Travis County, TX: 4.6% Unemployed](employment-status-travis-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/travis-county-tx>
+- [Employment and Unemployment in Treasure County, MT: 1.0% Unemployed](employment-status-treasure-county-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/treasure-county-mt>
+- [Employment and Unemployment in Treasure Island, FL: 4.3% Unemployed](employment-status-treasure-island-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/treasure-island-fl>
+- [Employment and Unemployment in Treasure Lake, PA: 7.9% Unemployed](employment-status-treasure-lake-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/treasure-lake-pa>
+- [Employment and Unemployment in Trego County, KS: 1.0% Unemployed](employment-status-trego-county-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/trego-county-ks>
+- [Employment and Unemployment in Trempealeau County, WI: 2.3% Unemployed](employment-status-trempealeau-county-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/trempealeau-county-wi>
+- [Employment and Unemployment in Trent Woods, NC: 3.1% Unemployed](employment-status-trent-woods-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/trent-woods-nc>
+- [Employment and Unemployment in Trenton, GA: 6.2% Unemployed](employment-status-trenton-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/trenton-ga>
+- [Employment and Unemployment in Trenton, NJ: 10.1% Unemployed](employment-status-trenton-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/trenton-nj>
+- [Employment and Unemployment in Trenton, TX: 1.3% Unemployed](employment-status-trenton-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/trenton-tx>
+- [Employment and Unemployment in Tres Pinos, CA: 5.1% Unemployed](employment-status-tres-pinos-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/tres-pinos-ca>
+- [Employment and Unemployment in Tresckow, PA: 11.1% Unemployed](employment-status-tresckow-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/tresckow-pa>
+- [Employment and Unemployment in Trevorton, PA: 5.5% Unemployed](employment-status-trevorton-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/trevorton-pa>
+- [Employment and Unemployment in Trevose, PA: 8.2% Unemployed](employment-status-trevose-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/trevose-pa>
+- [Employment and Unemployment in Triadelphia, WV: 5.4% Unemployed](employment-status-triadelphia-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/triadelphia-wv>
+- [Employment and Unemployment in Tribes Hill, NY: 0.0% Unemployed](employment-status-tribes-hill-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/tribes-hill-ny>
+- [Employment and Unemployment in Trinidad, TX: 1.7% Unemployed](employment-status-trinidad-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/trinidad-tx>
+- [Employment and Unemployment in Trinity County, TX: 6.5% Unemployed](employment-status-trinity-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/trinity-county-tx>
+- [Employment and Unemployment in Trinity, NC: 3.2% Unemployed](employment-status-trinity-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/trinity-nc>
+- [Employment and Unemployment in Trinity, TX: 5.5% Unemployed](employment-status-trinity-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/trinity-tx>
+- [Employment and Unemployment in Tripoli, IA: 3.1% Unemployed](employment-status-tripoli-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/tripoli-ia>
+- [Employment and Unemployment in Trooper, PA: 3.6% Unemployed](employment-status-trooper-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/trooper-pa>
+- [Employment and Unemployment in Troup County, GA: 5.3% Unemployed](employment-status-troup-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/troup-county-ga>
+- [Employment and Unemployment in Troup, TX: 11.5% Unemployed](employment-status-troup-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/troup-tx>
+- [Employment and Unemployment in Trousdale County, TN: 0.6% Unemployed](employment-status-trousdale-county-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/trousdale-county-tn>
+- [Employment and Unemployment in Troy, AL: 2.7% Unemployed](employment-status-troy-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/troy-al>
+- [Employment and Unemployment in Troy, MI: 4.4% Unemployed](employment-status-troy-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/troy-mi>
+- [Employment and Unemployment in Trumann, AR: 4.6% Unemployed](employment-status-trumann-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/trumann-ar>
+- [Employment and Unemployment in Trumansburg, NY: 5.1% Unemployed](employment-status-trumansburg-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/trumansburg-ny>
+- [Employment and Unemployment in Trumbauersville, PA: 0.8% Unemployed](employment-status-trumbauersville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/trumbauersville-pa>
+- [Employment and Unemployment in Trumbull Center, CT: 7.7% Unemployed](employment-status-trumbull-center-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/trumbull-center-ct>
+- [Employment and Unemployment in Tryon, NC: 2.5% Unemployed](employment-status-tryon-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/tryon-nc>
+- [Employment and Unemployment in Tualatin, OR: 4.4% Unemployed](employment-status-tualatin-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/tualatin-or>
+- [Employment and Unemployment in Tuckahoe, NY: 2.2% Unemployed](employment-status-tuckahoe-ny-3675583.md) — source: <https://www.aptologia.com/us/studies/employment-status/tuckahoe-ny-3675583>
+- [Employment and Unemployment in Tukwila, WA: 6.4% Unemployed](employment-status-tukwila-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/tukwila-wa>
+- [Employment and Unemployment in Tulare County, CA: 9.3% Unemployed](employment-status-tulare-county-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/tulare-county-ca>
+- [Employment and Unemployment in Tulelake, CA: 6.2% Unemployed](employment-status-tulelake-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/tulelake-ca>
+- [Employment and Unemployment in Tulia, TX: 4.2% Unemployed](employment-status-tulia-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/tulia-tx>
+- [Employment and Unemployment in Tullahoma, TN: 3.2% Unemployed](employment-status-tullahoma-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/tullahoma-tn>
+- [Employment and Unemployment in Tullytown, PA: 4.7% Unemployed](employment-status-tullytown-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/tullytown-pa>
+- [Employment and Unemployment in Tulsa, OK: 6.1% Unemployed](employment-status-tulsa-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/tulsa-ok>
+- [Employment and Unemployment in Tumalo, OR: 10.8% Unemployed](employment-status-tumalo-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/tumalo-or>
+- [Employment and Unemployment in Tumwater, WA: 5.3% Unemployed](employment-status-tumwater-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/tumwater-wa>
+- [Employment and Unemployment in Tunica, MS: 3.7% Unemployed](employment-status-tunica-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/tunica-ms>
+- [Employment and Unemployment in Tunica Resorts, MS: 12.0% Unemployed](employment-status-tunica-resorts-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/tunica-resorts-ms>
+- [Employment and Unemployment in Tuolumne City, CA: 0.0% Unemployed](employment-status-tuolumne-city-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/tuolumne-city-ca>
+- [Employment and Unemployment in Turbeville, SC: 5.6% Unemployed](employment-status-turbeville-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/turbeville-sc>
+- [Employment and Unemployment in Turbotville, PA: 10.4% Unemployed](employment-status-turbotville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/turbotville-pa>
+- [Employment and Unemployment in Turin, GA: 0.3% Unemployed](employment-status-turin-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/turin-ga>
+- [Employment and Unemployment in Turlock, CA: 8.4% Unemployed](employment-status-turlock-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/turlock-ca>
+- [Employment and Unemployment in Turtle Lake, WI: 2.0% Unemployed](employment-status-turtle-lake-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/turtle-lake-wi>
+- [Employment and Unemployment in Tuscarawas County, OH: 4.5% Unemployed](employment-status-tuscarawas-county-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/tuscarawas-county-oh>
+- [Employment and Unemployment in Tuscola, IL: 1.1% Unemployed](employment-status-tuscola-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/tuscola-il>
+- [Employment and Unemployment in Tuscumbia, AL: 1.7% Unemployed](employment-status-tuscumbia-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/tuscumbia-al>
+- [Employment and Unemployment in Tuxedo, NY: 2.9% Unemployed](employment-status-tuxedo-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/tuxedo-ny>
+- [Employment and Unemployment in Twain Harte, CA: 0.0% Unemployed](employment-status-twain-harte-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/twain-harte-ca>
+- [Employment and Unemployment in Twentynine Palms, CA: 3.9% Unemployed](employment-status-twentynine-palms-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/twentynine-palms-ca>
+- [Employment and Unemployment in Twiggs County, GA: 3.8% Unemployed](employment-status-twiggs-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/twiggs-county-ga>
+- [Employment and Unemployment in Twin Grove, IL: 0.0% Unemployed](employment-status-twin-grove-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/twin-grove-il>
+- [Employment and Unemployment in Twin Lakes, NM: 17.8% Unemployed](employment-status-twin-lakes-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/twin-lakes-nm>
+- [Employment and Unemployment in Two Harbors, MN: 0.3% Unemployed](employment-status-two-harbors-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/two-harbors-mn>
+- [Employment and Unemployment in Tybee Island, GA: 1.2% Unemployed](employment-status-tybee-island-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/tybee-island-ga>
+- [Employment and Unemployment in Tyler County, TX: 7.1% Unemployed](employment-status-tyler-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/tyler-county-tx>
+- [Employment and Unemployment in Tysons, VA: 4.5% Unemployed](employment-status-tysons-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/tysons-va>
+- [Employment and Unemployment in Udall, KS: 1.7% Unemployed](employment-status-udall-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/udall-ks>
+- [Employment and Unemployment in Ulysses, KS: 0.9% Unemployed](employment-status-ulysses-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/ulysses-ks>
+- [Employment and Unemployment in Umapine, OR: 0.0% Unemployed](employment-status-umapine-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/umapine-or>
+- [Employment and Unemployment in Umatilla County, OR: 5.0% Unemployed](employment-status-umatilla-county-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/umatilla-county-or>
+- [Employment and Unemployment in Unadilla, NY: 4.8% Unemployed](employment-status-unadilla-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/unadilla-ny>
+- [Employment and Unemployment in Union Bridge, MD: 2.5% Unemployed](employment-status-union-bridge-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-bridge-md>
+- [Employment and Unemployment in Union City, CA: 5.3% Unemployed](employment-status-union-city-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-city-ca>
+- [Employment and Unemployment in Union City, IN: 7.1% Unemployed](employment-status-union-city-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-city-in>
+- [Employment and Unemployment in Union City, NJ: 9.4% Unemployed](employment-status-union-city-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-city-nj>
+- [Employment and Unemployment in Union City, OH: 13.7% Unemployed](employment-status-union-city-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-city-oh>
+- [Employment and Unemployment in Union City, PA: 7.5% Unemployed](employment-status-union-city-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-city-pa>
+- [Employment and Unemployment in Union County, KY: 2.7% Unemployed](employment-status-union-county-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-county-ky>
+- [Employment and Unemployment in Union County, MS: 4.4% Unemployed](employment-status-union-county-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-county-ms>
+- [Employment and Unemployment in Union County, NJ: 6.5% Unemployed](employment-status-union-county-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-county-nj>
+- [Employment and Unemployment in Union County, NM: 6.2% Unemployed](employment-status-union-county-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-county-nm>
+- [Employment and Unemployment in Union County, OH: 2.6% Unemployed](employment-status-union-county-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-county-oh>
+- [Employment and Unemployment in Union Hill-Novelty Hill, WA: 5.8% Unemployed](employment-status-union-hill-novelty-hill-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-hill-novelty-hill-wa>
+- [Employment and Unemployment in Union, IL: 4.7% Unemployed](employment-status-union-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-il>
+- [Employment and Unemployment in Union, KY: 1.5% Unemployed](employment-status-union-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-ky>
+- [Employment and Unemployment in Union, MS: 8.3% Unemployed](employment-status-union-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-ms>
+- [Employment and Unemployment in Union Park, FL: 3.4% Unemployed](employment-status-union-park-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-park-fl>
+- [Employment and Unemployment in Union, SC: 11.4% Unemployed](employment-status-union-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-sc>
+- [Employment and Unemployment in Union Springs, NY: 4.1% Unemployed](employment-status-union-springs-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-springs-ny>
+- [Employment and Unemployment in Union Valley, TX: 0.0% Unemployed](employment-status-union-valley-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/union-valley-tx>
+- [Employment and Unemployment in Uniontown, PA: 9.2% Unemployed](employment-status-uniontown-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/uniontown-pa>
+- [Employment and Unemployment in Unionville, GA: 10.5% Unemployed](employment-status-unionville-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/unionville-ga>
+- [Employment and Unemployment in Unionville, MO: 2.7% Unemployed](employment-status-unionville-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/unionville-mo>
+- [Employment and Unemployment in Unionville, NC: 4.1% Unemployed](employment-status-unionville-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/unionville-nc>
+- [Employment and Unemployment in University CDP (Hillsborough County), FL](employment-status-university-cdp-hillsborough-county-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/university-cdp-hillsborough-county-fl>
+- [Employment and Unemployment in University CDP (Orange County), FL](employment-status-university-cdp-orange-county-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/university-cdp-orange-county-fl>
+- [Employment and Unemployment in University, MS: 2.7% Unemployed](employment-status-university-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/university-ms>
+- [Employment and Unemployment in University of California-Davis, CA](employment-status-university-of-california-davis-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/university-of-california-davis-ca>
+- [Employment and Unemployment in University of California-Santa Barbara, CA](employment-status-university-of-california-santa-barbara-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/university-of-california-santa-barbara-ca>
+- [Employment and Unemployment in University of Pittsburgh Bradford, PA](employment-status-university-of-pittsburgh-bradford-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/university-of-pittsburgh-bradford-pa>
+- [Employment and Unemployment in University of Pittsburgh Johnstown, PA](employment-status-university-of-pittsburgh-johnstown-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/university-of-pittsburgh-johnstown-pa>
+- [Employment and Unemployment in University of Virginia, VA: 10.9% Unemployed](employment-status-university-of-virginia-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/university-of-virginia-va>
+- [Employment and Unemployment in Upper Bear Creek, CO: 9.8% Unemployed](employment-status-upper-bear-creek-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/upper-bear-creek-co>
+- [Employment and Unemployment in Upper Grand Lagoon, FL: 2.6% Unemployed](employment-status-upper-grand-lagoon-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/upper-grand-lagoon-fl>
+- [Employment and Unemployment in Upper Greenwood Lake, NJ: 1.5% Unemployed](employment-status-upper-greenwood-lake-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/upper-greenwood-lake-nj>
+- [Employment and Unemployment in Upper Saddle River, NJ: 7.3% Unemployed](employment-status-upper-saddle-river-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/upper-saddle-river-nj>
+- [Employment and Unemployment in Upper Witter Gulch, CO: 0.0% Unemployed](employment-status-upper-witter-gulch-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/upper-witter-gulch-co>
+- [Employment and Unemployment in Upshur County, WV: 5.7% Unemployed](employment-status-upshur-county-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/upshur-county-wv>
+- [Employment and Unemployment in Upson County, GA: 3.9% Unemployed](employment-status-upson-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/upson-county-ga>
+- [Employment and Unemployment in Urbana, IL: 4.7% Unemployed](employment-status-urbana-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/urbana-il>
+- [Employment and Unemployment in Urbana, MD: 3.7% Unemployed](employment-status-urbana-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/urbana-md>
+- [Employment and Unemployment in Ursa, IL: 6.8% Unemployed](employment-status-ursa-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/ursa-il>
+- [Employment and Unemployment in Utah County, UT: 3.8% Unemployed](employment-status-utah-county-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/utah-county-ut>
+- [Employment and Unemployment in Utica, IN: 2.7% Unemployed](employment-status-utica-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/utica-in>
+- [Employment and Unemployment in Utica, NY: 8.2% Unemployed](employment-status-utica-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/utica-ny>
+- [Employment and Unemployment in Utica, SC: 12.2% Unemployed](employment-status-utica-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/utica-sc>
+- [Employment and Unemployment in Vadnais Heights, MN: 4.5% Unemployed](employment-status-vadnais-heights-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/vadnais-heights-mn>
+- [Employment and Unemployment in Vado, NM: 8.2% Unemployed](employment-status-vado-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/vado-nm>
+- [Employment and Unemployment in Vail, AZ: 1.6% Unemployed](employment-status-vail-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/vail-az>
+- [Employment and Unemployment in Val Verde, CA: 5.4% Unemployed](employment-status-val-verde-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/val-verde-ca>
+- [Employment and Unemployment in Valdese, NC: 5.8% Unemployed](employment-status-valdese-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/valdese-nc>
+- [Employment and Unemployment in Valdez, AK: 10.1% Unemployed](employment-status-valdez-ak.md) — source: <https://www.aptologia.com/us/studies/employment-status/valdez-ak>
+- [Employment and Unemployment in Valencia CDP (Valencia County), NM](employment-status-valencia-cdp-valencia-county-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/valencia-cdp-valencia-county-nm>
+- [Employment and Unemployment in Valinda, CA: 4.1% Unemployed](employment-status-valinda-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/valinda-ca>
+- [Employment and Unemployment in Valley, AL: 3.5% Unemployed](employment-status-valley-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/valley-al>
+- [Employment and Unemployment in Valley Bend, WV: 4.1% Unemployed](employment-status-valley-bend-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/valley-bend-wv>
+- [Employment and Unemployment in Valley Cottage, NY: 8.5% Unemployed](employment-status-valley-cottage-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/valley-cottage-ny>
+- [Employment and Unemployment in Valley County, MT: 3.0% Unemployed](employment-status-valley-county-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/valley-county-mt>
+- [Employment and Unemployment in Valley County, NE: 0.2% Unemployed](employment-status-valley-county-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/valley-county-ne>
+- [Employment and Unemployment in Valley Head, AL: 1.3% Unemployed](employment-status-valley-head-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/valley-head-al>
+- [Employment and Unemployment in Valley Springs, SD: 4.2% Unemployed](employment-status-valley-springs-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/valley-springs-sd>
+- [Employment and Unemployment in Valley View, OH: 8.9% Unemployed](employment-status-valley-view-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/valley-view-oh>
+- [Employment and Unemployment in Valparaiso, FL: 4.4% Unemployed](employment-status-valparaiso-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/valparaiso-fl>
+- [Employment and Unemployment in Van Buren, AR: 5.1% Unemployed](employment-status-van-buren-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/van-buren-ar>
+- [Employment and Unemployment in Van Buren County, TN: 2.3% Unemployed](employment-status-van-buren-county-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/van-buren-county-tn>
+- [Employment and Unemployment in Van Buren, IN: 7.7% Unemployed](employment-status-van-buren-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/van-buren-in>
+- [Employment and Unemployment in Van Horn, TX: 1.4% Unemployed](employment-status-van-horn-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/van-horn-tx>
+- [Employment and Unemployment in Van Wert County, OH: 3.4% Unemployed](employment-status-van-wert-county-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/van-wert-county-oh>
+- [Employment and Unemployment in Vanceburg, KY: 8.4% Unemployed](employment-status-vanceburg-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/vanceburg-ky>
+- [Employment and Unemployment in Vancouver, WA: 5.7% Unemployed](employment-status-vancouver-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/vancouver-wa>
+- [Employment and Unemployment in Vandenberg AFB, CA: 6.1% Unemployed](employment-status-vandenberg-afb-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/vandenberg-afb-ca>
+- [Employment and Unemployment in Vander, NC: 4.9% Unemployed](employment-status-vander-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/vander-nc>
+- [Employment and Unemployment in Varnamtown, NC: 0.0% Unemployed](employment-status-varnamtown-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/varnamtown-nc>
+- [Employment and Unemployment in Varnville, SC: 14.5% Unemployed](employment-status-varnville-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/varnville-sc>
+- [Employment and Unemployment in Vashon, WA: 7.7% Unemployed](employment-status-vashon-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/vashon-wa>
+- [Employment and Unemployment in Vaughn, MT: 1.2% Unemployed](employment-status-vaughn-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/vaughn-mt>
+- [Employment and Unemployment in Vaughn, WA: 10.7% Unemployed](employment-status-vaughn-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/vaughn-wa>
+- [Employment and Unemployment in Vauxhall, NJ: 5.7% Unemployed](employment-status-vauxhall-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/vauxhall-nj>
+- [Employment and Unemployment in Venersborg, WA: 7.9% Unemployed](employment-status-venersborg-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/venersborg-wa>
+- [Employment and Unemployment in Ventnor City, NJ: 9.5% Unemployed](employment-status-ventnor-city-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/ventnor-city-nj>
+- [Employment and Unemployment in Venus, TX: 2.7% Unemployed](employment-status-venus-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/venus-tx>
+- [Employment and Unemployment in Verdi, NV: 6.4% Unemployed](employment-status-verdi-nv.md) — source: <https://www.aptologia.com/us/studies/employment-status/verdi-nv>
+- [Employment and Unemployment in Vermilion County, IL: 6.1% Unemployed](employment-status-vermilion-county-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/vermilion-county-il>
+- [Employment and Unemployment in Vermilion, OH: 4.3% Unemployed](employment-status-vermilion-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/vermilion-oh>
+- [Employment and Unemployment in Vermilion Parish, LA: 5.2% Unemployed](employment-status-vermilion-parish-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/vermilion-parish-la>
+- [Employment and Unemployment in Vernon Center, NJ: 2.1% Unemployed](employment-status-vernon-center-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/vernon-center-nj>
+- [Employment and Unemployment in Vernon County, MO: 4.2% Unemployed](employment-status-vernon-county-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/vernon-county-mo>
+- [Employment and Unemployment in Vernon Hills, IL: 3.2% Unemployed](employment-status-vernon-hills-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/vernon-hills-il>
+- [Employment and Unemployment in Vernon Parish, LA: 5.7% Unemployed](employment-status-vernon-parish-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/vernon-parish-la>
+- [Employment and Unemployment in Vernon, TX: 11.8% Unemployed](employment-status-vernon-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/vernon-tx>
+- [Employment and Unemployment in Vero Beach South, FL: 3.8% Unemployed](employment-status-vero-beach-south-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/vero-beach-south-fl>
+- [Employment and Unemployment in Verona, OH: 9.9% Unemployed](employment-status-verona-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/verona-oh>
+- [Employment and Unemployment in Verona, VA: 1.7% Unemployed](employment-status-verona-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/verona-va>
+- [Employment and Unemployment in Verplanck, NY: 0.2% Unemployed](employment-status-verplanck-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/verplanck-ny>
+- [Employment and Unemployment in Versailles, IN: 3.5% Unemployed](employment-status-versailles-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/versailles-in>
+- [Employment and Unemployment in Versailles, MO: 2.9% Unemployed](employment-status-versailles-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/versailles-mo>
+- [Employment and Unemployment in Versailles, OH: 0.3% Unemployed](employment-status-versailles-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/versailles-oh>
+- [Employment and Unemployment in Vevay, IN: 9.2% Unemployed](employment-status-vevay-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/vevay-in>
+- [Employment and Unemployment in Victor, ID: 1.0% Unemployed](employment-status-victor-id.md) — source: <https://www.aptologia.com/us/studies/employment-status/victor-id>
+- [Employment and Unemployment in Victor, NY: 1.9% Unemployed](employment-status-victor-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/victor-ny>
+- [Employment and Unemployment in Victoria, KS: 1.8% Unemployed](employment-status-victoria-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/victoria-ks>
+- [Employment and Unemployment in Victoria, VA: 3.8% Unemployed](employment-status-victoria-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/victoria-va>
+- [Employment and Unemployment in Victory, NY: 5.0% Unemployed](employment-status-victory-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/victory-ny>
+- [Employment and Unemployment in Vidalia, LA: 5.3% Unemployed](employment-status-vidalia-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/vidalia-la>
+- [Employment and Unemployment in Vidor, TX: 7.4% Unemployed](employment-status-vidor-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/vidor-tx>
+- [Employment and Unemployment in Vienna Bend, LA: 5.3% Unemployed](employment-status-vienna-bend-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/vienna-bend-la>
+- [Employment and Unemployment in Vienna, GA: 4.1% Unemployed](employment-status-vienna-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/vienna-ga>
+- [Employment and Unemployment in Vienna, IL: 1.2% Unemployed](employment-status-vienna-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/vienna-il>
+- [Employment and Unemployment in Vienna, VA: 4.4% Unemployed](employment-status-vienna-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/vienna-va>
+- [Employment and Unemployment in Villa Heights, VA: 0.0% Unemployed](employment-status-villa-heights-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/villa-heights-va>
+- [Employment and Unemployment in Villa Park, IL: 4.7% Unemployed](employment-status-villa-park-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/villa-park-il>
+- [Employment and Unemployment in Village Green, NY: 3.7% Unemployed](employment-status-village-green-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/village-green-ny>
+- [Employment and Unemployment in Village of Clarkston, MI: 1.6% Unemployed](employment-status-village-of-clarkston-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/village-of-clarkston-mi>
+- [Employment and Unemployment in Village of Four Seasons, MO: 9.3% Unemployed](employment-status-village-of-four-seasons-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/village-of-four-seasons-mo>
+- [Employment and Unemployment in Village of Oak Creek (Big Park), AZ](employment-status-village-of-oak-creek-big-park-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/village-of-oak-creek-big-park-az>
+- [Employment and Unemployment in Village St. George, LA: 3.0% Unemployed](employment-status-village-st-george-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/village-st-george-la>
+- [Employment and Unemployment in Villanova, PA: 5.8% Unemployed](employment-status-villanova-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/villanova-pa>
+- [Employment and Unemployment in Villas, FL: 3.5% Unemployed](employment-status-villas-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/villas-fl>
+- [Employment and Unemployment in Vilonia, AR: 3.8% Unemployed](employment-status-vilonia-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/vilonia-ar>
+- [Employment and Unemployment in Vincent, CA: 6.6% Unemployed](employment-status-vincent-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/vincent-ca>
+- [Employment and Unemployment in Vine Hill, CA: 6.0% Unemployed](employment-status-vine-hill-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/vine-hill-ca>
+- [Employment and Unemployment in Vineland, NJ: 7.8% Unemployed](employment-status-vineland-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/vineland-nj>
+- [Employment and Unemployment in Vineyard Haven, MA: 1.2% Unemployed](employment-status-vineyard-haven-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/vineyard-haven-ma>
+- [Employment and Unemployment in Vineyard Lake, MI: 0.0% Unemployed](employment-status-vineyard-lake-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/vineyard-lake-mi>
+- [Employment and Unemployment in Vineyards, FL: 1.6% Unemployed](employment-status-vineyards-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/vineyards-fl>
+- [Employment and Unemployment in Vinita, OK: 6.8% Unemployed](employment-status-vinita-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/vinita-ok>
+- [Employment and Unemployment in Viola, IL: 8.2% Unemployed](employment-status-viola-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/viola-il>
+- [Employment and Unemployment in Viola, NY: 10.7% Unemployed](employment-status-viola-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/viola-ny>
+- [Employment and Unemployment in Virginia Beach, VA: 4.0% Unemployed](employment-status-virginia-beach-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/virginia-beach-va>
+- [Employment and Unemployment in Virginia, MN: 5.6% Unemployed](employment-status-virginia-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/virginia-mn>
+- [Employment and Unemployment in Vista Santa Rosa, CA: 3.4% Unemployed](employment-status-vista-santa-rosa-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/vista-santa-rosa-ca>
+- [Employment and Unemployment in Vista West, WY: 0.0% Unemployed](employment-status-vista-west-wy.md) — source: <https://www.aptologia.com/us/studies/employment-status/vista-west-wy>
+- [Employment and Unemployment in Volente, TX: 8.7% Unemployed](employment-status-volente-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/volente-tx>
+- [Employment and Unemployment in Vonore, TN: 0.3% Unemployed](employment-status-vonore-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/vonore-tn>
+- [Employment and Unemployment in Wabasso Beach, FL: 0.0% Unemployed](employment-status-wabasso-beach-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/wabasso-beach-fl>
+- [Employment and Unemployment in Wabasso, FL: 1.7% Unemployed](employment-status-wabasso-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/wabasso-fl>
+- [Employment and Unemployment in Wabaunsee County, KS: 4.4% Unemployed](employment-status-wabaunsee-county-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/wabaunsee-county-ks>
+- [Employment and Unemployment in Waco, GA: 3.4% Unemployed](employment-status-waco-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/waco-ga>
+- [Employment and Unemployment in Waconia, MN: 4.4% Unemployed](employment-status-waconia-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/waconia-mn>
+- [Employment and Unemployment in Wade Hampton, SC: 4.0% Unemployed](employment-status-wade-hampton-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/wade-hampton-sc>
+- [Employment and Unemployment in Wagener, SC: 8.0% Unemployed](employment-status-wagener-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/wagener-sc>
+- [Employment and Unemployment in Wagner, SD: 8.0% Unemployed](employment-status-wagner-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/wagner-sd>
+- [Employment and Unemployment in Wagon Wheel, AZ: 5.8% Unemployed](employment-status-wagon-wheel-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/wagon-wheel-az>
+- [Employment and Unemployment in Wagram, NC: 7.5% Unemployed](employment-status-wagram-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/wagram-nc>
+- [Employment and Unemployment in Wahneta, FL: 7.3% Unemployed](employment-status-wahneta-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/wahneta-fl>
+- [Employment and Unemployment in Waialua, HI: 7.9% Unemployed](employment-status-waialua-hi.md) — source: <https://www.aptologia.com/us/studies/employment-status/waialua-hi>
+- [Employment and Unemployment in Waianae, HI: 8.8% Unemployed](employment-status-waianae-hi.md) — source: <https://www.aptologia.com/us/studies/employment-status/waianae-hi>
+- [Employment and Unemployment in Waimea CDP (Kauai County), HI: 1.3% Unemployed](employment-status-waimea-cdp-kauai-county-hi.md) — source: <https://www.aptologia.com/us/studies/employment-status/waimea-cdp-kauai-county-hi>
+- [Employment and Unemployment in Wake County, NC: 4.1% Unemployed](employment-status-wake-county-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/wake-county-nc>
+- [Employment and Unemployment in Wake Forest, NC: 4.0% Unemployed](employment-status-wake-forest-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/wake-forest-nc>
+- [Employment and Unemployment in Wakefield, KS: 3.0% Unemployed](employment-status-wakefield-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/wakefield-ks>
+- [Employment and Unemployment in Wakefield, VA: 2.9% Unemployed](employment-status-wakefield-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/wakefield-va>
+- [Employment and Unemployment in Wakefield, VA: 1.7% Unemployed](employment-status-wakefield-va-5182384.md) — source: <https://www.aptologia.com/us/studies/employment-status/wakefield-va-5182384>
+- [Employment and Unemployment in Walcott, IA: 3.6% Unemployed](employment-status-walcott-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/walcott-ia>
+- [Employment and Unemployment in Walden, NY: 4.0% Unemployed](employment-status-walden-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/walden-ny>
+- [Employment and Unemployment in Waldo, AR: 3.7% Unemployed](employment-status-waldo-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/waldo-ar>
+- [Employment and Unemployment in Waldo, FL: 4.0% Unemployed](employment-status-waldo-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/waldo-fl>
+- [Employment and Unemployment in Waldorf, MD: 5.9% Unemployed](employment-status-waldorf-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/waldorf-md>
+- [Employment and Unemployment in Waldport, OR: 17.2% Unemployed](employment-status-waldport-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/waldport-or>
+- [Employment and Unemployment in Walker County, TX: 8.9% Unemployed](employment-status-walker-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/walker-county-tx>
+- [Employment and Unemployment in Walker Valley, NY: 3.9% Unemployed](employment-status-walker-valley-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/walker-valley-ny>
+- [Employment and Unemployment in Walkerville, MT: 5.2% Unemployed](employment-status-walkerville-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/walkerville-mt>
+- [Employment and Unemployment in Wall, SD: 1.7% Unemployed](employment-status-wall-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/wall-sd>
+- [Employment and Unemployment in Wallace, FL: 1.4% Unemployed](employment-status-wallace-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/wallace-fl>
+- [Employment and Unemployment in Wallace, LA: 12.7% Unemployed](employment-status-wallace-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/wallace-la>
+- [Employment and Unemployment in Wallace, NC: 8.7% Unemployed](employment-status-wallace-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/wallace-nc>
+- [Employment and Unemployment in Wallowa County, OR: 3.8% Unemployed](employment-status-wallowa-county-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/wallowa-county-or>
+- [Employment and Unemployment in Walnut Creek, AZ: 4.9% Unemployed](employment-status-walnut-creek-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/walnut-creek-az>
+- [Employment and Unemployment in Walnut Creek, NC: 1.7% Unemployed](employment-status-walnut-creek-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/walnut-creek-nc>
+- [Employment and Unemployment in Walnut Creek, OH: 32.5% Unemployed](employment-status-walnut-creek-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/walnut-creek-oh>
+- [Employment and Unemployment in Walnut Springs, TX: 2.9% Unemployed](employment-status-walnut-springs-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/walnut-springs-tx>
+- [Employment and Unemployment in Walnutport, PA: 2.5% Unemployed](employment-status-walnutport-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/walnutport-pa>
+- [Employment and Unemployment in Walterboro, SC: 6.1% Unemployed](employment-status-walterboro-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/walterboro-sc>
+- [Employment and Unemployment in Walton Hills, OH: 4.1% Unemployed](employment-status-walton-hills-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/walton-hills-oh>
+- [Employment and Unemployment in Walton, KY: 3.2% Unemployed](employment-status-walton-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/walton-ky>
+- [Employment and Unemployment in Walton, NE: 1.1% Unemployed](employment-status-walton-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/walton-ne>
+- [Employment and Unemployment in Wanatah, IN: 2.3% Unemployed](employment-status-wanatah-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/wanatah-in>
+- [Employment and Unemployment in Wanchese, NC: 1.9% Unemployed](employment-status-wanchese-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/wanchese-nc>
+- [Employment and Unemployment in Wantagh, NY: 4.6% Unemployed](employment-status-wantagh-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/wantagh-ny>
+- [Employment and Unemployment in Wapakoneta, OH: 5.3% Unemployed](employment-status-wapakoneta-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/wapakoneta-oh>
+- [Employment and Unemployment in Wapato, WA: 7.9% Unemployed](employment-status-wapato-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/wapato-wa>
+- [Employment and Unemployment in Wapello County, IA: 4.3% Unemployed](employment-status-wapello-county-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/wapello-county-ia>
+- [Employment and Unemployment in Wappingers Falls, NY: 7.4% Unemployed](employment-status-wappingers-falls-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/wappingers-falls-ny>
+- [Employment and Unemployment in Warden, WA: 8.1% Unemployed](employment-status-warden-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/warden-wa>
+- [Employment and Unemployment in Warm Springs, CA: 7.3% Unemployed](employment-status-warm-springs-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/warm-springs-ca>
+- [Employment and Unemployment in Warren AFB, WY: 0.9% Unemployed](employment-status-warren-afb-wy.md) — source: <https://www.aptologia.com/us/studies/employment-status/warren-afb-wy>
+- [Employment and Unemployment in Warren County, GA: 10.0% Unemployed](employment-status-warren-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/warren-county-ga>
+- [Employment and Unemployment in Warren County, IA: 3.4% Unemployed](employment-status-warren-county-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/warren-county-ia>
+- [Employment and Unemployment in Warren County, IL: 3.6% Unemployed](employment-status-warren-county-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/warren-county-il>
+- [Employment and Unemployment in Warren County, MO: 3.7% Unemployed](employment-status-warren-county-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/warren-county-mo>
+- [Employment and Unemployment in Warren County, NY: 4.3% Unemployed](employment-status-warren-county-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/warren-county-ny>
+- [Employment and Unemployment in Warren County, PA: 4.4% Unemployed](employment-status-warren-county-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/warren-county-pa>
+- [Employment and Unemployment in Warren, IL: 2.7% Unemployed](employment-status-warren-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/warren-il>
+- [Employment and Unemployment in Warren, MN: 1.9% Unemployed](employment-status-warren-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/warren-mn>
+- [Employment and Unemployment in Warrensburg, NY: 1.3% Unemployed](employment-status-warrensburg-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/warrensburg-ny>
+- [Employment and Unemployment in Warrenton, MO: 4.7% Unemployed](employment-status-warrenton-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/warrenton-mo>
+- [Employment and Unemployment in Warrenton, OR: 4.0% Unemployed](employment-status-warrenton-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/warrenton-or>
+- [Employment and Unemployment in Warrenton, VA: 2.0% Unemployed](employment-status-warrenton-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/warrenton-va>
+- [Employment and Unemployment in Warrenville, SC: 4.1% Unemployed](employment-status-warrenville-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/warrenville-sc>
+- [Employment and Unemployment in Warrick County, IN: 3.1% Unemployed](employment-status-warrick-county-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/warrick-county-in>
+- [Employment and Unemployment in Warsaw, KY: 6.8% Unemployed](employment-status-warsaw-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/warsaw-ky>
+- [Employment and Unemployment in Warsaw, NY: 9.0% Unemployed](employment-status-warsaw-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/warsaw-ny>
+- [Employment and Unemployment in Wartburg, TN: 10.4% Unemployed](employment-status-wartburg-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/wartburg-tn>
+- [Employment and Unemployment in Wasco, CA: 7.0% Unemployed](employment-status-wasco-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/wasco-ca>
+- [Employment and Unemployment in Wasco County, OR: 7.7% Unemployed](employment-status-wasco-county-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/wasco-county-or>
+- [Employment and Unemployment in Waseca County, MN: 2.5% Unemployed](employment-status-waseca-county-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/waseca-county-mn>
+- [Employment and Unemployment in Waseca, MN: 2.8% Unemployed](employment-status-waseca-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/waseca-mn>
+- [Employment and Unemployment in Washington Boro, PA: 7.8% Unemployed](employment-status-washington-boro-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/washington-boro-pa>
+- [Employment and Unemployment in Washington County, IL: 4.3% Unemployed](employment-status-washington-county-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/washington-county-il>
+- [Employment and Unemployment in Washington County, KS: 1.1% Unemployed](employment-status-washington-county-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/washington-county-ks>
+- [Employment and Unemployment in Washington County, KY: 3.4% Unemployed](employment-status-washington-county-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/washington-county-ky>
+- [Employment and Unemployment in Washington County, OK: 4.4% Unemployed](employment-status-washington-county-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/washington-county-ok>
+- [Employment and Unemployment in Washington County, RI: 4.4% Unemployed](employment-status-washington-county-ri.md) — source: <https://www.aptologia.com/us/studies/employment-status/washington-county-ri>
+- [Employment and Unemployment in Washington County, VA: 3.0% Unemployed](employment-status-washington-county-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/washington-county-va>
+- [Employment and Unemployment in Washington, DC: 6.3% Unemployed](employment-status-washington-dc.md) — source: <https://www.aptologia.com/us/studies/employment-status/washington-dc>
+- [Employment and Unemployment in Washington, GA: 1.1% Unemployed](employment-status-washington-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/washington-ga>
+- [Employment and Unemployment in Washington Grove, MD: 3.8% Unemployed](employment-status-washington-grove-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/washington-grove-md>
+- [Employment and Unemployment in Washington, MO: 3.8% Unemployed](employment-status-washington-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/washington-mo>
+- [Employment and Unemployment in Washington Terrace, UT: 2.5% Unemployed](employment-status-washington-terrace-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/washington-terrace-ut>
+- [Employment and Unemployment in Washingtonville, NY: 5.6% Unemployed](employment-status-washingtonville-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/washingtonville-ny>
+- [Employment and Unemployment in Washita County, OK: 5.7% Unemployed](employment-status-washita-county-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/washita-county-ok>
+- [Employment and Unemployment in Washoe Valley, NV: 6.8% Unemployed](employment-status-washoe-valley-nv.md) — source: <https://www.aptologia.com/us/studies/employment-status/washoe-valley-nv>
+- [Employment and Unemployment in Washougal, WA: 7.7% Unemployed](employment-status-washougal-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/washougal-wa>
+- [Employment and Unemployment in Wataga, IL: 1.8% Unemployed](employment-status-wataga-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/wataga-il>
+- [Employment and Unemployment in Watauga, TX: 5.1% Unemployed](employment-status-watauga-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/watauga-tx>
+- [Employment and Unemployment in Waterflow, NM: 10.5% Unemployed](employment-status-waterflow-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/waterflow-nm>
+- [Employment and Unemployment in Waterford, WI: 2.1% Unemployed](employment-status-waterford-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/waterford-wi>
+- [Employment and Unemployment in Waterloo, IA: 5.3% Unemployed](employment-status-waterloo-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/waterloo-ia>
+- [Employment and Unemployment in Waterloo, IN: 6.4% Unemployed](employment-status-waterloo-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/waterloo-in>
+- [Employment and Unemployment in Watertown, MA: 5.3% Unemployed](employment-status-watertown-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/watertown-ma>
+- [Employment and Unemployment in Watertown, MN: 0.0% Unemployed](employment-status-watertown-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/watertown-mn>
+- [Employment and Unemployment in Watertown, SD: 1.8% Unemployed](employment-status-watertown-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/watertown-sd>
+- [Employment and Unemployment in Watertown, TN: 5.5% Unemployed](employment-status-watertown-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/watertown-tn>
+- [Employment and Unemployment in Waterville, MN: 7.3% Unemployed](employment-status-waterville-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/waterville-mn>
+- [Employment and Unemployment in Waterville, NY: 0.7% Unemployed](employment-status-waterville-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/waterville-ny>
+- [Employment and Unemployment in Waterville, OH: 3.2% Unemployed](employment-status-waterville-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/waterville-oh>
+- [Employment and Unemployment in Watervliet, MI: 4.0% Unemployed](employment-status-watervliet-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/watervliet-mi>
+- [Employment and Unemployment in Watervliet, NY: 4.5% Unemployed](employment-status-watervliet-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/watervliet-ny>
+- [Employment and Unemployment in Watkins, CO: 3.1% Unemployed](employment-status-watkins-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/watkins-co>
+- [Employment and Unemployment in Watkins, MN: 4.0% Unemployed](employment-status-watkins-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/watkins-mn>
+- [Employment and Unemployment in Watkinsville, GA: 4.5% Unemployed](employment-status-watkinsville-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/watkinsville-ga>
+- [Employment and Unemployment in Watson, LA: 3.0% Unemployed](employment-status-watson-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/watson-la>
+- [Employment and Unemployment in Wauconda, IL: 4.9% Unemployed](employment-status-wauconda-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/wauconda-il>
+- [Employment and Unemployment in Waukesha, WI: 2.7% Unemployed](employment-status-waukesha-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/waukesha-wi>
+- [Employment and Unemployment in Wauregan, CT: 2.7% Unemployed](employment-status-wauregan-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/wauregan-ct>
+- [Employment and Unemployment in Waurika, OK: 7.4% Unemployed](employment-status-waurika-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/waurika-ok>
+- [Employment and Unemployment in Waverly, KS: 16.6% Unemployed](employment-status-waverly-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/waverly-ks>
+- [Employment and Unemployment in Waverly, MO: 2.0% Unemployed](employment-status-waverly-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/waverly-mo>
+- [Employment and Unemployment in Waverly, NE: 0.0% Unemployed](employment-status-waverly-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/waverly-ne>
+- [Employment and Unemployment in Waverly, OH: 3.5% Unemployed](employment-status-waverly-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/waverly-oh>
+- [Employment and Unemployment in Waxhaw, NC: 4.9% Unemployed](employment-status-waxhaw-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/waxhaw-nc>
+- [Employment and Unemployment in Waycross, GA: 11.6% Unemployed](employment-status-waycross-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/waycross-ga>
+- [Employment and Unemployment in Wayland, NY: 1.3% Unemployed](employment-status-wayland-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/wayland-ny>
+- [Employment and Unemployment in Wayne County, KY: 5.8% Unemployed](employment-status-wayne-county-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/wayne-county-ky>
+- [Employment and Unemployment in Wayne County, NC: 5.2% Unemployed](employment-status-wayne-county-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/wayne-county-nc>
+- [Employment and Unemployment in Wayne County, PA: 6.0% Unemployed](employment-status-wayne-county-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/wayne-county-pa>
+- [Employment and Unemployment in Wayne County, TN: 3.4% Unemployed](employment-status-wayne-county-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/wayne-county-tn>
+- [Employment and Unemployment in Wayne, IL: 2.7% Unemployed](employment-status-wayne-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/wayne-il>
+- [Employment and Unemployment in Wayne, MI: 10.3% Unemployed](employment-status-wayne-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/wayne-mi>
+- [Employment and Unemployment in Waynesboro, GA: 6.1% Unemployed](employment-status-waynesboro-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/waynesboro-ga>
+- [Employment and Unemployment in Waynesfield, OH: 5.5% Unemployed](employment-status-waynesfield-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/waynesfield-oh>
+- [Employment and Unemployment in Waynesville, MO: 5.1% Unemployed](employment-status-waynesville-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/waynesville-mo>
+- [Employment and Unemployment in Waynesville, NC: 1.9% Unemployed](employment-status-waynesville-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/waynesville-nc>
+- [Employment and Unemployment in Waynetown, IN: 6.7% Unemployed](employment-status-waynetown-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/waynetown-in>
+- [Employment and Unemployment in Weakley County, TN: 4.0% Unemployed](employment-status-weakley-county-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/weakley-county-tn>
+- [Employment and Unemployment in Weatherby Lake, MO: 1.4% Unemployed](employment-status-weatherby-lake-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/weatherby-lake-mo>
+- [Employment and Unemployment in Weatherford, OK: 6.2% Unemployed](employment-status-weatherford-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/weatherford-ok>
+- [Employment and Unemployment in Weatherford, TX: 3.2% Unemployed](employment-status-weatherford-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/weatherford-tx>
+- [Employment and Unemployment in Weatherly, PA: 7.3% Unemployed](employment-status-weatherly-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/weatherly-pa>
+- [Employment and Unemployment in Webb City, MO: 4.3% Unemployed](employment-status-webb-city-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/webb-city-mo>
+- [Employment and Unemployment in Webb County, TX: 5.5% Unemployed](employment-status-webb-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/webb-county-tx>
+- [Employment and Unemployment in Webster County, GA: 4.2% Unemployed](employment-status-webster-county-ga-1381128.md) — source: <https://www.aptologia.com/us/studies/employment-status/webster-county-ga-1381128>
+- [Employment and Unemployment in Webster, MA: 8.9% Unemployed](employment-status-webster-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/webster-ma>
+- [Employment and Unemployment in Webster Parish, LA: 5.1% Unemployed](employment-status-webster-parish-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/webster-parish-la>
+- [Employment and Unemployment in Wedowee, AL: 2.4% Unemployed](employment-status-wedowee-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/wedowee-al>
+- [Employment and Unemployment in Weed, CA: 11.7% Unemployed](employment-status-weed-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/weed-ca>
+- [Employment and Unemployment in Weeping Water, NE: 8.8% Unemployed](employment-status-weeping-water-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/weeping-water-ne>
+- [Employment and Unemployment in Weimar, TX: 3.0% Unemployed](employment-status-weimar-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/weimar-tx>
+- [Employment and Unemployment in Welcome, NC: 3.3% Unemployed](employment-status-welcome-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/welcome-nc>
+- [Employment and Unemployment in Weleetka, OK: 1.7% Unemployed](employment-status-weleetka-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/weleetka-ok>
+- [Employment and Unemployment in Wellford, SC: 0.4% Unemployed](employment-status-wellford-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/wellford-sc>
+- [Employment and Unemployment in Welling, OK: 0.0% Unemployed](employment-status-welling-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/welling-ok>
+- [Employment and Unemployment in Wellington, OH: 2.1% Unemployed](employment-status-wellington-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/wellington-oh>
+- [Employment and Unemployment in Wellington, TX: 0.2% Unemployed](employment-status-wellington-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/wellington-tx>
+- [Employment and Unemployment in Wellman, IA: 0.6% Unemployed](employment-status-wellman-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/wellman-ia>
+- [Employment and Unemployment in Wells County, ND: 2.0% Unemployed](employment-status-wells-county-nd.md) — source: <https://www.aptologia.com/us/studies/employment-status/wells-county-nd>
+- [Employment and Unemployment in Wells, MN: 3.4% Unemployed](employment-status-wells-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/wells-mn>
+- [Employment and Unemployment in Wells, NV: 5.5% Unemployed](employment-status-wells-nv.md) — source: <https://www.aptologia.com/us/studies/employment-status/wells-nv>
+- [Employment and Unemployment in Wells, NY: 8.6% Unemployed](employment-status-wells-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/wells-ny>
+- [Employment and Unemployment in Wellsville, NY: 6.0% Unemployed](employment-status-wellsville-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/wellsville-ny>
+- [Employment and Unemployment in Wellsville, OH: 3.5% Unemployed](employment-status-wellsville-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/wellsville-oh>
+- [Employment and Unemployment in Wendell, NC: 1.3% Unemployed](employment-status-wendell-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/wendell-nc>
+- [Employment and Unemployment in Wendover, UT: 2.7% Unemployed](employment-status-wendover-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/wendover-ut>
+- [Employment and Unemployment in Wenonah, NJ: 5.2% Unemployed](employment-status-wenonah-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/wenonah-nj>
+- [Employment and Unemployment in Wernersville, PA: 2.0% Unemployed](employment-status-wernersville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/wernersville-pa>
+- [Employment and Unemployment in Wescosville, PA: 4.1% Unemployed](employment-status-wescosville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/wescosville-pa>
+- [Employment and Unemployment in Weslaco, TX: 7.1% Unemployed](employment-status-weslaco-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/weslaco-tx>
+- [Employment and Unemployment in Wesley Chapel, FL: 4.9% Unemployed](employment-status-wesley-chapel-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/wesley-chapel-fl>
+- [Employment and Unemployment in Wesleyville, PA: 7.6% Unemployed](employment-status-wesleyville-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/wesleyville-pa>
+- [Employment and Unemployment in Wesson, MS: 5.2% Unemployed](employment-status-wesson-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/wesson-ms>
+- [Employment and Unemployment in West Alexandria, OH: 1.1% Unemployed](employment-status-west-alexandria-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-alexandria-oh>
+- [Employment and Unemployment in West Alto Bonito, TX: 11.9% Unemployed](employment-status-west-alto-bonito-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-alto-bonito-tx>
+- [Employment and Unemployment in West Baton Rouge Parish, LA: 7.0% Unemployed](employment-status-west-baton-rouge-parish-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-baton-rouge-parish-la>
+- [Employment and Unemployment in West Bradenton, FL: 0.3% Unemployed](employment-status-west-bradenton-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-bradenton-fl>
+- [Employment and Unemployment in West Branch, IA: 0.8% Unemployed](employment-status-west-branch-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-branch-ia>
+- [Employment and Unemployment in West Buechel, KY: 7.5% Unemployed](employment-status-west-buechel-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-buechel-ky>
+- [Employment and Unemployment in West Burlington, IA: 1.8% Unemployed](employment-status-west-burlington-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-burlington-ia>
+- [Employment and Unemployment in West Chatham, MA: 3.9% Unemployed](employment-status-west-chatham-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-chatham-ma>
+- [Employment and Unemployment in West Chazy, NY: 5.3% Unemployed](employment-status-west-chazy-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-chazy-ny>
+- [Employment and Unemployment in West City, IL: 3.3% Unemployed](employment-status-west-city-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-city-il>
+- [Employment and Unemployment in West Columbia, TX: 3.8% Unemployed](employment-status-west-columbia-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-columbia-tx>
+- [Employment and Unemployment in West Concord, MA: 4.0% Unemployed](employment-status-west-concord-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-concord-ma>
+- [Employment and Unemployment in West Crossett, AR: 5.7% Unemployed](employment-status-west-crossett-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-crossett-ar>
+- [Employment and Unemployment in West DeLand, FL: 3.2% Unemployed](employment-status-west-deland-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-deland-fl>
+- [Employment and Unemployment in West Elmira, NY: 3.7% Unemployed](employment-status-west-elmira-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-elmira-ny>
+- [Employment and Unemployment in West Falls Church, VA: 4.9% Unemployed](employment-status-west-falls-church-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-falls-church-va>
+- [Employment and Unemployment in West Fargo, ND: 1.1% Unemployed](employment-status-west-fargo-nd.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-fargo-nd>
+- [Employment and Unemployment in West Glendive, MT: 1.0% Unemployed](employment-status-west-glendive-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-glendive-mt>
+- [Employment and Unemployment in West Hamburg, PA: 7.8% Unemployed](employment-status-west-hamburg-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-hamburg-pa>
+- [Employment and Unemployment in West Hammond, NM: 8.5% Unemployed](employment-status-west-hammond-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-hammond-nm>
+- [Employment and Unemployment in West Haven, CT: 7.3% Unemployed](employment-status-west-haven-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-haven-ct>
+- [Employment and Unemployment in West Haven-Sylvan, OR: 3.6% Unemployed](employment-status-west-haven-sylvan-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-haven-sylvan-or>
+- [Employment and Unemployment in West Hazleton, PA: 12.4% Unemployed](employment-status-west-hazleton-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-hazleton-pa>
+- [Employment and Unemployment in West Hills, PA: 2.5% Unemployed](employment-status-west-hills-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-hills-pa>
+- [Employment and Unemployment in West Hurley, NY: 1.1% Unemployed](employment-status-west-hurley-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-hurley-ny>
+- [Employment and Unemployment in West Jefferson, OH: 2.1% Unemployed](employment-status-west-jefferson-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-jefferson-oh>
+- [Employment and Unemployment in West Kennebunk, ME: 11.7% Unemployed](employment-status-west-kennebunk-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-kennebunk-me>
+- [Employment and Unemployment in West Laurel, MD: 5.0% Unemployed](employment-status-west-laurel-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-laurel-md>
+- [Employment and Unemployment in West Linn, OR: 4.3% Unemployed](employment-status-west-linn-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-linn-or>
+- [Employment and Unemployment in West Logan, OH: 5.3% Unemployed](employment-status-west-logan-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-logan-oh>
+- [Employment and Unemployment in West Mayfield, PA: 10.6% Unemployed](employment-status-west-mayfield-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-mayfield-pa>
+- [Employment and Unemployment in West Melbourne, FL: 4.5% Unemployed](employment-status-west-melbourne-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-melbourne-fl>
+- [Employment and Unemployment in West Miami, FL: 2.0% Unemployed](employment-status-west-miami-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-miami-fl>
+- [Employment and Unemployment in West Mifflin, PA: 8.2% Unemployed](employment-status-west-mifflin-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-mifflin-pa>
+- [Employment and Unemployment in West Milton, OH: 2.3% Unemployed](employment-status-west-milton-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-milton-oh>
+- [Employment and Unemployment in West Newton, PA: 6.1% Unemployed](employment-status-west-newton-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-newton-pa>
+- [Employment and Unemployment in West Ocean City, MD: 10.7% Unemployed](employment-status-west-ocean-city-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-ocean-city-md>
+- [Employment and Unemployment in West Odessa, TX: 6.0% Unemployed](employment-status-west-odessa-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-odessa-tx>
+- [Employment and Unemployment in West Palm Beach, FL: 5.1% Unemployed](employment-status-west-palm-beach-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-palm-beach-fl>
+- [Employment and Unemployment in West Park, FL: 8.7% Unemployed](employment-status-west-park-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-park-fl>
+- [Employment and Unemployment in West Park, NJ: 5.1% Unemployed](employment-status-west-park-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-park-nj>
+- [Employment and Unemployment in West Peoria, IL: 9.2% Unemployed](employment-status-west-peoria-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-peoria-il>
+- [Employment and Unemployment in West Pittston, PA: 1.5% Unemployed](employment-status-west-pittston-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-pittston-pa>
+- [Employment and Unemployment in West Point, CA: 0.0% Unemployed](employment-status-west-point-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-point-ca>
+- [Employment and Unemployment in West Point, GA: 0.5% Unemployed](employment-status-west-point-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-point-ga>
+- [Employment and Unemployment in West Point, IA: 1.4% Unemployed](employment-status-west-point-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-point-ia>
+- [Employment and Unemployment in West Point, KY: 3.9% Unemployed](employment-status-west-point-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-point-ky>
+- [Employment and Unemployment in West Portsmouth, OH: 6.4% Unemployed](employment-status-west-portsmouth-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-portsmouth-oh>
+- [Employment and Unemployment in West Reading, PA: 4.6% Unemployed](employment-status-west-reading-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-reading-pa>
+- [Employment and Unemployment in West Richland, WA: 4.8% Unemployed](employment-status-west-richland-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-richland-wa>
+- [Employment and Unemployment in West Samoset, FL: 6.6% Unemployed](employment-status-west-samoset-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-samoset-fl>
+- [Employment and Unemployment in West Sand Lake, NY: 3.7% Unemployed](employment-status-west-sand-lake-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-sand-lake-ny>
+- [Employment and Unemployment in West Siloam Springs, OK: 6.2% Unemployed](employment-status-west-siloam-springs-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-siloam-springs-ok>
+- [Employment and Unemployment in West Springfield Town, MA: 6.0% Unemployed](employment-status-west-springfield-town-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-springfield-town-ma>
+- [Employment and Unemployment in West, TX: 2.4% Unemployed](employment-status-west-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-tx>
+- [Employment and Unemployment in West Unity, OH: 8.2% Unemployed](employment-status-west-unity-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-unity-oh>
+- [Employment and Unemployment in West Whittier-Los Nietos, CA: 4.6% Unemployed](employment-status-west-whittier-los-nietos-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/west-whittier-los-nietos-ca>
+- [Employment and Unemployment in Westborough, MA: 2.5% Unemployed](employment-status-westborough-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/westborough-ma>
+- [Employment and Unemployment in Westbrook Center, CT: 2.0% Unemployed](employment-status-westbrook-center-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/westbrook-center-ct>
+- [Employment and Unemployment in Westbrook, MN: 1.1% Unemployed](employment-status-westbrook-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/westbrook-mn>
+- [Employment and Unemployment in Westbury, NY: 3.9% Unemployed](employment-status-westbury-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/westbury-ny>
+- [Employment and Unemployment in Westby, WI: 2.6% Unemployed](employment-status-westby-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/westby-wi>
+- [Employment and Unemployment in Westchase, FL: 3.6% Unemployed](employment-status-westchase-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/westchase-fl>
+- [Employment and Unemployment in Western Connecticut Planning Region, CT](employment-status-western-connecticut-planning-region-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/western-connecticut-planning-region-ct>
+- [Employment and Unemployment in Westernport, MD: 0.0% Unemployed](employment-status-westernport-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/westernport-md>
+- [Employment and Unemployment in Westerville, OH: 2.2% Unemployed](employment-status-westerville-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/westerville-oh>
+- [Employment and Unemployment in Westfield, NY: 11.7% Unemployed](employment-status-westfield-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/westfield-ny>
+- [Employment and Unemployment in Westgate, FL: 7.7% Unemployed](employment-status-westgate-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/westgate-fl>
+- [Employment and Unemployment in Westhampton, NY: 5.3% Unemployed](employment-status-westhampton-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/westhampton-ny>
+- [Employment and Unemployment in Westlake, FL: 2.8% Unemployed](employment-status-westlake-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/westlake-fl>
+- [Employment and Unemployment in Westminster, SC: 3.9% Unemployed](employment-status-westminster-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/westminster-sc>
+- [Employment and Unemployment in Westmont, IL: 4.0% Unemployed](employment-status-westmont-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/westmont-il>
+- [Employment and Unemployment in Westmoreland County, PA: 4.8% Unemployed](employment-status-westmoreland-county-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/westmoreland-county-pa>
+- [Employment and Unemployment in Westmoreland County, VA: 7.3% Unemployed](employment-status-westmoreland-county-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/westmoreland-county-va>
+- [Employment and Unemployment in Westmorland, CA: 14.2% Unemployed](employment-status-westmorland-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/westmorland-ca>
+- [Employment and Unemployment in Weston County, WY: 1.0% Unemployed](employment-status-weston-county-wy.md) — source: <https://www.aptologia.com/us/studies/employment-status/weston-county-wy>
+- [Employment and Unemployment in Weston Mills, NY: 7.5% Unemployed](employment-status-weston-mills-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/weston-mills-ny>
+- [Employment and Unemployment in Weston, OH: 5.6% Unemployed](employment-status-weston-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/weston-oh>
+- [Employment and Unemployment in Westphalia, MD: 5.2% Unemployed](employment-status-westphalia-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/westphalia-md>
+- [Employment and Unemployment in Westphalia, MI: 1.2% Unemployed](employment-status-westphalia-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/westphalia-mi>
+- [Employment and Unemployment in Westport, WA: 1.7% Unemployed](employment-status-westport-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/westport-wa>
+- [Employment and Unemployment in Westview, FL: 3.9% Unemployed](employment-status-westview-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/westview-fl>
+- [Employment and Unemployment in Westville, NJ: 7.1% Unemployed](employment-status-westville-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/westville-nj>
+- [Employment and Unemployment in Westway, TX: 3.3% Unemployed](employment-status-westway-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/westway-tx>
+- [Employment and Unemployment in Westwego, LA: 2.7% Unemployed](employment-status-westwego-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/westwego-la>
+- [Employment and Unemployment in Westwood, KY: 4.0% Unemployed](employment-status-westwood-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/westwood-ky>
+- [Employment and Unemployment in Westwood Shores, TX: 7.5% Unemployed](employment-status-westwood-shores-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/westwood-shores-tx>
+- [Employment and Unemployment in Westworth Village, TX: 2.9% Unemployed](employment-status-westworth-village-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/westworth-village-tx>
+- [Employment and Unemployment in Wethersfield, CT: 3.4% Unemployed](employment-status-wethersfield-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/wethersfield-ct>
+- [Employment and Unemployment in Wetzel County, WV: 5.4% Unemployed](employment-status-wetzel-county-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/wetzel-county-wv>
+- [Employment and Unemployment in Wewahitchka, FL: 2.0% Unemployed](employment-status-wewahitchka-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/wewahitchka-fl>
+- [Employment and Unemployment in Wheatland County, MT: 0.8% Unemployed](employment-status-wheatland-county-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/wheatland-county-mt>
+- [Employment and Unemployment in Wheatland, IA: 1.4% Unemployed](employment-status-wheatland-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/wheatland-ia>
+- [Employment and Unemployment in Wheatland, PA: 9.9% Unemployed](employment-status-wheatland-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/wheatland-pa>
+- [Employment and Unemployment in Wheatley Heights, NY: 4.1% Unemployed](employment-status-wheatley-heights-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/wheatley-heights-ny>
+- [Employment and Unemployment in Wheaton, IL: 3.7% Unemployed](employment-status-wheaton-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/wheaton-il>
+- [Employment and Unemployment in Wheeler AFB, HI: 4.9% Unemployed](employment-status-wheeler-afb-hi.md) — source: <https://www.aptologia.com/us/studies/employment-status/wheeler-afb-hi>
+- [Employment and Unemployment in Wheelersburg, OH: 4.0% Unemployed](employment-status-wheelersburg-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/wheelersburg-oh>
+- [Employment and Unemployment in Whetstone, AZ: 8.4% Unemployed](employment-status-whetstone-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/whetstone-az>
+- [Employment and Unemployment in Whidbey Island Station, WA: 6.9% Unemployed](employment-status-whidbey-island-station-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/whidbey-island-station-wa>
+- [Employment and Unemployment in Whitaker, PA: 14.9% Unemployed](employment-status-whitaker-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitaker-pa>
+- [Employment and Unemployment in White City metro township, UT: 6.8% Unemployed](employment-status-white-city-metro-township-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/white-city-metro-township-ut>
+- [Employment and Unemployment in White City, OR: 3.4% Unemployed](employment-status-white-city-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/white-city-or>
+- [Employment and Unemployment in White County, AR: 5.8% Unemployed](employment-status-white-county-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/white-county-ar>
+- [Employment and Unemployment in White County, GA: 3.8% Unemployed](employment-status-white-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/white-county-ga>
+- [Employment and Unemployment in White County, IN: 3.5% Unemployed](employment-status-white-county-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/white-county-in>
+- [Employment and Unemployment in White, GA: 3.8% Unemployed](employment-status-white-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/white-ga>
+- [Employment and Unemployment in White Hall, AL: 4.0% Unemployed](employment-status-white-hall-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/white-hall-al>
+- [Employment and Unemployment in White Hall, IL: 5.1% Unemployed](employment-status-white-hall-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/white-hall-il>
+- [Employment and Unemployment in White Haven, MT: 4.0% Unemployed](employment-status-white-haven-mt.md) — source: <https://www.aptologia.com/us/studies/employment-status/white-haven-mt>
+- [Employment and Unemployment in White Meadow Lake, NJ: 5.7% Unemployed](employment-status-white-meadow-lake-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/white-meadow-lake-nj>
+- [Employment and Unemployment in White Mountain Lake, AZ: 4.8% Unemployed](employment-status-white-mountain-lake-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/white-mountain-lake-az>
+- [Employment and Unemployment in White Plains, NY: 5.9% Unemployed](employment-status-white-plains-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/white-plains-ny>
+- [Employment and Unemployment in White Rock, NM: 0.2% Unemployed](employment-status-white-rock-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/white-rock-nm>
+- [Employment and Unemployment in White Settlement, TX: 3.4% Unemployed](employment-status-white-settlement-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/white-settlement-tx>
+- [Employment and Unemployment in Whitefish Bay, WI: 2.6% Unemployed](employment-status-whitefish-bay-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitefish-bay-wi>
+- [Employment and Unemployment in Whitehall, MI: 0.2% Unemployed](employment-status-whitehall-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitehall-mi>
+- [Employment and Unemployment in Whitehall, NY: 14.0% Unemployed](employment-status-whitehall-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitehall-ny>
+- [Employment and Unemployment in Whitehall, OH: 8.8% Unemployed](employment-status-whitehall-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitehall-oh>
+- [Employment and Unemployment in Whitelaw, WI: 6.7% Unemployed](employment-status-whitelaw-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitelaw-wi>
+- [Employment and Unemployment in Whiteman AFB, MO: 3.6% Unemployed](employment-status-whiteman-afb-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/whiteman-afb-mo>
+- [Employment and Unemployment in Whitesboro, AL: 1.3% Unemployed](employment-status-whitesboro-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitesboro-al>
+- [Employment and Unemployment in Whitesboro, NJ: 5.3% Unemployed](employment-status-whitesboro-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitesboro-nj>
+- [Employment and Unemployment in Whitestown, IN: 1.6% Unemployed](employment-status-whitestown-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitestown-in>
+- [Employment and Unemployment in Whiteville, NC: 3.2% Unemployed](employment-status-whiteville-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/whiteville-nc>
+- [Employment and Unemployment in Whitewater, CA: 18.5% Unemployed](employment-status-whitewater-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitewater-ca>
+- [Employment and Unemployment in Whitewood, SD: 3.2% Unemployed](employment-status-whitewood-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitewood-sd>
+- [Employment and Unemployment in Whitfield CDP (Manatee County), FL](employment-status-whitfield-cdp-manatee-county-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitfield-cdp-manatee-county-fl>
+- [Employment and Unemployment in Whitfield CDP (Santa Rosa County), FL](employment-status-whitfield-cdp-santa-rosa-county-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitfield-cdp-santa-rosa-county-fl>
+- [Employment and Unemployment in Whitfield, PA: 1.9% Unemployed](employment-status-whitfield-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitfield-pa>
+- [Employment and Unemployment in Whiting, IN: 11.3% Unemployed](employment-status-whiting-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/whiting-in>
+- [Employment and Unemployment in Whiting, WI: 2.6% Unemployed](employment-status-whiting-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/whiting-wi>
+- [Employment and Unemployment in Whitinsville, MA: 5.3% Unemployed](employment-status-whitinsville-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitinsville-ma>
+- [Employment and Unemployment in Whittier, CA: 5.4% Unemployed](employment-status-whittier-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/whittier-ca>
+- [Employment and Unemployment in Whittingham, NJ: 2.3% Unemployed](employment-status-whittingham-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/whittingham-nj>
+- [Employment and Unemployment in Whitwell, TN: 4.8% Unemployed](employment-status-whitwell-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/whitwell-tn>
+- [Employment and Unemployment in Wickenburg, AZ: 0.4% Unemployed](employment-status-wickenburg-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/wickenburg-az>
+- [Employment and Unemployment in Wickliffe, OH: 3.8% Unemployed](employment-status-wickliffe-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/wickliffe-oh>
+- [Employment and Unemployment in Wickliffe, OK: 13.1% Unemployed](employment-status-wickliffe-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/wickliffe-ok>
+- [Employment and Unemployment in Wiconsico, PA: 7.0% Unemployed](employment-status-wiconsico-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/wiconsico-pa>
+- [Employment and Unemployment in Wiggins, CO: 1.7% Unemployed](employment-status-wiggins-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/wiggins-co>
+- [Employment and Unemployment in Wilbarger County, TX: 9.3% Unemployed](employment-status-wilbarger-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilbarger-county-tx>
+- [Employment and Unemployment in Wilberforce, OH: 16.2% Unemployed](employment-status-wilberforce-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilberforce-oh>
+- [Employment and Unemployment in Wilbraham, MA: 4.8% Unemployed](employment-status-wilbraham-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilbraham-ma>
+- [Employment and Unemployment in Wild Rose, WI: 4.2% Unemployed](employment-status-wild-rose-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/wild-rose-wi>
+- [Employment and Unemployment in Wilder, KY: 3.5% Unemployed](employment-status-wilder-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilder-ky>
+- [Employment and Unemployment in Wildomar, CA: 7.7% Unemployed](employment-status-wildomar-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/wildomar-ca>
+- [Employment and Unemployment in Wilkes-Barre, PA: 8.5% Unemployed](employment-status-wilkes-barre-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilkes-barre-pa>
+- [Employment and Unemployment in Wilkes County, GA: 1.5% Unemployed](employment-status-wilkes-county-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilkes-county-ga>
+- [Employment and Unemployment in Wilkesboro, NC: 4.0% Unemployed](employment-status-wilkesboro-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilkesboro-nc>
+- [Employment and Unemployment in Willacoochee, GA: 1.1% Unemployed](employment-status-willacoochee-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/willacoochee-ga>
+- [Employment and Unemployment in Willard, MO: 2.3% Unemployed](employment-status-willard-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/willard-mo>
+- [Employment and Unemployment in Willard, UT: 1.9% Unemployed](employment-status-willard-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/willard-ut>
+- [Employment and Unemployment in Willards, MD: 11.0% Unemployed](employment-status-willards-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/willards-md>
+- [Employment and Unemployment in William Paterson University of New Jersey, NJ](employment-status-william-paterson-university-of-new-jersey-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/william-paterson-university-of-new-jersey-nj>
+- [Employment and Unemployment in Williams, CA: 17.2% Unemployed](employment-status-williams-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/williams-ca>
+- [Employment and Unemployment in Williamsburg, FL: 2.8% Unemployed](employment-status-williamsburg-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/williamsburg-fl>
+- [Employment and Unemployment in Williamsburg, VA: 6.8% Unemployed](employment-status-williamsburg-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/williamsburg-va>
+- [Employment and Unemployment in Williamson, AZ: 4.2% Unemployed](employment-status-williamson-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/williamson-az>
+- [Employment and Unemployment in Williamson County, TN: 2.4% Unemployed](employment-status-williamson-county-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/williamson-county-tn>
+- [Employment and Unemployment in Williamson, NY: 2.0% Unemployed](employment-status-williamson-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/williamson-ny>
+- [Employment and Unemployment in Williamson, WV: 13.6% Unemployed](employment-status-williamson-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/williamson-wv>
+- [Employment and Unemployment in Williamsport, OH: 4.8% Unemployed](employment-status-williamsport-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/williamsport-oh>
+- [Employment and Unemployment in Williamston, MI: 4.3% Unemployed](employment-status-williamston-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/williamston-mi>
+- [Employment and Unemployment in Williamstown, NJ: 5.6% Unemployed](employment-status-williamstown-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/williamstown-nj>
+- [Employment and Unemployment in Williamstown, PA: 11.7% Unemployed](employment-status-williamstown-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/williamstown-pa>
+- [Employment and Unemployment in Williamstown, VT: 1.4% Unemployed](employment-status-williamstown-vt.md) — source: <https://www.aptologia.com/us/studies/employment-status/williamstown-vt>
+- [Employment and Unemployment in Williamsville, NY: 1.4% Unemployed](employment-status-williamsville-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/williamsville-ny>
+- [Employment and Unemployment in Williston, SC: 6.5% Unemployed](employment-status-williston-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/williston-sc>
+- [Employment and Unemployment in Willoughby, OH: 4.1% Unemployed](employment-status-willoughby-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/willoughby-oh>
+- [Employment and Unemployment in Willow Grove, PA: 3.6% Unemployed](employment-status-willow-grove-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/willow-grove-pa>
+- [Employment and Unemployment in Willow Grove, TX: 1.3% Unemployed](employment-status-willow-grove-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/willow-grove-tx>
+- [Employment and Unemployment in Willow Springs, IL: 4.6% Unemployed](employment-status-willow-springs-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/willow-springs-il>
+- [Employment and Unemployment in Willow Springs, MO: 6.0% Unemployed](employment-status-willow-springs-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/willow-springs-mo>
+- [Employment and Unemployment in Willow Valley, AZ: 4.9% Unemployed](employment-status-willow-valley-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/willow-valley-az>
+- [Employment and Unemployment in Willowbrook, IL: 4.4% Unemployed](employment-status-willowbrook-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/willowbrook-il>
+- [Employment and Unemployment in Willowbrook, IL: 1.8% Unemployed](employment-status-willowbrook-il-1781938.md) — source: <https://www.aptologia.com/us/studies/employment-status/willowbrook-il-1781938>
+- [Employment and Unemployment in Willsboro, NY: 0.0% Unemployed](employment-status-willsboro-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/willsboro-ny>
+- [Employment and Unemployment in Wilmer, TX: 14.4% Unemployed](employment-status-wilmer-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilmer-tx>
+- [Employment and Unemployment in Wilmington, NY: 0.0% Unemployed](employment-status-wilmington-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilmington-ny>
+- [Employment and Unemployment in Wilmore, KY: 2.5% Unemployed](employment-status-wilmore-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilmore-ky>
+- [Employment and Unemployment in Wilson County, TN: 3.2% Unemployed](employment-status-wilson-county-tn.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilson-county-tn>
+- [Employment and Unemployment in Wilson, KS: 1.1% Unemployed](employment-status-wilson-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilson-ks>
+- [Employment and Unemployment in Wilson, LA: 1.4% Unemployed](employment-status-wilson-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilson-la>
+- [Employment and Unemployment in Wilson, NY: 7.4% Unemployed](employment-status-wilson-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilson-ny>
+- [Employment and Unemployment in Wilson, WY: 2.9% Unemployed](employment-status-wilson-wy.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilson-wy>
+- [Employment and Unemployment in Wilsonville, AL: 17.0% Unemployed](employment-status-wilsonville-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilsonville-al>
+- [Employment and Unemployment in Wilton, AL: 8.3% Unemployed](employment-status-wilton-al.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilton-al>
+- [Employment and Unemployment in Wilton, CA: 1.3% Unemployed](employment-status-wilton-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilton-ca>
+- [Employment and Unemployment in Wilton, ME: 10.6% Unemployed](employment-status-wilton-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/wilton-me>
+- [Employment and Unemployment in Winchester, CA: 2.0% Unemployed](employment-status-winchester-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/winchester-ca>
+- [Employment and Unemployment in Winchester, IL: 5.1% Unemployed](employment-status-winchester-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/winchester-il>
+- [Employment and Unemployment in Winchester, MA: 3.8% Unemployed](employment-status-winchester-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/winchester-ma>
+- [Employment and Unemployment in Wind Lake, WI: 4.9% Unemployed](employment-status-wind-lake-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/wind-lake-wi>
+- [Employment and Unemployment in Wind Point, WI: 0.9% Unemployed](employment-status-wind-point-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/wind-point-wi>
+- [Employment and Unemployment in Windcrest, TX: 4.7% Unemployed](employment-status-windcrest-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/windcrest-tx>
+- [Employment and Unemployment in Windfall City, IN: 1.2% Unemployed](employment-status-windfall-city-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/windfall-city-in>
+- [Employment and Unemployment in Windham, OH: 5.5% Unemployed](employment-status-windham-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/windham-oh>
+- [Employment and Unemployment in Window Rock, AZ: 8.6% Unemployed](employment-status-window-rock-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/window-rock-az>
+- [Employment and Unemployment in Windsor Locks, CT: 5.8% Unemployed](employment-status-windsor-locks-ct.md) — source: <https://www.aptologia.com/us/studies/employment-status/windsor-locks-ct>
+- [Employment and Unemployment in Windsor, WI: 1.4% Unemployed](employment-status-windsor-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/windsor-wi>
+- [Employment and Unemployment in Winfall, NC: 10.1% Unemployed](employment-status-winfall-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/winfall-nc>
+- [Employment and Unemployment in Wingate, NC: 5.7% Unemployed](employment-status-wingate-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/wingate-nc>
+- [Employment and Unemployment in Wink, TX: 2.8% Unemployed](employment-status-wink-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/wink-tx>
+- [Employment and Unemployment in Winnebago County, WI: 2.2% Unemployed](employment-status-winnebago-county-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/winnebago-county-wi>
+- [Employment and Unemployment in Winnebago, IL: 3.4% Unemployed](employment-status-winnebago-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/winnebago-il>
+- [Employment and Unemployment in Winnebago, MN: 7.3% Unemployed](employment-status-winnebago-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/winnebago-mn>
+- [Employment and Unemployment in Winnemucca, NV: 5.7% Unemployed](employment-status-winnemucca-nv.md) — source: <https://www.aptologia.com/us/studies/employment-status/winnemucca-nv>
+- [Employment and Unemployment in Winnie, TX: 12.8% Unemployed](employment-status-winnie-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/winnie-tx>
+- [Employment and Unemployment in Winnsboro, LA: 10.9% Unemployed](employment-status-winnsboro-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/winnsboro-la>
+- [Employment and Unemployment in Winnsboro Mills, SC: 9.8% Unemployed](employment-status-winnsboro-mills-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/winnsboro-mills-sc>
+- [Employment and Unemployment in Winnsboro, SC: 7.7% Unemployed](employment-status-winnsboro-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/winnsboro-sc>
+- [Employment and Unemployment in Winnsboro, TX: 8.0% Unemployed](employment-status-winnsboro-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/winnsboro-tx>
+- [Employment and Unemployment in Winona Lake, IN: 1.4% Unemployed](employment-status-winona-lake-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/winona-lake-in>
+- [Employment and Unemployment in Winona, MN: 2.7% Unemployed](employment-status-winona-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/winona-mn>
+- [Employment and Unemployment in Winona, TX: 0.0% Unemployed](employment-status-winona-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/winona-tx>
+- [Employment and Unemployment in Winslow, AZ: 8.9% Unemployed](employment-status-winslow-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/winslow-az>
+- [Employment and Unemployment in Winslow, IN: 2.1% Unemployed](employment-status-winslow-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/winslow-in>
+- [Employment and Unemployment in Winslow, ME: 1.9% Unemployed](employment-status-winslow-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/winslow-me>
+- [Employment and Unemployment in Winston, OR: 4.0% Unemployed](employment-status-winston-or.md) — source: <https://www.aptologia.com/us/studies/employment-status/winston-or>
+- [Employment and Unemployment in Winter Park, FL: 4.5% Unemployed](employment-status-winter-park-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/winter-park-fl>
+- [Employment and Unemployment in Wintergreen, VA: 0.0% Unemployed](employment-status-wintergreen-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/wintergreen-va>
+- [Employment and Unemployment in Winterport, ME: 4.7% Unemployed](employment-status-winterport-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/winterport-me>
+- [Employment and Unemployment in Winters, CA: 3.1% Unemployed](employment-status-winters-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/winters-ca>
+- [Employment and Unemployment in Winterset, IA: 3.0% Unemployed](employment-status-winterset-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/winterset-ia>
+- [Employment and Unemployment in Winterville, GA: 0.9% Unemployed](employment-status-winterville-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/winterville-ga>
+- [Employment and Unemployment in Winthrop Harbor, IL: 9.9% Unemployed](employment-status-winthrop-harbor-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/winthrop-harbor-il>
+- [Employment and Unemployment in Winthrop, IA: 1.9% Unemployed](employment-status-winthrop-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/winthrop-ia>
+- [Employment and Unemployment in Winthrop, MN: 6.5% Unemployed](employment-status-winthrop-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/winthrop-mn>
+- [Employment and Unemployment in Winthrop Town, MA: 5.9% Unemployed](employment-status-winthrop-town-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/winthrop-town-ma>
+- [Employment and Unemployment in Wisconsin Dells, WI: 15.5% Unemployed](employment-status-wisconsin-dells-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/wisconsin-dells-wi>
+- [Employment and Unemployment in Wisconsin Rapids, WI: 6.6% Unemployed](employment-status-wisconsin-rapids-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/wisconsin-rapids-wi>
+- [Employment and Unemployment in Wise, VA: 3.1% Unemployed](employment-status-wise-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/wise-va>
+- [Employment and Unemployment in Wisner, LA: 8.5% Unemployed](employment-status-wisner-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/wisner-la>
+- [Employment and Unemployment in Wisner, NE: 0.7% Unemployed](employment-status-wisner-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/wisner-ne>
+- [Employment and Unemployment in Wister, OK: 4.5% Unemployed](employment-status-wister-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/wister-ok>
+- [Employment and Unemployment in Wixom, MI: 3.4% Unemployed](employment-status-wixom-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/wixom-mi>
+- [Employment and Unemployment in Wofford Heights, CA: 22.6% Unemployed](employment-status-wofford-heights-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/wofford-heights-ca>
+- [Employment and Unemployment in Wolcottville, IN: 6.5% Unemployed](employment-status-wolcottville-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/wolcottville-in>
+- [Employment and Unemployment in Wolf Creek, UT: 0.0% Unemployed](employment-status-wolf-creek-ut.md) — source: <https://www.aptologia.com/us/studies/employment-status/wolf-creek-ut>
+- [Employment and Unemployment in Wolf Lake, MI: 8.2% Unemployed](employment-status-wolf-lake-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/wolf-lake-mi>
+- [Employment and Unemployment in Wolfdale, PA: 6.3% Unemployed](employment-status-wolfdale-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/wolfdale-pa>
+- [Employment and Unemployment in Wolfeboro, NH: 1.4% Unemployed](employment-status-wolfeboro-nh.md) — source: <https://www.aptologia.com/us/studies/employment-status/wolfeboro-nh>
+- [Employment and Unemployment in Wollochet, WA: 3.3% Unemployed](employment-status-wollochet-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/wollochet-wa>
+- [Employment and Unemployment in Wolverine Lake, MI: 2.8% Unemployed](employment-status-wolverine-lake-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/wolverine-lake-mi>
+- [Employment and Unemployment in Womelsdorf, PA: 0.9% Unemployed](employment-status-womelsdorf-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/womelsdorf-pa>
+- [Employment and Unemployment in Wonder Lake, IL: 7.2% Unemployed](employment-status-wonder-lake-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/wonder-lake-il>
+- [Employment and Unemployment in Wood County, TX: 6.3% Unemployed](employment-status-wood-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/wood-county-tx>
+- [Employment and Unemployment in Wood County, WV: 5.4% Unemployed](employment-status-wood-county-wv.md) — source: <https://www.aptologia.com/us/studies/employment-status/wood-county-wv>
+- [Employment and Unemployment in Wood-Ridge, NJ: 4.8% Unemployed](employment-status-wood-ridge-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/wood-ridge-nj>
+- [Employment and Unemployment in Wood River, IL: 2.9% Unemployed](employment-status-wood-river-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/wood-river-il>
+- [Employment and Unemployment in Woodacre, CA: 2.8% Unemployed](employment-status-woodacre-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodacre-ca>
+- [Employment and Unemployment in Woodburn, IN: 4.1% Unemployed](employment-status-woodburn-in.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodburn-in>
+- [Employment and Unemployment in Woodbury, GA: 0.9% Unemployed](employment-status-woodbury-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodbury-ga>
+- [Employment and Unemployment in Woodbury, NY: 2.1% Unemployed](employment-status-woodbury-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodbury-ny>
+- [Employment and Unemployment in Woodfin, NC: 3.0% Unemployed](employment-status-woodfin-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodfin-nc>
+- [Employment and Unemployment in Woodhaven, MI: 7.2% Unemployed](employment-status-woodhaven-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodhaven-mi>
+- [Employment and Unemployment in Woodland Beach, MI: 6.9% Unemployed](employment-status-woodland-beach-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodland-beach-mi>
+- [Employment and Unemployment in Woodland, CA: 5.8% Unemployed](employment-status-woodland-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodland-ca>
+- [Employment and Unemployment in Woodland Heights, PA: 12.0% Unemployed](employment-status-woodland-heights-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodland-heights-pa>
+- [Employment and Unemployment in Woodland, ME: 3.6% Unemployed](employment-status-woodland-me.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodland-me>
+- [Employment and Unemployment in Woodland Park, NE: 0.0% Unemployed](employment-status-woodland-park-ne.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodland-park-ne>
+- [Employment and Unemployment in Woodlawn CDP (Baltimore County), MD](employment-status-woodlawn-cdp-baltimore-county-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodlawn-cdp-baltimore-county-md>
+- [Employment and Unemployment in Woodlawn CDP (Prince George's County), MD](employment-status-woodlawn-cdp-prince-georges-county-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodlawn-cdp-prince-georges-county-md>
+- [Employment and Unemployment in Woodlyn, PA: 7.5% Unemployed](employment-status-woodlyn-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodlyn-pa>
+- [Employment and Unemployment in Woodlynne, NJ: 11.2% Unemployed](employment-status-woodlynne-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodlynne-nj>
+- [Employment and Unemployment in Woodmere, LA: 9.6% Unemployed](employment-status-woodmere-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodmere-la>
+- [Employment and Unemployment in Woodmore, MD: 6.9% Unemployed](employment-status-woodmore-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodmore-md>
+- [Employment and Unemployment in Woodridge, IL: 4.2% Unemployed](employment-status-woodridge-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodridge-il>
+- [Employment and Unemployment in Woodridge, NY: 31.2% Unemployed](employment-status-woodridge-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodridge-ny>
+- [Employment and Unemployment in Woodruff, SC: 4.8% Unemployed](employment-status-woodruff-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodruff-sc>
+- [Employment and Unemployment in Woodruff, WI: 2.2% Unemployed](employment-status-woodruff-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodruff-wi>
+- [Employment and Unemployment in Woods Creek, WA: 4.8% Unemployed](employment-status-woods-creek-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/woods-creek-wa>
+- [Employment and Unemployment in Woodsboro, MD: 2.5% Unemployed](employment-status-woodsboro-md.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodsboro-md>
+- [Employment and Unemployment in Woodsburgh, NY: 2.8% Unemployed](employment-status-woodsburgh-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodsburgh-ny>
+- [Employment and Unemployment in Woodside East, DE: 11.9% Unemployed](employment-status-woodside-east-de.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodside-east-de>
+- [Employment and Unemployment in Woodside, PA: 16.9% Unemployed](employment-status-woodside-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodside-pa>
+- [Employment and Unemployment in Woodson County, KS: 1.6% Unemployed](employment-status-woodson-county-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodson-county-ks>
+- [Employment and Unemployment in Woodson Terrace, MO: 3.9% Unemployed](employment-status-woodson-terrace-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodson-terrace-mo>
+- [Employment and Unemployment in Woodstock, NY: 9.8% Unemployed](employment-status-woodstock-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodstock-ny>
+- [Employment and Unemployment in Woodstock, VT: 0.0% Unemployed](employment-status-woodstock-vt.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodstock-vt>
+- [Employment and Unemployment in Woodville, OH: 5.5% Unemployed](employment-status-woodville-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodville-oh>
+- [Employment and Unemployment in Woodville, WI: 1.3% Unemployed](employment-status-woodville-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodville-wi>
+- [Employment and Unemployment in Woodward, IA: 1.1% Unemployed](employment-status-woodward-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodward-ia>
+- [Employment and Unemployment in Woodway, WA: 0.7% Unemployed](employment-status-woodway-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodway-wa>
+- [Employment and Unemployment in Woodworth, LA: 1.6% Unemployed](employment-status-woodworth-la.md) — source: <https://www.aptologia.com/us/studies/employment-status/woodworth-la>
+- [Employment and Unemployment in Worth County, IA: 3.5% Unemployed](employment-status-worth-county-ia.md) — source: <https://www.aptologia.com/us/studies/employment-status/worth-county-ia>
+- [Employment and Unemployment in Worth County, MO: 1.6% Unemployed](employment-status-worth-county-mo.md) — source: <https://www.aptologia.com/us/studies/employment-status/worth-county-mo>
+- [Employment and Unemployment in Wortham, TX: 5.1% Unemployed](employment-status-wortham-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/wortham-tx>
+- [Employment and Unemployment in Worthing, SD: 1.0% Unemployed](employment-status-worthing-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/worthing-sd>
+- [Employment and Unemployment in Worthington Hills, KY: 4.4% Unemployed](employment-status-worthington-hills-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/worthington-hills-ky>
+- [Employment and Unemployment in Worthington, OH: 3.9% Unemployed](employment-status-worthington-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/worthington-oh>
+- [Employment and Unemployment in Woxall, PA: 1.7% Unemployed](employment-status-woxall-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/woxall-pa>
+- [Employment and Unemployment in Wrangell, AK: 4.3% Unemployed](employment-status-wrangell-ak.md) — source: <https://www.aptologia.com/us/studies/employment-status/wrangell-ak>
+- [Employment and Unemployment in Wray, CO: 0.5% Unemployed](employment-status-wray-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/wray-co>
+- [Employment and Unemployment in Wrens, GA: 17.4% Unemployed](employment-status-wrens-ga.md) — source: <https://www.aptologia.com/us/studies/employment-status/wrens-ga>
+- [Employment and Unemployment in Wright, WY: 2.3% Unemployed](employment-status-wright-wy.md) — source: <https://www.aptologia.com/us/studies/employment-status/wright-wy>
+- [Employment and Unemployment in Wrightsboro, NC: 3.2% Unemployed](employment-status-wrightsboro-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/wrightsboro-nc>
+- [Employment and Unemployment in Wrightstown, WI: 1.6% Unemployed](employment-status-wrightstown-wi.md) — source: <https://www.aptologia.com/us/studies/employment-status/wrightstown-wi>
+- [Employment and Unemployment in Wrightwood, CA: 2.4% Unemployed](employment-status-wrightwood-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/wrightwood-ca>
+- [Employment and Unemployment in Wurtland, KY: 11.6% Unemployed](employment-status-wurtland-ky.md) — source: <https://www.aptologia.com/us/studies/employment-status/wurtland-ky>
+- [Employment and Unemployment in Wyandotte, MI: 3.5% Unemployed](employment-status-wyandotte-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/wyandotte-mi>
+- [Employment and Unemployment in Wyboo, SC: 3.6% Unemployed](employment-status-wyboo-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/wyboo-sc>
+- [Employment and Unemployment in Wynne, AR: 10.3% Unemployed](employment-status-wynne-ar.md) — source: <https://www.aptologia.com/us/studies/employment-status/wynne-ar>
+- [Employment and Unemployment in Wynnewood, PA: 3.0% Unemployed](employment-status-wynnewood-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/wynnewood-pa>
+- [Employment and Unemployment in Wyoming County, PA: 5.0% Unemployed](employment-status-wyoming-county-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/wyoming-county-pa>
+- [Employment and Unemployment in Wyoming, IL: 2.4% Unemployed](employment-status-wyoming-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/wyoming-il>
+- [Employment and Unemployment in Wyoming, OH: 2.6% Unemployed](employment-status-wyoming-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/wyoming-oh>
+- [Employment and Unemployment in Wythe County, VA: 4.0% Unemployed](employment-status-wythe-county-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/wythe-county-va>
+- [Employment and Unemployment in Wytheville, VA: 2.4% Unemployed](employment-status-wytheville-va.md) — source: <https://www.aptologia.com/us/studies/employment-status/wytheville-va>
+- [Employment and Unemployment in Yakima County, WA: 7.3% Unemployed](employment-status-yakima-county-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/yakima-county-wa>
+- [Employment and Unemployment in Yakima, WA: 8.4% Unemployed](employment-status-yakima-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/yakima-wa>
+- [Employment and Unemployment in Yale, MI: 16.1% Unemployed](employment-status-yale-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/yale-mi>
+- [Employment and Unemployment in Yale, OK: 5.6% Unemployed](employment-status-yale-ok.md) — source: <https://www.aptologia.com/us/studies/employment-status/yale-ok>
+- [Employment and Unemployment in Yalobusha County, MS: 5.9% Unemployed](employment-status-yalobusha-county-ms.md) — source: <https://www.aptologia.com/us/studies/employment-status/yalobusha-county-ms>
+- [Employment and Unemployment in Yankeetown, FL: 5.0% Unemployed](employment-status-yankeetown-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/yankeetown-fl>
+- [Employment and Unemployment in Yankton, SD: 2.0% Unemployed](employment-status-yankton-sd.md) — source: <https://www.aptologia.com/us/studies/employment-status/yankton-sd>
+- [Employment and Unemployment in Yarmouth Port, MA: 2.1% Unemployed](employment-status-yarmouth-port-ma.md) — source: <https://www.aptologia.com/us/studies/employment-status/yarmouth-port-ma>
+- [Employment and Unemployment in Yarnell, AZ: 0.0% Unemployed](employment-status-yarnell-az.md) — source: <https://www.aptologia.com/us/studies/employment-status/yarnell-az>
+- [Employment and Unemployment in Yarrow Point, WA: 2.2% Unemployed](employment-status-yarrow-point-wa.md) — source: <https://www.aptologia.com/us/studies/employment-status/yarrow-point-wa>
+- [Employment and Unemployment in Yates Center, KS: 2.6% Unemployed](employment-status-yates-center-ks.md) — source: <https://www.aptologia.com/us/studies/employment-status/yates-center-ks>
+- [Employment and Unemployment in Yates County, NY: 3.1% Unemployed](employment-status-yates-county-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/yates-county-ny>
+- [Employment and Unemployment in Yellow Springs, OH: 6.0% Unemployed](employment-status-yellow-springs-oh.md) — source: <https://www.aptologia.com/us/studies/employment-status/yellow-springs-oh>
+- [Employment and Unemployment in York Haven, PA: 6.8% Unemployed](employment-status-york-haven-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/york-haven-pa>
+- [Employment and Unemployment in York, SC: 2.2% Unemployed](employment-status-york-sc.md) — source: <https://www.aptologia.com/us/studies/employment-status/york-sc>
+- [Employment and Unemployment in Yorketown, NJ: 5.9% Unemployed](employment-status-yorketown-nj.md) — source: <https://www.aptologia.com/us/studies/employment-status/yorketown-nj>
+- [Employment and Unemployment in Yorkville, NY: 2.8% Unemployed](employment-status-yorkville-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/yorkville-ny>
+- [Employment and Unemployment in Youngstown, NY: 4.6% Unemployed](employment-status-youngstown-ny.md) — source: <https://www.aptologia.com/us/studies/employment-status/youngstown-ny>
+- [Employment and Unemployment in Youngsville, NC: 1.5% Unemployed](employment-status-youngsville-nc.md) — source: <https://www.aptologia.com/us/studies/employment-status/youngsville-nc>
+- [Employment and Unemployment in Youngwood, PA: 0.0% Unemployed](employment-status-youngwood-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/youngwood-pa>
+- [Employment and Unemployment in Ypsilanti, MI: 8.5% Unemployed](employment-status-ypsilanti-mi.md) — source: <https://www.aptologia.com/us/studies/employment-status/ypsilanti-mi>
+- [Employment and Unemployment in Yucaipa, CA: 7.0% Unemployed](employment-status-yucaipa-ca.md) — source: <https://www.aptologia.com/us/studies/employment-status/yucaipa-ca>
+- [Employment and Unemployment in Yulee, FL: 2.7% Unemployed](employment-status-yulee-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/yulee-fl>
+- [Employment and Unemployment in Yuma County, CO: 4.5% Unemployed](employment-status-yuma-county-co.md) — source: <https://www.aptologia.com/us/studies/employment-status/yuma-county-co>
+- [Employment and Unemployment in Zavala County, TX: 4.0% Unemployed](employment-status-zavala-county-tx.md) — source: <https://www.aptologia.com/us/studies/employment-status/zavala-county-tx>
+- [Employment and Unemployment in Zeigler, IL: 10.4% Unemployed](employment-status-zeigler-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/zeigler-il>
+- [Employment and Unemployment in Zellwood, FL: 0.9% Unemployed](employment-status-zellwood-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/zellwood-fl>
+- [Employment and Unemployment in Zephyr Cove, NV: 7.5% Unemployed](employment-status-zephyr-cove-nv.md) — source: <https://www.aptologia.com/us/studies/employment-status/zephyr-cove-nv>
+- [Employment and Unemployment in Zephyrhills North, FL: 12.8% Unemployed](employment-status-zephyrhills-north-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/zephyrhills-north-fl>
+- [Employment and Unemployment in Zephyrhills South, FL: 7.5% Unemployed](employment-status-zephyrhills-south-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/zephyrhills-south-fl>
+- [Employment and Unemployment in Zephyrhills West, FL: 2.8% Unemployed](employment-status-zephyrhills-west-fl.md) — source: <https://www.aptologia.com/us/studies/employment-status/zephyrhills-west-fl>
+- [Employment and Unemployment in Zia Pueblo, NM: 11.6% Unemployed](employment-status-zia-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/zia-pueblo-nm>
+- [Employment and Unemployment in Zion, IL: 6.7% Unemployed](employment-status-zion-il.md) — source: <https://www.aptologia.com/us/studies/employment-status/zion-il>
+- [Employment and Unemployment in Zion, PA: 9.1% Unemployed](employment-status-zion-pa.md) — source: <https://www.aptologia.com/us/studies/employment-status/zion-pa>
+- [Employment and Unemployment in Zumbrota, MN: 1.3% Unemployed](employment-status-zumbrota-mn.md) — source: <https://www.aptologia.com/us/studies/employment-status/zumbrota-mn>
+- [Employment and Unemployment in Zuni Pueblo, NM: 7.3% Unemployed](employment-status-zuni-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/employment-status/zuni-pueblo-nm>
+- [Home Heating Fuel in ZIP Code 01005 (Barre, MA): 7.8% Heat With Electricity](home-heating-fuel-01005.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01005>
+- [Home Heating Fuel in ZIP Code 01013 (Chicopee, MA)](home-heating-fuel-01013.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01013>
+- [Home Heating Fuel in ZIP Code 01022 (Chicopee, MA): 8.9% Heat With Electricity](home-heating-fuel-01022.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01022>
+- [Home Heating Fuel in ZIP Code 01030 (Feeding Hills, MA)](home-heating-fuel-01030.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01030>
+- [Home Heating Fuel in ZIP Code 01033 (Granby, MA): 5.3% Heat With Electricity](home-heating-fuel-01033.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01033>
+- [Home Heating Fuel in ZIP Code 01036 (Hampden, MA): 7.6% Heat With Electricity](home-heating-fuel-01036.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01036>
+- [Home Heating Fuel in ZIP Code 01038 (Hatfield, MA): 8.6% Heat With Electricity](home-heating-fuel-01038.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01038>
+- [Home Heating Fuel in ZIP Code 01060 (Northampton, MA)](home-heating-fuel-01060.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01060>
+- [Home Heating Fuel in ZIP Code 01062 (Florence, MA)](home-heating-fuel-01062.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01062>
+- [Home Heating Fuel in ZIP Code 01071 (Russell, MA): 10.4% Heat With Electricity](home-heating-fuel-01071.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01071>
+- [Home Heating Fuel in ZIP Code 01073 (Southampton, MA)](home-heating-fuel-01073.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01073>
+- [Home Heating Fuel in ZIP Code 01075 (South Hadley, MA)](home-heating-fuel-01075.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01075>
+- [Home Heating Fuel in ZIP Code 01082 (Ware, MA): 15.7% Heat With Electricity](home-heating-fuel-01082.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01082>
+- [Home Heating Fuel in ZIP Code 01096 (Williamsburg, MA)](home-heating-fuel-01096.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01096>
+- [Home Heating Fuel in ZIP Code 01106 (Longmeadow, MA)](home-heating-fuel-01106.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01106>
+- [Home Heating Fuel in ZIP Code 01226 (Dalton, MA): 14.2% Heat With Electricity](home-heating-fuel-01226.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01226>
+- [Home Heating Fuel in ZIP Code 01236 (Housatonic, MA)](home-heating-fuel-01236.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01236>
+- [Home Heating Fuel in ZIP Code 01240 (Lenox, MA): 13.8% Heat With Electricity](home-heating-fuel-01240.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01240>
+- [Home Heating Fuel in ZIP Code 01262 (Stockbridge, MA)](home-heating-fuel-01262.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01262>
+- [Home Heating Fuel in ZIP Code 01301 (Greenfield, MA)](home-heating-fuel-01301.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01301>
+- [Home Heating Fuel in ZIP Code 01337 (Bernardston, MA)](home-heating-fuel-01337.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01337>
+- [Home Heating Fuel in ZIP Code 01344 (Erving, MA): 10.8% Heat With Electricity](home-heating-fuel-01344.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01344>
+- [Home Heating Fuel in ZIP Code 01351 (Montague, MA)](home-heating-fuel-01351.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01351>
+- [Home Heating Fuel in ZIP Code 01373 (South Deerfield, MA)](home-heating-fuel-01373.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01373>
+- [Home Heating Fuel in ZIP Code 01432 (Ayer, MA): 17.4% Heat With Electricity](home-heating-fuel-01432.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01432>
+- [Home Heating Fuel in ZIP Code 01452 (Hubbardston, MA)](home-heating-fuel-01452.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01452>
+- [Home Heating Fuel in ZIP Code 01463 (Pepperell, MA)](home-heating-fuel-01463.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01463>
+- [Home Heating Fuel in ZIP Code 01469 (Townsend, MA)](home-heating-fuel-01469.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01469>
+- [Home Heating Fuel in ZIP Code 01519 (Grafton, MA): 15.0% Heat With Electricity](home-heating-fuel-01519.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01519>
+- [Home Heating Fuel in ZIP Code 01520 (Holden, MA): 8.7% Heat With Electricity](home-heating-fuel-01520.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01520>
+- [Home Heating Fuel in ZIP Code 01522 (Jefferson, MA)](home-heating-fuel-01522.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01522>
+- [Home Heating Fuel in ZIP Code 01524 (Leicester, MA)](home-heating-fuel-01524.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01524>
+- [Home Heating Fuel in ZIP Code 01535 (North Brookfield, MA)](home-heating-fuel-01535.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01535>
+- [Home Heating Fuel in ZIP Code 01537 (North Oxford, MA)](home-heating-fuel-01537.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01537>
+- [Home Heating Fuel in ZIP Code 01542 (Rochdale, MA)](home-heating-fuel-01542.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01542>
+- [Home Heating Fuel in ZIP Code 01545 (Shrewsbury, MA)](home-heating-fuel-01545.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01545>
+- [Home Heating Fuel in ZIP Code 01571 (Dudley, MA): 19.7% Heat With Electricity](home-heating-fuel-01571.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01571>
+- [Home Heating Fuel in ZIP Code 01585 (West Brookfield, MA)](home-heating-fuel-01585.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01585>
+- [Home Heating Fuel in ZIP Code 01590 (Sutton, MA): 10.3% Heat With Electricity](home-heating-fuel-01590.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01590>
+- [Home Heating Fuel in ZIP Code 01605 (Worcester, MA)](home-heating-fuel-01605.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01605>
+- [Home Heating Fuel in ZIP Code 01609 (Worcester, MA)](home-heating-fuel-01609.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01609>
+- [Home Heating Fuel in ZIP Code 01610 (Worcester, MA)](home-heating-fuel-01610.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01610>
+- [Home Heating Fuel in ZIP Code 01701 (Framingham, MA)](home-heating-fuel-01701.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01701>
+- [Home Heating Fuel in ZIP Code 01719 (Boxborough, MA)](home-heating-fuel-01719.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01719>
+- [Home Heating Fuel in ZIP Code 01720 (Acton, MA): 19.9% Heat With Electricity](home-heating-fuel-01720.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01720>
+- [Home Heating Fuel in ZIP Code 01740 (Bolton, MA): 14.3% Heat With Electricity](home-heating-fuel-01740.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01740>
+- [Home Heating Fuel in ZIP Code 01742 (Concord, MA): 13.3% Heat With Electricity](home-heating-fuel-01742.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01742>
+- [Home Heating Fuel in ZIP Code 01747 (Hopedale, MA)](home-heating-fuel-01747.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01747>
+- [Home Heating Fuel in ZIP Code 01749 (Hudson, MA): 21.7% Heat With Electricity](home-heating-fuel-01749.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01749>
+- [Home Heating Fuel in ZIP Code 01752 (Marlborough, MA)](home-heating-fuel-01752.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01752>
+- [Home Heating Fuel in ZIP Code 01776 (Sudbury, MA): 8.1% Heat With Electricity](home-heating-fuel-01776.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01776>
+- [Home Heating Fuel in ZIP Code 01810 (Andover, MA): 10.6% Heat With Electricity](home-heating-fuel-01810.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01810>
+- [Home Heating Fuel in ZIP Code 01841 (Lawrence, MA)](home-heating-fuel-01841.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01841>
+- [Home Heating Fuel in ZIP Code 01843 (Lawrence, MA)](home-heating-fuel-01843.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01843>
+- [Home Heating Fuel in ZIP Code 01850 (Lowell, MA): 16.5% Heat With Electricity](home-heating-fuel-01850.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01850>
+- [Home Heating Fuel in ZIP Code 01854 (Lowell, MA): 24.2% Heat With Electricity](home-heating-fuel-01854.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01854>
+- [Home Heating Fuel in ZIP Code 01863 (North Chelmsford, MA)](home-heating-fuel-01863.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01863>
+- [Home Heating Fuel in ZIP Code 01864 (North Reading, MA)](home-heating-fuel-01864.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01864>
+- [Home Heating Fuel in ZIP Code 01886 (Westford, MA): 9.2% Heat With Electricity](home-heating-fuel-01886.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01886>
+- [Home Heating Fuel in ZIP Code 01887 (Wilmington, MA)](home-heating-fuel-01887.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01887>
+- [Home Heating Fuel in ZIP Code 01890 (Winchester, MA)](home-heating-fuel-01890.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01890>
+- [Home Heating Fuel in ZIP Code 01902 (Lynn, MA): 22.5% Heat With Electricity](home-heating-fuel-01902.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01902>
+- [Home Heating Fuel in ZIP Code 01905 (Lynn, MA): 20.6% Heat With Electricity](home-heating-fuel-01905.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01905>
+- [Home Heating Fuel in ZIP Code 01923 (Danvers, MA): 14.8% Heat With Electricity](home-heating-fuel-01923.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01923>
+- [Home Heating Fuel in ZIP Code 01929 (Essex, MA): 18.5% Heat With Electricity](home-heating-fuel-01929.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01929>
+- [Home Heating Fuel in ZIP Code 01949 (Middleton, MA)](home-heating-fuel-01949.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01949>
+- [Home Heating Fuel in ZIP Code 01966 (Rockport, MA)](home-heating-fuel-01966.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/01966>
+- [Home Heating Fuel in ZIP Code 02021 (Canton, MA): 19.3% Heat With Electricity](home-heating-fuel-02021.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02021>
+- [Home Heating Fuel in ZIP Code 02025 (Cohasset, MA): 8.5% Heat With Electricity](home-heating-fuel-02025.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02025>
+- [Home Heating Fuel in ZIP Code 02030 (Dover, MA): 7.4% Heat With Electricity](home-heating-fuel-02030.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02030>
+- [Home Heating Fuel in ZIP Code 02032 (East Walpole, MA)](home-heating-fuel-02032.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02032>
+- [Home Heating Fuel in ZIP Code 02050 (Marshfield, MA)](home-heating-fuel-02050.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02050>
+- [Home Heating Fuel in ZIP Code 02108 (Boston, MA): 40.8% Heat With Electricity](home-heating-fuel-02108.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02108>
+- [Home Heating Fuel in ZIP Code 02109 (Boston, MA): 65.3% Heat With Electricity](home-heating-fuel-02109.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02109>
+- [Home Heating Fuel in ZIP Code 02110 (Boston, MA): 39.0% Heat With Electricity](home-heating-fuel-02110.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02110>
+- [Home Heating Fuel in ZIP Code 02116 (Boston, MA): 50.7% Heat With Electricity](home-heating-fuel-02116.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02116>
+- [Home Heating Fuel in ZIP Code 02120 (Roxbury Crossing, MA)](home-heating-fuel-02120.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02120>
+- [Home Heating Fuel in ZIP Code 02125 (Dorchester, MA)](home-heating-fuel-02125.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02125>
+- [Home Heating Fuel in ZIP Code 02127 (Boston, MA): 26.7% Heat With Electricity](home-heating-fuel-02127.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02127>
+- [Home Heating Fuel in ZIP Code 02131 (Roslindale, MA)](home-heating-fuel-02131.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02131>
+- [Home Heating Fuel in ZIP Code 02132 (West Roxbury, MA)](home-heating-fuel-02132.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02132>
+- [Home Heating Fuel in ZIP Code 02134 (Allston, MA): 25.6% Heat With Electricity](home-heating-fuel-02134.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02134>
+- [Home Heating Fuel in ZIP Code 02135 (Brighton, MA)](home-heating-fuel-02135.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02135>
+- [Home Heating Fuel in ZIP Code 02139 (Cambridge, MA)](home-heating-fuel-02139.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02139>
+- [Home Heating Fuel in ZIP Code 02141 (Cambridge, MA)](home-heating-fuel-02141.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02141>
+- [Home Heating Fuel in ZIP Code 02145 (Somerville, MA)](home-heating-fuel-02145.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02145>
+- [Home Heating Fuel in ZIP Code 02151 (Revere, MA): 25.1% Heat With Electricity](home-heating-fuel-02151.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02151>
+- [Home Heating Fuel in ZIP Code 02152 (Winthrop, MA)](home-heating-fuel-02152.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02152>
+- [Home Heating Fuel in ZIP Code 02176 (Melrose, MA): 14.2% Heat With Electricity](home-heating-fuel-02176.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02176>
+- [Home Heating Fuel in ZIP Code 02184 (Braintree, MA)](home-heating-fuel-02184.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02184>
+- [Home Heating Fuel in ZIP Code 02190 (South Weymouth, MA)](home-heating-fuel-02190.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02190>
+- [Home Heating Fuel in ZIP Code 02330 (Carver, MA): 9.9% Heat With Electricity](home-heating-fuel-02330.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02330>
+- [Home Heating Fuel in ZIP Code 02333 (East Bridgewater, MA)](home-heating-fuel-02333.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02333>
+- [Home Heating Fuel in ZIP Code 02341 (Hanson, MA): 5.5% Heat With Electricity](home-heating-fuel-02341.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02341>
+- [Home Heating Fuel in ZIP Code 02347 (Lakeville, MA)](home-heating-fuel-02347.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02347>
+- [Home Heating Fuel in ZIP Code 02359 (Pembroke, MA): 8.4% Heat With Electricity](home-heating-fuel-02359.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02359>
+- [Home Heating Fuel in ZIP Code 02375 (South Easton, MA)](home-heating-fuel-02375.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02375>
+- [Home Heating Fuel in ZIP Code 02379 (West Bridgewater, MA)](home-heating-fuel-02379.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02379>
+- [Home Heating Fuel in ZIP Code 02421 (Lexington, MA)](home-heating-fuel-02421.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02421>
+- [Home Heating Fuel in ZIP Code 02452 (Waltham, MA): 27.7% Heat With Electricity](home-heating-fuel-02452.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02452>
+- [Home Heating Fuel in ZIP Code 02467 (Chestnut Hill, MA)](home-heating-fuel-02467.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02467>
+- [Home Heating Fuel in ZIP Code 02535 (Chilmark, MA)](home-heating-fuel-02535.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02535>
+- [Home Heating Fuel in ZIP Code 02536 (East Falmouth, MA)](home-heating-fuel-02536.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02536>
+- [Home Heating Fuel in ZIP Code 02537 (East Sandwich, MA)](home-heating-fuel-02537.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02537>
+- [Home Heating Fuel in ZIP Code 02558 (Onset, MA): 16.4% Heat With Electricity](home-heating-fuel-02558.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02558>
+- [Home Heating Fuel in ZIP Code 02562 (Sagamore Beach, MA)](home-heating-fuel-02562.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02562>
+- [Home Heating Fuel in ZIP Code 02568 (Vineyard Haven, MA)](home-heating-fuel-02568.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02568>
+- [Home Heating Fuel in ZIP Code 02635 (Cotuit, MA): 1.3% Heat With Electricity](home-heating-fuel-02635.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02635>
+- [Home Heating Fuel in ZIP Code 02646 (Harwich Port, MA)](home-heating-fuel-02646.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02646>
+- [Home Heating Fuel in ZIP Code 02659 (South Chatham, MA)](home-heating-fuel-02659.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02659>
+- [Home Heating Fuel in ZIP Code 02667 (Wellfleet, MA)](home-heating-fuel-02667.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02667>
+- [Home Heating Fuel in ZIP Code 02675 (Yarmouth Port, MA)](home-heating-fuel-02675.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02675>
+- [Home Heating Fuel in ZIP Code 02702 (Assonet, MA): 12.2% Heat With Electricity](home-heating-fuel-02702.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02702>
+- [Home Heating Fuel in ZIP Code 02715 (Dighton, MA): 0.9% Heat With Electricity](home-heating-fuel-02715.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02715>
+- [Home Heating Fuel in ZIP Code 02723 (Fall River, MA)](home-heating-fuel-02723.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02723>
+- [Home Heating Fuel in ZIP Code 02746 (New Bedford, MA)](home-heating-fuel-02746.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02746>
+- [Home Heating Fuel in ZIP Code 02764 (North Dighton, MA)](home-heating-fuel-02764.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02764>
+- [Home Heating Fuel in ZIP Code 02809 (Bristol, RI): 10.6% Heat With Electricity](home-heating-fuel-02809.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02809>
+- [Home Heating Fuel in ZIP Code 02813 (Charlestown, RI)](home-heating-fuel-02813.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02813>
+- [Home Heating Fuel in ZIP Code 02828 (Greenville, RI)](home-heating-fuel-02828.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02828>
+- [Home Heating Fuel in ZIP Code 02839 (Mapleville, RI)](home-heating-fuel-02839.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02839>
+- [Home Heating Fuel in ZIP Code 02857 (North Scituate, RI)](home-heating-fuel-02857.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02857>
+- [Home Heating Fuel in ZIP Code 02863 (Central Falls, RI)](home-heating-fuel-02863.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02863>
+- [Home Heating Fuel in ZIP Code 02865 (Lincoln, RI): 11.7% Heat With Electricity](home-heating-fuel-02865.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02865>
+- [Home Heating Fuel in ZIP Code 02874 (Saunderstown, RI)](home-heating-fuel-02874.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02874>
+- [Home Heating Fuel in ZIP Code 02878 (Tiverton, RI): 4.9% Heat With Electricity](home-heating-fuel-02878.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02878>
+- [Home Heating Fuel in ZIP Code 02885 (Warren, RI): 11.3% Heat With Electricity](home-heating-fuel-02885.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02885>
+- [Home Heating Fuel in ZIP Code 02895 (Woonsocket, RI)](home-heating-fuel-02895.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02895>
+- [Home Heating Fuel in ZIP Code 02896 (North Smithfield, RI)](home-heating-fuel-02896.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02896>
+- [Home Heating Fuel in ZIP Code 02909 (Providence, RI)](home-heating-fuel-02909.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/02909>
+- [Home Heating Fuel in ZIP Code 03033 (Brookline, NH)](home-heating-fuel-03033.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03033>
+- [Home Heating Fuel in ZIP Code 03034 (Candia, NH): 3.8% Heat With Electricity](home-heating-fuel-03034.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03034>
+- [Home Heating Fuel in ZIP Code 03037 (Deerfield, NH)](home-heating-fuel-03037.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03037>
+- [Home Heating Fuel in ZIP Code 03043 (Francestown, NH)](home-heating-fuel-03043.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03043>
+- [Home Heating Fuel in ZIP Code 03047 (Greenfield, NH)](home-heating-fuel-03047.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03047>
+- [Home Heating Fuel in ZIP Code 03048 (Greenville, NH)](home-heating-fuel-03048.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03048>
+- [Home Heating Fuel in ZIP Code 03054 (Merrimack, NH)](home-heating-fuel-03054.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03054>
+- [Home Heating Fuel in ZIP Code 03063 (Nashua, NH): 12.0% Heat With Electricity](home-heating-fuel-03063.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03063>
+- [Home Heating Fuel in ZIP Code 03070 (New Boston, NH)](home-heating-fuel-03070.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03070>
+- [Home Heating Fuel in ZIP Code 03071 (New Ipswich, NH)](home-heating-fuel-03071.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03071>
+- [Home Heating Fuel in ZIP Code 03079 (Salem, NH): 11.7% Heat With Electricity](home-heating-fuel-03079.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03079>
+- [Home Heating Fuel in ZIP Code 03084 (Temple, NH): 5.1% Heat With Electricity](home-heating-fuel-03084.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03084>
+- [Home Heating Fuel in ZIP Code 03101 (Manchester, NH)](home-heating-fuel-03101.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03101>
+- [Home Heating Fuel in ZIP Code 03216 (Andover, NH): 10.8% Heat With Electricity](home-heating-fuel-03216.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03216>
+- [Home Heating Fuel in ZIP Code 03217 (Ashland, NH): 17.0% Heat With Electricity](home-heating-fuel-03217.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03217>
+- [Home Heating Fuel in ZIP Code 03221 (Bradford, NH): 4.3% Heat With Electricity](home-heating-fuel-03221.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03221>
+- [Home Heating Fuel in ZIP Code 03222 (Bristol, NH): 8.2% Heat With Electricity](home-heating-fuel-03222.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03222>
+- [Home Heating Fuel in ZIP Code 03224 (Canterbury, NH)](home-heating-fuel-03224.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03224>
+- [Home Heating Fuel in ZIP Code 03225 (Center Barnstead, NH)](home-heating-fuel-03225.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03225>
+- [Home Heating Fuel in ZIP Code 03227 (Center Sandwich, NH)](home-heating-fuel-03227.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03227>
+- [Home Heating Fuel in ZIP Code 03230 (Danbury, NH): 5.1% Heat With Electricity](home-heating-fuel-03230.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03230>
+- [Home Heating Fuel in ZIP Code 03237 (Gilmanton, NH)](home-heating-fuel-03237.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03237>
+- [Home Heating Fuel in ZIP Code 03242 (Henniker, NH)](home-heating-fuel-03242.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03242>
+- [Home Heating Fuel in ZIP Code 03263 (Pittsfield, NH)](home-heating-fuel-03263.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03263>
+- [Home Heating Fuel in ZIP Code 03264 (Plymouth, NH)](home-heating-fuel-03264.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03264>
+- [Home Heating Fuel in ZIP Code 03278 (Warner, NH): 5.7% Heat With Electricity](home-heating-fuel-03278.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03278>
+- [Home Heating Fuel in ZIP Code 03304 (Bow, NH): 10.1% Heat With Electricity](home-heating-fuel-03304.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03304>
+- [Home Heating Fuel in ZIP Code 03440 (Antrim, NH): 10.1% Heat With Electricity](home-heating-fuel-03440.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03440>
+- [Home Heating Fuel in ZIP Code 03442 (Bennington, NH)](home-heating-fuel-03442.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03442>
+- [Home Heating Fuel in ZIP Code 03446 (Swanzey, NH): 8.2% Heat With Electricity](home-heating-fuel-03446.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03446>
+- [Home Heating Fuel in ZIP Code 03449 (Hancock, NH): 2.4% Heat With Electricity](home-heating-fuel-03449.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03449>
+- [Home Heating Fuel in ZIP Code 03455 (Marlborough, NH)](home-heating-fuel-03455.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03455>
+- [Home Heating Fuel in ZIP Code 03458 (Peterborough, NH)](home-heating-fuel-03458.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03458>
+- [Home Heating Fuel in ZIP Code 03465 (Troy, NH): 2.3% Heat With Electricity](home-heating-fuel-03465.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03465>
+- [Home Heating Fuel in ZIP Code 03570 (Berlin, NH): 6.5% Heat With Electricity](home-heating-fuel-03570.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03570>
+- [Home Heating Fuel in ZIP Code 03580 (Franconia, NH)](home-heating-fuel-03580.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03580>
+- [Home Heating Fuel in ZIP Code 03581 (Gorham, NH): 2.2% Heat With Electricity](home-heating-fuel-03581.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03581>
+- [Home Heating Fuel in ZIP Code 03582 (Groveton, NH): 0.6% Heat With Electricity](home-heating-fuel-03582.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03582>
+- [Home Heating Fuel in ZIP Code 03585 (Lisbon, NH): 3.6% Heat With Electricity](home-heating-fuel-03585.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03585>
+- [Home Heating Fuel in ZIP Code 03592 (Pittsburg, NH)](home-heating-fuel-03592.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03592>
+- [Home Heating Fuel in ZIP Code 03745 (Cornish, NH): 1.8% Heat With Electricity](home-heating-fuel-03745.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03745>
+- [Home Heating Fuel in ZIP Code 03766 (Lebanon, NH): 17.8% Heat With Electricity](home-heating-fuel-03766.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03766>
+- [Home Heating Fuel in ZIP Code 03781 (Plainfield, NH)](home-heating-fuel-03781.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03781>
+- [Home Heating Fuel in ZIP Code 03782 (Sunapee, NH): 2.6% Heat With Electricity](home-heating-fuel-03782.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03782>
+- [Home Heating Fuel in ZIP Code 03801 (Portsmouth, NH)](home-heating-fuel-03801.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03801>
+- [Home Heating Fuel in ZIP Code 03811 (Atkinson, NH): 5.8% Heat With Electricity](home-heating-fuel-03811.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03811>
+- [Home Heating Fuel in ZIP Code 03820 (Dover, NH): 19.3% Heat With Electricity](home-heating-fuel-03820.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03820>
+- [Home Heating Fuel in ZIP Code 03840 (Greenland, NH)](home-heating-fuel-03840.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03840>
+- [Home Heating Fuel in ZIP Code 03848 (Kingston, NH): 3.0% Heat With Electricity](home-heating-fuel-03848.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03848>
+- [Home Heating Fuel in ZIP Code 03851 (Milton, NH): 2.0% Heat With Electricity](home-heating-fuel-03851.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03851>
+- [Home Heating Fuel in ZIP Code 03858 (Newton, NH): 6.3% Heat With Electricity](home-heating-fuel-03858.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03858>
+- [Home Heating Fuel in ZIP Code 03867 (Rochester, NH)](home-heating-fuel-03867.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03867>
+- [Home Heating Fuel in ZIP Code 03869 (Rollinsford, NH)](home-heating-fuel-03869.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03869>
+- [Home Heating Fuel in ZIP Code 03872 (Sanbornville, NH)](home-heating-fuel-03872.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03872>
+- [Home Heating Fuel in ZIP Code 03885 (Stratham, NH): 3.4% Heat With Electricity](home-heating-fuel-03885.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03885>
+- [Home Heating Fuel in ZIP Code 03886 (Tamworth, NH): 7.8% Heat With Electricity](home-heating-fuel-03886.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03886>
+- [Home Heating Fuel in ZIP Code 03904 (Kittery, ME): 13.8% Heat With Electricity](home-heating-fuel-03904.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03904>
+- [Home Heating Fuel in ZIP Code 03907 (Ogunquit, ME)](home-heating-fuel-03907.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03907>
+- [Home Heating Fuel in ZIP Code 03908 (South Berwick, ME)](home-heating-fuel-03908.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03908>
+- [Home Heating Fuel in ZIP Code 03909 (York, ME): 9.6% Heat With Electricity](home-heating-fuel-03909.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/03909>
+- [Home Heating Fuel in ZIP Code 04001 (Acton, ME): 4.6% Heat With Electricity](home-heating-fuel-04001.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04001>
+- [Home Heating Fuel in ZIP Code 04011 (Brunswick, ME)](home-heating-fuel-04011.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04011>
+- [Home Heating Fuel in ZIP Code 04020 (Cornish, ME): 3.9% Heat With Electricity](home-heating-fuel-04020.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04020>
+- [Home Heating Fuel in ZIP Code 04030 (East Waterboro, ME)](home-heating-fuel-04030.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04030>
+- [Home Heating Fuel in ZIP Code 04037 (Fryeburg, ME): 8.1% Heat With Electricity](home-heating-fuel-04037.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04037>
+- [Home Heating Fuel in ZIP Code 04038 (Gorham, ME): 8.1% Heat With Electricity](home-heating-fuel-04038.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04038>
+- [Home Heating Fuel in ZIP Code 04040 (Harrison, ME): 8.3% Heat With Electricity](home-heating-fuel-04040.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04040>
+- [Home Heating Fuel in ZIP Code 04042 (Hollis Center, ME)](home-heating-fuel-04042.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04042>
+- [Home Heating Fuel in ZIP Code 04048 (Limerick, ME): 2.8% Heat With Electricity](home-heating-fuel-04048.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04048>
+- [Home Heating Fuel in ZIP Code 04049 (Limington, ME)](home-heating-fuel-04049.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04049>
+- [Home Heating Fuel in ZIP Code 04055 (Naples, ME): 6.9% Heat With Electricity](home-heating-fuel-04055.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04055>
+- [Home Heating Fuel in ZIP Code 04062 (Windham, ME): 9.8% Heat With Electricity](home-heating-fuel-04062.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04062>
+- [Home Heating Fuel in ZIP Code 04069 (Pownal, ME): 9.0% Heat With Electricity](home-heating-fuel-04069.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04069>
+- [Home Heating Fuel in ZIP Code 04076 (Shapleigh, ME)](home-heating-fuel-04076.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04076>
+- [Home Heating Fuel in ZIP Code 04079 (Harpswell, ME)](home-heating-fuel-04079.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04079>
+- [Home Heating Fuel in ZIP Code 04086 (Topsham, ME): 9.9% Heat With Electricity](home-heating-fuel-04086.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04086>
+- [Home Heating Fuel in ZIP Code 04110 (Cumberland Foreside, ME)](home-heating-fuel-04110.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04110>
+- [Home Heating Fuel in ZIP Code 04217 (Bethel, ME): 6.1% Heat With Electricity](home-heating-fuel-04217.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04217>
+- [Home Heating Fuel in ZIP Code 04240 (Lewiston, ME)](home-heating-fuel-04240.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04240>
+- [Home Heating Fuel in ZIP Code 04256 (Mechanic Falls, ME)](home-heating-fuel-04256.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04256>
+- [Home Heating Fuel in ZIP Code 04258 (Minot, ME): 5.8% Heat With Electricity](home-heating-fuel-04258.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04258>
+- [Home Heating Fuel in ZIP Code 04259 (Monmouth, ME): 5.1% Heat With Electricity](home-heating-fuel-04259.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04259>
+- [Home Heating Fuel in ZIP Code 04280 (Sabattus, ME): 3.7% Heat With Electricity](home-heating-fuel-04280.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04280>
+- [Home Heating Fuel in ZIP Code 04284 (Wayne, ME): 4.7% Heat With Electricity](home-heating-fuel-04284.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04284>
+- [Home Heating Fuel in ZIP Code 04287 (Bowdoin, ME): 9.1% Heat With Electricity](home-heating-fuel-04287.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04287>
+- [Home Heating Fuel in ZIP Code 04342 (Dresden, ME): 10.0% Heat With Electricity](home-heating-fuel-04342.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04342>
+- [Home Heating Fuel in ZIP Code 04348 (Jefferson, ME)](home-heating-fuel-04348.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04348>
+- [Home Heating Fuel in ZIP Code 04351 (Manchester, ME)](home-heating-fuel-04351.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04351>
+- [Home Heating Fuel in ZIP Code 04414 (Brownville, ME)](home-heating-fuel-04414.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04414>
+- [Home Heating Fuel in ZIP Code 04416 (Bucksport, ME)](home-heating-fuel-04416.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04416>
+- [Home Heating Fuel in ZIP Code 04461 (Milford, ME): 3.3% Heat With Electricity](home-heating-fuel-04461.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04461>
+- [Home Heating Fuel in ZIP Code 04472 (Orland, ME): 8.2% Heat With Electricity](home-heating-fuel-04472.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04472>
+- [Home Heating Fuel in ZIP Code 04476 (Penobscot, ME)](home-heating-fuel-04476.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04476>
+- [Home Heating Fuel in ZIP Code 04479 (Sangerville, ME)](home-heating-fuel-04479.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04479>
+- [Home Heating Fuel in ZIP Code 04538 (Boothbay Harbor, ME)](home-heating-fuel-04538.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04538>
+- [Home Heating Fuel in ZIP Code 04539 (Bristol, ME): 4.5% Heat With Electricity](home-heating-fuel-04539.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04539>
+- [Home Heating Fuel in ZIP Code 04555 (Nobleboro, ME)](home-heating-fuel-04555.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04555>
+- [Home Heating Fuel in ZIP Code 04572 (Waldoboro, ME)](home-heating-fuel-04572.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04572>
+- [Home Heating Fuel in ZIP Code 04574 (Washington, ME)](home-heating-fuel-04574.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04574>
+- [Home Heating Fuel in ZIP Code 04609 (Bar Harbor, ME)](home-heating-fuel-04609.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04609>
+- [Home Heating Fuel in ZIP Code 04622 (Cherryfield, ME)](home-heating-fuel-04622.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04622>
+- [Home Heating Fuel in ZIP Code 04640 (Hancock, ME): 5.3% Heat With Electricity](home-heating-fuel-04640.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04640>
+- [Home Heating Fuel in ZIP Code 04652 (Lubec, ME): 6.4% Heat With Electricity](home-heating-fuel-04652.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04652>
+- [Home Heating Fuel in ZIP Code 04654 (Machias, ME): 13.6% Heat With Electricity](home-heating-fuel-04654.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04654>
+- [Home Heating Fuel in ZIP Code 04679 (Southwest Harbor, ME)](home-heating-fuel-04679.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04679>
+- [Home Heating Fuel in ZIP Code 04680 (Steuben, ME): 7.8% Heat With Electricity](home-heating-fuel-04680.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04680>
+- [Home Heating Fuel in ZIP Code 04684 (Surry, ME): 6.3% Heat With Electricity](home-heating-fuel-04684.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04684>
+- [Home Heating Fuel in ZIP Code 04732 (Ashland, ME): 5.0% Heat With Electricity](home-heating-fuel-04732.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04732>
+- [Home Heating Fuel in ZIP Code 04736 (Caribou, ME): 10.3% Heat With Electricity](home-heating-fuel-04736.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04736>
+- [Home Heating Fuel in ZIP Code 04747 (Island Falls, ME)](home-heating-fuel-04747.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04747>
+- [Home Heating Fuel in ZIP Code 04750 (Limestone, ME)](home-heating-fuel-04750.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04750>
+- [Home Heating Fuel in ZIP Code 04769 (Presque Isle, ME)](home-heating-fuel-04769.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04769>
+- [Home Heating Fuel in ZIP Code 04786 (Washburn, ME): 8.0% Heat With Electricity](home-heating-fuel-04786.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04786>
+- [Home Heating Fuel in ZIP Code 04841 (Rockland, ME)](home-heating-fuel-04841.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04841>
+- [Home Heating Fuel in ZIP Code 04847 (Hope, ME): 7.2% Heat With Electricity](home-heating-fuel-04847.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04847>
+- [Home Heating Fuel in ZIP Code 04849 (Lincolnville, ME)](home-heating-fuel-04849.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04849>
+- [Home Heating Fuel in ZIP Code 04858 (South Thomaston, ME)](home-heating-fuel-04858.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04858>
+- [Home Heating Fuel in ZIP Code 04860 (Tenants Harbor, ME)](home-heating-fuel-04860.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04860>
+- [Home Heating Fuel in ZIP Code 04911 (Anson, ME): 9.7% Heat With Electricity](home-heating-fuel-04911.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04911>
+- [Home Heating Fuel in ZIP Code 04915 (Belfast, ME): 14.1% Heat With Electricity](home-heating-fuel-04915.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04915>
+- [Home Heating Fuel in ZIP Code 04917 (Belgrade, ME): 6.6% Heat With Electricity](home-heating-fuel-04917.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04917>
+- [Home Heating Fuel in ZIP Code 04924 (Canaan, ME): 5.8% Heat With Electricity](home-heating-fuel-04924.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04924>
+- [Home Heating Fuel in ZIP Code 04928 (Corinna, ME): 7.9% Heat With Electricity](home-heating-fuel-04928.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04928>
+- [Home Heating Fuel in ZIP Code 04937 (Fairfield, ME)](home-heating-fuel-04937.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04937>
+- [Home Heating Fuel in ZIP Code 04947 (Kingfield, ME)](home-heating-fuel-04947.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04947>
+- [Home Heating Fuel in ZIP Code 04950 (Madison, ME): 11.0% Heat With Electricity](home-heating-fuel-04950.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04950>
+- [Home Heating Fuel in ZIP Code 04952 (Morrill, ME): 4.4% Heat With Electricity](home-heating-fuel-04952.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04952>
+- [Home Heating Fuel in ZIP Code 04957 (Norridgewock, ME)](home-heating-fuel-04957.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04957>
+- [Home Heating Fuel in ZIP Code 04967 (Pittsfield, ME)](home-heating-fuel-04967.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04967>
+- [Home Heating Fuel in ZIP Code 04969 (Plymouth, ME): 9.7% Heat With Electricity](home-heating-fuel-04969.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04969>
+- [Home Heating Fuel in ZIP Code 04970 (Rangeley, ME)](home-heating-fuel-04970.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04970>
+- [Home Heating Fuel in ZIP Code 04971 (Saint Albans, ME)](home-heating-fuel-04971.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04971>
+- [Home Heating Fuel in ZIP Code 04983 (Strong, ME): 3.9% Heat With Electricity](home-heating-fuel-04983.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04983>
+- [Home Heating Fuel in ZIP Code 04988 (Unity, ME): 9.5% Heat With Electricity](home-heating-fuel-04988.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04988>
+- [Home Heating Fuel in ZIP Code 04989 (Vassalboro, ME)](home-heating-fuel-04989.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/04989>
+- [Home Heating Fuel in ZIP Code 05032 (Bethel, VT): 4.8% Heat With Electricity](home-heating-fuel-05032.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05032>
+- [Home Heating Fuel in ZIP Code 05036 (Brookfield, VT)](home-heating-fuel-05036.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05036>
+- [Home Heating Fuel in ZIP Code 05075 (Thetford Center, VT)](home-heating-fuel-05075.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05075>
+- [Home Heating Fuel in ZIP Code 05148 (Londonderry, VT)](home-heating-fuel-05148.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05148>
+- [Home Heating Fuel in ZIP Code 05250 (Arlington, VT)](home-heating-fuel-05250.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05250>
+- [Home Heating Fuel in ZIP Code 05251 (Dorset, VT): 2.5% Heat With Electricity](home-heating-fuel-05251.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05251>
+- [Home Heating Fuel in ZIP Code 05262 (Shaftsbury, VT)](home-heating-fuel-05262.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05262>
+- [Home Heating Fuel in ZIP Code 05345 (Newfane, VT): 5.1% Heat With Electricity](home-heating-fuel-05345.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05345>
+- [Home Heating Fuel in ZIP Code 05354 (Vernon, VT): 0.0% Heat With Electricity](home-heating-fuel-05354.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05354>
+- [Home Heating Fuel in ZIP Code 05440 (Alburgh, VT): 15.4% Heat With Electricity](home-heating-fuel-05440.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05440>
+- [Home Heating Fuel in ZIP Code 05444 (Cambridge, VT)](home-heating-fuel-05444.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05444>
+- [Home Heating Fuel in ZIP Code 05450 (Enosburg Falls, VT)](home-heating-fuel-05450.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05450>
+- [Home Heating Fuel in ZIP Code 05457 (Franklin, VT): 3.5% Heat With Electricity](home-heating-fuel-05457.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05457>
+- [Home Heating Fuel in ZIP Code 05461 (Hinesburg, VT)](home-heating-fuel-05461.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05461>
+- [Home Heating Fuel in ZIP Code 05462 (Huntington, VT)](home-heating-fuel-05462.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05462>
+- [Home Heating Fuel in ZIP Code 05474 (North Hero, VT)](home-heating-fuel-05474.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05474>
+- [Home Heating Fuel in ZIP Code 05482 (Shelburne, VT)](home-heating-fuel-05482.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05482>
+- [Home Heating Fuel in ZIP Code 05488 (Swanton, VT): 4.6% Heat With Electricity](home-heating-fuel-05488.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05488>
+- [Home Heating Fuel in ZIP Code 05489 (Underhill, VT)](home-heating-fuel-05489.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05489>
+- [Home Heating Fuel in ZIP Code 05494 (Westford, VT): 3.6% Heat With Electricity](home-heating-fuel-05494.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05494>
+- [Home Heating Fuel in ZIP Code 05641 (Barre, VT): 9.7% Heat With Electricity](home-heating-fuel-05641.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/05641>

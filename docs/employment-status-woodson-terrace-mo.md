@@ -1,0 +1,98 @@
+---
+title: "Employment and Unemployment in Woodson Terrace, MO: 3.9% Unemployed"
+description: "In Woodson Terrace, MO, 3.9% of the civilian labor force is unemployed. That is 1.3 percentage points below the U.S. share (5.2%). Woodson Terrace has"
+---
+
+# Employment and Unemployment in Woodson Terrace, MO: 3.9% Unemployed
+
+In Woodson Terrace, MO, 3.9% of the civilian labor force is unemployed. That is 1.3 percentage points below the U.S. share (5.2%). Woodson Terrace has the…
+
+## Employment and Unemployment in Woodson Terrace, MO
+
+In Woodson Terrace, MO, 3.9% of the civilian labor force is unemployed. That is 1.3 percentage points below the U.S. share (5.2%).
+
+Woodson Terrace has the 233rd highest share of 470 Missouri cities and towns.
+
+## How it compares
+
+Woodson Terrace 3.9% St. Louis County 4.3% Missouri 4.0% United States 5.2%
+
+## The full picture in Woodson Terrace
+
+The dark line marks the U.S. share.
+
+Employed 62.2% Unemployed 2.5% Armed forces 0.0% Not in the labor force 35.3% Group Residents Share Missouri U.S.
+
+Employed 1,852 62.2% 60.2% 59.7%
+
+Unemployed 75 2.5% 2.5% 3.3%
+
+Armed forces 0 0.0% 0.4% 0.5%
+
+Not in the labor force 1,050 35.3% 36.9% 36.5%
+
+## Where Woodson Terrace falls among Missouri cities and towns
+
+Each bar counts Missouri cities and towns. The purple bar is where Woodson Terrace falls. The ends group the lowest and highest 1%.
+
+## Woodson Terrace's statistical twins
+
+We compared Woodson Terrace with 374 other Missouri cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Berkeley.
+
+City or town Residents Unemployment rate
+
+Woodson Terrace 3,908 3.9%
+
+Berkeley 8,123 5.7%
+
+Velda City 1,158 2.8%
+
+Crane 1,760 6.5%
+
+Independence 121,740 5.6%
+
+St. John 6,527 6.3%
+
+## What else is unusual about Woodson Terrace
+
+Measure Woodson Terrace Against U.S. cities and towns
+
+Income gap between owners and renters 0.95 times lower than about 97%
+
+Share of renters spending 30% or more on rent 68.8% higher than about 96%
+
+Share of homes with four or more bedrooms 6.7% lower than about 94%
+
+Median home value $104,000 lower than about 94%
+
+## Highest and lowest in St. Louis County
+
+City or town Unemployment rate
+
+Flordell Hills 38.0%
+
+Velda Village Hills 17.6%
+
+Bel-Ridge 15.9%
+
+Normandy 15.7%
+
+Castle Point 13.4%
+
+Pasadena Park 0.7%
+
+Marlborough 0.7%
+
+Des Peres 0.5%
+
+Glendale 0.3%
+
+Sycamore Hills 0.0%
+
+87 cities and towns in St. Louis County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/employment-status/woodson-terrace-mo](https://www.aptologia.com/us/studies/employment-status/woodson-terrace-mo)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
