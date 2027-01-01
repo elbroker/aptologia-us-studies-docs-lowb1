@@ -1,0 +1,86 @@
+---
+title: "Home Heating Fuel in Auburn, KY: 43.9% Heat With Electricity"
+description: "In Auburn, KY, 43.9% of homes heat with electricity. That is 2.6 percentage points above the U.S. share (41.3%). It also stands out on “Utility gas”: "
+---
+
+# Home Heating Fuel in Auburn, KY: 43.9% Heat With Electricity
+
+In Auburn, KY, 43.9% of homes heat with electricity. That is 2.6 percentage points above the U.S. share (41.3%). It also stands out on “Utility gas”: 52.0%
+
+## Home Heating Fuel in Auburn, KY
+
+In Auburn, KY, 43.9% of homes heat with electricity. That is 2.6 percentage points above the U.S. share (41.3%).
+
+It also stands out on “Utility gas”: 52.0%, against 46.5% nationwide.
+
+Auburn has the 71st lowest share of 219 Kentucky cities and towns.
+
+## How it compares
+
+Auburn 43.9% Logan County 44.9% Kentucky 54.9% United States 41.3%
+
+## The full picture in Auburn
+
+The dark line marks the U.S. share.
+
+Utility gas 52.0% Propane or bottled gas 4.1% Electricity 43.9% Fuel oil or kerosene 0.0% Coal 0.0% Wood 0.0% Solar 0.0% Other fuel 0.0% No fuel used 0.0% Group Occupied homes Share Kentucky U.S.
+
+Utility gas 394 52.0% 35.2% 46.5%
+
+Propane or bottled gas 31 4.1% 6.3% 4.9%
+
+Electricity 332 43.9% 54.9% 41.3%
+
+Fuel oil or kerosene 0 0.0% 0.7% 3.9%
+
+Coal 0 0.0% 0.1% 0.1%
+
+Wood 0 0.0% 1.9% 1.4%
+
+Solar 0 0.0% 0.1% 0.3%
+
+Other fuel 0 0.0% 0.3% 0.5%
+
+No fuel used 0 0.0% 0.4% 1.2%
+
+## Where Auburn falls among Kentucky cities and towns
+
+Each bar counts Kentucky cities and towns. The purple bar is where Auburn falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 242 Kentucky cities and towns with 1,000 or more residents, those with a higher median household income tend to have a lower share of homes heated with electricity (correlation -0.40). Auburn's median household income is $53,897. Going by that alone, you would expect its share of homes heated with electricity to be about 54.4%. It is 43.9%.
+
+↑ Share of homes heated with electricity (16.1% to 92.0%) Median household income ($22,046 to $164,219) → Each dot is one of the Kentucky cities and towns. The purple dot is Auburn. Two things moving together does not mean one causes the other.
+
+## Auburn's statistical twins
+
+We compared Auburn with 242 other Kentucky cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Harrodsburg.
+
+City or town Residents Share of homes heated with electricity
+
+Auburn 1,794 43.9%
+
+Harrodsburg 9,313 61.9%
+
+Russellville 7,316 29.7%
+
+Somerset 12,216 57.8%
+
+Lewisport 2,057 29.2%
+
+Owensboro 60,302 30.6%
+
+## What else is unusual about Auburn
+
+Measure Auburn Against U.S. cities and towns
+
+Share of households without internet 18.9% higher than about 95%
+
+Share of workers who work from home 2.3% lower than about 94%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-heating-fuel/auburn-ky](https://www.aptologia.com/us/studies/home-heating-fuel/auburn-ky)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
