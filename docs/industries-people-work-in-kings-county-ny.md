@@ -1,0 +1,104 @@
+---
+title: "Industries People Work In in Kings County, NY: 29.3% In Education and Health"
+description: "In Kings County, NY, 29.3% of workers are in education, health care or social assistance. That is 5.8 percentage points above the U.S. share (23.5%). "
+---
+
+# Industries People Work In in Kings County, NY: 29.3% In Education and Health
+
+In Kings County, NY, 29.3% of workers are in education, health care or social assistance. That is 5.8 percentage points above the U.S. share (23.5%). It is
+
+## Industries People Work In in Kings County, NY
+
+In Kings County, NY, 29.3% of workers are in education, health care or social assistance. That is 5.8 percentage points above the U.S. share (23.5%).
+
+It is higher than in about 92% of U.S. counties.
+
+It also stands out on “Manufacturing”: 2.8%, against 9.9% nationwide.
+
+Kings County has the 23rd highest share of 62 New York counties.
+
+## How it compares
+
+Kings County 29.3% New York 29.3% United States 23.5%
+
+## The full picture in Kings County
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 0.1% Construction 4.6% Manufacturing 2.8% Wholesale 1.6% Retail 8.4% Transportation and utilities 6.4% Information 4.8% Finance and real estate 7.6% Professional and administrative 16.4% Education and health care 29.3% Arts, food and lodging 8.8% Other services 5.0% Public administration 3.9% Group Workers Share New York U.S.
+
+Farming, forestry and mining 1,057 0.1% 0.6% 1.6%
+
+Construction 57,581 4.6% 5.7% 6.9%
+
+Manufacturing 35,421 2.8% 5.7% 9.9%
+
+Wholesale 20,266 1.6% 1.8% 2.2%
+
+Retail 105,163 8.4% 9.6% 10.8%
+
+Transportation and utilities 79,972 6.4% 5.7% 5.9%
+
+Information 60,068 4.8% 2.7% 1.9%
+
+Finance and real estate 94,763 7.6% 8.0% 6.7%
+
+Professional and administrative 204,987 16.4% 13.3% 12.6%
+
+Education and health care 365,456 29.3% 29.3% 23.5%
+
+Arts, food and lodging 109,632 8.8% 8.1% 8.7%
+
+Other services 62,770 5.0% 4.7% 4.7%
+
+Public administration 49,100 3.9% 4.8% 4.7%
+
+## Where Kings County falls among New York counties
+
+Each bar counts New York counties. The purple bar is where Kings County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 62 New York counties with 1,000 or more residents, those with a higher median age tend to have a lower share of workers in education and health care (correlation -0.55). Kings County's median age is 36.5 years. Going by that alone, you would expect its share of workers in education and health care to be about 31.7%. It is 29.3%.
+
+↑ Share of workers in education and health care (20.5% to 46.6%) Median age (32.3 years to 58.1 years) → Each dot is one of the New York counties. The purple dot is Kings County. Two things moving together does not mean one causes the other.
+
+## Kings County's statistical twins
+
+We compared Kings County with 61 other New York counties across up to 35 measures of housing, income, work and daily life. The closest match is Queens County.
+
+County Residents Share of workers in education and health care
+
+Kings County 2,631,580 29.3%
+
+Queens County 2,323,052 27.6%
+
+Richmond County 494,956 32.6%
+
+Westchester County 999,677 29.9%
+
+New York County 1,629,477 24.7%
+
+Bronx County 1,404,779 35.9%
+
+## What else is unusual about Kings County
+
+Measure Kings County Against U.S. counties
+
+Share of homeowners spending 30% or more on housing 37.2% higher than about 99%
+
+Share of households that rent 70.5% higher than about 99%
+
+Share of commuters traveling an hour or more 26.2% higher than about 99%
+
+Share of remote workers aged 25 to 44 63.3% higher than about 99%
+
+Median home value $905,000 higher than about 99%
+
+Share of households without a car 56.4% higher than about 99%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/kings-county-ny](https://www.aptologia.com/us/studies/industries-people-work-in/kings-county-ny)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

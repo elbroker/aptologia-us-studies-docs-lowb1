@@ -1,0 +1,122 @@
+---
+title: "Industries People Work In in Polk County, WI: 20.8% In Education and Health"
+description: "In Polk County, WI, 20.8% of workers are in education, health care or social assistance. That is 2.7 percentage points below the U.S. share (23.5%). I"
+---
+
+# Industries People Work In in Polk County, WI: 20.8% In Education and Health
+
+In Polk County, WI, 20.8% of workers are in education, health care or social assistance. That is 2.7 percentage points below the U.S. share (23.5%). It als
+
+In Polk County, WI, 20.8% of workers are in education, health care or social assistance. That is 2.7 percentage points below the U.S. share (23.5%). It also…
+
+## Industries People Work In in Polk County, WI
+
+In Polk County, WI, 20.8% of workers are in education, health care or social assistance. That is 2.7 percentage points below the U.S. share (23.5%).
+
+It also stands out on “Manufacturing”: 23.2%, against 9.9% nationwide.
+
+Polk County has the 29th lowest share of 72 Wisconsin counties.
+
+## How it compares
+
+Polk County 20.8% Wisconsin 23.3% United States 23.5%
+
+## The full picture in Polk County
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 3.4% Construction 10.0% Manufacturing 23.2% Wholesale 2.1% Retail 10.5% Transportation and utilities 3.9% Information 1.1% Finance and real estate 4.9% Professional and administrative 6.0% Education and health care 20.8% Arts, food and lodging 6.0% Other services 4.9% Public administration 3.1% Group Workers Share Wisconsin U.S.
+
+Farming, forestry and mining 763 3.4% 2.1% 1.6%
+
+Construction 2,236 10.0% 6.3% 6.9%
+
+Manufacturing 5,177 23.2% 17.9% 9.9%
+
+Wholesale 470 2.1% 2.3% 2.2%
+
+Retail 2,336 10.5% 11.1% 10.8%
+
+Transportation and utilities 868 3.9% 4.9% 5.9%
+
+Information 250 1.1% 1.4% 1.9%
+
+Finance and real estate 1,101 4.9% 6.1% 6.7%
+
+Professional and administrative 1,335 6.0% 9.4% 12.6%
+
+Education and health care 4,625 20.8% 23.3% 23.5%
+
+Arts, food and lodging 1,328 6.0% 7.4% 8.7%
+
+Other services 1,087 4.9% 4.2% 4.7%
+
+Public administration 699 3.1% 3.6% 4.7%
+
+## Where Polk County falls among Wisconsin counties
+
+Each bar counts Wisconsin counties. The purple bar is where Polk County falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 72 Wisconsin counties with 1,000 or more residents, those with a higher share of commuters who leave before 6 a.m. tend to have a lower share of workers in education and health care (correlation -0.61). Polk County's share of commuters who leave before 6 a.m. is 26.4%. Going by that alone, you would expect its share of workers in education and health care to be about 19.9%. It is 20.8%, close to what you would expect.
+
+↑ Share of workers in education and health care (15.6% to 28.9%) Share of commuters who leave before 6 a.m. (9.2% to 30.9%) → Each dot is one of the Wisconsin counties. The purple dot is Polk County. Two things moving together does not mean one causes the other.
+
+## Polk County's statistical twins
+
+We compared Polk County with 71 other Wisconsin counties across up to 35 measures of housing, income, work and daily life. The closest match is Dodge County.
+
+County Residents Share of workers in education and health care
+
+Polk County 45,555 20.8%
+
+Dodge County 88,742 18.2%
+
+Barron County 46,797 22.3%
+
+Iowa County 23,867 20.7%
+
+Buffalo County 13,393 21.1%
+
+Jefferson County 86,003 22.1%
+
+## What else is unusual about Polk County
+
+Measure Polk County Against U.S. counties
+
+Share of vacant homes kept for seasonal use 81.4% higher than about 96%
+
+Share of commuters who leave before 6 a.m. 26.4% higher than about 94%
+
+## Cities and towns in Polk County
+
+City or town Residents Share of workers in education and health care
+
+Amery 2,959 22.8%
+
+Osceola 2,849 21.9%
+
+St. Croix Falls 2,423 23.0%
+
+Frederic 1,140 26.2%
+
+Luck 1,124 22.9%
+
+Dresser 1,028 17.1%
+
+Clear Lake 957 16.3%
+
+Milltown 861 26.5%
+
+Centuria 806 21.5%
+
+Balsam Lake 754 7.3%
+
+Clayton 370 14.6%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/polk-county-wi](https://www.aptologia.com/us/studies/industries-people-work-in/polk-county-wi)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

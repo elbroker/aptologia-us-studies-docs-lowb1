@@ -1,0 +1,114 @@
+---
+title: "Industries People Work In in Swartz, LA: 36.9% In Education and Health"
+description: "In Swartz, LA, 36.9% of workers are in education, health care or social assistance. That is 13.4 percentage points above the U.S. share (23.5%). It is"
+---
+
+# Industries People Work In in Swartz, LA: 36.9% In Education and Health
+
+In Swartz, LA, 36.9% of workers are in education, health care or social assistance. That is 13.4 percentage points above the U.S. share (23.5%). It is the…
+
+## Industries People Work In in Swartz, LA
+
+In Swartz, LA, 36.9% of workers are in education, health care or social assistance. That is 13.4 percentage points above the U.S. share (23.5%).
+
+It is the highest of the 9 cities and towns measured in Ouachita Parish.
+
+It is higher than in about 96% of U.S. cities and towns.
+
+It also stands out on “Professional and administrative”: 3.0%, against 12.6% nationwide.
+
+Swartz has the 16th highest share of 237 Louisiana cities and towns.
+
+## How it compares
+
+Swartz 36.9% Ouachita Parish 29.8% Louisiana 25.5% United States 23.5%
+
+## The full picture in Swartz
+
+The dark line marks the U.S. share.
+
+Farming, forestry and mining 0.7% Construction 13.0% Manufacturing 11.1% Wholesale 3.4% Retail 12.8% Transportation and utilities 1.3% Information 3.4% Finance and real estate 4.6% Professional and administrative 3.0% Education and health care 36.9% Arts, food and lodging 4.0% Other services 1.4% Public administration 4.2% Group Workers Share Louisiana U.S.
+
+Farming, forestry and mining 14 0.7% 3.1% 1.6%
+
+Construction 255 13.0% 8.4% 6.9%
+
+Manufacturing 217 11.1% 7.5% 9.9%
+
+Wholesale 67 3.4% 2.2% 2.2%
+
+Retail 250 12.8% 11.1% 10.8%
+
+Transportation and utilities 26 1.3% 5.9% 5.9%
+
+Information 67 3.4% 1.3% 1.9%
+
+Finance and real estate 90 4.6% 5.2% 6.7%
+
+Professional and administrative 59 3.0% 9.8% 12.6%
+
+Education and health care 722 36.9% 25.5% 23.5%
+
+Arts, food and lodging 79 4.0% 9.2% 8.7%
+
+Other services 28 1.4% 5.2% 4.7%
+
+Public administration 82 4.2% 5.5% 4.7%
+
+## Where Swartz falls among Louisiana cities and towns
+
+Each bar counts Louisiana cities and towns. The purple bar is where Swartz falls. The ends group the lowest and highest 1%.
+
+## Swartz's statistical twins
+
+We compared Swartz with 269 other Louisiana cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Pineville.
+
+City or town Residents Share of workers in education and health care
+
+Swartz 4,110 36.9%
+
+Pineville 14,160 37.0%
+
+Claiborne 13,308 26.4%
+
+Iowa 3,200 25.3%
+
+Houma 32,392 21.3%
+
+Alexandria 44,060 33.2%
+
+## What else is unusual about Swartz
+
+Measure Swartz Against U.S. cities and towns
+
+Share of renters spending 30% or more on rent 82.8% higher than about 99%
+
+## Highest and lowest in Ouachita Parish
+
+City or town Share of workers in education and health care
+
+Swartz 36.9%
+
+Monroe 35.7%
+
+Richwood 31.8%
+
+Brownsville 30.3%
+
+Sterlington 29.0%
+
+Claiborne 26.4%
+
+West Monroe 26.1%
+
+Lakeshore 20.5%
+
+Bawcomville 13.6%
+
+9 cities and towns in Ouachita Parish have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/industries-people-work-in/swartz-la](https://www.aptologia.com/us/studies/industries-people-work-in/swartz-la)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
