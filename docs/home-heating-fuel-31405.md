@@ -1,0 +1,108 @@
+---
+title: "Home Heating Fuel in ZIP Code 31405 (Savannah, GA)"
+description: "In ZIP Code 31405 (Savannah, GA), 67.2% of homes heat with electricity. That is 26.0 percentage points above the U.S. share (41.3%). It also stands ou"
+---
+
+# Home Heating Fuel in ZIP Code 31405 (Savannah, GA)
+
+In ZIP Code 31405 (Savannah, GA), 67.2% of homes heat with electricity. That is 26.0 percentage points above the U.S. share (41.3%). It also stands out on…
+
+In ZIP Code 31405 (Savannah, GA), 67.2% of homes heat with electricity. That is 26.0 percentage points above the U.S. share (41.3%).
+
+It also stands out on “Utility gas”: 29.8%, against 46.5% nationwide.
+
+ZIP 31405 has the 246th lowest share of 590 Georgia ZIP codes.
+
+## How it compares
+
+ZIP 31405 67.2% Chatham County 70.9% Georgia 57.0% United States 41.3%
+
+## The full picture in ZIP 31405
+
+The dark line marks the U.S. share.
+
+Utility gas 29.8% Propane or bottled gas 1.1% Electricity 67.2% Fuel oil or kerosene 0.4% Coal 0.1% Wood 0.1% Solar 0.0% Other fuel 0.1% No fuel used 1.3% Group Occupied homes Share Georgia U.S.
+
+Utility gas 4,524 29.8% 37.4% 46.5%
+
+Propane or bottled gas 167 1.1% 4.2% 4.9%
+
+Electricity 10,205 67.2% 57.0% 41.3%
+
+Fuel oil or kerosene 61 0.4% 0.2% 3.9%
+
+Coal 14 0.1% under 0.1% 0.1%
+
+Wood 11 0.1% 0.5% 1.4%
+
+Solar 0 0.0% 0.1% 0.3%
+
+Other fuel 12 0.1% 0.1% 0.5%
+
+No fuel used 191 1.3% 0.6% 1.2%
+
+## Where ZIP 31405 falls among Georgia ZIP codes
+
+Each bar counts Georgia ZIP codes. The purple bar is where ZIP 31405 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 568 Georgia ZIP codes with 1,000 or more residents, those with a higher median rent tend to have a lower share of homes heated with electricity (correlation -0.62). ZIP 31405's median rent is $1,492. Going by that alone, you would expect its share of homes heated with electricity to be about 57.7%. It is 67.2%.
+
+↑ Share of homes heated with electricity (22.1% to 97.0%) Median rent ($463 to $2,099) → Each dot is one of the Georgia ZIP codes; 190 of 568 are drawn. The purple dot is ZIP 31405. Two things moving together does not mean one causes the other.
+
+## ZIP 31405's statistical twins
+
+We compared ZIP 31405 with 624 other Georgia ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 31419.
+
+ZIP code Residents Share of homes heated with electricity
+
+ZIP 31405 40,764 67.2%
+
+ZIP 31419 57,077 77.7%
+
+ZIP 31404 30,062 60.9%
+
+ZIP 31406 34,904 61.2%
+
+ZIP 30032 42,948 43.0%
+
+ZIP 31904 35,405 55.3%
+
+## What else is unusual about ZIP 31405
+
+Measure ZIP 31405 Against U.S. ZIP codes
+
+Share of residents who came from another state 5.8% higher than about 94%
+
+## Highest and lowest in Chatham County
+
+ZIP code Share of homes heated with electricity
+
+ZIP 31328 95.0%
+
+ZIP 31322 87.7%
+
+ZIP 31407 86.5%
+
+ZIP 31302 81.5%
+
+ZIP 31419 77.7%
+
+ZIP 31410 66.8%
+
+ZIP 31415 65.0%
+
+ZIP 31406 61.2%
+
+ZIP 31404 60.9%
+
+ZIP 31411 38.3%
+
+13 ZIP codes in Chatham County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-heating-fuel/31405](https://www.aptologia.com/us/studies/home-heating-fuel/31405)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
