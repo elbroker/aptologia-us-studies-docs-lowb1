@@ -1,0 +1,106 @@
+---
+title: "How People Get to Work in ZIP Code 43147 (Pickerington, OH)"
+description: "In ZIP Code 43147 (Pickerington, OH), 22.0% of workers work from home. That is 6.9 percentage points above the U.S. share (15.1%). It is the highest o"
+---
+
+# How People Get to Work in ZIP Code 43147 (Pickerington, OH)
+
+In ZIP Code 43147 (Pickerington, OH), 22.0% of workers work from home. That is 6.9 percentage points above the U.S. share (15.1%). It is the highest of the
+
+In ZIP Code 43147 (Pickerington, OH), 22.0% of workers work from home. That is 6.9 percentage points above the U.S. share (15.1%).
+
+It is the highest of the 13 ZIP codes measured in Fairfield County.
+
+ZIP 43147 has the 54th highest share of 906 Ohio ZIP codes.
+
+## How it compares
+
+ZIP 43147 22.0% Fairfield County 14.5% Ohio 13.0% United States 15.1%
+
+## The full picture in ZIP 43147
+
+The dark line marks the U.S. share.
+
+Drive alone 70.7% Carpool 6.0% Public transit 0.1% Walk 0.4% Bicycle 0.0% Taxi, motorcycle or other 0.8% Work from home 22.0% Group Workers Share Ohio U.S.
+
+Drive alone 17,082 70.7% 75.1% 68.8%
+
+Carpool 1,454 6.0% 7.5% 8.5%
+
+Public transit 15 0.1% 1.0% 3.2%
+
+Walk 95 0.4% 2.0% 2.4%
+
+Bicycle 0 0.0% 0.3% 0.4%
+
+Taxi, motorcycle or other 205 0.8% 1.2% 1.5%
+
+Work from home 5,314 22.0% 13.0% 15.1%
+
+## Where ZIP 43147 falls among Ohio ZIP codes
+
+Each bar counts Ohio ZIP codes. The purple bar is where ZIP 43147 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 925 Ohio ZIP codes with 1,000 or more residents, those with a higher share of adults with a bachelor's degree tend to have a higher share of workers who work from home (correlation 0.72). ZIP 43147's share of adults with a bachelor's degree is 48.9%. Going by that alone, you would expect its share of workers who work from home to be about 17.2%. It is 22.0%.
+
+↑ Share of workers who work from home (0.3% to 28.6%) Share of adults with a bachelor's degree (5.6% to 70.5%) → Each dot is one of the Ohio ZIP codes; 232 of 925 are drawn. The purple dot is ZIP 43147. Two things moving together does not mean one causes the other.
+
+## ZIP 43147's statistical twins
+
+We compared ZIP 43147 with 927 other Ohio ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 45069.
+
+ZIP code Residents Share of workers who work from home
+
+ZIP 43147 46,963 22.0%
+
+ZIP 45069 56,037 19.6%
+
+ZIP 45140 57,211 19.4%
+
+ZIP 45066 27,545 19.6%
+
+ZIP 45152 14,850 23.7%
+
+ZIP 43026 65,238 21.3%
+
+## What else is unusual about ZIP 43147
+
+Measure ZIP 43147 Against U.S. ZIP codes
+
+Share of homes with four or more bedrooms 51.9% higher than about 98%
+
+Share of households with only a smartphone 1.9% lower than about 96%
+
+## Highest and lowest in Fairfield County
+
+ZIP code Share of workers who work from home
+
+ZIP 43147 22.0%
+
+ZIP 43110 19.4%
+
+ZIP 43155 18.6%
+
+ZIP 43136 14.5%
+
+ZIP 43105 13.9%
+
+ZIP 43130 9.7%
+
+ZIP 43046 8.5%
+
+ZIP 43112 8.2%
+
+ZIP 43154 7.3%
+
+ZIP 43150 5.6%
+
+13 ZIP codes in Fairfield County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/how-people-get-to-work/43147](https://www.aptologia.com/us/studies/how-people-get-to-work/43147)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
