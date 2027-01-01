@@ -75001,3 +75001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Median Age in Pasadena, MD: 35.9 years](median-age-pasadena-md.md) — source: <https://www.aptologia.com/us/studies/median-age/pasadena-md>
 - [Median Age in Pasadena, TX: 33.0 years](median-age-pasadena-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/pasadena-tx>
 - [Median Age in Pasco County, FL: 43.4 years](median-age-pasco-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/pasco-county-fl>
+- [Median Age in Pasco, WA: 30.3 years](median-age-pasco-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/pasco-wa>
+- [Median Age in Passaic County, NJ: 38.1 years](median-age-passaic-county-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/passaic-county-nj>
+- [Median Age in Patrick County, VA: 51.8 years](median-age-patrick-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/patrick-county-va>
+- [Median Age in Pawnee County, NE: 44.9 years](median-age-pawnee-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/pawnee-county-ne>
+- [Median Age in Payette, ID: 36.5 years](median-age-payette-id.md) — source: <https://www.aptologia.com/us/studies/median-age/payette-id>
+- [Median Age in Pea Ridge, AR: 33.4 years](median-age-pea-ridge-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/pea-ridge-ar>
+- [Median Age in Pea Ridge, WV: 39.5 years](median-age-pea-ridge-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/pea-ridge-wv>
+- [Median Age in Peabody, MA: 45.3 years](median-age-peabody-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/peabody-ma>
+- [Median Age in Pecan Plantation, TX: 65.2 years](median-age-pecan-plantation-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/pecan-plantation-tx>
+- [Median Age in Pelham, AL: 40.0 years](median-age-pelham-al.md) — source: <https://www.aptologia.com/us/studies/median-age/pelham-al>
+- [Median Age in Pelican Bay, FL: 74.6 years](median-age-pelican-bay-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/pelican-bay-fl>
+- [Median Age in Pembroke, NC: 24.2 years](median-age-pembroke-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/pembroke-nc>
+- [Median Age in Pembroke Pines, FL: 44.3 years](median-age-pembroke-pines-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/pembroke-pines-fl>
+- [Median Age in Penn State Erie (Behrend), PA: 20.1 years](median-age-penn-state-erie-behrend-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/penn-state-erie-behrend-pa>
+- [Median Age in Pennsboro, WV: 32.9 years](median-age-pennsboro-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/pennsboro-wv>
+- [Median Age in Peoria, AZ: 41.7 years](median-age-peoria-az.md) — source: <https://www.aptologia.com/us/studies/median-age/peoria-az>
+- [Median Age in Pepeekeo, HI: 33.6 years](median-age-pepeekeo-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/pepeekeo-hi>
+- [Median Age in Perezville, TX: 63.4 years](median-age-perezville-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/perezville-tx>
+- [Median Age in Perkins County, SD: 44.0 years](median-age-perkins-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/perkins-county-sd>
+- [Median Age in Perkins, OK: 26.1 years](median-age-perkins-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/perkins-ok>
+- [Median Age in Perquimans County, NC: 50.7 years](median-age-perquimans-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/perquimans-county-nc>
+- [Median Age in Perry County, AR: 43.3 years](median-age-perry-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/perry-county-ar>
+- [Median Age in Perry County, IN: 41.9 years](median-age-perry-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/perry-county-in>
+- [Median Age in Perry County, MO: 42.2 years](median-age-perry-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/perry-county-mo>
+- [Median Age in Perry County, MS: 43.4 years](median-age-perry-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/perry-county-ms>
+- [Median Age in Perry Hall, MD: 40.2 years](median-age-perry-hall-md.md) — source: <https://www.aptologia.com/us/studies/median-age/perry-hall-md>
+- [Median Age in Petersburg, AK: 46.1 years](median-age-petersburg-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/petersburg-ak>
+- [Median Age in Petersburg, VA: 35.8 years](median-age-petersburg-va.md) — source: <https://www.aptologia.com/us/studies/median-age/petersburg-va>
+- [Median Age in Philadelphia, MS: 36.7 years](median-age-philadelphia-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/philadelphia-ms>
+- [Median Age in Phillips County, CO: 40.9 years](median-age-phillips-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/phillips-county-co>
+- [Median Age in Phoenix, AZ: 34.9 years](median-age-phoenix-az.md) — source: <https://www.aptologia.com/us/studies/median-age/phoenix-az>
+- [Median Age in Pickaway County, OH: 39.6 years](median-age-pickaway-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/pickaway-county-oh>
+- [Median Age in Pickens County, AL: 42.2 years](median-age-pickens-county-al.md) — source: <https://www.aptologia.com/us/studies/median-age/pickens-county-al>
+- [Median Age in Pickett County, TN: 51.6 years](median-age-pickett-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/pickett-county-tn>
+- [Median Age in Pierce County, ND: 45.1 years](median-age-pierce-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/pierce-county-nd>
+- [Median Age in Pierce County, WA: 37.0 years](median-age-pierce-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/pierce-county-wa>
+- [Median Age in Pierre, SD: 39.4 years](median-age-pierre-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/pierre-sd>
+- [Median Age in Pike County, MO: 39.6 years](median-age-pike-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/pike-county-mo>
+- [Median Age in Pike County, OH: 41.7 years](median-age-pike-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/pike-county-oh>
+- [Median Age in Pike County, PA: 49.4 years](median-age-pike-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/pike-county-pa>
+- [Median Age in Pike Creek, DE: 45.3 years](median-age-pike-creek-de.md) — source: <https://www.aptologia.com/us/studies/median-age/pike-creek-de>
+- [Median Age in Pikesville, MD: 42.1 years](median-age-pikesville-md.md) — source: <https://www.aptologia.com/us/studies/median-age/pikesville-md>
+- [Median Age in Pinal County, AZ: 40.4 years](median-age-pinal-county-az.md) — source: <https://www.aptologia.com/us/studies/median-age/pinal-county-az>
+- [Median Age in Pinardville, NH: 42.1 years](median-age-pinardville-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/pinardville-nh>
+- [Median Age in Pinch, WV: 50.3 years](median-age-pinch-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/pinch-wv>
+- [Median Age in Pine County, MN: 45.9 years](median-age-pine-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/pine-county-mn>
+- [Median Age in Pine Hills, FL: 35.0 years](median-age-pine-hills-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/pine-hills-fl>
+- [Median Age in Pine Knoll Shores, NC: 64.2 years](median-age-pine-knoll-shores-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/pine-knoll-shores-nc>
+- [Median Age in Pine Knot, KY: 55.4 years](median-age-pine-knot-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/pine-knot-ky>
+- [Median Age in Pitkin County, CO: 47.2 years](median-age-pitkin-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/pitkin-county-co>
+- [Median Age in Pitt County, NC: 33.0 years](median-age-pitt-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/pitt-county-nc>
+- [Median Age in Pittsburg County, OK: 40.6 years](median-age-pittsburg-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/pittsburg-county-ok>
+- [Median Age in Pittsfield, MA: 42.4 years](median-age-pittsfield-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/pittsfield-ma>
+- [Median Age in Pittsylvania County, VA: 48.1 years](median-age-pittsylvania-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/pittsylvania-county-va>
+- [Median Age in Placer County, CA: 42.5 years](median-age-placer-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/placer-county-ca>
+- [Median Age in Plainfield, IN: 38.4 years](median-age-plainfield-in.md) — source: <https://www.aptologia.com/us/studies/median-age/plainfield-in>
+- [Median Age in Plains, KS: 26.6 years](median-age-plains-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/plains-ks>
+- [Median Age in Plaquemines Parish, LA: 37.5 years](median-age-plaquemines-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/plaquemines-parish-la>
+- [Median Age in Platte County, MO: 39.1 years](median-age-platte-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/platte-county-mo>
+- [Median Age in Platte County, NE: 37.7 years](median-age-platte-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/platte-county-ne>
+- [Median Age in Plattsmouth, NE: 38.4 years](median-age-plattsmouth-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/plattsmouth-ne>
+- [Median Age in Pleasant Grove, UT: 27.8 years](median-age-pleasant-grove-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/pleasant-grove-ut>
+- [Median Age in Pleasant Hill, IA: 39.5 years](median-age-pleasant-hill-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/pleasant-hill-ia>
+- [Median Age in Pleasants County, WV: 44.0 years](median-age-pleasants-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/pleasants-county-wv>
+- [Median Age in Pleasantville, NJ: 34.7 years](median-age-pleasantville-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/pleasantville-nj>
+- [Median Age in Plumas County, CA: 52.0 years](median-age-plumas-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/plumas-county-ca>
+- [Median Age in Poinsett County, AR: 40.0 years](median-age-poinsett-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/poinsett-county-ar>
+- [Median Age in Pointe Coupee Parish, LA: 43.9 years](median-age-pointe-coupee-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/pointe-coupee-parish-la>
+- [Median Age in Polk County, AR: 44.3 years](median-age-polk-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/polk-county-ar>
+- [Median Age in Polk County, MN: 39.8 years](median-age-polk-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/polk-county-mn>
+- [Median Age in Polk County, NC: 54.9 years](median-age-polk-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/polk-county-nc>
+- [Median Age in Polk County, NE: 43.4 years](median-age-polk-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/polk-county-ne>
+- [Median Age in Polk County, WI: 46.7 years](median-age-polk-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/polk-county-wi>
+- [Median Age in Polson, MT: 43.0 years](median-age-polson-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/polson-mt>
+- [Median Age in Pompano Beach, FL: 41.3 years](median-age-pompano-beach-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/pompano-beach-fl>
+- [Median Age in Pontotoc County, MS: 35.9 years](median-age-pontotoc-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/pontotoc-county-ms>
+- [Median Age in Pope County, AR: 37.0 years](median-age-pope-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/pope-county-ar>
+- [Median Age in Pope County, MN: 45.3 years](median-age-pope-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/pope-county-mn>
+- [Median Age in Poplarville, MS: 22.7 years](median-age-poplarville-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/poplarville-ms>
+- [Median Age in Port Barre, LA: 28.0 years](median-age-port-barre-la.md) — source: <https://www.aptologia.com/us/studies/median-age/port-barre-la>
+- [Median Age in Port Charlotte, FL: 55.4 years](median-age-port-charlotte-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/port-charlotte-fl>
+- [Median Age in Port Ludlow, WA: 65.1 years](median-age-port-ludlow-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/port-ludlow-wa>
+- [Median Age in Port Royal, SC: 25.1 years](median-age-port-royal-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/port-royal-sc>
+- [Median Age in Portage County, OH: 39.6 years](median-age-portage-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/portage-county-oh>
+- [Median Age in Portales, NM: 27.1 years](median-age-portales-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/portales-nm>
+- [Median Age in Portland, ME: 37.8 years](median-age-portland-me.md) — source: <https://www.aptologia.com/us/studies/median-age/portland-me>
+- [Median Age in Portland, OR: 38.8 years](median-age-portland-or.md) — source: <https://www.aptologia.com/us/studies/median-age/portland-or>
+- [Median Age in Poteau, OK: 36.0 years](median-age-poteau-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/poteau-ok>
+- [Median Age in Pottawatomie County, KS: 36.4 years](median-age-pottawatomie-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/pottawatomie-county-ks>
+- [Median Age in Potter County, TX: 35.1 years](median-age-potter-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/potter-county-tx>
+- [Median Age in Powder River County, MT: 47.3 years](median-age-powder-river-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/powder-river-county-mt>
+- [Median Age in Powell County, KY: 39.3 years](median-age-powell-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/powell-county-ky>
+- [Median Age in Powell, TN: 37.5 years](median-age-powell-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/powell-tn>
+- [Median Age in Power County, ID: 34.6 years](median-age-power-county-id.md) — source: <https://www.aptologia.com/us/studies/median-age/power-county-id>
+- [Median Age in Poweshiek County, IA: 41.0 years](median-age-poweshiek-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/poweshiek-county-ia>
+- [Median Age in Prairie County, AR: 45.7 years](median-age-prairie-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/prairie-county-ar>
+- [Median Age in Prairie Village, KS: 42.0 years](median-age-prairie-village-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/prairie-village-ks>
+- [Median Age in Prairieville, LA: 37.2 years](median-age-prairieville-la.md) — source: <https://www.aptologia.com/us/studies/median-age/prairieville-la>
+- [Median Age in Pratt County, KS: 38.8 years](median-age-pratt-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/pratt-county-ks>
+- [Median Age in Pratt, KS: 36.7 years](median-age-pratt-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/pratt-ks>
+- [Median Age in Presque Isle County, MI: 56.1 years](median-age-presque-isle-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/presque-isle-county-mi>
+- [Median Age in Prince George County, VA: 33.2 years](median-age-prince-george-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/prince-george-county-va>
+- [Median Age in Prince William County, VA: 36.3 years](median-age-prince-william-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/prince-william-county-va>
+- [Median Age in Prince's Lakes, IN: 58.3 years](median-age-princes-lakes-in.md) — source: <https://www.aptologia.com/us/studies/median-age/princes-lakes-in>
+- [Median Age in Princess Anne, MD: 27.6 years](median-age-princess-anne-md.md) — source: <https://www.aptologia.com/us/studies/median-age/princess-anne-md>
+- [Median Age in Princeton, NJ: 28.5 years](median-age-princeton-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/princeton-nj>
+- [Median Age in Prineville, OR: 38.4 years](median-age-prineville-or.md) — source: <https://www.aptologia.com/us/studies/median-age/prineville-or>
+- [Median Age in Proctor, VT: 47.3 years](median-age-proctor-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/proctor-vt>
+- [Median Age in Providence, RI: 32.8 years](median-age-providence-ri.md) — source: <https://www.aptologia.com/us/studies/median-age/providence-ri>
+- [Median Age in Pueblo County, CO: 40.4 years](median-age-pueblo-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/pueblo-county-co>
+- [Median Age in Pueblo West, CO: 40.9 years](median-age-pueblo-west-co.md) — source: <https://www.aptologia.com/us/studies/median-age/pueblo-west-co>
+- [Median Age in Pulaski County, KY: 42.3 years](median-age-pulaski-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/pulaski-county-ky>
+- [Median Age in Purdy, WA: 66.4 years](median-age-purdy-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/purdy-wa>
+- [Median Age in Putnam County, GA: 47.8 years](median-age-putnam-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/putnam-county-ga>
+- [Median Age in Putnam County, MO: 45.9 years](median-age-putnam-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/putnam-county-mo>
+- [Median Age in Putnam County, NY: 44.0 years](median-age-putnam-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/putnam-county-ny>
+- [Median Age in Queen Creek, AZ: 37.0 years](median-age-queen-creek-az.md) — source: <https://www.aptologia.com/us/studies/median-age/queen-creek-az>
+- [Median Age in Queens County, NY: 40.7 years](median-age-queens-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/queens-county-ny>
+- [Median Age in Quincy, MA: 38.6 years](median-age-quincy-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/quincy-ma>
+- [Median Age in Quinhagak, AK: 27.7 years](median-age-quinhagak-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/quinhagak-ak>
+- [Median Age in Quitman County, GA: 58.4 years](median-age-quitman-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/quitman-county-ga>
+- [Median Age in Quitman County, MS: 41.2 years](median-age-quitman-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/quitman-county-ms>
+- [Median Age in Racine County, WI: 40.5 years](median-age-racine-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/racine-county-wi>
+- [Median Age in Ralls County, MO: 45.9 years](median-age-ralls-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/ralls-county-mo>
+- [Median Age in Ramsey County, ND: 40.3 years](median-age-ramsey-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/ramsey-county-nd>
+- [Median Age in Ramsey, MN: 36.9 years](median-age-ramsey-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/ramsey-mn>
+- [Median Age in Ranchester, WY: 36.2 years](median-age-ranchester-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/ranchester-wy>
+- [Median Age in Randolph County, NC: 41.4 years](median-age-randolph-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/randolph-county-nc>
+- [Median Age in Randolph Town, MA: 41.3 years](median-age-randolph-town-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/randolph-town-ma>
+- [Median Age in Ransom County, ND: 43.1 years](median-age-ransom-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/ransom-county-nd>
+- [Median Age in Rapides Parish, LA: 37.9 years](median-age-rapides-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/rapides-parish-la>
+- [Median Age in Ravalli County, MT: 48.7 years](median-age-ravalli-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/ravalli-county-mt>
+- [Median Age in Rawlins County, KS: 46.5 years](median-age-rawlins-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/rawlins-county-ks>
+- [Median Age in Raymond, MS: 20.6 years](median-age-raymond-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/raymond-ms>
+- [Median Age in Red Bank, TN: 37.9 years](median-age-red-bank-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/red-bank-tn>
+- [Median Age in Redmond, OR: 36.2 years](median-age-redmond-or.md) — source: <https://www.aptologia.com/us/studies/median-age/redmond-or>
+- [Median Age in Reed Creek, GA: 59.6 years](median-age-reed-creek-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/reed-creek-ga>
+- [Median Age in Reile's Acres, ND: 35.1 years](median-age-reiles-acres-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/reiles-acres-nd>
+- [Median Age in Remerton, GA: 24.4 years](median-age-remerton-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/remerton-ga>
+- [Median Age in Renville, MN: 29.4 years](median-age-renville-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/renville-mn>
+- [Median Age in Republic, MO: 33.2 years](median-age-republic-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/republic-mo>
+- [Median Age in Rexburg, ID: 21.0 years](median-age-rexburg-id.md) — source: <https://www.aptologia.com/us/studies/median-age/rexburg-id>
+- [Median Age in Rhea County, TN: 42.0 years](median-age-rhea-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/rhea-county-tn>
+- [Median Age in Rice County, KS: 38.6 years](median-age-rice-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/rice-county-ks>
+- [Median Age in Richford, VT: 35.3 years](median-age-richford-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/richford-vt>
+- [Median Age in Richland County, MT: 38.4 years](median-age-richland-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/richland-county-mt>
+- [Median Age in Richland County, SC: 34.4 years](median-age-richland-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/richland-county-sc>
+- [Median Age in Richmond, CA: 37.9 years](median-age-richmond-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/richmond-ca>
+- [Median Age in Ridgefield, CT: 44.8 years](median-age-ridgefield-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/ridgefield-ct>
+- [Median Age in Rigby, ID: 31.4 years](median-age-rigby-id.md) — source: <https://www.aptologia.com/us/studies/median-age/rigby-id>
+- [Median Age in Riley County, KS: 25.5 years](median-age-riley-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/riley-county-ks>
+- [Median Age in Rio Blanco County, CO: 37.8 years](median-age-rio-blanco-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/rio-blanco-county-co>
+- [Median Age in Rio Communities, NM: 47.1 years](median-age-rio-communities-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/rio-communities-nm>
+- [Median Age in Rio Grande County, CO: 41.7 years](median-age-rio-grande-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/rio-grande-county-co>
+- [Median Age in Rio Rancho, NM: 39.5 years](median-age-rio-rancho-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/rio-rancho-nm>
+- [Median Age in Rio Verde, AZ: 71.1 years](median-age-rio-verde-az.md) — source: <https://www.aptologia.com/us/studies/median-age/rio-verde-az>
+- [Median Age in Rising Sun-Lebanon, DE: 31.9 years](median-age-rising-sun-lebanon-de.md) — source: <https://www.aptologia.com/us/studies/median-age/rising-sun-lebanon-de>
+- [Median Age in Rivanna, VA: 58.0 years](median-age-rivanna-va.md) — source: <https://www.aptologia.com/us/studies/median-age/rivanna-va>
+- [Median Age in River Ridge, LA: 45.0 years](median-age-river-ridge-la.md) — source: <https://www.aptologia.com/us/studies/median-age/river-ridge-la>
+- [Median Age in Riverton, UT: 34.4 years](median-age-riverton-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/riverton-ut>
+- [Median Age in Roane County, WV: 46.9 years](median-age-roane-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/roane-county-wv>
+- [Median Age in Roanoke, VA: 38.3 years](median-age-roanoke-va.md) — source: <https://www.aptologia.com/us/studies/median-age/roanoke-va>
+- [Median Age in Robeson County, NC: 36.4 years](median-age-robeson-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/robeson-county-nc>
+- [Median Age in Robins AFB, GA: 24.3 years](median-age-robins-afb-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/robins-afb-ga>
+- [Median Age in Rochester, NH: 43.0 years](median-age-rochester-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/rochester-nh>
+- [Median Age in Rock County, WI: 40.3 years](median-age-rock-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/rock-county-wi>
+- [Median Age in Rock Island, IL: 37.4 years](median-age-rock-island-il.md) — source: <https://www.aptologia.com/us/studies/median-age/rock-island-il>
+- [Median Age in Rock Springs, WY: 35.9 years](median-age-rock-springs-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/rock-springs-wy>
+- [Median Age in Rockingham County, NH: 45.0 years](median-age-rockingham-county-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/rockingham-county-nh>
+- [Median Age in Rockland County, NY: 34.8 years](median-age-rockland-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/rockland-county-ny>
+- [Median Age in Rockport, MA: 63.0 years](median-age-rockport-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/rockport-ma>
+- [Median Age in Rockville, CT: 35.2 years](median-age-rockville-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/rockville-ct>
+- [Median Age in Rockwall County, TX: 37.5 years](median-age-rockwall-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/rockwall-county-tx>
+- [Median Age in Rocky Top, TN: 27.4 years](median-age-rocky-top-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/rocky-top-tn>
+- [Median Age in Rolette County, ND: 32.5 years](median-age-rolette-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/rolette-county-nd>
+- [Median Age in Rolla, MO: 28.2 years](median-age-rolla-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/rolla-mo>
+- [Median Age in Rolla, ND: 38.6 years](median-age-rolla-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/rolla-nd>
+- [Median Age in Ronan, MT: 37.7 years](median-age-ronan-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/ronan-mt>
+- [Median Age in Roosevelt County, MT: 30.9 years](median-age-roosevelt-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/roosevelt-county-mt>
+- [Median Age in Roosevelt County, NM: 32.3 years](median-age-roosevelt-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/roosevelt-county-nm>
+- [Median Age in Roscommon County, MI: 57.7 years](median-age-roscommon-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/roscommon-county-mi>
+- [Median Age in Roseland, IN: 26.0 years](median-age-roseland-in.md) — source: <https://www.aptologia.com/us/studies/median-age/roseland-in>
+- [Median Age in Roselle, NJ: 39.4 years](median-age-roselle-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/roselle-nj>
+- [Median Age in Roseville, CA: 40.2 years](median-age-roseville-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/roseville-ca>
+- [Median Age in Roseville, MN: 41.1 years](median-age-roseville-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/roseville-mn>
+- [Median Age in Rossmoor, NJ: 72.9 years](median-age-rossmoor-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/rossmoor-nj>
+- [Median Age in Roswell, NM: 37.1 years](median-age-roswell-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/roswell-nm>
+- [Median Age in Round Lake Heights, IL: 29.5 years](median-age-round-lake-heights-il.md) — source: <https://www.aptologia.com/us/studies/median-age/round-lake-heights-il>
+- [Median Age in Round Rock, TX: 36.2 years](median-age-round-rock-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/round-rock-tx>
+- [Median Age in Routt County, CO: 43.4 years](median-age-routt-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/routt-county-co>
+- [Median Age in Royal Oak, MI: 36.9 years](median-age-royal-oak-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/royal-oak-mi>
+- [Median Age in Ruhenstroth, NV: 57.5 years](median-age-ruhenstroth-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/ruhenstroth-nv>
+- [Median Age in Rural Hill, TN: 57.0 years](median-age-rural-hill-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/rural-hill-tn>
+- [Median Age in Russell County, KS: 44.4 years](median-age-russell-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/russell-county-ks>
+- [Median Age in Russell County, KY: 42.0 years](median-age-russell-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/russell-county-ky>
+- [Median Age in Russell County, VA: 46.7 years](median-age-russell-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/russell-county-va>
+- [Median Age in Rutgers University-Livingston Campus, NJ: 19.9 years](median-age-rutgers-university-livingston-campus-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/rutgers-university-livingston-campus-nj>
+- [Median Age in Rutherford County, TN: 34.2 years](median-age-rutherford-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/rutherford-county-tn>
+- [Median Age in Rutland County, VT: 47.7 years](median-age-rutland-county-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/rutland-county-vt>
+- [Median Age in Sabine Parish, LA: 41.8 years](median-age-sabine-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/sabine-parish-la>
+- [Median Age in Sacred Heart University, CT: 19.2 years](median-age-sacred-heart-university-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/sacred-heart-university-ct>
+- [Median Age in Saddlebrooke, AZ: 72.4 years](median-age-saddlebrooke-az.md) — source: <https://www.aptologia.com/us/studies/median-age/saddlebrooke-az>
+- [Median Age in Sagadahoc County, ME: 47.3 years](median-age-sagadahoc-county-me.md) — source: <https://www.aptologia.com/us/studies/median-age/sagadahoc-county-me>
+- [Median Age in Salem, MA: 39.3 years](median-age-salem-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/salem-ma>
+- [Median Age in Salem, WV: 32.6 years](median-age-salem-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/salem-wv>
+- [Median Age in Salina, KS: 39.3 years](median-age-salina-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/salina-ks>
+- [Median Age in Salinas, CA: 32.4 years](median-age-salinas-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/salinas-ca>
+- [Median Age in Saline County, IL: 43.8 years](median-age-saline-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/saline-county-il>
+- [Median Age in Saline County, KS: 39.9 years](median-age-saline-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/saline-county-ks>
+- [Median Age in Salmon, ID: 46.8 years](median-age-salmon-id.md) — source: <https://www.aptologia.com/us/studies/median-age/salmon-id>
+- [Median Age in Saluda County, SC: 42.6 years](median-age-saluda-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/saluda-county-sc>
+- [Median Age in Sammamish, WA: 39.9 years](median-age-sammamish-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/sammamish-wa>
+- [Median Age in San Diego County, CA: 37.3 years](median-age-san-diego-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/san-diego-county-ca>
+- [Median Age in San Felipe Pueblo, NM: 28.0 years](median-age-san-felipe-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/san-felipe-pueblo-nm>
+- [Median Age in San Joaquin County, CA: 35.4 years](median-age-san-joaquin-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/san-joaquin-county-ca>
+- [Median Age in San Luis Obispo County, CA: 40.4 years](median-age-san-luis-obispo-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/san-luis-obispo-county-ca>
+- [Median Age in San Ysidro, NM: 59.8 years](median-age-san-ysidro-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/san-ysidro-nm>
+- [Median Age in Sandia Heights, NM: 63.3 years](median-age-sandia-heights-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/sandia-heights-nm>
+- [Median Age in Sandoval County, NM: 41.3 years](median-age-sandoval-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/sandoval-county-nm>
+- [Median Age in Sandusky County, OH: 42.5 years](median-age-sandusky-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/sandusky-county-oh>
+- [Median Age in Sandy, UT: 37.6 years](median-age-sandy-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/sandy-ut>
+- [Median Age in Sandy Valley, NV: 57.3 years](median-age-sandy-valley-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/sandy-valley-nv>
+- [Median Age in Sanilac County, MI: 45.5 years](median-age-sanilac-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/sanilac-county-mi>
+- [Median Age in Sanpete County, UT: 33.8 years](median-age-sanpete-county-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/sanpete-county-ut>
+- [Median Age in Santa Barbara County, CA: 34.6 years](median-age-santa-barbara-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/santa-barbara-county-ca>
+- [Median Age in Santa Clarita, CA: 38.4 years](median-age-santa-clarita-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/santa-clarita-ca>
+- [Median Age in Santa Cruz County, CA: 39.8 years](median-age-santa-cruz-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/santa-cruz-county-ca>
+- [Median Age in Santa Fe County, NM: 48.7 years](median-age-santa-fe-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/santa-fe-county-nm>
+- [Median Age in Santa Rosa County, FL: 40.1 years](median-age-santa-rosa-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/santa-rosa-county-fl>
+- [Median Age in Saratoga County, NY: 43.6 years](median-age-saratoga-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/saratoga-county-ny>
+- [Median Age in Saratoga Springs, NY: 42.4 years](median-age-saratoga-springs-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/saratoga-springs-ny>
+- [Median Age in Saratoga Springs, UT: 24.0 years](median-age-saratoga-springs-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/saratoga-springs-ut>
+- [Median Age in Sauk County, WI: 41.6 years](median-age-sauk-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/sauk-county-wi>
+- [Median Age in Saunders County, NE: 40.3 years](median-age-saunders-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/saunders-county-ne>
+- [Median Age in Saybrook-on-the-Lake, OH: 64.5 years](median-age-saybrook-on-the-lake-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/saybrook-on-the-lake-oh>
+- [Median Age in Sayreville, NJ: 39.9 years](median-age-sayreville-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/sayreville-nj>
+- [Median Age in Schenectady County, NY: 39.6 years](median-age-schenectady-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/schenectady-county-ny>
+- [Median Age in Schenectady, NY: 36.1 years](median-age-schenectady-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/schenectady-ny>
+- [Median Age in Schuyler County, MO: 39.2 years](median-age-schuyler-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/schuyler-county-mo>
+- [Median Age in Scioto County, OH: 41.1 years](median-age-scioto-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/scioto-county-oh>
+- [Median Age in Scotland County, MO: 36.5 years](median-age-scotland-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/scotland-county-mo>
+- [Median Age in Scotland County, NC: 38.7 years](median-age-scotland-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/scotland-county-nc>
+- [Median Age in Scott County, MO: 39.7 years](median-age-scott-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/scott-county-mo>
+- [Median Age in Scottsbluff, NE: 38.8 years](median-age-scottsbluff-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/scottsbluff-ne>
+- [Median Age in Scottsdale, AZ: 49.0 years](median-age-scottsdale-az.md) — source: <https://www.aptologia.com/us/studies/median-age/scottsdale-az>
+- [Median Age in Seaford, DE: 41.1 years](median-age-seaford-de.md) — source: <https://www.aptologia.com/us/studies/median-age/seaford-de>
+- [Median Age in Seattle, WA: 35.6 years](median-age-seattle-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/seattle-wa>
+- [Median Age in Sebastian County, AR: 38.0 years](median-age-sebastian-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/sebastian-county-ar>
+- [Median Age in Security-Widefield, CO: 35.9 years](median-age-security-widefield-co.md) — source: <https://www.aptologia.com/us/studies/median-age/security-widefield-co>
+- [Median Age in Sedgwick County, CO: 42.6 years](median-age-sedgwick-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/sedgwick-county-co>
+- [Median Age in Seeley Lake, MT: 62.3 years](median-age-seeley-lake-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/seeley-lake-mt>
+- [Median Age in Seneca County, OH: 40.2 years](median-age-seneca-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/seneca-county-oh>
+- [Median Age in Seneca, KS: 51.8 years](median-age-seneca-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/seneca-ks>
+- [Median Age in Sewanee, TN: 21.5 years](median-age-sewanee-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/sewanee-tn>
+- [Median Age in Seward County, NE: 38.0 years](median-age-seward-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/seward-county-ne>
+- [Median Age in Seymour, TN: 42.2 years](median-age-seymour-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/seymour-tn>
+- [Median Age in Shady Spring, WV: 45.8 years](median-age-shady-spring-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/shady-spring-wv>
+- [Median Age in Shaker Heights, OH: 41.8 years](median-age-shaker-heights-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/shaker-heights-oh>
+- [Median Age in Shasta County, CA: 41.7 years](median-age-shasta-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/shasta-county-ca>
+- [Median Age in Shelby County, MO: 42.7 years](median-age-shelby-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/shelby-county-mo>
+- [Median Age in Shelby County, TX: 39.3 years](median-age-shelby-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/shelby-county-tx>
+- [Median Age in Shelby, MT: 37.7 years](median-age-shelby-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/shelby-mt>
+- [Median Age in Shelby, NC: 39.3 years](median-age-shelby-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/shelby-nc>
+- [Median Age in Shelbyville, TN: 31.8 years](median-age-shelbyville-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/shelbyville-tn>
+- [Median Age in Shelley, ID: 30.8 years](median-age-shelley-id.md) — source: <https://www.aptologia.com/us/studies/median-age/shelley-id>
+- [Median Age in Sherburne County, MN: 37.0 years](median-age-sherburne-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/sherburne-county-mn>
+- [Median Age in Sheridan, WY: 39.1 years](median-age-sheridan-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/sheridan-wy>
+- [Median Age in Sherman County, OR: 44.7 years](median-age-sherman-county-or.md) — source: <https://www.aptologia.com/us/studies/median-age/sherman-county-or>
+- [Median Age in Sherman County, TX: 39.7 years](median-age-sherman-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/sherman-county-tx>
+- [Median Age in Shiawassee County, MI: 43.2 years](median-age-shiawassee-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/shiawassee-county-mi>
+- [Median Age in Shippensburg University, PA: 19.8 years](median-age-shippensburg-university-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/shippensburg-university-pa>
+- [Median Age in Shoreview, MN: 43.6 years](median-age-shoreview-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/shoreview-mn>
+- [Median Age in Short Pump, VA: 38.6 years](median-age-short-pump-va.md) — source: <https://www.aptologia.com/us/studies/median-age/short-pump-va>
+- [Median Age in Sicklerville, NJ: 37.5 years](median-age-sicklerville-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/sicklerville-nj>
+- [Median Age in Sierra County, NM: 57.6 years](median-age-sierra-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/sierra-county-nm>
+- [Median Age in Sierra Vista Southeast, AZ: 49.9 years](median-age-sierra-vista-southeast-az.md) — source: <https://www.aptologia.com/us/studies/median-age/sierra-vista-southeast-az>
+- [Median Age in Sikeston, MO: 38.2 years](median-age-sikeston-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/sikeston-mo>
+- [Median Age in Silver City, NM: 40.8 years](median-age-silver-city-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/silver-city-nm>
+- [Median Age in Silver Lake CDP (Cumberland County), NJ: 28.4 years](median-age-silver-lake-cdp-cumberland-county-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/silver-lake-cdp-cumberland-county-nj>
+- [Median Age in Silver Springs, NV: 56.4 years](median-age-silver-springs-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/silver-springs-nv>
+- [Median Age in Simpson County, KY: 38.8 years](median-age-simpson-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/simpson-county-ky>
+- [Median Age in Sioux Falls, SD: 35.5 years](median-age-sioux-falls-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/sioux-falls-sd>
+- [Median Age in Sissonville, WV: 40.2 years](median-age-sissonville-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/sissonville-wv>
+- [Median Age in Sitka City and Borough, AK: 39.7 years](median-age-sitka-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/sitka-city-and-borough-ak>
+- [Median Age in Skagit County, WA: 42.1 years](median-age-skagit-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/skagit-county-wa>
+- [Median Age in Sleepy Hollow, IL: 52.3 years](median-age-sleepy-hollow-il.md) — source: <https://www.aptologia.com/us/studies/median-age/sleepy-hollow-il>
+- [Median Age in Sleepy Hollow, WY: 30.6 years](median-age-sleepy-hollow-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/sleepy-hollow-wy>
+- [Median Age in Slidell, LA: 38.9 years](median-age-slidell-la.md) — source: <https://www.aptologia.com/us/studies/median-age/slidell-la>
+- [Median Age in Slope County, ND: 54.1 years](median-age-slope-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/slope-county-nd>
+- [Median Age in Smith County, MS: 43.5 years](median-age-smith-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/smith-county-ms>
+- [Median Age in Smith Valley, NV: 63.3 years](median-age-smith-valley-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/smith-valley-nv>
+- [Median Age in Smyrna, TN: 34.1 years](median-age-smyrna-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/smyrna-tn>
+- [Median Age in Snyder County, PA: 40.6 years](median-age-snyder-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/snyder-county-pa>
+- [Median Age in Snyderville, UT: 43.9 years](median-age-snyderville-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/snyderville-ut>
+- [Median Age in Somerset County, ME: 47.0 years](median-age-somerset-county-me.md) — source: <https://www.aptologia.com/us/studies/median-age/somerset-county-me>
+- [Median Age in Somerset County, NJ: 41.8 years](median-age-somerset-county-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/somerset-county-nj>
+- [Median Age in Somerset, KY: 39.8 years](median-age-somerset-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/somerset-ky>
+- [Median Age in Somerset, NJ: 41.3 years](median-age-somerset-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/somerset-nj>
+- [Median Age in Somerville, MA: 31.9 years](median-age-somerville-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/somerville-ma>
+- [Median Age in Sonoma State University, CA: 19.6 years](median-age-sonoma-state-university-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/sonoma-state-university-ca>
+- [Median Age in South Barre, VT: 52.7 years](median-age-south-barre-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/south-barre-vt>
+- [Median Age in South Browning, MT: 29.2 years](median-age-south-browning-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/south-browning-mt>
+- [Median Age in South Charleston, WV: 41.7 years](median-age-south-charleston-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/south-charleston-wv>
+- [Median Age in South Hooksett, NH: 35.2 years](median-age-south-hooksett-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/south-hooksett-nh>
+- [Median Age in South Jordan, UT: 36.2 years](median-age-south-jordan-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/south-jordan-ut>
+- [Median Age in South Milwaukee, WI: 40.2 years](median-age-south-milwaukee-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/south-milwaukee-wi>
+- [Median Age in South Ogden, UT: 32.7 years](median-age-south-ogden-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/south-ogden-ut>
+- [Median Age in South Padre Island, TX: 60.8 years](median-age-south-padre-island-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/south-padre-island-tx>
+- [Median Age in South Portland, ME: 40.9 years](median-age-south-portland-me.md) — source: <https://www.aptologia.com/us/studies/median-age/south-portland-me>
+- [Median Age in South Riding, VA: 38.5 years](median-age-south-riding-va.md) — source: <https://www.aptologia.com/us/studies/median-age/south-riding-va>
+- [Median Age in South St. Paul, MN: 37.2 years](median-age-south-st-paul-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/south-st-paul-mn>
+- [Median Age in Southampton County, VA: 47.3 years](median-age-southampton-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/southampton-county-va>
+- [Median Age in Southaven, MS: 36.2 years](median-age-southaven-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/southaven-ms>
+- [Median Age in Southeast Fairbanks Census Area, AK: 38.1 years](median-age-southeast-fairbanks-census-area-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/southeast-fairbanks-census-area-ak>
+- [Median Age in Southgate, MI: 39.2 years](median-age-southgate-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/southgate-mi>
+- [Median Age in Southport, CT: 57.0 years](median-age-southport-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/southport-ct>
+- [Median Age in Southport, NC: 64.2 years](median-age-southport-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/southport-nc>
+- [Median Age in Southwood Acres, CT: 40.8 years](median-age-southwood-acres-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/southwood-acres-ct>
+- [Median Age in Spalding County, GA: 39.5 years](median-age-spalding-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/spalding-county-ga>
+- [Median Age in Spanish Lake, MO: 33.0 years](median-age-spanish-lake-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/spanish-lake-mo>
+- [Median Age in Spanish Springs, NV: 45.8 years](median-age-spanish-springs-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/spanish-springs-nv>
+- [Median Age in Spearfish, SD: 40.0 years](median-age-spearfish-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/spearfish-sd>
+- [Median Age in Spencer County, IN: 44.4 years](median-age-spencer-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/spencer-county-in>
+- [Median Age in Spokane Valley, WA: 38.3 years](median-age-spokane-valley-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/spokane-valley-wa>
+- [Median Age in Spokane, WA: 37.2 years](median-age-spokane-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/spokane-wa>
+- [Median Age in Spotsylvania County, VA: 38.6 years](median-age-spotsylvania-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/spotsylvania-county-va>
+- [Median Age in Spring City, UT: 44.0 years](median-age-spring-city-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/spring-city-ut>
+- [Median Age in Spring Creek, NV: 34.8 years](median-age-spring-creek-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/spring-creek-nv>
+- [Median Age in Spring Hill, FL: 44.0 years](median-age-spring-hill-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/spring-hill-fl>
+- [Median Age in Spring Hill, TN: 36.1 years](median-age-spring-hill-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/spring-hill-tn>
+- [Median Age in Springfield, OR: 37.4 years](median-age-springfield-or.md) — source: <https://www.aptologia.com/us/studies/median-age/springfield-or>
+- [Median Age in Springfield, VA: 41.6 years](median-age-springfield-va.md) — source: <https://www.aptologia.com/us/studies/median-age/springfield-va>
+- [Median Age in St. Charles Parish, LA: 39.7 years](median-age-st-charles-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/st-charles-parish-la>
+- [Median Age in St. Croix County, WI: 40.4 years](median-age-st-croix-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/st-croix-county-wi>
+- [Median Age in St. Francis County, AR: 40.1 years](median-age-st-francis-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/st-francis-county-ar>
+- [Median Age in St. Helens, OR: 39.8 years](median-age-st-helens-or.md) — source: <https://www.aptologia.com/us/studies/median-age/st-helens-or>
+- [Median Age in St. James, NC: 68.0 years](median-age-st-james-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/st-james-nc>
+- [Median Age in St. James Parish, LA: 40.8 years](median-age-st-james-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/st-james-parish-la>
+- [Median Age in St. John, IN: 42.3 years](median-age-st-john-in.md) — source: <https://www.aptologia.com/us/studies/median-age/st-john-in>
+- [Median Age in St. Johns, AZ: 23.6 years](median-age-st-johns-az.md) — source: <https://www.aptologia.com/us/studies/median-age/st-johns-az>
+- [Median Age in St. Johns County, FL: 44.2 years](median-age-st-johns-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/st-johns-county-fl>
+- [Median Age in St. Joseph County, IN: 36.7 years](median-age-st-joseph-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/st-joseph-county-in>
+- [Median Age in St. Joseph, MO: 38.1 years](median-age-st-joseph-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/st-joseph-mo>
+- [Median Age in St. Landry Parish, LA: 37.8 years](median-age-st-landry-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/st-landry-parish-la>
+- [Median Age in St. Lawrence County, NY: 39.3 years](median-age-st-lawrence-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/st-lawrence-county-ny>
+- [Median Age in St. Leo, FL: 19.9 years](median-age-st-leo-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/st-leo-fl>
+- [Median Age in St. Louis County, MN: 41.2 years](median-age-st-louis-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/st-louis-county-mn>
+- [Median Age in St. Louis Park, MN: 36.1 years](median-age-st-louis-park-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/st-louis-park-mn>
+- [Median Age in St. Paul, MN: 33.7 years](median-age-st-paul-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/st-paul-mn>
+- [Median Age in Stafford County, VA: 36.3 years](median-age-stafford-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/stafford-county-va>
+- [Median Age in Stanford, CA: 22.0 years](median-age-stanford-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/stanford-ca>
+- [Median Age in Stanley, ND: 34.8 years](median-age-stanley-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/stanley-nd>
+- [Median Age in Stanly County, NC: 40.5 years](median-age-stanly-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/stanly-county-nc>
+- [Median Age in Stanton County, NE: 40.5 years](median-age-stanton-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/stanton-county-ne>
+- [Median Age in Staples, CT: 48.7 years](median-age-staples-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/staples-ct>
+- [Median Age in Star, ID: 40.3 years](median-age-star-id.md) — source: <https://www.aptologia.com/us/studies/median-age/star-id>
+- [Median Age in Starr County, TX: 29.4 years](median-age-starr-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/starr-county-tx>
+- [Median Age in Staunton, VA: 39.9 years](median-age-staunton-va.md) — source: <https://www.aptologia.com/us/studies/median-age/staunton-va>
+- [Median Age in Sterling, CO: 37.7 years](median-age-sterling-co.md) — source: <https://www.aptologia.com/us/studies/median-age/sterling-co>
+- [Median Age in Stevens County, KS: 39.1 years](median-age-stevens-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/stevens-county-ks>
+- [Median Age in Stevens Point, WI: 28.4 years](median-age-stevens-point-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/stevens-point-wi>
+- [Median Age in Stevensville, MT: 39.3 years](median-age-stevensville-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/stevensville-mt>
+- [Median Age in Stewart County, GA: 42.8 years](median-age-stewart-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/stewart-county-ga>
+- [Median Age in Stillwater County, MT: 46.7 years](median-age-stillwater-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/stillwater-county-mt>
+- [Median Age in Stockbridge, GA: 37.4 years](median-age-stockbridge-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/stockbridge-ga>
+- [Median Age in Stoddard County, MO: 42.0 years](median-age-stoddard-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/stoddard-county-mo>
+- [Median Age in Stonebridge, NJ: 75.1 years](median-age-stonebridge-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/stonebridge-nj>
+- [Median Age in Stonecrest, GA: 35.7 years](median-age-stonecrest-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/stonecrest-ga>
+- [Median Age in Storey County, NV: 52.8 years](median-age-storey-county-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/storey-county-nv>
+- [Median Age in Storrs, CT: 20.2 years](median-age-storrs-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/storrs-ct>
+- [Median Age in Strongsville, OH: 46.1 years](median-age-strongsville-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/strongsville-oh>
+- [Median Age in Stuttgart, AR: 37.3 years](median-age-stuttgart-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/stuttgart-ar>
+- [Median Age in Suffolk city, VA: 38.7 years](median-age-suffolk-city-va.md) — source: <https://www.aptologia.com/us/studies/median-age/suffolk-city-va>
+- [Median Age in Sugar Land, TX: 42.8 years](median-age-sugar-land-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/sugar-land-tx>
+- [Median Age in Sullivan County, NY: 41.7 years](median-age-sullivan-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/sullivan-county-ny>
+- [Median Age in Sullivan County, TN: 45.0 years](median-age-sullivan-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/sullivan-county-tn>
+- [Median Age in Sulphur, LA: 38.0 years](median-age-sulphur-la.md) — source: <https://www.aptologia.com/us/studies/median-age/sulphur-la>
+- [Median Age in Summers County, WV: 50.6 years](median-age-summers-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/summers-county-wv>
+- [Median Age in Summerset, SD: 35.1 years](median-age-summerset-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/summerset-sd>
+- [Median Age in Summersville, WV: 56.3 years](median-age-summersville-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/summersville-wv>
+- [Median Age in Summit County, CO: 39.5 years](median-age-summit-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/summit-county-co>
+- [Median Age in Summit County, UT: 41.5 years](median-age-summit-county-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/summit-county-ut>
+- [Median Age in Sumner County, TN: 39.8 years](median-age-sumner-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/sumner-county-tn>
+- [Median Age in Sumter County, FL: 68.5 years](median-age-sumter-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/sumter-county-fl>
+- [Median Age in Sumter County, GA: 37.9 years](median-age-sumter-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/sumter-county-ga>
+- [Median Age in Sun City West, AZ: 74.8 years](median-age-sun-city-west-az.md) — source: <https://www.aptologia.com/us/studies/median-age/sun-city-west-az>
+- [Median Age in Sun Lakes, AZ: 73.5 years](median-age-sun-lakes-az.md) — source: <https://www.aptologia.com/us/studies/median-age/sun-lakes-az>
+- [Median Age in Sun Valley, ID: 56.5 years](median-age-sun-valley-id.md) — source: <https://www.aptologia.com/us/studies/median-age/sun-valley-id>
+- [Median Age in Sunnyvale, CA: 35.2 years](median-age-sunnyvale-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/sunnyvale-ca>
+- [Median Age in Sunrise Lake, PA: 58.9 years](median-age-sunrise-lake-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/sunrise-lake-pa>
+- [Median Age in Sunrise Manor, NV: 33.7 years](median-age-sunrise-manor-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/sunrise-manor-nv>
+- [Median Age in Superior, WI: 39.1 years](median-age-superior-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/superior-wi>
+- [Median Age in Surrey, ND: 34.7 years](median-age-surrey-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/surrey-nd>
+- [Median Age in Surry County, NC: 43.8 years](median-age-surry-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/surry-county-nc>
+- [Median Age in Surry County, VA: 50.4 years](median-age-surry-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/surry-county-va>
+- [Median Age in Sussex County, DE: 51.9 years](median-age-sussex-county-de.md) — source: <https://www.aptologia.com/us/studies/median-age/sussex-county-de>
+- [Median Age in Suwannee County, FL: 42.3 years](median-age-suwannee-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/suwannee-county-fl>
+- [Median Age in Swain County, NC: 42.6 years](median-age-swain-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/swain-county-nc>
+- [Median Age in Sweet Grass County, MT: 47.0 years](median-age-sweet-grass-county-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/sweet-grass-county-mt>
+- [Median Age in Swift County, MN: 41.8 years](median-age-swift-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/swift-county-mn>
+- [Median Age in Syracuse, NY: 31.8 years](median-age-syracuse-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/syracuse-ny>
+- [Median Age in Taliaferro County, GA: 47.1 years](median-age-taliaferro-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/taliaferro-county-ga>
+- [Median Age in Tallahassee, FL: 28.2 years](median-age-tallahassee-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/tallahassee-fl>
+- [Median Age in Taylor County, KY: 37.8 years](median-age-taylor-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/taylor-county-ky>
+- [Median Age in Taylors, SC: 37.5 years](median-age-taylors-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/taylors-sc>
+- [Median Age in Taylorsville, UT: 34.5 years](median-age-taylorsville-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/taylorsville-ut>
+- [Median Age in Tea, SD: 30.6 years](median-age-tea-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/tea-sd>
+- [Median Age in Teaticket, MA: 63.1 years](median-age-teaticket-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/teaticket-ma>
+- [Median Age in Teays Valley, WV: 42.6 years](median-age-teays-valley-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/teays-valley-wv>
+- [Median Age in Tega Cay, SC: 41.0 years](median-age-tega-cay-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/tega-cay-sc>
+- [Median Age in Telfair County, GA: 43.2 years](median-age-telfair-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/telfair-county-ga>
+- [Median Age in Tellico Village, TN: 70.8 years](median-age-tellico-village-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/tellico-village-tn>
+- [Median Age in Temecula, CA: 36.7 years](median-age-temecula-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/temecula-ca>
+- [Median Age in Terrell County, TX: 59.9 years](median-age-terrell-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/terrell-county-tx>
+- [Median Age in Terrytown, LA: 35.2 years](median-age-terrytown-la.md) — source: <https://www.aptologia.com/us/studies/median-age/terrytown-la>
+- [Median Age in Texanna, OK: 47.7 years](median-age-texanna-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/texanna-ok>
+- [Median Age in Texarkana, AR: 37.6 years](median-age-texarkana-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/texarkana-ar>
+- [Median Age in Texas County, MO: 42.9 years](median-age-texas-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/texas-county-mo>
+- [Median Age in The Hideout, PA: 60.0 years](median-age-the-hideout-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/the-hideout-pa>
+- [Median Age in The Pinery, CO: 43.5 years](median-age-the-pinery-co.md) — source: <https://www.aptologia.com/us/studies/median-age/the-pinery-co>
+- [Median Age in Thousand Oaks, CA: 44.9 years](median-age-thousand-oaks-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/thousand-oaks-ca>
+- [Median Age in Throckmorton County, TX: 45.0 years](median-age-throckmorton-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/throckmorton-county-tx>
+- [Median Age in Thurston County, WA: 40.0 years](median-age-thurston-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/thurston-county-wa>
+- [Median Age in Tigard, OR: 39.4 years](median-age-tigard-or.md) — source: <https://www.aptologia.com/us/studies/median-age/tigard-or>
+- [Median Age in Tigerville, SC: 20.1 years](median-age-tigerville-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/tigerville-sc>
+- [Median Age in Tinley Park, IL: 43.2 years](median-age-tinley-park-il.md) — source: <https://www.aptologia.com/us/studies/median-age/tinley-park-il>
+- [Median Age in Tioga County, NY: 44.8 years](median-age-tioga-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/tioga-county-ny>
+- [Median Age in Tipton County, TN: 39.0 years](median-age-tipton-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/tipton-county-tn>
+- [Median Age in Tishomingo, OK: 30.4 years](median-age-tishomingo-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/tishomingo-ok>
+- [Median Age in Tiverton, RI: 48.1 years](median-age-tiverton-ri.md) — source: <https://www.aptologia.com/us/studies/median-age/tiverton-ri>
+- [Median Age in Todd County, SD: 25.5 years](median-age-todd-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/todd-county-sd>
+- [Median Age in Toledo, OH: 35.8 years](median-age-toledo-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/toledo-oh>
+- [Median Age in Tonawanda Town, NY: 42.3 years](median-age-tonawanda-town-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/tonawanda-town-ny>
+- [Median Age in Tooele, UT: 32.7 years](median-age-tooele-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/tooele-ut>
+- [Median Age in Topaz Ranch Estates, NV: 59.1 years](median-age-topaz-ranch-estates-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/topaz-ranch-estates-nv>
+- [Median Age in Topeka, KS: 38.0 years](median-age-topeka-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/topeka-ks>
+- [Median Age in Topsham, ME: 45.6 years](median-age-topsham-me.md) — source: <https://www.aptologia.com/us/studies/median-age/topsham-me>
+- [Median Age in Torrance County, NM: 43.3 years](median-age-torrance-county-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/torrance-county-nm>
+- [Median Age in Torrington, WY: 39.8 years](median-age-torrington-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/torrington-wy>
+- [Median Age in Towaoc, CO: 27.6 years](median-age-towaoc-co.md) — source: <https://www.aptologia.com/us/studies/median-age/towaoc-co>
+- [Median Age in Town 'n' Country, FL: 40.5 years](median-age-town-n-country-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/town-n-country-fl>
+- [Median Age in Towner County, ND: 48.9 years](median-age-towner-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/towner-county-nd>
+- [Median Age in Towson, MD: 33.6 years](median-age-towson-md.md) — source: <https://www.aptologia.com/us/studies/median-age/towson-md>
+- [Median Age in Traill County, ND: 40.4 years](median-age-traill-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/traill-county-nd>
+- [Median Age in Travelers Rest, SC: 22.0 years](median-age-travelers-rest-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/travelers-rest-sc>
+- [Median Age in Travis County, TX: 35.6 years](median-age-travis-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/travis-county-tx>
+- [Median Age in Trimble County, KY: 43.3 years](median-age-trimble-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/trimble-county-ky>
+- [Median Age in Troutdale, OR: 38.1 years](median-age-troutdale-or.md) — source: <https://www.aptologia.com/us/studies/median-age/troutdale-or>
+- [Median Age in Troy, NH: 33.0 years](median-age-troy-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/troy-nh>
+- [Median Age in Trussville, AL: 40.3 years](median-age-trussville-al.md) — source: <https://www.aptologia.com/us/studies/median-age/trussville-al>
+- [Median Age in Tsaile, AZ: 20.7 years](median-age-tsaile-az.md) — source: <https://www.aptologia.com/us/studies/median-age/tsaile-az>
+- [Median Age in Tucker County, WV: 51.3 years](median-age-tucker-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/tucker-county-wv>
+- [Median Age in Tucson, AZ: 34.6 years](median-age-tucson-az.md) — source: <https://www.aptologia.com/us/studies/median-age/tucson-az>
+- [Median Age in Tucumcari, NM: 44.7 years](median-age-tucumcari-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/tucumcari-nm>
+- [Median Age in Tularosa, NM: 25.8 years](median-age-tularosa-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/tularosa-nm>
+- [Median Age in Tulsa, OK: 35.6 years](median-age-tulsa-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/tulsa-ok>
+- [Median Age in Tupelo, MS: 38.3 years](median-age-tupelo-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/tupelo-ms>
+- [Median Age in Turner County, GA: 36.6 years](median-age-turner-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/turner-county-ga>
+- [Median Age in Tuscarawas County, OH: 41.1 years](median-age-tuscarawas-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/tuscarawas-county-oh>
+- [Median Age in Twinsburg Heights, OH: 25.2 years](median-age-twinsburg-heights-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/twinsburg-heights-oh>
+- [Median Age in Tybee Island, GA: 61.5 years](median-age-tybee-island-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/tybee-island-ga>
+- [Median Age in Tyrrell County, NC: 47.8 years](median-age-tyrrell-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/tyrrell-county-nc>
+- [Median Age in Tysons, VA: 36.5 years](median-age-tysons-va.md) — source: <https://www.aptologia.com/us/studies/median-age/tysons-va>
+- [Median Age in Uintah County, UT: 33.2 years](median-age-uintah-county-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/uintah-county-ut>
+- [Median Age in Umatilla County, OR: 36.9 years](median-age-umatilla-county-or.md) — source: <https://www.aptologia.com/us/studies/median-age/umatilla-county-or>
+- [Median Age in Unicoi County, TN: 46.9 years](median-age-unicoi-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/unicoi-county-tn>
+- [Median Age in Union City, GA: 32.4 years](median-age-union-city-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/union-city-ga>
+- [Median Age in Union City, NJ: 37.4 years](median-age-union-city-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/union-city-nj>
+- [Median Age in Union County, MS: 38.3 years](median-age-union-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/union-county-ms>
+- [Median Age in Union County, NC: 39.2 years](median-age-union-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/union-county-nc>
+- [Median Age in Union County, SC: 44.5 years](median-age-union-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/union-county-sc>
+- [Median Age in Union County, SD: 41.5 years](median-age-union-county-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/union-county-sd>
+- [Median Age in Union Hall, VA: 57.8 years](median-age-union-hall-va.md) — source: <https://www.aptologia.com/us/studies/median-age/union-hall-va>
+- [Median Age in Union Parish, LA: 43.7 years](median-age-union-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/union-parish-la>
+- [Median Age in Uniondale, NY: 37.1 years](median-age-uniondale-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/uniondale-ny>
+- [Median Age in University at Buffalo, NY: 19.5 years](median-age-university-at-buffalo-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/university-at-buffalo-ny>
+- [Median Age in University of California-Davis, CA: 19.3 years](median-age-university-of-california-davis-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/university-of-california-davis-ca>
+- [Median Age in University of Pittsburgh Johnstown, PA: 20.1 years](median-age-university-of-pittsburgh-johnstown-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/university-of-pittsburgh-johnstown-pa>
+- [Median Age in University Park, NM: 20.1 years](median-age-university-park-nm.md) — source: <https://www.aptologia.com/us/studies/median-age/university-park-nm>
+- [Median Age in University Place, WA: 40.1 years](median-age-university-place-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/university-place-wa>
+- [Median Age in Upshur County, TX: 40.6 years](median-age-upshur-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/upshur-county-tx>
+- [Median Age in Upson County, GA: 41.1 years](median-age-upson-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/upson-county-ga>
+- [Median Age in Upton County, TX: 40.8 years](median-age-upton-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/upton-county-tx>
+- [Median Age in Urbana, IL: 26.1 years](median-age-urbana-il.md) — source: <https://www.aptologia.com/us/studies/median-age/urbana-il>
+- [Median Age in Val Verde County, TX: 32.3 years](median-age-val-verde-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/val-verde-county-tx>
+- [Median Age in Valdosta, GA: 28.9 years](median-age-valdosta-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/valdosta-ga>
+- [Median Age in Valentine, NE: 37.2 years](median-age-valentine-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/valentine-ne>
+- [Median Age in Vallejo, CA: 40.6 years](median-age-vallejo-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/vallejo-ca>
+- [Median Age in Valley County, NE: 46.1 years](median-age-valley-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/valley-county-ne>
+- [Median Age in Valley Falls, RI: 41.7 years](median-age-valley-falls-ri.md) — source: <https://www.aptologia.com/us/studies/median-age/valley-falls-ri>
+- [Median Age in Valley Forge, TN: 54.2 years](median-age-valley-forge-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/valley-forge-tn>
+- [Median Age in Van Wert County, OH: 41.6 years](median-age-van-wert-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/van-wert-county-oh>
+- [Median Age in Vancouver, WA: 37.9 years](median-age-vancouver-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/vancouver-wa>
+- [Median Age in Velva, ND: 35.4 years](median-age-velva-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/velva-nd>
+- [Median Age in Ventura County, CA: 39.6 years](median-age-ventura-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/ventura-county-ca>
+- [Median Age in Vermilion County, IL: 41.3 years](median-age-vermilion-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/vermilion-county-il>
+- [Median Age in Vermillion County, IN: 42.7 years](median-age-vermillion-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/vermillion-county-in>
+- [Median Age in Vermillion, SD: 23.1 years](median-age-vermillion-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/vermillion-sd>
+- [Median Age in Vernon County, MO: 41.9 years](median-age-vernon-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/vernon-county-mo>
+- [Median Age in Vernon County, WI: 41.9 years](median-age-vernon-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/vernon-county-wi>
+- [Median Age in Vernon Parish, LA: 32.4 years](median-age-vernon-parish-la.md) — source: <https://www.aptologia.com/us/studies/median-age/vernon-parish-la>
+- [Median Age in Victor, ID: 36.5 years](median-age-victor-id.md) — source: <https://www.aptologia.com/us/studies/median-age/victor-id>
+- [Median Age in Victoria County, TX: 36.7 years](median-age-victoria-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/victoria-county-tx>
+- [Median Age in Victorville, CA: 32.3 years](median-age-victorville-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/victorville-ca>
+- [Median Age in Vincennes, IN: 36.4 years](median-age-vincennes-in.md) — source: <https://www.aptologia.com/us/studies/median-age/vincennes-in>
+- [Median Age in Vineland, NJ: 38.8 years](median-age-vineland-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/vineland-nj>
+- [Median Age in Vineyard, UT: 25.2 years](median-age-vineyard-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/vineyard-ut>
+- [Median Age in Wabasha, MN: 56.5 years](median-age-wabasha-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/wabasha-mn>
+- [Median Age in Wadena County, MN: 40.0 years](median-age-wadena-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/wadena-county-mn>
+- [Median Age in Waggaman, LA: 33.0 years](median-age-waggaman-la.md) — source: <https://www.aptologia.com/us/studies/median-age/waggaman-la>
+- [Median Age in Wagoner County, OK: 38.9 years](median-age-wagoner-county-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/wagoner-county-ok>
+- [Median Age in Wahkiakum County, WA: 54.5 years](median-age-wahkiakum-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/wahkiakum-county-wa>
+- [Median Age in Waikoloa Village, HI: 38.7 years](median-age-waikoloa-village-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/waikoloa-village-hi>
+- [Median Age in Wailua Homesteads, HI: 49.3 years](median-age-wailua-homesteads-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/wailua-homesteads-hi>
+- [Median Age in Wakefield-Peace Dale, RI: 42.8 years](median-age-wakefield-peace-dale-ri.md) — source: <https://www.aptologia.com/us/studies/median-age/wakefield-peace-dale-ri>
+- [Median Age in Walker County, TX: 37.6 years](median-age-walker-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/walker-county-tx>
+- [Median Age in Walla Walla County, WA: 38.5 years](median-age-walla-walla-county-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/walla-walla-county-wa>
+- [Median Age in Walla Walla, WA: 37.4 years](median-age-walla-walla-wa.md) — source: <https://www.aptologia.com/us/studies/median-age/walla-walla-wa>
+- [Median Age in Wallace, ID: 47.0 years](median-age-wallace-id.md) — source: <https://www.aptologia.com/us/studies/median-age/wallace-id>
+- [Median Age in Waller County, TX: 31.3 years](median-age-waller-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/waller-county-tx>
+- [Median Age in Wallowa County, OR: 49.7 years](median-age-wallowa-county-or.md) — source: <https://www.aptologia.com/us/studies/median-age/wallowa-county-or>
+- [Median Age in Walsh County, ND: 43.2 years](median-age-walsh-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/walsh-county-nd>
+- [Median Age in Walthall County, MS: 41.4 years](median-age-walthall-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/walthall-county-ms>
+- [Median Age in Walworth County, WI: 41.4 years](median-age-walworth-county-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/walworth-county-wi>
+- [Median Age in Wapello County, IA: 39.2 years](median-age-wapello-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/wapello-county-ia>
+- [Median Age in Warm Mineral Springs, FL: 71.4 years](median-age-warm-mineral-springs-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/warm-mineral-springs-fl>
+- [Median Age in Warner, OK: 23.4 years](median-age-warner-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/warner-ok>
+- [Median Age in Warner Robins, GA: 31.9 years](median-age-warner-robins-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/warner-robins-ga>
+- [Median Age in Warren AFB, WY: 22.6 years](median-age-warren-afb-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/warren-afb-wy>
+- [Median Age in Warren County, IA: 38.8 years](median-age-warren-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/warren-county-ia>
+- [Median Age in Warren County, IL: 38.5 years](median-age-warren-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/warren-county-il>
+- [Median Age in Warren County, IN: 43.5 years](median-age-warren-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/warren-county-in>
+- [Median Age in Warren County, PA: 47.1 years](median-age-warren-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/warren-county-pa>
+- [Median Age in Warren County, VA: 40.5 years](median-age-warren-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/warren-county-va>
+- [Median Age in Waseca County, MN: 40.6 years](median-age-waseca-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/waseca-county-mn>
+- [Median Age in Washakie County, WY: 44.4 years](median-age-washakie-county-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/washakie-county-wy>
+- [Median Age in Washington County, FL: 41.7 years](median-age-washington-county-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/washington-county-fl>
+- [Median Age in Washington County, GA: 40.3 years](median-age-washington-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/washington-county-ga>
+- [Median Age in Washington County, IL: 44.2 years](median-age-washington-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/washington-county-il>
+- [Median Age in Washington County, IN: 41.5 years](median-age-washington-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/washington-county-in>
+- [Median Age in Washington County, KY: 42.3 years](median-age-washington-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/washington-county-ky>
+- [Median Age in Washington County, NE: 42.9 years](median-age-washington-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/washington-county-ne>
+- [Median Age in Washington County, NY: 45.4 years](median-age-washington-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/washington-county-ny>
+- [Median Age in Washington County, TN: 40.2 years](median-age-washington-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/washington-county-tn>
+- [Median Age in Washington County, VA: 46.9 years](median-age-washington-county-va.md) — source: <https://www.aptologia.com/us/studies/median-age/washington-county-va>
+- [Median Age in Washington County, VT: 43.8 years](median-age-washington-county-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/washington-county-vt>
+- [Median Age in Washington, IA: 42.5 years](median-age-washington-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/washington-ia>
+- [Median Age in Washington, KS: 48.2 years](median-age-washington-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/washington-ks>
+- [Median Age in Washington, WV: 55.8 years](median-age-washington-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/washington-wv>
+- [Median Age in Watauga County, NC: 31.4 years](median-age-watauga-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/watauga-county-nc>
+- [Median Age in Waterloo, IA: 36.7 years](median-age-waterloo-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/waterloo-ia>
+- [Median Age in Watertown, MA: 39.4 years](median-age-watertown-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/watertown-ma>
+- [Median Age in Watertown, SD: 39.5 years](median-age-watertown-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/watertown-sd>
+- [Median Age in Waukomis, OK: 48.3 years](median-age-waukomis-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/waukomis-ok>
+- [Median Age in Waunakee, WI: 39.6 years](median-age-waunakee-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/waunakee-wi>
+- [Median Age in Waverly, NE: 38.6 years](median-age-waverly-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/waverly-ne>
+- [Median Age in Wayne County, KY: 43.8 years](median-age-wayne-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/wayne-county-ky>
+- [Median Age in Wayne County, MI: 37.9 years](median-age-wayne-county-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/wayne-county-mi>
+- [Median Age in Wayne County, NY: 43.6 years](median-age-wayne-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/wayne-county-ny>
+- [Median Age in Wayne County, PA: 49.2 years](median-age-wayne-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/wayne-county-pa>
+- [Median Age in Wayne County, TN: 44.4 years](median-age-wayne-county-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/wayne-county-tn>
+- [Median Age in Wayne County, UT: 46.0 years](median-age-wayne-county-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/wayne-county-ut>
+- [Median Age in Wayne, NE: 23.2 years](median-age-wayne-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/wayne-ne>
+- [Median Age in Weber County, UT: 33.7 years](median-age-weber-county-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/weber-county-ut>
+- [Median Age in Webster County, NE: 44.5 years](median-age-webster-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/webster-county-ne>
+- [Median Age in Webster County, WV: 47.7 years](median-age-webster-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/webster-county-wv>
+- [Median Age in Weiser, ID: 41.1 years](median-age-weiser-id.md) — source: <https://www.aptologia.com/us/studies/median-age/weiser-id>
+- [Median Age in Welch, WV: 40.6 years](median-age-welch-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/welch-wv>
+- [Median Age in Weld County, CO: 35.3 years](median-age-weld-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/weld-county-co>
+- [Median Age in Wells County, IN: 39.8 years](median-age-wells-county-in.md) — source: <https://www.aptologia.com/us/studies/median-age/wells-county-in>
+- [Median Age in Wells, NV: 36.7 years](median-age-wells-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/wells-nv>
+- [Median Age in Wesley Chapel, FL: 37.1 years](median-age-wesley-chapel-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/wesley-chapel-fl>
+- [Median Age in Wesson, MS: 21.1 years](median-age-wesson-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/wesson-ms>
+- [Median Age in West Allis, WI: 39.7 years](median-age-west-allis-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/west-allis-wi>
+- [Median Age in West Baraboo, WI: 31.6 years](median-age-west-baraboo-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/west-baraboo-wi>
+- [Median Age in West Bountiful, UT: 42.3 years](median-age-west-bountiful-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/west-bountiful-ut>
+- [Median Age in West Brattleboro, VT: 47.2 years](median-age-west-brattleboro-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/west-brattleboro-vt>
+- [Median Age in West Brow, GA: 50.5 years](median-age-west-brow-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/west-brow-ga>
+- [Median Age in West Columbia, SC: 38.6 years](median-age-west-columbia-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/west-columbia-sc>
+- [Median Age in West Falls Church, VA: 36.2 years](median-age-west-falls-church-va.md) — source: <https://www.aptologia.com/us/studies/median-age/west-falls-church-va>
+- [Median Age in West Glendive, MT: 30.9 years](median-age-west-glendive-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/west-glendive-mt>
+- [Median Age in West Hartford, CT: 40.8 years](median-age-west-hartford-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/west-hartford-ct>
+- [Median Age in West Haven, CT: 35.8 years](median-age-west-haven-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/west-haven-ct>
+- [Median Age in West Jordan, UT: 33.3 years](median-age-west-jordan-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/west-jordan-ut>
+- [Median Age in West Kennebunk, ME: 33.9 years](median-age-west-kennebunk-me.md) — source: <https://www.aptologia.com/us/studies/median-age/west-kennebunk-me>
+- [Median Age in West Monroe, LA: 35.4 years](median-age-west-monroe-la.md) — source: <https://www.aptologia.com/us/studies/median-age/west-monroe-la>
+- [Median Age in West Palm Beach, FL: 41.1 years](median-age-west-palm-beach-fl.md) — source: <https://www.aptologia.com/us/studies/median-age/west-palm-beach-fl>
+- [Median Age in West Point, MS: 36.8 years](median-age-west-point-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/west-point-ms>
+- [Median Age in West Springfield, VA: 39.6 years](median-age-west-springfield-va.md) — source: <https://www.aptologia.com/us/studies/median-age/west-springfield-va>
+- [Median Age in West Valley City, UT: 31.2 years](median-age-west-valley-city-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/west-valley-city-ut>
+- [Median Age in West Wendover, NV: 40.4 years](median-age-west-wendover-nv.md) — source: <https://www.aptologia.com/us/studies/median-age/west-wendover-nv>
+- [Median Age in Westfield, MA: 39.9 years](median-age-westfield-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/westfield-ma>
+- [Median Age in Westfield, NJ: 40.7 years](median-age-westfield-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/westfield-nj>
+- [Median Age in Westlake, OH: 46.9 years](median-age-westlake-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/westlake-oh>
+- [Median Age in Weston, WI: 41.3 years](median-age-weston-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/weston-wi>
+- [Median Age in Weston, WV: 38.9 years](median-age-weston-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/weston-wv>
+- [Median Age in Westover, WV: 41.4 years](median-age-westover-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/westover-wv>
+- [Median Age in Westwood Shores, TX: 61.7 years](median-age-westwood-shores-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/westwood-shores-tx>
+- [Median Age in Wetzel County, WV: 45.3 years](median-age-wetzel-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/wetzel-county-wv>
+- [Median Age in Wheat Ridge, CO: 41.9 years](median-age-wheat-ridge-co.md) — source: <https://www.aptologia.com/us/studies/median-age/wheat-ridge-co>
+- [Median Age in Wheaton, IL: 36.8 years](median-age-wheaton-il.md) — source: <https://www.aptologia.com/us/studies/median-age/wheaton-il>
+- [Median Age in Wheeler AFB, HI: 24.1 years](median-age-wheeler-afb-hi.md) — source: <https://www.aptologia.com/us/studies/median-age/wheeler-afb-hi>
+- [Median Age in Wheeler County, NE: 54.3 years](median-age-wheeler-county-ne.md) — source: <https://www.aptologia.com/us/studies/median-age/wheeler-county-ne>
+- [Median Age in Wheeler County, TX: 41.3 years](median-age-wheeler-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/wheeler-county-tx>
+- [Median Age in Wheeling, WV: 45.4 years](median-age-wheeling-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/wheeling-wv>
+- [Median Age in White Bear Lake, MN: 41.9 years](median-age-white-bear-lake-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/white-bear-lake-mn>
+- [Median Age in White County, GA: 45.6 years](median-age-white-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/white-county-ga>
+- [Median Age in White House, TN: 34.8 years](median-age-white-house-tn.md) — source: <https://www.aptologia.com/us/studies/median-age/white-house-tn>
+- [Median Age in Whitefish, MT: 44.4 years](median-age-whitefish-mt.md) — source: <https://www.aptologia.com/us/studies/median-age/whitefish-mt>
+- [Median Age in Whitehall, PA: 43.2 years](median-age-whitehall-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/whitehall-pa>
+- [Median Age in Whitewater, WI: 22.1 years](median-age-whitewater-wi.md) — source: <https://www.aptologia.com/us/studies/median-age/whitewater-wi>
+- [Median Age in Whitfield County, GA: 36.6 years](median-age-whitfield-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/whitfield-county-ga>
+- [Median Age in Whittingham, NJ: 76.0 years](median-age-whittingham-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/whittingham-nj>
+- [Median Age in Wichita County, KS: 38.8 years](median-age-wichita-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/wichita-county-ks>
+- [Median Age in Wichita County, TX: 35.3 years](median-age-wichita-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/wichita-county-tx>
+- [Median Age in Wichita, KS: 35.7 years](median-age-wichita-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/wichita-ks>
+- [Median Age in Wiggins, CO: 29.4 years](median-age-wiggins-co.md) — source: <https://www.aptologia.com/us/studies/median-age/wiggins-co>
+- [Median Age in Wilburton, OK: 29.6 years](median-age-wilburton-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/wilburton-ok>
+- [Median Age in Wilcox County, AL: 42.3 years](median-age-wilcox-county-al.md) — source: <https://www.aptologia.com/us/studies/median-age/wilcox-county-al>
+- [Median Age in Wilcox County, GA: 41.5 years](median-age-wilcox-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/wilcox-county-ga>
+- [Median Age in Wilder, ID: 29.0 years](median-age-wilder-id.md) — source: <https://www.aptologia.com/us/studies/median-age/wilder-id>
+- [Median Age in Wilder, VT: 45.5 years](median-age-wilder-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/wilder-vt>
+- [Median Age in Wilkes-Barre, PA: 34.7 years](median-age-wilkes-barre-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/wilkes-barre-pa>
+- [Median Age in Wilkes County, NC: 45.7 years](median-age-wilkes-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/wilkes-county-nc>
+- [Median Age in Will County, IL: 39.1 years](median-age-will-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/will-county-il>
+- [Median Age in Williams County, ND: 31.8 years](median-age-williams-county-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/williams-county-nd>
+- [Median Age in Williamsburg, VA: 23.7 years](median-age-williamsburg-va.md) — source: <https://www.aptologia.com/us/studies/median-age/williamsburg-va>
+- [Median Age in Williamson County, TX: 37.3 years](median-age-williamson-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/williamson-county-tx>
+- [Median Age in Williamsport, PA: 31.5 years](median-age-williamsport-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/williamsport-pa>
+- [Median Age in Williamstown, MA: 21.9 years](median-age-williamstown-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/williamstown-ma>
+- [Median Age in Williamstown, VT: 34.6 years](median-age-williamstown-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/williamstown-vt>
+- [Median Age in Willimantic, CT: 31.3 years](median-age-willimantic-ct.md) — source: <https://www.aptologia.com/us/studies/median-age/willimantic-ct>
+- [Median Age in Williston, ND: 32.0 years](median-age-williston-nd.md) — source: <https://www.aptologia.com/us/studies/median-age/williston-nd>
+- [Median Age in Willow, AK: 45.9 years](median-age-willow-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/willow-ak>
+- [Median Age in Willow Grove, PA: 36.3 years](median-age-willow-grove-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/willow-grove-pa>
+- [Median Age in Wilson County, NC: 40.6 years](median-age-wilson-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/wilson-county-nc>
+- [Median Age in Wilton, NH: 51.3 years](median-age-wilton-nh.md) — source: <https://www.aptologia.com/us/studies/median-age/wilton-nh>
+- [Median Age in Winchester city, VA: 36.8 years](median-age-winchester-city-va.md) — source: <https://www.aptologia.com/us/studies/median-age/winchester-city-va>
+- [Median Age in Winchester, KY: 40.1 years](median-age-winchester-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/winchester-ky>
+- [Median Age in Winchester, VA: 36.8 years](median-age-winchester-va.md) — source: <https://www.aptologia.com/us/studies/median-age/winchester-va>
+- [Median Age in Windham County, VT: 47.3 years](median-age-windham-county-vt.md) — source: <https://www.aptologia.com/us/studies/median-age/windham-county-vt>
+- [Median Age in Wingate, NC: 21.8 years](median-age-wingate-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/wingate-nc>
+- [Median Age in Winkler County, TX: 35.1 years](median-age-winkler-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/winkler-county-tx>
+- [Median Age in Winnebago County, IL: 39.6 years](median-age-winnebago-county-il.md) — source: <https://www.aptologia.com/us/studies/median-age/winnebago-county-il>
+- [Median Age in Winona County, MN: 36.4 years](median-age-winona-county-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/winona-county-mn>
+- [Median Age in Winona, MN: 31.3 years](median-age-winona-mn.md) — source: <https://www.aptologia.com/us/studies/median-age/winona-mn>
+- [Median Age in Winston County, AL: 45.4 years](median-age-winston-county-al.md) — source: <https://www.aptologia.com/us/studies/median-age/winston-county-al>
+- [Median Age in Winston County, MS: 42.8 years](median-age-winston-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/winston-county-ms>
+- [Median Age in Wolfe County, KY: 42.3 years](median-age-wolfe-county-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/wolfe-county-ky>
+- [Median Age in Wood County, TX: 48.5 years](median-age-wood-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/wood-county-tx>
+- [Median Age in Woodbridge, NJ: 38.6 years](median-age-woodbridge-nj.md) — source: <https://www.aptologia.com/us/studies/median-age/woodbridge-nj>
+- [Median Age in Woodbury County, IA: 36.1 years](median-age-woodbury-county-ia.md) — source: <https://www.aptologia.com/us/studies/median-age/woodbury-county-ia>
+- [Median Age in Woodlands, CA: 69.4 years](median-age-woodlands-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/woodlands-ca>
+- [Median Age in Woods Cross, UT: 32.1 years](median-age-woods-cross-ut.md) — source: <https://www.aptologia.com/us/studies/median-age/woods-cross-ut>
+- [Median Age in Woodside East, DE: 36.7 years](median-age-woodside-east-de.md) — source: <https://www.aptologia.com/us/studies/median-age/woodside-east-de>
+- [Median Age in Woodson County, KS: 45.9 years](median-age-woodson-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/woodson-county-ks>
+- [Median Age in Woodstock, GA: 36.6 years](median-age-woodstock-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/woodstock-ga>
+- [Median Age in Woodville, MS: 50.0 years](median-age-woodville-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/woodville-ms>
+- [Median Age in Worcester County, MD: 50.7 years](median-age-worcester-county-md.md) — source: <https://www.aptologia.com/us/studies/median-age/worcester-county-md>
+- [Median Age in Worcester, MA: 33.9 years](median-age-worcester-ma.md) — source: <https://www.aptologia.com/us/studies/median-age/worcester-ma>
+- [Median Age in Worland, WY: 41.4 years](median-age-worland-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/worland-wy>
+- [Median Age in Worth County, GA: 42.4 years](median-age-worth-county-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/worth-county-ga>
+- [Median Age in Worth County, MO: 48.5 years](median-age-worth-county-mo.md) — source: <https://www.aptologia.com/us/studies/median-age/worth-county-mo>
+- [Median Age in Worthington Hills, KY: 25.0 years](median-age-worthington-hills-ky.md) — source: <https://www.aptologia.com/us/studies/median-age/worthington-hills-ky>
+- [Median Age in Wrangell City and Borough, AK: 48.1 years](median-age-wrangell-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/wrangell-city-and-borough-ak>
+- [Median Age in Wright, WY: 50.1 years](median-age-wright-wy.md) — source: <https://www.aptologia.com/us/studies/median-age/wright-wy>
+- [Median Age in Wyandot County, OH: 41.7 years](median-age-wyandot-county-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/wyandot-county-oh>
+- [Median Age in Wyandotte County, KS: 34.3 years](median-age-wyandotte-county-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/wyandotte-county-ks>
+- [Median Age in Wyoming County, PA: 45.1 years](median-age-wyoming-county-pa.md) — source: <https://www.aptologia.com/us/studies/median-age/wyoming-county-pa>
+- [Median Age in Wyoming County, WV: 45.5 years](median-age-wyoming-county-wv.md) — source: <https://www.aptologia.com/us/studies/median-age/wyoming-county-wv>
+- [Median Age in Wyoming, MI: 34.0 years](median-age-wyoming-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/wyoming-mi>
+- [Median Age in Xenia, OH: 40.2 years](median-age-xenia-oh.md) — source: <https://www.aptologia.com/us/studies/median-age/xenia-oh>
+- [Median Age in Yadkin County, NC: 44.3 years](median-age-yadkin-county-nc.md) — source: <https://www.aptologia.com/us/studies/median-age/yadkin-county-nc>
+- [Median Age in Yakutat City and Borough, AK: 43.7 years](median-age-yakutat-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/median-age/yakutat-city-and-borough-ak>
+- [Median Age in Yankton, SD: 41.4 years](median-age-yankton-sd.md) — source: <https://www.aptologia.com/us/studies/median-age/yankton-sd>
+- [Median Age in Yates Center, KS: 50.3 years](median-age-yates-center-ks.md) — source: <https://www.aptologia.com/us/studies/median-age/yates-center-ks>
+- [Median Age in Yates County, NY: 42.5 years](median-age-yates-county-ny.md) — source: <https://www.aptologia.com/us/studies/median-age/yates-county-ny>
+- [Median Age in Yazoo County, MS: 38.6 years](median-age-yazoo-county-ms.md) — source: <https://www.aptologia.com/us/studies/median-age/yazoo-county-ms>
+- [Median Age in Yell County, AR: 39.3 years](median-age-yell-county-ar.md) — source: <https://www.aptologia.com/us/studies/median-age/yell-county-ar>
+- [Median Age in Yoakum County, TX: 32.3 years](median-age-yoakum-county-tx.md) — source: <https://www.aptologia.com/us/studies/median-age/yoakum-county-tx>
+- [Median Age in Yolo County, CA: 32.1 years](median-age-yolo-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/yolo-county-ca>
+- [Median Age in York County, SC: 39.7 years](median-age-york-county-sc.md) — source: <https://www.aptologia.com/us/studies/median-age/york-county-sc>
+- [Median Age in York Harbor, ME: 40.7 years](median-age-york-harbor-me.md) — source: <https://www.aptologia.com/us/studies/median-age/york-harbor-me>
+- [Median Age in Young Harris, GA: 20.4 years](median-age-young-harris-ga.md) — source: <https://www.aptologia.com/us/studies/median-age/young-harris-ga>
+- [Median Age in Youngsville, LA: 34.8 years](median-age-youngsville-la.md) — source: <https://www.aptologia.com/us/studies/median-age/youngsville-la>
+- [Median Age in Ypsilanti, MI: 27.7 years](median-age-ypsilanti-mi.md) — source: <https://www.aptologia.com/us/studies/median-age/ypsilanti-mi>
+- [Median Age in Yuba County, CA: 34.2 years](median-age-yuba-county-ca.md) — source: <https://www.aptologia.com/us/studies/median-age/yuba-county-ca>
+- [Median Age in Yukon, OK: 39.7 years](median-age-yukon-ok.md) — source: <https://www.aptologia.com/us/studies/median-age/yukon-ok>
+- [Median Age in Yuma County, CO: 40.5 years](median-age-yuma-county-co.md) — source: <https://www.aptologia.com/us/studies/median-age/yuma-county-co>
+- [Median Home Value in ZIP Code 01089 (West Springfield, MA): $321,500](median-home-value-01089.md) — source: <https://www.aptologia.com/us/studies/median-home-value/01089>
+- [Median Home Value in ZIP Code 01701 (Framingham, MA): $644,300](median-home-value-01701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/01701>
+- [Median Home Value in ZIP Code 01702 (Framingham, MA): $583,000](median-home-value-01702.md) — source: <https://www.aptologia.com/us/studies/median-home-value/01702>
+- [Median Home Value in ZIP Code 01760 (Natick, MA): $821,300](median-home-value-01760.md) — source: <https://www.aptologia.com/us/studies/median-home-value/01760>
+- [Median Home Value in ZIP Code 01821 (Billerica, MA): $615,100](median-home-value-01821.md) — source: <https://www.aptologia.com/us/studies/median-home-value/01821>
+- [Median Home Value in ZIP Code 01841 (Lawrence, MA): $403,400](median-home-value-01841.md) — source: <https://www.aptologia.com/us/studies/median-home-value/01841>
+- [Median Home Value in ZIP Code 01843 (Lawrence, MA): $429,100](median-home-value-01843.md) — source: <https://www.aptologia.com/us/studies/median-home-value/01843>
+- [Median Home Value in ZIP Code 01845 (North Andover, MA): $732,900](median-home-value-01845.md) — source: <https://www.aptologia.com/us/studies/median-home-value/01845>
+- [Median Home Value in ZIP Code 01902 (Lynn, MA): $478,000](median-home-value-01902.md) — source: <https://www.aptologia.com/us/studies/median-home-value/01902>
+- [Median Home Value in ZIP Code 01905 (Lynn, MA): $499,200](median-home-value-01905.md) — source: <https://www.aptologia.com/us/studies/median-home-value/01905>
+- [Median Home Value in ZIP Code 01923 (Danvers, MA): $644,200](median-home-value-01923.md) — source: <https://www.aptologia.com/us/studies/median-home-value/01923>
+- [Median Home Value in ZIP Code 01930 (Gloucester, MA): $600,600](median-home-value-01930.md) — source: <https://www.aptologia.com/us/studies/median-home-value/01930>
+- [Median Home Value in ZIP Code 02038 (Franklin, MA): $611,700](median-home-value-02038.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02038>
+- [Median Home Value in ZIP Code 02118 (Boston, MA): $1,058,200](median-home-value-02118.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02118>
+- [Median Home Value in ZIP Code 02139 (Cambridge, MA): $1,087,500](median-home-value-02139.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02139>
+- [Median Home Value in ZIP Code 02149 (Everett, MA): $610,000](median-home-value-02149.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02149>
+- [Median Home Value in ZIP Code 02151 (Revere, MA): $597,400](median-home-value-02151.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02151>
+- [Median Home Value in ZIP Code 02301 (Brockton, MA): $449,400](median-home-value-02301.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02301>
+- [Median Home Value in ZIP Code 02472 (Watertown, MA): $784,600](median-home-value-02472.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02472>
+- [Median Home Value in ZIP Code 02703 (Attleboro, MA): $448,800](median-home-value-02703.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02703>
+- [Median Home Value in ZIP Code 02720 (Fall River, MA): $398,000](median-home-value-02720.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02720>
+- [Median Home Value in ZIP Code 02804 (Ashaway, RI): $355,400](median-home-value-02804.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02804>
+- [Median Home Value in ZIP Code 02813 (Charlestown, RI): $525,500](median-home-value-02813.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02813>
+- [Median Home Value in ZIP Code 02828 (Greenville, RI): $440,900](median-home-value-02828.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02828>
+- [Median Home Value in ZIP Code 02832 (Hope Valley, RI): $432,300](median-home-value-02832.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02832>
+- [Median Home Value in ZIP Code 02838 (Manville, RI): $372,300](median-home-value-02838.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02838>
+- [Median Home Value in ZIP Code 02859 (Pascoag, RI): $385,500](median-home-value-02859.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02859>
+- [Median Home Value in ZIP Code 02865 (Lincoln, RI): $470,300](median-home-value-02865.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02865>
+- [Median Home Value in ZIP Code 02878 (Tiverton, RI): $411,900](median-home-value-02878.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02878>
+- [Median Home Value in ZIP Code 02882 (Narragansett, RI): $749,700](median-home-value-02882.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02882>
+- [Median Home Value in ZIP Code 02885 (Warren, RI): $395,700](median-home-value-02885.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02885>
+- [Median Home Value in ZIP Code 02891 (Westerly, RI): $470,000](median-home-value-02891.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02891>
+- [Median Home Value in ZIP Code 02892 (West Kingston, RI): $490,600](median-home-value-02892.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02892>
+- [Median Home Value in ZIP Code 02895 (Woonsocket, RI): $311,000](median-home-value-02895.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02895>
+- [Median Home Value in ZIP Code 02896 (North Smithfield, RI): $457,400](median-home-value-02896.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02896>
+- [Median Home Value in ZIP Code 02905 (Providence, RI): $371,900](median-home-value-02905.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02905>
+- [Median Home Value in ZIP Code 02921 (Cranston, RI): $535,800](median-home-value-02921.md) — source: <https://www.aptologia.com/us/studies/median-home-value/02921>
+- [Median Home Value in ZIP Code 03032 (Auburn, NH): $600,300](median-home-value-03032.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03032>
+- [Median Home Value in ZIP Code 03033 (Brookline, NH): $544,400](median-home-value-03033.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03033>
+- [Median Home Value in ZIP Code 03036 (Chester, NH): $552,300](median-home-value-03036.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03036>
+- [Median Home Value in ZIP Code 03062 (Nashua, NH): $436,600](median-home-value-03062.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03062>
+- [Median Home Value in ZIP Code 03063 (Nashua, NH): $391,400](median-home-value-03063.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03063>
+- [Median Home Value in ZIP Code 03071 (New Ipswich, NH): $392,400](median-home-value-03071.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03071>
+- [Median Home Value in ZIP Code 03079 (Salem, NH): $473,300](median-home-value-03079.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03079>
+- [Median Home Value in ZIP Code 03087 (Windham, NH): $723,300](median-home-value-03087.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03087>
+- [Median Home Value in ZIP Code 03102 (Manchester, NH): $343,300](median-home-value-03102.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03102>
+- [Median Home Value in ZIP Code 03106 (Hooksett, NH): $408,400](median-home-value-03106.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03106>
+- [Median Home Value in ZIP Code 03220 (Belmont, NH): $316,200](median-home-value-03220.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03220>
+- [Median Home Value in ZIP Code 03246 (Laconia, NH): $339,700](median-home-value-03246.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03246>
+- [Median Home Value in ZIP Code 03253 (Meredith, NH): $482,700](median-home-value-03253.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03253>
+- [Median Home Value in ZIP Code 03254 (Moultonborough, NH): $641,300](median-home-value-03254.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03254>
+- [Median Home Value in ZIP Code 03275 (Suncook, NH): $336,500](median-home-value-03275.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03275>
+- [Median Home Value in ZIP Code 03303 (Concord, NH): $296,200](median-home-value-03303.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03303>
+- [Median Home Value in ZIP Code 03307 (Loudon, NH): $365,400](median-home-value-03307.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03307>
+- [Median Home Value in ZIP Code 03452 (Jaffrey, NH): $245,500](median-home-value-03452.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03452>
+- [Median Home Value in ZIP Code 03755 (Hanover, NH): $814,600](median-home-value-03755.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03755>
+- [Median Home Value in ZIP Code 03820 (Dover, NH): $436,100](median-home-value-03820.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03820>
+- [Median Home Value in ZIP Code 03824 (Durham, NH): $504,300](median-home-value-03824.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03824>
+- [Median Home Value in ZIP Code 03835 (Farmington, NH): $289,800](median-home-value-03835.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03835>
+- [Median Home Value in ZIP Code 03842 (Hampton, NH): $548,500](median-home-value-03842.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03842>
+- [Median Home Value in ZIP Code 03865 (Plaistow, NH): $404,500](median-home-value-03865.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03865>
+- [Median Home Value in ZIP Code 03873 (Sandown, NH): $483,400](median-home-value-03873.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03873>
+- [Median Home Value in ZIP Code 03903 (Eliot, ME): $498,900](median-home-value-03903.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03903>
+- [Median Home Value in ZIP Code 03904 (Kittery, ME): $448,900](median-home-value-03904.md) — source: <https://www.aptologia.com/us/studies/median-home-value/03904>
+- [Median Home Value in ZIP Code 04009 (Bridgton, ME): $317,100](median-home-value-04009.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04009>
+- [Median Home Value in ZIP Code 04011 (Brunswick, ME): $376,300](median-home-value-04011.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04011>
+- [Median Home Value in ZIP Code 04021 (Cumberland Center, ME): $579,000](median-home-value-04021.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04021>
+- [Median Home Value in ZIP Code 04032 (Freeport, ME): $508,400](median-home-value-04032.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04032>
+- [Median Home Value in ZIP Code 04039 (Gray, ME): $357,500](median-home-value-04039.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04039>
+- [Median Home Value in ZIP Code 04046 (Kennebunkport, ME): $586,100](median-home-value-04046.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04046>
+- [Median Home Value in ZIP Code 04062 (Windham, ME): $388,900](median-home-value-04062.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04062>
+- [Median Home Value in ZIP Code 04064 (Old Orchard Beach, ME): $361,700](median-home-value-04064.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04064>
+- [Median Home Value in ZIP Code 04084 (Standish, ME): $351,200](median-home-value-04084.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04084>
+- [Median Home Value in ZIP Code 04086 (Topsham, ME): $360,800](median-home-value-04086.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04086>
+- [Median Home Value in ZIP Code 04250 (Lisbon, ME): $257,700](median-home-value-04250.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04250>
+- [Median Home Value in ZIP Code 04252 (Lisbon Falls, ME): $258,500](median-home-value-04252.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04252>
+- [Median Home Value in ZIP Code 04274 (Poland, ME): $283,600](median-home-value-04274.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04274>
+- [Median Home Value in ZIP Code 04330 (Augusta, ME): $217,300](median-home-value-04330.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04330>
+- [Median Home Value in ZIP Code 04364 (Winthrop, ME): $294,800](median-home-value-04364.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04364>
+- [Median Home Value in ZIP Code 04401 (Bangor, ME): $239,900](median-home-value-04401.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04401>
+- [Median Home Value in ZIP Code 04412 (Brewer, ME): $245,300](median-home-value-04412.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04412>
+- [Median Home Value in ZIP Code 04572 (Waldoboro, ME): $274,900](median-home-value-04572.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04572>
+- [Median Home Value in ZIP Code 04864 (Warren, ME): $232,700](median-home-value-04864.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04864>
+- [Median Home Value in ZIP Code 04915 (Belfast, ME): $308,700](median-home-value-04915.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04915>
+- [Median Home Value in ZIP Code 04937 (Fairfield, ME): $163,700](median-home-value-04937.md) — source: <https://www.aptologia.com/us/studies/median-home-value/04937>
+- [Median Home Value in ZIP Code 05001 (White River Junction, VT): $296,900](median-home-value-05001.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05001>
+- [Median Home Value in ZIP Code 05060 (Randolph, VT): $255,500](median-home-value-05060.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05060>
+- [Median Home Value in ZIP Code 05201 (Bennington, VT): $212,700](median-home-value-05201.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05201>
+- [Median Home Value in ZIP Code 05346 (Putney, VT): $320,800](median-home-value-05346.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05346>
+- [Median Home Value in ZIP Code 05450 (Enosburg Falls, VT): $271,800](median-home-value-05450.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05450>
+- [Median Home Value in ZIP Code 05459 (Highgate Center, VT): $291,200](median-home-value-05459.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05459>
+- [Median Home Value in ZIP Code 05476 (Richford, VT): $196,700](median-home-value-05476.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05476>
+- [Median Home Value in ZIP Code 05477 (Richmond, VT): $424,400](median-home-value-05477.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05477>
+- [Median Home Value in ZIP Code 05478 (Saint Albans, VT): $316,400](median-home-value-05478.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05478>
+- [Median Home Value in ZIP Code 05495 (Williston, VT): $470,300](median-home-value-05495.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05495>
+- [Median Home Value in ZIP Code 05655 (Hyde Park, VT): $198,400](median-home-value-05655.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05655>
+- [Median Home Value in ZIP Code 05672 (Stowe, VT): $647,800](median-home-value-05672.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05672>
+- [Median Home Value in ZIP Code 05701 (Rutland, VT): $217,700](median-home-value-05701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05701>
+- [Median Home Value in ZIP Code 05743 (Fair Haven, VT): $196,100](median-home-value-05743.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05743>
+- [Median Home Value in ZIP Code 05753 (Middlebury, VT): $416,900](median-home-value-05753.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05753>
+- [Median Home Value in ZIP Code 05759 (North Clarendon, VT): $209,100](median-home-value-05759.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05759>
+- [Median Home Value in ZIP Code 05822 (Barton, VT): $222,600](median-home-value-05822.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05822>
+- [Median Home Value in ZIP Code 05851 (Lyndonville, VT): $227,200](median-home-value-05851.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05851>
+- [Median Home Value in ZIP Code 05859 (North Troy, VT): $232,200](median-home-value-05859.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05859>
+- [Median Home Value in ZIP Code 05860 (Orleans, VT): $204,500](median-home-value-05860.md) — source: <https://www.aptologia.com/us/studies/median-home-value/05860>
+- [Median Home Value in ZIP Code 06001 (Avon, CT): $476,500](median-home-value-06001.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06001>
+- [Median Home Value in ZIP Code 06033 (Glastonbury, CT): $427,000](median-home-value-06033.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06033>
+- [Median Home Value in ZIP Code 06037 (Berlin, CT): $377,100](median-home-value-06037.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06037>
+- [Median Home Value in ZIP Code 06040 (Manchester, CT): $259,400](median-home-value-06040.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06040>
+- [Median Home Value in ZIP Code 06051 (New Britain, CT): $211,500](median-home-value-06051.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06051>
+- [Median Home Value in ZIP Code 06074 (South Windsor, CT): $375,100](median-home-value-06074.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06074>
+- [Median Home Value in ZIP Code 06082 (Enfield, CT): $252,900](median-home-value-06082.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06082>
+- [Median Home Value in ZIP Code 06340 (Groton, CT): $294,700](median-home-value-06340.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06340>
+- [Median Home Value in ZIP Code 06405 (Branford, CT): $401,200](median-home-value-06405.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06405>
+- [Median Home Value in ZIP Code 06443 (Madison, CT): $584,900](median-home-value-06443.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06443>
+- [Median Home Value in ZIP Code 06460 (Milford, CT): $412,600](median-home-value-06460.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06460>
+- [Median Home Value in ZIP Code 06468 (Monroe, CT): $503,200](median-home-value-06468.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06468>
+- [Median Home Value in ZIP Code 06484 (Shelton, CT): $452,600](median-home-value-06484.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06484>
+- [Median Home Value in ZIP Code 06516 (West Haven, CT): $291,700](median-home-value-06516.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06516>
+- [Median Home Value in ZIP Code 06518 (Hamden, CT): $325,300](median-home-value-06518.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06518>
+- [Median Home Value in ZIP Code 06606 (Bridgeport, CT): $289,000](median-home-value-06606.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06606>
+- [Median Home Value in ZIP Code 06610 (Bridgeport, CT): $228,300](median-home-value-06610.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06610>
+- [Median Home Value in ZIP Code 06708 (Waterbury, CT): $218,500](median-home-value-06708.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06708>
+- [Median Home Value in ZIP Code 06804 (Brookfield, CT): $480,200](median-home-value-06804.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06804>
+- [Median Home Value in ZIP Code 06810 (Danbury, CT): $402,100](median-home-value-06810.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06810>
+- [Median Home Value in ZIP Code 06811 (Danbury, CT): $421,200](median-home-value-06811.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06811>
+- [Median Home Value in ZIP Code 06825 (Fairfield, CT): $630,600](median-home-value-06825.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06825>
+- [Median Home Value in ZIP Code 06850 (Norwalk, CT): $581,200](median-home-value-06850.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06850>
+- [Median Home Value in ZIP Code 06880 (Westport, CT): $1,402,100](median-home-value-06880.md) — source: <https://www.aptologia.com/us/studies/median-home-value/06880>
+- [Median Home Value in ZIP Code 07002 (Bayonne, NJ): $460,100](median-home-value-07002.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07002>
+- [Median Home Value in ZIP Code 07003 (Bloomfield, NJ): $470,600](median-home-value-07003.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07003>
+- [Median Home Value in ZIP Code 07017 (East Orange, NJ): $374,800](median-home-value-07017.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07017>
+- [Median Home Value in ZIP Code 07026 (Garfield, NJ): $475,500](median-home-value-07026.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07026>
+- [Median Home Value in ZIP Code 07032 (Kearny, NJ): $459,400](median-home-value-07032.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07032>
+- [Median Home Value in ZIP Code 07036 (Linden, NJ): $417,900](median-home-value-07036.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07036>
+- [Median Home Value in ZIP Code 07050 (Orange, NJ): $364,500](median-home-value-07050.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07050>
+- [Median Home Value in ZIP Code 07087 (Union City, NJ): $471,600](median-home-value-07087.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07087>
+- [Median Home Value in ZIP Code 07104 (Newark, NJ): $388,800](median-home-value-07104.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07104>
+- [Median Home Value in ZIP Code 07106 (Newark, NJ): $355,400](median-home-value-07106.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07106>
+- [Median Home Value in ZIP Code 07107 (Newark, NJ): $379,500](median-home-value-07107.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07107>
+- [Median Home Value in ZIP Code 07202 (Elizabeth, NJ): $432,100](median-home-value-07202.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07202>
+- [Median Home Value in ZIP Code 07307 (Jersey City, NJ): $582,600](median-home-value-07307.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07307>
+- [Median Home Value in ZIP Code 07666 (Teaneck, NJ): $546,100](median-home-value-07666.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07666>
+- [Median Home Value in ZIP Code 07726 (Englishtown, NJ): $647,100](median-home-value-07726.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07726>
+- [Median Home Value in ZIP Code 07728 (Freehold, NJ): $505,400](median-home-value-07728.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07728>
+- [Median Home Value in ZIP Code 07747 (Matawan, NJ): $485,600](median-home-value-07747.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07747>
+- [Median Home Value in ZIP Code 07753 (Neptune, NJ): $425,800](median-home-value-07753.md) — source: <https://www.aptologia.com/us/studies/median-home-value/07753>
+- [Median Home Value in ZIP Code 08012 (Blackwood, NJ): $289,700](median-home-value-08012.md) — source: <https://www.aptologia.com/us/studies/median-home-value/08012>
+- [Median Home Value in ZIP Code 08054 (Mount Laurel, NJ): $357,200](median-home-value-08054.md) — source: <https://www.aptologia.com/us/studies/median-home-value/08054>
+- [Median Home Value in ZIP Code 08401 (Atlantic City, NJ): $207,400](median-home-value-08401.md) — source: <https://www.aptologia.com/us/studies/median-home-value/08401>
+- [Median Home Value in ZIP Code 08527 (Jackson, NJ): $485,800](median-home-value-08527.md) — source: <https://www.aptologia.com/us/studies/median-home-value/08527>
+- [Median Home Value in ZIP Code 08701 (Lakewood, NJ): $466,100](median-home-value-08701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/08701>
+- [Median Home Value in ZIP Code 08723 (Brick, NJ): $400,800](median-home-value-08723.md) — source: <https://www.aptologia.com/us/studies/median-home-value/08723>
+- [Median Home Value in ZIP Code 08753 (Toms River, NJ): $409,200](median-home-value-08753.md) — source: <https://www.aptologia.com/us/studies/median-home-value/08753>
+- [Median Home Value in ZIP Code 08901 (New Brunswick, NJ): $353,800](median-home-value-08901.md) — source: <https://www.aptologia.com/us/studies/median-home-value/08901>
+- [Median Home Value in ZIP Code 08902 (North Brunswick, NJ): $433,800](median-home-value-08902.md) — source: <https://www.aptologia.com/us/studies/median-home-value/08902>
+- [Median Home Value in ZIP Code 10314 (Staten Island, NY): $682,300](median-home-value-10314.md) — source: <https://www.aptologia.com/us/studies/median-home-value/10314>
+- [Median Home Value in ZIP Code 10466 (Bronx, NY): $616,800](median-home-value-10466.md) — source: <https://www.aptologia.com/us/studies/median-home-value/10466>
+- [Median Home Value in ZIP Code 10701 (Yonkers, NY): $370,400](median-home-value-10701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/10701>
+- [Median Home Value in ZIP Code 11203 (Brooklyn, NY): $720,400](median-home-value-11203.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11203>
+- [Median Home Value in ZIP Code 11206 (Brooklyn, NY): $839,800](median-home-value-11206.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11206>
+- [Median Home Value in ZIP Code 11207 (Brooklyn, NY): $656,600](median-home-value-11207.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11207>
+- [Median Home Value in ZIP Code 11212 (Brooklyn, NY): $570,200](median-home-value-11212.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11212>
+- [Median Home Value in ZIP Code 11213 (Brooklyn, NY): $1,094,700](median-home-value-11213.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11213>
+- [Median Home Value in ZIP Code 11216 (Brooklyn, NY): $1,293,700](median-home-value-11216.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11216>
+- [Median Home Value in ZIP Code 11218 (Brooklyn, NY): $935,900](median-home-value-11218.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11218>
+- [Median Home Value in ZIP Code 11221 (Brooklyn, NY): $1,090,100](median-home-value-11221.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11221>
+- [Median Home Value in ZIP Code 11230 (Brooklyn, NY): $874,500](median-home-value-11230.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11230>
+- [Median Home Value in ZIP Code 11235 (Brooklyn, NY): $721,100](median-home-value-11235.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11235>
+- [Median Home Value in ZIP Code 11368 (Corona, NY): $742,900](median-home-value-11368.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11368>
+- [Median Home Value in ZIP Code 11385 (Ridgewood, NY): $861,500](median-home-value-11385.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11385>
+- [Median Home Value in ZIP Code 11435 (Jamaica, NY): $547,200](median-home-value-11435.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11435>
+- [Median Home Value in ZIP Code 11691 (Far Rockaway, NY): $677,000](median-home-value-11691.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11691>
+- [Median Home Value in ZIP Code 11758 (Massapequa, NY): $653,800](median-home-value-11758.md) — source: <https://www.aptologia.com/us/studies/median-home-value/11758>
+- [Median Home Value in ZIP Code 15301 (Washington, PA): $206,800](median-home-value-15301.md) — source: <https://www.aptologia.com/us/studies/median-home-value/15301>
+- [Median Home Value in ZIP Code 16001 (Butler, PA): $199,100](median-home-value-16001.md) — source: <https://www.aptologia.com/us/studies/median-home-value/16001>
+- [Median Home Value in ZIP Code 17403 (York, PA): $220,500](median-home-value-17403.md) — source: <https://www.aptologia.com/us/studies/median-home-value/17403>
+- [Median Home Value in ZIP Code 17404 (York, PA): $195,800](median-home-value-17404.md) — source: <https://www.aptologia.com/us/studies/median-home-value/17404>
+- [Median Home Value in ZIP Code 17701 (Williamsport, PA): $183,900](median-home-value-17701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/17701>
+- [Median Home Value in ZIP Code 18042 (Easton, PA): $230,200](median-home-value-18042.md) — source: <https://www.aptologia.com/us/studies/median-home-value/18042>
+- [Median Home Value in ZIP Code 18102 (Allentown, PA): $163,400](median-home-value-18102.md) — source: <https://www.aptologia.com/us/studies/median-home-value/18102>
+- [Median Home Value in ZIP Code 18103 (Allentown, PA): $272,700](median-home-value-18103.md) — source: <https://www.aptologia.com/us/studies/median-home-value/18103>
+- [Median Home Value in ZIP Code 19013 (Chester, PA): $83,700](median-home-value-19013.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19013>
+- [Median Home Value in ZIP Code 19047 (Langhorne, PA): $467,000](median-home-value-19047.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19047>
+- [Median Home Value in ZIP Code 19063 (Media, PA): $548,900](median-home-value-19063.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19063>
+- [Median Home Value in ZIP Code 19083 (Havertown, PA): $452,100](median-home-value-19083.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19083>
+- [Median Home Value in ZIP Code 19111 (Philadelphia, PA): $253,700](median-home-value-19111.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19111>
+- [Median Home Value in ZIP Code 19115 (Philadelphia, PA): $345,000](median-home-value-19115.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19115>
+- [Median Home Value in ZIP Code 19116 (Philadelphia, PA): $346,600](median-home-value-19116.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19116>
+- [Median Home Value in ZIP Code 19121 (Philadelphia, PA): $266,700](median-home-value-19121.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19121>
+- [Median Home Value in ZIP Code 19131 (Philadelphia, PA): $178,500](median-home-value-19131.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19131>
+- [Median Home Value in ZIP Code 19143 (Philadelphia, PA): $177,000](median-home-value-19143.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19143>
+- [Median Home Value in ZIP Code 19152 (Philadelphia, PA): $293,700](median-home-value-19152.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19152>
+- [Median Home Value in ZIP Code 19320 (Coatesville, PA): $330,100](median-home-value-19320.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19320>
+- [Median Home Value in ZIP Code 19335 (Downingtown, PA): $494,100](median-home-value-19335.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19335>
+- [Median Home Value in ZIP Code 19446 (Lansdale, PA): $441,100](median-home-value-19446.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19446>
+- [Median Home Value in ZIP Code 19702 (Newark, DE): $346,100](median-home-value-19702.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19702>
+- [Median Home Value in ZIP Code 19703 (Claymont, DE): $284,700](median-home-value-19703.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19703>
+- [Median Home Value in ZIP Code 19707 (Hockessin, DE): $556,600](median-home-value-19707.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19707>
+- [Median Home Value in ZIP Code 19803 (Wilmington, DE): $457,200](median-home-value-19803.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19803>
+- [Median Home Value in ZIP Code 19805 (Wilmington, DE): $237,100](median-home-value-19805.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19805>
+- [Median Home Value in ZIP Code 19806 (Wilmington, DE): $386,000](median-home-value-19806.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19806>
+- [Median Home Value in ZIP Code 19807 (Wilmington, DE): $936,900](median-home-value-19807.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19807>
+- [Median Home Value in ZIP Code 19808 (Wilmington, DE): $337,800](median-home-value-19808.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19808>
+- [Median Home Value in ZIP Code 19809 (Wilmington, DE): $314,900](median-home-value-19809.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19809>
+- [Median Home Value in ZIP Code 19934 (Camden Wyoming, DE): $336,300](median-home-value-19934.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19934>
+- [Median Home Value in ZIP Code 19939 (Dagsboro, DE): $420,700](median-home-value-19939.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19939>
+- [Median Home Value in ZIP Code 19941 (Ellendale, DE): $243,800](median-home-value-19941.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19941>
+- [Median Home Value in ZIP Code 19951 (Harbeson, DE): $472,400](median-home-value-19951.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19951>
+- [Median Home Value in ZIP Code 19954 (Houston, DE): $316,800](median-home-value-19954.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19954>
+- [Median Home Value in ZIP Code 19956 (Laurel, DE): $259,500](median-home-value-19956.md) — source: <https://www.aptologia.com/us/studies/median-home-value/19956>
+- [Median Home Value in ZIP Code 20016 (Washington, DC): $1,216,000](median-home-value-20016.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20016>
+- [Median Home Value in ZIP Code 20018 (Washington, DC): $697,000](median-home-value-20018.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20018>
+- [Median Home Value in ZIP Code 20105 (Aldie, VA): $858,900](median-home-value-20105.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20105>
+- [Median Home Value in ZIP Code 20147 (Ashburn, VA): $718,500](median-home-value-20147.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20147>
+- [Median Home Value in ZIP Code 20148 (Ashburn, VA): $873,700](median-home-value-20148.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20148>
+- [Median Home Value in ZIP Code 20164 (Sterling, VA): $544,300](median-home-value-20164.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20164>
+- [Median Home Value in ZIP Code 20176 (Leesburg, VA): $747,100](median-home-value-20176.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20176>
+- [Median Home Value in ZIP Code 20723 (Laurel, MD): $525,400](median-home-value-20723.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20723>
+- [Median Home Value in ZIP Code 20743 (Capitol Heights, MD): $341,000](median-home-value-20743.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20743>
+- [Median Home Value in ZIP Code 20748 (Temple Hills, MD): $384,300](median-home-value-20748.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20748>
+- [Median Home Value in ZIP Code 20785 (Hyattsville, MD): $348,400](median-home-value-20785.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20785>
+- [Median Home Value in ZIP Code 20817 (Bethesda, MD): $1,183,600](median-home-value-20817.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20817>
+- [Median Home Value in ZIP Code 20877 (Gaithersburg, MD): $474,800](median-home-value-20877.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20877>
+- [Median Home Value in ZIP Code 20901 (Silver Spring, MD): $589,800](median-home-value-20901.md) — source: <https://www.aptologia.com/us/studies/median-home-value/20901>
+- [Median Home Value in ZIP Code 21014 (Bel Air, MD): $429,900](median-home-value-21014.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21014>
+- [Median Home Value in ZIP Code 21044 (Columbia, MD): $566,500](median-home-value-21044.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21044>
+- [Median Home Value in ZIP Code 21075 (Elkridge, MD): $455,300](median-home-value-21075.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21075>
+- [Median Home Value in ZIP Code 21207 (Gwynn Oak, MD): $260,300](median-home-value-21207.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21207>
+- [Median Home Value in ZIP Code 21212 (Baltimore, MD): $373,700](median-home-value-21212.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21212>
+- [Median Home Value in ZIP Code 21215 (Baltimore, MD): $201,200](median-home-value-21215.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21215>
+- [Median Home Value in ZIP Code 21218 (Baltimore, MD): $242,500](median-home-value-21218.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21218>
+- [Median Home Value in ZIP Code 21222 (Dundalk, MD): $215,900](median-home-value-21222.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21222>
+- [Median Home Value in ZIP Code 21227 (Halethorpe, MD): $289,400](median-home-value-21227.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21227>
+- [Median Home Value in ZIP Code 21228 (Catonsville, MD): $404,700](median-home-value-21228.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21228>
+- [Median Home Value in ZIP Code 21229 (Baltimore, MD): $201,300](median-home-value-21229.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21229>
+- [Median Home Value in ZIP Code 21740 (Hagerstown, MD): $262,300](median-home-value-21740.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21740>
+- [Median Home Value in ZIP Code 21921 (Elkton, MD): $330,400](median-home-value-21921.md) — source: <https://www.aptologia.com/us/studies/median-home-value/21921>
+- [Median Home Value in ZIP Code 22015 (Burke, VA): $696,500](median-home-value-22015.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22015>
+- [Median Home Value in ZIP Code 22191 (Woodbridge, VA): $454,300](median-home-value-22191.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22191>
+- [Median Home Value in ZIP Code 22193 (Woodbridge, VA): $444,800](median-home-value-22193.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22193>
+- [Median Home Value in ZIP Code 22201 (Arlington, VA): $781,600](median-home-value-22201.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22201>
+- [Median Home Value in ZIP Code 22309 (Alexandria, VA): $567,200](median-home-value-22309.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22309>
+- [Median Home Value in ZIP Code 22405 (Fredericksburg, VA): $433,000](median-home-value-22405.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22405>
+- [Median Home Value in ZIP Code 22407 (Fredericksburg, VA): $409,500](median-home-value-22407.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22407>
+- [Median Home Value in ZIP Code 22901 (Charlottesville, VA): $501,700](median-home-value-22901.md) — source: <https://www.aptologia.com/us/studies/median-home-value/22901>
+- [Median Home Value in ZIP Code 23059 (Glen Allen, VA): $593,700](median-home-value-23059.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23059>
+- [Median Home Value in ZIP Code 23111 (Mechanicsville, VA): $348,200](median-home-value-23111.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23111>
+- [Median Home Value in ZIP Code 23116 (Mechanicsville, VA): $433,900](median-home-value-23116.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23116>
+- [Median Home Value in ZIP Code 23220 (Richmond, VA): $473,100](median-home-value-23220.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23220>
+- [Median Home Value in ZIP Code 23224 (Richmond, VA): $207,500](median-home-value-23224.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23224>
+- [Median Home Value in ZIP Code 23320 (Chesapeake, VA): $346,400](median-home-value-23320.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23320>
+- [Median Home Value in ZIP Code 23321 (Chesapeake, VA): $367,900](median-home-value-23321.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23321>
+- [Median Home Value in ZIP Code 23451 (Virginia Beach, VA): $613,600](median-home-value-23451.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23451>
+- [Median Home Value in ZIP Code 23452 (Virginia Beach, VA): $346,600](median-home-value-23452.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23452>
+- [Median Home Value in ZIP Code 23608 (Newport News, VA): $266,500](median-home-value-23608.md) — source: <https://www.aptologia.com/us/studies/median-home-value/23608>
+- [Median Home Value in ZIP Code 24153 (Salem, VA): $266,500](median-home-value-24153.md) — source: <https://www.aptologia.com/us/studies/median-home-value/24153>
+- [Median Home Value in ZIP Code 24502 (Lynchburg, VA): $228,100](median-home-value-24502.md) — source: <https://www.aptologia.com/us/studies/median-home-value/24502>
+- [Median Home Value in ZIP Code 24701 (Bluefield, WV): $105,000](median-home-value-24701.md) — source: <https://www.aptologia.com/us/studies/median-home-value/24701>
+- [Median Home Value in ZIP Code 24739 (Princeton, WV): $112,600](median-home-value-24739.md) — source: <https://www.aptologia.com/us/studies/median-home-value/24739>
+- [Median Home Value in ZIP Code 24740 (Princeton, WV): $132,300](median-home-value-24740.md) — source: <https://www.aptologia.com/us/studies/median-home-value/24740>
+- [Median Home Value in ZIP Code 25271 (Ripley, WV): $158,400](median-home-value-25271.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25271>
+- [Median Home Value in ZIP Code 25276 (Spencer, WV): $110,300](median-home-value-25276.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25276>
+- [Median Home Value in ZIP Code 25302 (Charleston, WV): $155,300](median-home-value-25302.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25302>
+- [Median Home Value in ZIP Code 25309 (South Charleston, WV): $158,000](median-home-value-25309.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25309>
+- [Median Home Value in ZIP Code 25312 (Charleston, WV): $133,100](median-home-value-25312.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25312>
+- [Median Home Value in ZIP Code 25404 (Martinsburg, WV): $246,200](median-home-value-25404.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25404>
+- [Median Home Value in ZIP Code 25413 (Bunker Hill, WV): $280,100](median-home-value-25413.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25413>
+- [Median Home Value in ZIP Code 25430 (Kearneysville, WV): $299,900](median-home-value-25430.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25430>
+- [Median Home Value in ZIP Code 25438 (Ranson, WV): $254,400](median-home-value-25438.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25438>
+- [Median Home Value in ZIP Code 25504 (Barboursville, WV): $178,400](median-home-value-25504.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25504>
+- [Median Home Value in ZIP Code 25526 (Hurricane, WV): $235,400](median-home-value-25526.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25526>
+- [Median Home Value in ZIP Code 25550 (Point Pleasant, WV): $144,600](median-home-value-25550.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25550>
+- [Median Home Value in ZIP Code 25570 (Wayne, WV): $107,100](median-home-value-25570.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25570>
+- [Median Home Value in ZIP Code 25702 (Huntington, WV): $82,900](median-home-value-25702.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25702>
+- [Median Home Value in ZIP Code 25705 (Huntington, WV): $165,300](median-home-value-25705.md) — source: <https://www.aptologia.com/us/studies/median-home-value/25705>
+- [Median Home Value in ZIP Code 26104 (Parkersburg, WV): $170,800](median-home-value-26104.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26104>
+- [Median Home Value in ZIP Code 26155 (New Martinsville, WV): $150,500](median-home-value-26155.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26155>
+- [Median Home Value in ZIP Code 26164 (Ravenswood, WV): $137,300](median-home-value-26164.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26164>
+- [Median Home Value in ZIP Code 26201 (Buckhannon, WV): $174,100](median-home-value-26201.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26201>
+- [Median Home Value in ZIP Code 26301 (Clarksburg, WV): $133,300](median-home-value-26301.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26301>
+- [Median Home Value in ZIP Code 26416 (Philippi, WV): $152,200](median-home-value-26416.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26416>
+- [Median Home Value in ZIP Code 26426 (Salem, WV): $145,800](median-home-value-26426.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26426>
+- [Median Home Value in ZIP Code 26431 (Shinnston, WV): $149,900](median-home-value-26431.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26431>
+- [Median Home Value in ZIP Code 26501 (Morgantown, WV): $219,800](median-home-value-26501.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26501>
+- [Median Home Value in ZIP Code 26505 (Morgantown, WV): $278,000](median-home-value-26505.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26505>
+- [Median Home Value in ZIP Code 26508 (Morgantown, WV): $311,500](median-home-value-26508.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26508>
+- [Median Home Value in ZIP Code 26651 (Summersville, WV): $179,700](median-home-value-26651.md) — source: <https://www.aptologia.com/us/studies/median-home-value/26651>
+- [Median Home Value in ZIP Code 27107 (Winston-Salem, NC): $220,900](median-home-value-27107.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27107>
+- [Median Home Value in ZIP Code 27217 (Burlington, NC): $173,200](median-home-value-27217.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27217>
+- [Median Home Value in ZIP Code 27406 (Greensboro, NC): $204,400](median-home-value-27406.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27406>
+- [Median Home Value in ZIP Code 27407 (Greensboro, NC): $223,900](median-home-value-27407.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27407>
+- [Median Home Value in ZIP Code 27520 (Clayton, NC): $320,900](median-home-value-27520.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27520>
+- [Median Home Value in ZIP Code 27526 (Fuquay Varina, NC): $414,000](median-home-value-27526.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27526>
+- [Median Home Value in ZIP Code 27587 (Wake Forest, NC): $497,800](median-home-value-27587.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27587>
+- [Median Home Value in ZIP Code 27613 (Raleigh, NC): $520,600](median-home-value-27613.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27613>
+- [Median Home Value in ZIP Code 27704 (Durham, NC): $311,500](median-home-value-27704.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27704>
+- [Median Home Value in ZIP Code 27713 (Durham, NC): $418,400](median-home-value-27713.md) — source: <https://www.aptologia.com/us/studies/median-home-value/27713>
+- [Median Home Value in ZIP Code 28092 (Lincolnton, NC): $245,300](median-home-value-28092.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28092>
+- [Median Home Value in ZIP Code 28115 (Mooresville, NC): $360,100](median-home-value-28115.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28115>
+- [Median Home Value in ZIP Code 28117 (Mooresville, NC): $615,200](median-home-value-28117.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28117>
+- [Median Home Value in ZIP Code 28215 (Charlotte, NC): $315,000](median-home-value-28215.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28215>
+- [Median Home Value in ZIP Code 28216 (Charlotte, NC): $287,000](median-home-value-28216.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28216>
+- [Median Home Value in ZIP Code 28273 (Charlotte, NC): $340,600](median-home-value-28273.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28273>
+- [Median Home Value in ZIP Code 28277 (Charlotte, NC): $560,600](median-home-value-28277.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28277>
+- [Median Home Value in ZIP Code 28306 (Fayetteville, NC): $232,500](median-home-value-28306.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28306>
+- [Median Home Value in ZIP Code 28403 (Wilmington, NC): $386,700](median-home-value-28403.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28403>
+- [Median Home Value in ZIP Code 28451 (Leland, NC): $351,500](median-home-value-28451.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28451>
+- [Median Home Value in ZIP Code 28546 (Jacksonville, NC): $226,100](median-home-value-28546.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28546>
+- [Median Home Value in ZIP Code 28601 (Hickory, NC): $261,600](median-home-value-28601.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28601>
+- [Median Home Value in ZIP Code 28655 (Morganton, NC): $191,800](median-home-value-28655.md) — source: <https://www.aptologia.com/us/studies/median-home-value/28655>
