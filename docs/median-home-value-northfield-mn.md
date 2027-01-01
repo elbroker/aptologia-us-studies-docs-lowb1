@@ -1,0 +1,78 @@
+---
+title: "Median Home Value in Northfield, MN: $329,400"
+description: "The median home value in Northfield, MN is $329,400. That is about the same as the U.S. figure ($332,700). Northfield has the 108th highest median hom"
+---
+
+# Median Home Value in Northfield, MN: $329,400
+
+The median home value in Northfield, MN is $329,400. That is about the same as the U.S. figure ($332,700). Northfield has the 108th highest median home val
+
+The median home value in Northfield, MN is $329,400. That is about the same as the U.S. figure ($332,700). Northfield has the 108th highest median home value…
+
+## Median Home Value in Northfield, MN
+
+The median home value in Northfield, MN is $329,400. That is about the same as the U.S. figure ($332,700).
+
+Northfield has the 108th highest median home value of 285 Minnesota cities and towns.
+
+## How it compares
+
+Northfield $329,400 Rice County $320,200 Minnesota $329,300 United States $332,700
+
+## Where Northfield falls among Minnesota cities and towns
+
+Each bar counts Minnesota cities and towns. The purple bar is where Northfield falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 363 Minnesota cities and towns with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher median home value (correlation 0.87). Northfield's share of households earning $200,000 or more is 10.3%. Going by that alone, you would expect its median home value to be about $281,573. It is $329,400.
+
+↑ Median home value ($86,800 to $917,100) Share of households earning $200,000 or more (0.0% to 47.5%) → Each dot is one of the Minnesota cities and towns; 182 of 363 are drawn. The purple dot is Northfield. Two things moving together does not mean one causes the other.
+
+## Northfield's statistical twins
+
+We compared Northfield with 363 other Minnesota cities and towns across up to 35 measures of housing, income, work and daily life. The closest match is Rochester.
+
+City or town Residents Median home value
+
+Northfield 20,742 $329,400
+
+Rochester 122,330 $310,500
+
+Duluth 87,093 $242,700
+
+Moorhead 45,036 $249,000
+
+East Grand Forks 9,028 $255,600
+
+White Bear Lake 23,908 $331,800
+
+## What else is unusual about Northfield
+
+Measure Northfield Against U.S. cities and towns
+
+Share of workers in education and health care 42.1% higher than about 99%
+
+Median age 28.2 years lower than about 96%
+
+Share of residents who came from another state 7.3% higher than about 96%
+
+## Highest and lowest in Rice County
+
+City or town Median home value
+
+Lonsdale $357,000
+
+Northfield $329,400
+
+Dundas $325,800
+
+Faribault $241,500
+
+4 cities and towns in Rice County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/median-home-value/northfield-mn](https://www.aptologia.com/us/studies/median-home-value/northfield-mn)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)

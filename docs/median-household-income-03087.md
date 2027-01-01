@@ -1,0 +1,96 @@
+---
+title: "Median Household Income in ZIP Code 03087 (Windham, NH): $189,583"
+description: "The median household income in ZIP Code 03087 (Windham, NH) is $189,583. That is 2.3 times the U.S. figure ($80,734). ZIP 03087 has the 2nd highest me"
+---
+
+# Median Household Income in ZIP Code 03087 (Windham, NH): $189,583
+
+The median household income in ZIP Code 03087 (Windham, NH) is $189,583. That is 2.3 times the U.S. figure ($80,734). ZIP 03087 has the 2nd highest median…
+
+## Median Household Income in ZIP Code 03087 (Windham, NH)
+
+The median household income in ZIP Code 03087 (Windham, NH) is $189,583. That is 2.3 times the U.S. figure ($80,734).
+
+ZIP 03087 has the 2nd highest median household income of 186 New Hampshire ZIP codes.
+
+It is higher than in about 99% of U.S. ZIP codes.
+
+## How it compares
+
+ZIP 03087 $189,583 Rockingham County $118,331 New Hampshire $99,031 United States $80,734
+
+## Where ZIP 03087 falls among New Hampshire ZIP codes
+
+Each bar counts New Hampshire ZIP codes. The purple bar is where ZIP 03087 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 196 New Hampshire ZIP codes with 1,000 or more residents, those with a higher median home value tend to have a higher median household income (correlation 0.82). ZIP 03087's median home value is $723,300. Going by that alone, you would expect its median household income to be about $166,690. It is $189,583.
+
+↑ Median household income ($46,250 to $197,885) Median home value ($131,000 to $881,000) → Each dot is one of the New Hampshire ZIP codes. The purple dot is ZIP 03087. Two things moving together does not mean one causes the other.
+
+## ZIP 03087's statistical twins
+
+We compared ZIP 03087 with 198 other New Hampshire ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 03885.
+
+ZIP code Residents Median household income
+
+ZIP 03087 16,038 $189,583
+
+ZIP 03885 7,754 $151,998
+
+ZIP 03856 2,023 $197,885
+
+ZIP 03057 2,709 $156,250
+
+ZIP 03110 23,746 $167,418
+
+ZIP 03033 5,736 $171,046
+
+## What else is unusual about ZIP 03087
+
+Measure ZIP 03087 Against U.S. ZIP codes
+
+Share of renters paying $2,000 or more 93.4% higher than about 99%
+
+Share of households without internet 0.5% lower than about 99%
+
+Share of homes heated with electricity 4.1% lower than about 98%
+
+Share of homes with nine or more rooms 36.4% higher than about 98%
+
+Share of one-person households 12.0% lower than about 98%
+
+Share of households that rent 6.1% lower than about 97%
+
+## Highest and lowest in Rockingham County
+
+ZIP code Median household income
+
+ZIP 03856 $197,885
+
+ZIP 03087 $189,583
+
+ZIP 03844 $165,509
+
+ZIP 03840 $162,837
+
+ZIP 03032 $153,253
+
+ZIP 03042 $104,220
+
+ZIP 03841 $104,044
+
+ZIP 03857 $100,845
+
+ZIP 03842 $95,422
+
+ZIP 03874 $82,995
+
+33 ZIP codes in Rockingham County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/median-household-income/03087](https://www.aptologia.com/us/studies/median-household-income/03087)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
