@@ -1,0 +1,98 @@
+---
+title: "Home Value Distribution in ZIP Code 37310 (Charleston, TN)"
+description: "In ZIP Code 37310 (Charleston, TN), 1.6% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also s"
+---
+
+# Home Value Distribution in ZIP Code 37310 (Charleston, TN)
+
+In ZIP Code 37310 (Charleston, TN), 1.6% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%). It also stands
+
+In ZIP Code 37310 (Charleston, TN), 1.6% of owner-occupied homes are worth $1 million or more. That is less than half the U.S. share (7.1%).
+
+It also stands out on “$500,000–$749,999”: 6.0%, against 14.2% nationwide.
+
+ZIP 37310 has the 220th highest share of 470 Tennessee ZIP codes.
+
+## How it compares
+
+ZIP 37310 1.6% Bradley County 1.7% Tennessee 3.8% United States 7.1%
+
+## The full picture in ZIP 37310
+
+The dark line marks the U.S. share.
+
+Under $100,000 10.6% $100,000–$199,999 22.1% $200,000–$299,999 24.7% $300,000–$399,999 19.4% $400,000–$499,999 8.2% $500,000–$749,999 6.0% $750,000–$999,999 7.4% $1 million or more 1.6% Group Owner-occupied homes Share Tennessee U.S.
+
+Under $100,000 153 10.6% 13.0% 11.4%
+
+$100,000–$199,999 319 22.1% 18.5% 15.8%
+
+$200,000–$299,999 356 24.7% 21.0% 17.8%
+
+$300,000–$399,999 280 19.4% 17.0% 15.2%
+
+$400,000–$499,999 118 8.2% 11.3% 11.7%
+
+$500,000–$749,999 86 6.0% 11.0% 14.2%
+
+$750,000–$999,999 107 7.4% 4.3% 6.8%
+
+$1 million or more 23 1.6% 3.8% 7.1%
+
+## Where ZIP 37310 falls among Tennessee ZIP codes
+
+Each bar counts Tennessee ZIP codes. The purple bar is where ZIP 37310 falls. The ends group the lowest and highest 1%.
+
+## The pattern behind it
+
+Across 530 Tennessee ZIP codes with 1,000 or more residents, those with a higher share of households earning $200,000 or more tend to have a higher share of homes worth $1 million or more (correlation 0.68). ZIP 37310's share of households earning $200,000 or more is 8.4%. Going by that alone, you would expect its share of homes worth $1 million or more to be about 4.1%. It is 1.6%.
+
+↑ Share of homes worth $1 million or more (0.0% to 41.9%) Share of households earning $200,000 or more (0.0% to 38.3%) → Each dot is one of the Tennessee ZIP codes; 177 of 530 are drawn. The purple dot is ZIP 37310. Two things moving together does not mean one causes the other.
+
+## ZIP 37310's statistical twins
+
+We compared ZIP 37310 with 536 other Tennessee ZIP codes across up to 35 measures of housing, income, work and daily life. The closest match is ZIP 37871.
+
+ZIP code Residents Share of homes worth $1 million or more
+
+ZIP 37310 4,370 1.6%
+
+ZIP 37871 9,926 2.2%
+
+ZIP 37806 3,674 1.7%
+
+ZIP 37853 3,365 2.8%
+
+ZIP 37641 9,733 1.1%
+
+ZIP 37820 8,327 1.0%
+
+## What else is unusual about ZIP 37310
+
+Measure ZIP 37310 Against U.S. ZIP codes
+
+Share of renters spending 30% or more on rent 16.7% lower than about 99%
+
+Share of homes heated with electricity 89.2% higher than about 96%
+
+## Highest and lowest in Bradley County
+
+ZIP code Share of homes worth $1 million or more
+
+ZIP 37353 4.6%
+
+ZIP 37323 1.7%
+
+ZIP 37312 1.7%
+
+ZIP 37310 1.6%
+
+ZIP 37311 1.4%
+
+5 ZIP codes in Bradley County have enough data to compare.
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/home-value-distribution/37310](https://www.aptologia.com/us/studies/home-value-distribution/37310)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
