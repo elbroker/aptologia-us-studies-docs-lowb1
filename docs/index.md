@@ -49001,3 +49001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Home Heating Fuel in ZIP Code 60542 (North Aurora, IL)](home-heating-fuel-60542.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60542>
 - [Home Heating Fuel in ZIP Code 60544 (Plainfield, IL)](home-heating-fuel-60544.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60544>
 - [Home Heating Fuel in ZIP Code 60546 (Riverside, IL)](home-heating-fuel-60546.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60546>
+- [Home Heating Fuel in ZIP Code 60548 (Sandwich, IL)](home-heating-fuel-60548.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60548>
+- [Home Heating Fuel in ZIP Code 60551 (Sheridan, IL): 7.8% Heat With Electricity](home-heating-fuel-60551.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60551>
+- [Home Heating Fuel in ZIP Code 60552 (Somonauk, IL): 2.9% Heat With Electricity](home-heating-fuel-60552.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60552>
+- [Home Heating Fuel in ZIP Code 60559 (Westmont, IL)](home-heating-fuel-60559.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60559>
+- [Home Heating Fuel in ZIP Code 60563 (Naperville, IL)](home-heating-fuel-60563.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60563>
+- [Home Heating Fuel in ZIP Code 60565 (Naperville, IL)](home-heating-fuel-60565.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60565>
+- [Home Heating Fuel in ZIP Code 60585 (Plainfield, IL)](home-heating-fuel-60585.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60585>
+- [Home Heating Fuel in ZIP Code 60605 (Chicago, IL): 48.5% Heat With Electricity](home-heating-fuel-60605.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60605>
+- [Home Heating Fuel in ZIP Code 60608 (Chicago, IL): 10.0% Heat With Electricity](home-heating-fuel-60608.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60608>
+- [Home Heating Fuel in ZIP Code 60609 (Chicago, IL): 8.1% Heat With Electricity](home-heating-fuel-60609.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60609>
+- [Home Heating Fuel in ZIP Code 60611 (Chicago, IL): 66.1% Heat With Electricity](home-heating-fuel-60611.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60611>
+- [Home Heating Fuel in ZIP Code 60615 (Chicago, IL): 25.5% Heat With Electricity](home-heating-fuel-60615.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60615>
+- [Home Heating Fuel in ZIP Code 60622 (Chicago, IL): 12.9% Heat With Electricity](home-heating-fuel-60622.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60622>
+- [Home Heating Fuel in ZIP Code 60626 (Chicago, IL): 16.8% Heat With Electricity](home-heating-fuel-60626.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60626>
+- [Home Heating Fuel in ZIP Code 60633 (Chicago, IL): 4.4% Heat With Electricity](home-heating-fuel-60633.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60633>
+- [Home Heating Fuel in ZIP Code 60640 (Chicago, IL): 24.8% Heat With Electricity](home-heating-fuel-60640.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60640>
+- [Home Heating Fuel in ZIP Code 60646 (Chicago, IL): 7.3% Heat With Electricity](home-heating-fuel-60646.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60646>
+- [Home Heating Fuel in ZIP Code 60656 (Chicago, IL): 10.5% Heat With Electricity](home-heating-fuel-60656.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60656>
+- [Home Heating Fuel in ZIP Code 60660 (Chicago, IL): 33.6% Heat With Electricity](home-heating-fuel-60660.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60660>
+- [Home Heating Fuel in ZIP Code 60706 (Harwood Heights, IL)](home-heating-fuel-60706.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60706>
+- [Home Heating Fuel in ZIP Code 60707 (Elmwood Park, IL)](home-heating-fuel-60707.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60707>
+- [Home Heating Fuel in ZIP Code 60712 (Lincolnwood, IL)](home-heating-fuel-60712.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60712>
+- [Home Heating Fuel in ZIP Code 60714 (Niles, IL): 14.6% Heat With Electricity](home-heating-fuel-60714.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60714>
+- [Home Heating Fuel in ZIP Code 60805 (Evergreen Park, IL)](home-heating-fuel-60805.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60805>
+- [Home Heating Fuel in ZIP Code 60911 (Ashkum, IL): 22.6% Heat With Electricity](home-heating-fuel-60911.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60911>
+- [Home Heating Fuel in ZIP Code 60913 (Bonfield, IL): 5.6% Heat With Electricity](home-heating-fuel-60913.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60913>
+- [Home Heating Fuel in ZIP Code 60921 (Chatsworth, IL)](home-heating-fuel-60921.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60921>
+- [Home Heating Fuel in ZIP Code 60924 (Cissna Park, IL)](home-heating-fuel-60924.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60924>
+- [Home Heating Fuel in ZIP Code 60927 (Clifton, IL): 19.5% Heat With Electricity](home-heating-fuel-60927.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60927>
+- [Home Heating Fuel in ZIP Code 60938 (Gilman, IL): 8.6% Heat With Electricity](home-heating-fuel-60938.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60938>
+- [Home Heating Fuel in ZIP Code 60941 (Herscher, IL)](home-heating-fuel-60941.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60941>
+- [Home Heating Fuel in ZIP Code 60948 (Loda, IL): 8.9% Heat With Electricity](home-heating-fuel-60948.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60948>
+- [Home Heating Fuel in ZIP Code 60950 (Manteno, IL): 8.8% Heat With Electricity](home-heating-fuel-60950.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60950>
+- [Home Heating Fuel in ZIP Code 60955 (Onarga, IL): 8.4% Heat With Electricity](home-heating-fuel-60955.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60955>
+- [Home Heating Fuel in ZIP Code 60963 (Rossville, IL)](home-heating-fuel-60963.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60963>
+- [Home Heating Fuel in ZIP Code 60970 (Watseka, IL): 21.4% Heat With Electricity](home-heating-fuel-60970.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60970>
+- [Home Heating Fuel in ZIP Code 61010 (Byron, IL): 13.0% Heat With Electricity](home-heating-fuel-61010.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61010>
+- [Home Heating Fuel in ZIP Code 61011 (Caledonia, IL)](home-heating-fuel-61011.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61011>
+- [Home Heating Fuel in ZIP Code 61021 (Dixon, IL): 17.9% Heat With Electricity](home-heating-fuel-61021.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61021>
+- [Home Heating Fuel in ZIP Code 61025 (East Dubuque, IL)](home-heating-fuel-61025.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61025>
+- [Home Heating Fuel in ZIP Code 61030 (Forreston, IL)](home-heating-fuel-61030.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61030>
+- [Home Heating Fuel in ZIP Code 61032 (Freeport, IL)](home-heating-fuel-61032.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61032>
+- [Home Heating Fuel in ZIP Code 61036 (Galena, IL): 8.2% Heat With Electricity](home-heating-fuel-61036.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61036>
+- [Home Heating Fuel in ZIP Code 61041 (Hanover, IL): 4.1% Heat With Electricity](home-heating-fuel-61041.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61041>
+- [Home Heating Fuel in ZIP Code 61060 (Orangeville, IL)](home-heating-fuel-61060.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61060>
+- [Home Heating Fuel in ZIP Code 61062 (Pearl City, IL)](home-heating-fuel-61062.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61062>
+- [Home Heating Fuel in ZIP Code 61068 (Rochelle, IL)](home-heating-fuel-61068.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61068>
+- [Home Heating Fuel in ZIP Code 61072 (Rockton, IL): 9.4% Heat With Electricity](home-heating-fuel-61072.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61072>
+- [Home Heating Fuel in ZIP Code 61074 (Savanna, IL): 12.2% Heat With Electricity](home-heating-fuel-61074.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61074>
+- [Home Heating Fuel in ZIP Code 61081 (Sterling, IL)](home-heating-fuel-61081.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61081>
+- [Home Heating Fuel in ZIP Code 61085 (Stockton, IL)](home-heating-fuel-61085.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61085>
+- [Home Heating Fuel in ZIP Code 61103 (Rockford, IL)](home-heating-fuel-61103.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61103>
+- [Home Heating Fuel in ZIP Code 61107 (Rockford, IL)](home-heating-fuel-61107.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61107>
+- [Home Heating Fuel in ZIP Code 61115 (Machesney Park, IL)](home-heating-fuel-61115.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61115>
+- [Home Heating Fuel in ZIP Code 61201 (Rock Island, IL)](home-heating-fuel-61201.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61201>
+- [Home Heating Fuel in ZIP Code 61232 (Andalusia, IL)](home-heating-fuel-61232.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61232>
+- [Home Heating Fuel in ZIP Code 61244 (East Moline, IL)](home-heating-fuel-61244.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61244>
+- [Home Heating Fuel in ZIP Code 61254 (Geneseo, IL): 9.8% Heat With Electricity](home-heating-fuel-61254.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61254>
+- [Home Heating Fuel in ZIP Code 61256 (Hampton, IL): 6.0% Heat With Electricity](home-heating-fuel-61256.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61256>
+- [Home Heating Fuel in ZIP Code 61272 (New Boston, IL)](home-heating-fuel-61272.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61272>
+- [Home Heating Fuel in ZIP Code 61277 (Prophetstown, IL)](home-heating-fuel-61277.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61277>
+- [Home Heating Fuel in ZIP Code 61329 (Ladd, IL): 6.4% Heat With Electricity](home-heating-fuel-61329.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61329>
+- [Home Heating Fuel in ZIP Code 61356 (Princeton, IL)](home-heating-fuel-61356.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61356>
+- [Home Heating Fuel in ZIP Code 61373 (Utica, IL): 11.7% Heat With Electricity](home-heating-fuel-61373.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61373>
+- [Home Heating Fuel in ZIP Code 61376 (Walnut, IL): 10.0% Heat With Electricity](home-heating-fuel-61376.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61376>
+- [Home Heating Fuel in ZIP Code 61379 (Wyanet, IL): 8.6% Heat With Electricity](home-heating-fuel-61379.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61379>
+- [Home Heating Fuel in ZIP Code 61401 (Galesburg, IL)](home-heating-fuel-61401.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61401>
+- [Home Heating Fuel in ZIP Code 61428 (Dahinda, IL): 9.2% Heat With Electricity](home-heating-fuel-61428.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61428>
+- [Home Heating Fuel in ZIP Code 61443 (Kewanee, IL): 17.2% Heat With Electricity](home-heating-fuel-61443.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61443>
+- [Home Heating Fuel in ZIP Code 61455 (Macomb, IL): 40.5% Heat With Electricity](home-heating-fuel-61455.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61455>
+- [Home Heating Fuel in ZIP Code 61491 (Wyoming, IL): 19.6% Heat With Electricity](home-heating-fuel-61491.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61491>
+- [Home Heating Fuel in ZIP Code 61501 (Astoria, IL): 34.0% Heat With Electricity](home-heating-fuel-61501.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61501>
+- [Home Heating Fuel in ZIP Code 61531 (Farmington, IL)](home-heating-fuel-61531.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61531>
+- [Home Heating Fuel in ZIP Code 61533 (Glasford, IL)](home-heating-fuel-61533.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61533>
+- [Home Heating Fuel in ZIP Code 61554 (Pekin, IL): 19.8% Heat With Electricity](home-heating-fuel-61554.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61554>
+- [Home Heating Fuel in ZIP Code 61559 (Princeville, IL)](home-heating-fuel-61559.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61559>
+- [Home Heating Fuel in ZIP Code 61568 (Tremont, IL): 22.9% Heat With Electricity](home-heating-fuel-61568.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61568>
+- [Home Heating Fuel in ZIP Code 61571 (Washington, IL)](home-heating-fuel-61571.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61571>
+- [Home Heating Fuel in ZIP Code 61602 (Peoria, IL): 89.0% Heat With Electricity](home-heating-fuel-61602.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61602>
+- [Home Heating Fuel in ZIP Code 61604 (Peoria, IL): 28.4% Heat With Electricity](home-heating-fuel-61604.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61604>
+- [Home Heating Fuel in ZIP Code 61605 (Peoria, IL): 30.4% Heat With Electricity](home-heating-fuel-61605.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61605>
+- [Home Heating Fuel in ZIP Code 61606 (Peoria, IL): 18.8% Heat With Electricity](home-heating-fuel-61606.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61606>
+- [Home Heating Fuel in ZIP Code 61610 (Creve Coeur, IL)](home-heating-fuel-61610.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61610>
+- [Home Heating Fuel in ZIP Code 61705 (Bloomington, IL)](home-heating-fuel-61705.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61705>
+- [Home Heating Fuel in ZIP Code 61727 (Clinton, IL): 14.5% Heat With Electricity](home-heating-fuel-61727.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61727>
+- [Home Heating Fuel in ZIP Code 61734 (Delavan, IL): 21.1% Heat With Electricity](home-heating-fuel-61734.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61734>
+- [Home Heating Fuel in ZIP Code 61739 (Fairbury, IL)](home-heating-fuel-61739.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61739>
+- [Home Heating Fuel in ZIP Code 61748 (Hudson, IL): 3.1% Heat With Electricity](home-heating-fuel-61748.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61748>
+- [Home Heating Fuel in ZIP Code 61756 (Maroa, IL): 25.7% Heat With Electricity](home-heating-fuel-61756.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61756>
+- [Home Heating Fuel in ZIP Code 61759 (Minier, IL): 9.8% Heat With Electricity](home-heating-fuel-61759.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61759>
+- [Home Heating Fuel in ZIP Code 61801 (Urbana, IL): 46.5% Heat With Electricity](home-heating-fuel-61801.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61801>
+- [Home Heating Fuel in ZIP Code 61817 (Catlin, IL): 29.5% Heat With Electricity](home-heating-fuel-61817.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61817>
+- [Home Heating Fuel in ZIP Code 61820 (Champaign, IL)](home-heating-fuel-61820.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61820>
+- [Home Heating Fuel in ZIP Code 61842 (Farmer City, IL)](home-heating-fuel-61842.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61842>
+- [Home Heating Fuel in ZIP Code 61843 (Fisher, IL): 25.2% Heat With Electricity](home-heating-fuel-61843.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61843>
+- [Home Heating Fuel in ZIP Code 61846 (Georgetown, IL)](home-heating-fuel-61846.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61846>
+- [Home Heating Fuel in ZIP Code 61853 (Mahomet, IL): 28.2% Heat With Electricity](home-heating-fuel-61853.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61853>
+- [Home Heating Fuel in ZIP Code 61873 (Saint Joseph, IL)](home-heating-fuel-61873.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61873>
+- [Home Heating Fuel in ZIP Code 61883 (Westville, IL)](home-heating-fuel-61883.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61883>
+- [Home Heating Fuel in ZIP Code 61910 (Arcola, IL): 24.8% Heat With Electricity](home-heating-fuel-61910.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61910>
+- [Home Heating Fuel in ZIP Code 61913 (Atwood, IL): 25.9% Heat With Electricity](home-heating-fuel-61913.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61913>
+- [Home Heating Fuel in ZIP Code 61931 (Humboldt, IL)](home-heating-fuel-61931.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61931>
+- [Home Heating Fuel in ZIP Code 61944 (Paris, IL): 23.4% Heat With Electricity](home-heating-fuel-61944.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/61944>
+- [Home Heating Fuel in ZIP Code 62002 (Alton, IL): 35.7% Heat With Electricity](home-heating-fuel-62002.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62002>
+- [Home Heating Fuel in ZIP Code 62012 (Brighton, IL)](home-heating-fuel-62012.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62012>
+- [Home Heating Fuel in ZIP Code 62033 (Gillespie, IL)](home-heating-fuel-62033.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62033>
+- [Home Heating Fuel in ZIP Code 62037 (Grafton, IL): 38.6% Heat With Electricity](home-heating-fuel-62037.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62037>
+- [Home Heating Fuel in ZIP Code 62048 (Hartford, IL)](home-heating-fuel-62048.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62048>
+- [Home Heating Fuel in ZIP Code 62049 (Hillsboro, IL)](home-heating-fuel-62049.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62049>
+- [Home Heating Fuel in ZIP Code 62061 (Marine, IL): 22.5% Heat With Electricity](home-heating-fuel-62061.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62061>
+- [Home Heating Fuel in ZIP Code 62069 (Mount Olive, IL)](home-heating-fuel-62069.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62069>
+- [Home Heating Fuel in ZIP Code 62082 (Roodhouse, IL)](home-heating-fuel-62082.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62082>
+- [Home Heating Fuel in ZIP Code 62084 (Roxana, IL): 26.9% Heat With Electricity](home-heating-fuel-62084.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62084>
+- [Home Heating Fuel in ZIP Code 62088 (Staunton, IL)](home-heating-fuel-62088.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62088>
+- [Home Heating Fuel in ZIP Code 62095 (Wood River, IL)](home-heating-fuel-62095.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62095>
+- [Home Heating Fuel in ZIP Code 62204 (East Saint Louis, IL)](home-heating-fuel-62204.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62204>
+- [Home Heating Fuel in ZIP Code 62218 (Bartelso, IL)](home-heating-fuel-62218.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62218>
+- [Home Heating Fuel in ZIP Code 62223 (Belleville, IL)](home-heating-fuel-62223.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62223>
+- [Home Heating Fuel in ZIP Code 62226 (Belleville, IL)](home-heating-fuel-62226.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62226>
+- [Home Heating Fuel in ZIP Code 62234 (Collinsville, IL)](home-heating-fuel-62234.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62234>
+- [Home Heating Fuel in ZIP Code 62237 (Coulterville, IL)](home-heating-fuel-62237.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62237>
+- [Home Heating Fuel in ZIP Code 62258 (Mascoutah, IL)](home-heating-fuel-62258.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62258>
+- [Home Heating Fuel in ZIP Code 62263 (Nashville, IL)](home-heating-fuel-62263.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62263>
+- [Home Heating Fuel in ZIP Code 62269 (O Fallon, IL)](home-heating-fuel-62269.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62269>
+- [Home Heating Fuel in ZIP Code 62271 (Okawville, IL)](home-heating-fuel-62271.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62271>
+- [Home Heating Fuel in ZIP Code 62272 (Percy, IL): 38.3% Heat With Electricity](home-heating-fuel-62272.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62272>
+- [Home Heating Fuel in ZIP Code 62274 (Pinckneyville, IL)](home-heating-fuel-62274.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62274>
+- [Home Heating Fuel in ZIP Code 62278 (Red Bud, IL): 32.2% Heat With Electricity](home-heating-fuel-62278.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62278>
+- [Home Heating Fuel in ZIP Code 62286 (Sparta, IL): 45.7% Heat With Electricity](home-heating-fuel-62286.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62286>
+- [Home Heating Fuel in ZIP Code 62293 (Trenton, IL): 28.0% Heat With Electricity](home-heating-fuel-62293.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62293>
+- [Home Heating Fuel in ZIP Code 62298 (Waterloo, IL)](home-heating-fuel-62298.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62298>
+- [Home Heating Fuel in ZIP Code 62320 (Camp Point, IL)](home-heating-fuel-62320.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62320>
+- [Home Heating Fuel in ZIP Code 62321 (Carthage, IL)](home-heating-fuel-62321.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62321>
+- [Home Heating Fuel in ZIP Code 62347 (Liberty, IL): 35.6% Heat With Electricity](home-heating-fuel-62347.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62347>
+- [Home Heating Fuel in ZIP Code 62353 (Mount Sterling, IL)](home-heating-fuel-62353.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62353>
+- [Home Heating Fuel in ZIP Code 62354 (Nauvoo, IL): 31.4% Heat With Electricity](home-heating-fuel-62354.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62354>
+- [Home Heating Fuel in ZIP Code 62360 (Payson, IL): 33.3% Heat With Electricity](home-heating-fuel-62360.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62360>
+- [Home Heating Fuel in ZIP Code 62379 (Warsaw, IL): 49.0% Heat With Electricity](home-heating-fuel-62379.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62379>
+- [Home Heating Fuel in ZIP Code 62414 (Beecher City, IL)](home-heating-fuel-62414.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62414>
+- [Home Heating Fuel in ZIP Code 62428 (Greenup, IL): 14.6% Heat With Electricity](home-heating-fuel-62428.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62428>
+- [Home Heating Fuel in ZIP Code 62448 (Newton, IL): 19.5% Heat With Electricity](home-heating-fuel-62448.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62448>
+- [Home Heating Fuel in ZIP Code 62449 (Oblong, IL): 22.7% Heat With Electricity](home-heating-fuel-62449.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62449>
+- [Home Heating Fuel in ZIP Code 62451 (Palestine, IL)](home-heating-fuel-62451.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62451>
+- [Home Heating Fuel in ZIP Code 62454 (Robinson, IL)](home-heating-fuel-62454.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62454>
+- [Home Heating Fuel in ZIP Code 62468 (Toledo, IL): 19.7% Heat With Electricity](home-heating-fuel-62468.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62468>
+- [Home Heating Fuel in ZIP Code 62471 (Vandalia, IL)](home-heating-fuel-62471.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62471>
+- [Home Heating Fuel in ZIP Code 62473 (Watson, IL): 33.7% Heat With Electricity](home-heating-fuel-62473.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62473>
+- [Home Heating Fuel in ZIP Code 62476 (West Salem, IL)](home-heating-fuel-62476.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62476>
+- [Home Heating Fuel in ZIP Code 62540 (Kincaid, IL): 24.0% Heat With Electricity](home-heating-fuel-62540.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62540>
+- [Home Heating Fuel in ZIP Code 62548 (Mount Pulaski, IL)](home-heating-fuel-62548.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62548>
+- [Home Heating Fuel in ZIP Code 62550 (Moweaqua, IL)](home-heating-fuel-62550.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62550>
+- [Home Heating Fuel in ZIP Code 62615 (Auburn, IL): 23.1% Heat With Electricity](home-heating-fuel-62615.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62615>
+- [Home Heating Fuel in ZIP Code 62629 (Chatham, IL): 20.4% Heat With Electricity](home-heating-fuel-62629.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62629>
+- [Home Heating Fuel in ZIP Code 62642 (Greenview, IL)](home-heating-fuel-62642.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62642>
+- [Home Heating Fuel in ZIP Code 62656 (Lincoln, IL): 26.7% Heat With Electricity](home-heating-fuel-62656.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62656>
+- [Home Heating Fuel in ZIP Code 62670 (New Berlin, IL)](home-heating-fuel-62670.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62670>
+- [Home Heating Fuel in ZIP Code 62674 (Palmyra, IL): 17.2% Heat With Electricity](home-heating-fuel-62674.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62674>
+- [Home Heating Fuel in ZIP Code 62675 (Petersburg, IL)](home-heating-fuel-62675.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62675>
+- [Home Heating Fuel in ZIP Code 62677 (Pleasant Plains, IL)](home-heating-fuel-62677.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62677>
+- [Home Heating Fuel in ZIP Code 62681 (Rushville, IL)](home-heating-fuel-62681.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62681>
+- [Home Heating Fuel in ZIP Code 62692 (Waverly, IL): 17.7% Heat With Electricity](home-heating-fuel-62692.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62692>
+- [Home Heating Fuel in ZIP Code 62702 (Springfield, IL)](home-heating-fuel-62702.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62702>
+- [Home Heating Fuel in ZIP Code 62801 (Centralia, IL)](home-heating-fuel-62801.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62801>
+- [Home Heating Fuel in ZIP Code 62808 (Ashley, IL): 38.4% Heat With Electricity](home-heating-fuel-62808.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62808>
+- [Home Heating Fuel in ZIP Code 62814 (Bluford, IL): 19.6% Heat With Electricity](home-heating-fuel-62814.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62814>
+- [Home Heating Fuel in ZIP Code 62816 (Bonnie, IL): 39.6% Heat With Electricity](home-heating-fuel-62816.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62816>
+- [Home Heating Fuel in ZIP Code 62821 (Carmi, IL): 18.0% Heat With Electricity](home-heating-fuel-62821.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62821>
+- [Home Heating Fuel in ZIP Code 62822 (Christopher, IL)](home-heating-fuel-62822.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62822>
+- [Home Heating Fuel in ZIP Code 62823 (Cisne, IL): 27.1% Heat With Electricity](home-heating-fuel-62823.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62823>
+- [Home Heating Fuel in ZIP Code 62839 (Flora, IL): 31.4% Heat With Electricity](home-heating-fuel-62839.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62839>
+- [Home Heating Fuel in ZIP Code 62844 (Grayville, IL)](home-heating-fuel-62844.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62844>
+- [Home Heating Fuel in ZIP Code 62854 (Kinmundy, IL)](home-heating-fuel-62854.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62854>
+- [Home Heating Fuel in ZIP Code 62858 (Louisville, IL)](home-heating-fuel-62858.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62858>
+- [Home Heating Fuel in ZIP Code 62864 (Mount Vernon, IL)](home-heating-fuel-62864.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62864>
+- [Home Heating Fuel in ZIP Code 62869 (Norris City, IL)](home-heating-fuel-62869.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62869>
+- [Home Heating Fuel in ZIP Code 62881 (Salem, IL): 25.7% Heat With Electricity](home-heating-fuel-62881.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62881>
+- [Home Heating Fuel in ZIP Code 62888 (Tamaroa, IL): 39.6% Heat With Electricity](home-heating-fuel-62888.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62888>
+- [Home Heating Fuel in ZIP Code 62899 (Xenia, IL): 18.2% Heat With Electricity](home-heating-fuel-62899.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62899>
+- [Home Heating Fuel in ZIP Code 62902 (Carbondale, IL)](home-heating-fuel-62902.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62902>
+- [Home Heating Fuel in ZIP Code 62903 (Carbondale, IL)](home-heating-fuel-62903.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62903>
+- [Home Heating Fuel in ZIP Code 62910 (Brookport, IL)](home-heating-fuel-62910.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62910>
+- [Home Heating Fuel in ZIP Code 62924 (De Soto, IL): 73.7% Heat With Electricity](home-heating-fuel-62924.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62924>
+- [Home Heating Fuel in ZIP Code 62948 (Herrin, IL): 54.7% Heat With Electricity](home-heating-fuel-62948.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62948>
+- [Home Heating Fuel in ZIP Code 62960 (Metropolis, IL)](home-heating-fuel-62960.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62960>
+- [Home Heating Fuel in ZIP Code 62995 (Vienna, IL): 50.4% Heat With Electricity](home-heating-fuel-62995.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/62995>
+- [Home Heating Fuel in ZIP Code 63015 (Catawissa, MO)](home-heating-fuel-63015.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63015>
+- [Home Heating Fuel in ZIP Code 63016 (Cedar Hill, MO)](home-heating-fuel-63016.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63016>
+- [Home Heating Fuel in ZIP Code 63020 (De Soto, MO): 72.5% Heat With Electricity](home-heating-fuel-63020.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63020>
+- [Home Heating Fuel in ZIP Code 63031 (Florissant, MO)](home-heating-fuel-63031.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63031>
+- [Home Heating Fuel in ZIP Code 63034 (Florissant, MO)](home-heating-fuel-63034.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63034>
+- [Home Heating Fuel in ZIP Code 63040 (Grover, MO): 21.1% Heat With Electricity](home-heating-fuel-63040.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63040>
+- [Home Heating Fuel in ZIP Code 63042 (Hazelwood, MO)](home-heating-fuel-63042.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63042>
+- [Home Heating Fuel in ZIP Code 63049 (High Ridge, MO)](home-heating-fuel-63049.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63049>
+- [Home Heating Fuel in ZIP Code 63051 (House Springs, MO)](home-heating-fuel-63051.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63051>
+- [Home Heating Fuel in ZIP Code 63055 (Labadie, MO): 69.9% Heat With Electricity](home-heating-fuel-63055.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63055>
+- [Home Heating Fuel in ZIP Code 63056 (Leslie, MO): 55.1% Heat With Electricity](home-heating-fuel-63056.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63056>
+- [Home Heating Fuel in ZIP Code 63060 (Lonedell, MO)](home-heating-fuel-63060.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63060>
+- [Home Heating Fuel in ZIP Code 63077 (Saint Clair, MO)](home-heating-fuel-63077.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63077>
+- [Home Heating Fuel in ZIP Code 63106 (Saint Louis, MO)](home-heating-fuel-63106.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63106>
+- [Home Heating Fuel in ZIP Code 63108 (Saint Louis, MO)](home-heating-fuel-63108.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63108>
+- [Home Heating Fuel in ZIP Code 63110 (Saint Louis, MO)](home-heating-fuel-63110.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63110>
+- [Home Heating Fuel in ZIP Code 63111 (Saint Louis, MO)](home-heating-fuel-63111.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63111>
+- [Home Heating Fuel in ZIP Code 63125 (Saint Louis, MO)](home-heating-fuel-63125.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63125>
+- [Home Heating Fuel in ZIP Code 63131 (Saint Louis, MO)](home-heating-fuel-63131.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63131>
+- [Home Heating Fuel in ZIP Code 63132 (Saint Louis, MO)](home-heating-fuel-63132.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63132>
+- [Home Heating Fuel in ZIP Code 63133 (Saint Louis, MO)](home-heating-fuel-63133.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63133>
+- [Home Heating Fuel in ZIP Code 63137 (Saint Louis, MO)](home-heating-fuel-63137.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63137>
+- [Home Heating Fuel in ZIP Code 63303 (Saint Charles, MO)](home-heating-fuel-63303.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63303>
+- [Home Heating Fuel in ZIP Code 63304 (Saint Charles, MO)](home-heating-fuel-63304.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63304>
+- [Home Heating Fuel in ZIP Code 63332 (Augusta, MO): 43.5% Heat With Electricity](home-heating-fuel-63332.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63332>
+- [Home Heating Fuel in ZIP Code 63341 (Defiance, MO)](home-heating-fuel-63341.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63341>
+- [Home Heating Fuel in ZIP Code 63347 (Foley, MO): 79.0% Heat With Electricity](home-heating-fuel-63347.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63347>
+- [Home Heating Fuel in ZIP Code 63353 (Louisiana, MO)](home-heating-fuel-63353.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63353>
+- [Home Heating Fuel in ZIP Code 63359 (Middletown, MO)](home-heating-fuel-63359.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63359>
+- [Home Heating Fuel in ZIP Code 63361 (Montgomery City, MO)](home-heating-fuel-63361.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63361>
+- [Home Heating Fuel in ZIP Code 63362 (Moscow Mills, MO)](home-heating-fuel-63362.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63362>
+- [Home Heating Fuel in ZIP Code 63366 (O Fallon, MO)](home-heating-fuel-63366.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63366>
+- [Home Heating Fuel in ZIP Code 63368 (O Fallon, MO)](home-heating-fuel-63368.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63368>
+- [Home Heating Fuel in ZIP Code 63376 (Saint Peters, MO)](home-heating-fuel-63376.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63376>
+- [Home Heating Fuel in ZIP Code 63377 (Silex, MO): 54.2% Heat With Electricity](home-heating-fuel-63377.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63377>
+- [Home Heating Fuel in ZIP Code 63382 (Vandalia, MO)](home-heating-fuel-63382.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63382>
+- [Home Heating Fuel in ZIP Code 63436 (Center, MO): 39.8% Heat With Electricity](home-heating-fuel-63436.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63436>
+- [Home Heating Fuel in ZIP Code 63501 (Kirksville, MO)](home-heating-fuel-63501.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63501>
+- [Home Heating Fuel in ZIP Code 63532 (Bevier, MO): 41.1% Heat With Electricity](home-heating-fuel-63532.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63532>
+- [Home Heating Fuel in ZIP Code 63537 (Edina, MO): 40.4% Heat With Electricity](home-heating-fuel-63537.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63537>
+- [Home Heating Fuel in ZIP Code 63565 (Unionville, MO)](home-heating-fuel-63565.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63565>
+- [Home Heating Fuel in ZIP Code 63624 (Bismarck, MO)](home-heating-fuel-63624.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63624>
+- [Home Heating Fuel in ZIP Code 63640 (Farmington, MO)](home-heating-fuel-63640.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63640>
+- [Home Heating Fuel in ZIP Code 63655 (Marquand, MO)](home-heating-fuel-63655.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63655>
+- [Home Heating Fuel in ZIP Code 63670 (Sainte Genevieve, MO)](home-heating-fuel-63670.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63670>
+- [Home Heating Fuel in ZIP Code 63764 (Marble Hill, MO)](home-heating-fuel-63764.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63764>
+- [Home Heating Fuel in ZIP Code 63823 (Bertrand, MO)](home-heating-fuel-63823.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63823>
+- [Home Heating Fuel in ZIP Code 63825 (Bloomfield, MO)](home-heating-fuel-63825.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63825>
+- [Home Heating Fuel in ZIP Code 63841 (Dexter, MO): 57.9% Heat With Electricity](home-heating-fuel-63841.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63841>
+- [Home Heating Fuel in ZIP Code 63857 (Kennett, MO): 60.6% Heat With Electricity](home-heating-fuel-63857.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63857>
+- [Home Heating Fuel in ZIP Code 63869 (New Madrid, MO)](home-heating-fuel-63869.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63869>
+- [Home Heating Fuel in ZIP Code 63873 (Portageville, MO)](home-heating-fuel-63873.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63873>
+- [Home Heating Fuel in ZIP Code 63876 (Senath, MO): 46.3% Heat With Electricity](home-heating-fuel-63876.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63876>
+- [Home Heating Fuel in ZIP Code 63935 (Doniphan, MO)](home-heating-fuel-63935.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63935>
+- [Home Heating Fuel in ZIP Code 63967 (Williamsville, MO)](home-heating-fuel-63967.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/63967>
+- [Home Heating Fuel in ZIP Code 64014 (Blue Springs, MO)](home-heating-fuel-64014.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64014>
+- [Home Heating Fuel in ZIP Code 64016 (Buckner, MO): 37.0% Heat With Electricity](home-heating-fuel-64016.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64016>
+- [Home Heating Fuel in ZIP Code 64019 (Centerview, MO)](home-heating-fuel-64019.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64019>
+- [Home Heating Fuel in ZIP Code 64020 (Concordia, MO)](home-heating-fuel-64020.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64020>
+- [Home Heating Fuel in ZIP Code 64030 (Grandview, MO)](home-heating-fuel-64030.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64030>
+- [Home Heating Fuel in ZIP Code 64037 (Higginsville, MO)](home-heating-fuel-64037.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64037>
+- [Home Heating Fuel in ZIP Code 64040 (Holden, MO): 52.4% Heat With Electricity](home-heating-fuel-64040.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64040>
+- [Home Heating Fuel in ZIP Code 64050 (Independence, MO)](home-heating-fuel-64050.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64050>
+- [Home Heating Fuel in ZIP Code 64052 (Independence, MO)](home-heating-fuel-64052.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64052>
+- [Home Heating Fuel in ZIP Code 64053 (Independence, MO)](home-heating-fuel-64053.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64053>
+- [Home Heating Fuel in ZIP Code 64054 (Independence, MO)](home-heating-fuel-64054.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64054>
+- [Home Heating Fuel in ZIP Code 64055 (Independence, MO)](home-heating-fuel-64055.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64055>
+- [Home Heating Fuel in ZIP Code 64063 (Lees Summit, MO)](home-heating-fuel-64063.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64063>
+- [Home Heating Fuel in ZIP Code 64064 (Lees Summit, MO)](home-heating-fuel-64064.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64064>
+- [Home Heating Fuel in ZIP Code 64068 (Liberty, MO): 24.0% Heat With Electricity](home-heating-fuel-64068.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64068>
+- [Home Heating Fuel in ZIP Code 64089 (Smithville, MO)](home-heating-fuel-64089.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64089>
+- [Home Heating Fuel in ZIP Code 64105 (Kansas City, MO)](home-heating-fuel-64105.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64105>
+- [Home Heating Fuel in ZIP Code 64109 (Kansas City, MO)](home-heating-fuel-64109.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64109>
+- [Home Heating Fuel in ZIP Code 64111 (Kansas City, MO)](home-heating-fuel-64111.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64111>
+- [Home Heating Fuel in ZIP Code 64116 (Kansas City, MO)](home-heating-fuel-64116.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64116>
+- [Home Heating Fuel in ZIP Code 64117 (Kansas City, MO)](home-heating-fuel-64117.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64117>
+- [Home Heating Fuel in ZIP Code 64123 (Kansas City, MO)](home-heating-fuel-64123.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64123>
+- [Home Heating Fuel in ZIP Code 64124 (Kansas City, MO)](home-heating-fuel-64124.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64124>
+- [Home Heating Fuel in ZIP Code 64128 (Kansas City, MO)](home-heating-fuel-64128.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64128>
+- [Home Heating Fuel in ZIP Code 64130 (Kansas City, MO)](home-heating-fuel-64130.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64130>
+- [Home Heating Fuel in ZIP Code 64134 (Kansas City, MO)](home-heating-fuel-64134.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64134>
+- [Home Heating Fuel in ZIP Code 64145 (Kansas City, MO)](home-heating-fuel-64145.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64145>
+- [Home Heating Fuel in ZIP Code 64154 (Kansas City, MO)](home-heating-fuel-64154.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64154>
+- [Home Heating Fuel in ZIP Code 64158 (Kansas City, MO)](home-heating-fuel-64158.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64158>
+- [Home Heating Fuel in ZIP Code 64401 (Agency, MO): 71.4% Heat With Electricity](home-heating-fuel-64401.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64401>
+- [Home Heating Fuel in ZIP Code 64454 (Gower, MO): 57.4% Heat With Electricity](home-heating-fuel-64454.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64454>
+- [Home Heating Fuel in ZIP Code 64463 (King City, MO)](home-heating-fuel-64463.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64463>
+- [Home Heating Fuel in ZIP Code 64465 (Lathrop, MO): 29.0% Heat With Electricity](home-heating-fuel-64465.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64465>
+- [Home Heating Fuel in ZIP Code 64501 (Saint Joseph, MO)](home-heating-fuel-64501.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64501>
+- [Home Heating Fuel in ZIP Code 64504 (Saint Joseph, MO)](home-heating-fuel-64504.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64504>
+- [Home Heating Fuel in ZIP Code 64505 (Saint Joseph, MO)](home-heating-fuel-64505.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64505>
+- [Home Heating Fuel in ZIP Code 64633 (Carrollton, MO)](home-heating-fuel-64633.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64633>
+- [Home Heating Fuel in ZIP Code 64648 (Jamesport, MO)](home-heating-fuel-64648.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64648>
+- [Home Heating Fuel in ZIP Code 64701 (Harrisonville, MO)](home-heating-fuel-64701.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64701>
+- [Home Heating Fuel in ZIP Code 64724 (Appleton City, MO)](home-heating-fuel-64724.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64724>
+- [Home Heating Fuel in ZIP Code 64734 (Cleveland, MO)](home-heating-fuel-64734.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64734>
+- [Home Heating Fuel in ZIP Code 64738 (Collins, MO): 38.8% Heat With Electricity](home-heating-fuel-64738.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64738>
+- [Home Heating Fuel in ZIP Code 64740 (Deepwater, MO)](home-heating-fuel-64740.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64740>
+- [Home Heating Fuel in ZIP Code 64742 (Drexel, MO): 40.9% Heat With Electricity](home-heating-fuel-64742.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64742>
+- [Home Heating Fuel in ZIP Code 64763 (Lowry City, MO)](home-heating-fuel-64763.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64763>
+- [Home Heating Fuel in ZIP Code 64784 (Sheldon, MO): 43.4% Heat With Electricity](home-heating-fuel-64784.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64784>
+- [Home Heating Fuel in ZIP Code 64788 (Urich, MO): 50.4% Heat With Electricity](home-heating-fuel-64788.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64788>
+- [Home Heating Fuel in ZIP Code 64801 (Joplin, MO): 48.5% Heat With Electricity](home-heating-fuel-64801.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64801>
+- [Home Heating Fuel in ZIP Code 64831 (Anderson, MO)](home-heating-fuel-64831.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64831>
+- [Home Heating Fuel in ZIP Code 64834 (Carl Junction, MO)](home-heating-fuel-64834.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64834>
+- [Home Heating Fuel in ZIP Code 64840 (Diamond, MO): 55.5% Heat With Electricity](home-heating-fuel-64840.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64840>
+- [Home Heating Fuel in ZIP Code 64843 (Goodman, MO): 52.0% Heat With Electricity](home-heating-fuel-64843.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64843>
+- [Home Heating Fuel in ZIP Code 64850 (Neosho, MO): 54.3% Heat With Electricity](home-heating-fuel-64850.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64850>
+- [Home Heating Fuel in ZIP Code 64862 (Sarcoxie, MO)](home-heating-fuel-64862.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64862>
+- [Home Heating Fuel in ZIP Code 64863 (South West City, MO)](home-heating-fuel-64863.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/64863>
+- [Home Heating Fuel in ZIP Code 65014 (Bland, MO): 61.5% Heat With Electricity](home-heating-fuel-65014.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65014>
+- [Home Heating Fuel in ZIP Code 65018 (California, MO)](home-heating-fuel-65018.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65018>
+- [Home Heating Fuel in ZIP Code 65020 (Camdenton, MO)](home-heating-fuel-65020.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65020>
+- [Home Heating Fuel in ZIP Code 65035 (Freeburg, MO)](home-heating-fuel-65035.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65035>
+- [Home Heating Fuel in ZIP Code 65039 (Hartsburg, MO)](home-heating-fuel-65039.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65039>
+- [Home Heating Fuel in ZIP Code 65043 (Holts Summit, MO)](home-heating-fuel-65043.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65043>
+- [Home Heating Fuel in ZIP Code 65058 (Meta, MO): 26.3% Heat With Electricity](home-heating-fuel-65058.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65058>
+- [Home Heating Fuel in ZIP Code 65065 (Osage Beach, MO)](home-heating-fuel-65065.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65065>
+- [Home Heating Fuel in ZIP Code 65072 (Rocky Mount, MO)](home-heating-fuel-65072.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65072>
+- [Home Heating Fuel in ZIP Code 65074 (Russellville, MO)](home-heating-fuel-65074.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65074>
+- [Home Heating Fuel in ZIP Code 65079 (Sunrise Beach, MO)](home-heating-fuel-65079.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65079>
+- [Home Heating Fuel in ZIP Code 65081 (Tipton, MO): 21.8% Heat With Electricity](home-heating-fuel-65081.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65081>
+- [Home Heating Fuel in ZIP Code 65101 (Jefferson City, MO)](home-heating-fuel-65101.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65101>
+- [Home Heating Fuel in ZIP Code 65201 (Columbia, MO)](home-heating-fuel-65201.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65201>
+- [Home Heating Fuel in ZIP Code 65231 (Auxvasse, MO)](home-heating-fuel-65231.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65231>
+- [Home Heating Fuel in ZIP Code 65240 (Centralia, MO)](home-heating-fuel-65240.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65240>
+- [Home Heating Fuel in ZIP Code 65257 (Higbee, MO): 41.5% Heat With Electricity](home-heating-fuel-65257.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65257>
+- [Home Heating Fuel in ZIP Code 65305 (Whiteman Air Force Base, MO)](home-heating-fuel-65305.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65305>
+- [Home Heating Fuel in ZIP Code 65325 (Cole Camp, MO)](home-heating-fuel-65325.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65325>
+- [Home Heating Fuel in ZIP Code 65338 (Lincoln, MO): 70.0% Heat With Electricity](home-heating-fuel-65338.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65338>
+- [Home Heating Fuel in ZIP Code 65483 (Houston, MO): 40.8% Heat With Electricity](home-heating-fuel-65483.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65483>
+- [Home Heating Fuel in ZIP Code 65486 (Iberia, MO): 50.3% Heat With Electricity](home-heating-fuel-65486.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65486>
+- [Home Heating Fuel in ZIP Code 65535 (Leasburg, MO)](home-heating-fuel-65535.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65535>
+- [Home Heating Fuel in ZIP Code 65542 (Licking, MO): 65.0% Heat With Electricity](home-heating-fuel-65542.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65542>
+- [Home Heating Fuel in ZIP Code 65550 (Newburg, MO): 55.0% Heat With Electricity](home-heating-fuel-65550.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65550>
+- [Home Heating Fuel in ZIP Code 65556 (Richland, MO)](home-heating-fuel-65556.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65556>
+- [Home Heating Fuel in ZIP Code 65582 (Vienna, MO): 44.4% Heat With Electricity](home-heating-fuel-65582.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65582>
+- [Home Heating Fuel in ZIP Code 65583 (Waynesville, MO)](home-heating-fuel-65583.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65583>
+- [Home Heating Fuel in ZIP Code 65590 (Long Lane, MO)](home-heating-fuel-65590.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65590>
+- [Home Heating Fuel in ZIP Code 65591 (Montreal, MO)](home-heating-fuel-65591.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65591>
+- [Home Heating Fuel in ZIP Code 65610 (Billings, MO)](home-heating-fuel-65610.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65610>
+- [Home Heating Fuel in ZIP Code 65612 (Bois D Arc, MO)](home-heating-fuel-65612.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65612>
+- [Home Heating Fuel in ZIP Code 65617 (Brighton, MO)](home-heating-fuel-65617.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65617>
+- [Home Heating Fuel in ZIP Code 65619 (Brookline, MO)](home-heating-fuel-65619.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65619>
+- [Home Heating Fuel in ZIP Code 65622 (Buffalo, MO): 61.7% Heat With Electricity](home-heating-fuel-65622.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65622>
+- [Home Heating Fuel in ZIP Code 65625 (Cassville, MO)](home-heating-fuel-65625.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65625>
+- [Home Heating Fuel in ZIP Code 65633 (Crane, MO): 23.8% Heat With Electricity](home-heating-fuel-65633.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65633>
+- [Home Heating Fuel in ZIP Code 65649 (Fair Play, MO)](home-heating-fuel-65649.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65649>
+- [Home Heating Fuel in ZIP Code 65653 (Forsyth, MO): 82.6% Heat With Electricity](home-heating-fuel-65653.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65653>
+- [Home Heating Fuel in ZIP Code 65655 (Gainesville, MO)](home-heating-fuel-65655.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65655>
+- [Home Heating Fuel in ZIP Code 65656 (Galena, MO): 52.3% Heat With Electricity](home-heating-fuel-65656.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65656>
+- [Home Heating Fuel in ZIP Code 65663 (Half Way, MO)](home-heating-fuel-65663.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65663>
+- [Home Heating Fuel in ZIP Code 65667 (Hartville, MO)](home-heating-fuel-65667.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65667>
+- [Home Heating Fuel in ZIP Code 65672 (Hollister, MO)](home-heating-fuel-65672.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65672>
+- [Home Heating Fuel in ZIP Code 65679 (Kirbyville, MO)](home-heating-fuel-65679.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65679>
+- [Home Heating Fuel in ZIP Code 65681 (Lampe, MO): 60.9% Heat With Electricity](home-heating-fuel-65681.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65681>
+- [Home Heating Fuel in ZIP Code 65682 (Lockwood, MO)](home-heating-fuel-65682.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65682>
+- [Home Heating Fuel in ZIP Code 65704 (Mansfield, MO)](home-heating-fuel-65704.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65704>
+- [Home Heating Fuel in ZIP Code 65705 (Marionville, MO)](home-heating-fuel-65705.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65705>
+- [Home Heating Fuel in ZIP Code 65708 (Monett, MO): 41.0% Heat With Electricity](home-heating-fuel-65708.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65708>
+- [Home Heating Fuel in ZIP Code 65711 (Mountain Grove, MO)](home-heating-fuel-65711.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65711>
+- [Home Heating Fuel in ZIP Code 65712 (Mount Vernon, MO)](home-heating-fuel-65712.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65712>
+- [Home Heating Fuel in ZIP Code 65723 (Pierce City, MO)](home-heating-fuel-65723.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65723>
+- [Home Heating Fuel in ZIP Code 65734 (Purdy, MO): 42.2% Heat With Electricity](home-heating-fuel-65734.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65734>
+- [Home Heating Fuel in ZIP Code 65740 (Rockaway Beach, MO)](home-heating-fuel-65740.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65740>
+- [Home Heating Fuel in ZIP Code 65745 (Seligman, MO)](home-heating-fuel-65745.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65745>
+- [Home Heating Fuel in ZIP Code 65757 (Strafford, MO)](home-heating-fuel-65757.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65757>
+- [Home Heating Fuel in ZIP Code 65769 (Verona, MO): 45.6% Heat With Electricity](home-heating-fuel-65769.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65769>
+- [Home Heating Fuel in ZIP Code 65770 (Walnut Grove, MO)](home-heating-fuel-65770.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65770>
+- [Home Heating Fuel in ZIP Code 65771 (Walnut Shade, MO)](home-heating-fuel-65771.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65771>
+- [Home Heating Fuel in ZIP Code 65775 (West Plains, MO)](home-heating-fuel-65775.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65775>
+- [Home Heating Fuel in ZIP Code 65781 (Willard, MO): 31.3% Heat With Electricity](home-heating-fuel-65781.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65781>
+- [Home Heating Fuel in ZIP Code 65785 (Stockton, MO)](home-heating-fuel-65785.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65785>
+- [Home Heating Fuel in ZIP Code 65791 (Thayer, MO): 41.5% Heat With Electricity](home-heating-fuel-65791.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65791>
+- [Home Heating Fuel in ZIP Code 65802 (Springfield, MO)](home-heating-fuel-65802.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65802>
+- [Home Heating Fuel in ZIP Code 65803 (Springfield, MO)](home-heating-fuel-65803.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65803>
+- [Home Heating Fuel in ZIP Code 65809 (Springfield, MO)](home-heating-fuel-65809.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/65809>
+- [Home Heating Fuel in ZIP Code 66006 (Baldwin City, KS)](home-heating-fuel-66006.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66006>
+- [Home Heating Fuel in ZIP Code 66020 (Easton, KS): 13.0% Heat With Electricity](home-heating-fuel-66020.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66020>
+- [Home Heating Fuel in ZIP Code 66032 (Garnett, KS): 27.0% Heat With Electricity](home-heating-fuel-66032.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66032>
+- [Home Heating Fuel in ZIP Code 66052 (Linwood, KS): 27.4% Heat With Electricity](home-heating-fuel-66052.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66052>
+- [Home Heating Fuel in ZIP Code 66053 (Louisburg, KS)](home-heating-fuel-66053.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66053>
+- [Home Heating Fuel in ZIP Code 66056 (Mound City, KS)](home-heating-fuel-66056.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66056>
+- [Home Heating Fuel in ZIP Code 66060 (Nortonville, KS)](home-heating-fuel-66060.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66060>
+- [Home Heating Fuel in ZIP Code 66062 (Olathe, KS): 29.3% Heat With Electricity](home-heating-fuel-66062.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66062>
+- [Home Heating Fuel in ZIP Code 66064 (Osawatomie, KS)](home-heating-fuel-66064.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66064>
+- [Home Heating Fuel in ZIP Code 66066 (Oskaloosa, KS)](home-heating-fuel-66066.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66066>
+- [Home Heating Fuel in ZIP Code 66070 (Ozawkie, KS): 26.1% Heat With Electricity](home-heating-fuel-66070.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66070>
+- [Home Heating Fuel in ZIP Code 66083 (Spring Hill, KS)](home-heating-fuel-66083.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66083>
+- [Home Heating Fuel in ZIP Code 66090 (Wathena, KS): 13.1% Heat With Electricity](home-heating-fuel-66090.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66090>
+- [Home Heating Fuel in ZIP Code 66105 (Kansas City, KS)](home-heating-fuel-66105.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66105>
+- [Home Heating Fuel in ZIP Code 66202 (Mission, KS): 25.3% Heat With Electricity](home-heating-fuel-66202.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66202>
+- [Home Heating Fuel in ZIP Code 66207 (Overland Park, KS)](home-heating-fuel-66207.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66207>
+- [Home Heating Fuel in ZIP Code 66214 (Overland Park, KS)](home-heating-fuel-66214.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66214>
+- [Home Heating Fuel in ZIP Code 66220 (Lenexa, KS): 16.4% Heat With Electricity](home-heating-fuel-66220.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66220>
+- [Home Heating Fuel in ZIP Code 66221 (Overland Park, KS)](home-heating-fuel-66221.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66221>
+- [Home Heating Fuel in ZIP Code 66226 (Shawnee, KS): 23.5% Heat With Electricity](home-heating-fuel-66226.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66226>
+- [Home Heating Fuel in ZIP Code 66401 (Alma, KS): 12.2% Heat With Electricity](home-heating-fuel-66401.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66401>
+- [Home Heating Fuel in ZIP Code 66413 (Burlingame, KS)](home-heating-fuel-66413.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66413>
+- [Home Heating Fuel in ZIP Code 66436 (Holton, KS): 23.7% Heat With Electricity](home-heating-fuel-66436.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66436>
+- [Home Heating Fuel in ZIP Code 66440 (Hoyt, KS): 13.0% Heat With Electricity](home-heating-fuel-66440.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66440>
+- [Home Heating Fuel in ZIP Code 66502 (Manhattan, KS)](home-heating-fuel-66502.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66502>
+- [Home Heating Fuel in ZIP Code 66523 (Osage City, KS)](home-heating-fuel-66523.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66523>
+- [Home Heating Fuel in ZIP Code 66524 (Overbrook, KS)](home-heating-fuel-66524.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66524>
+- [Home Heating Fuel in ZIP Code 66533 (Rossville, KS)](home-heating-fuel-66533.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66533>
+- [Home Heating Fuel in ZIP Code 66534 (Sabetha, KS): 20.9% Heat With Electricity](home-heating-fuel-66534.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66534>
+- [Home Heating Fuel in ZIP Code 66538 (Seneca, KS): 17.1% Heat With Electricity](home-heating-fuel-66538.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66538>
+- [Home Heating Fuel in ZIP Code 66542 (Tecumseh, KS)](home-heating-fuel-66542.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66542>
+- [Home Heating Fuel in ZIP Code 66610 (Topeka, KS): 23.1% Heat With Electricity](home-heating-fuel-66610.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66610>
+- [Home Heating Fuel in ZIP Code 66614 (Topeka, KS): 28.9% Heat With Electricity](home-heating-fuel-66614.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66614>
+- [Home Heating Fuel in ZIP Code 66618 (Topeka, KS): 20.4% Heat With Electricity](home-heating-fuel-66618.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66618>
+- [Home Heating Fuel in ZIP Code 66712 (Arma, KS): 22.7% Heat With Electricity](home-heating-fuel-66712.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66712>
+- [Home Heating Fuel in ZIP Code 66739 (Galena, KS): 44.0% Heat With Electricity](home-heating-fuel-66739.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66739>
+- [Home Heating Fuel in ZIP Code 66743 (Girard, KS): 17.7% Heat With Electricity](home-heating-fuel-66743.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66743>
+- [Home Heating Fuel in ZIP Code 66749 (Iola, KS): 27.6% Heat With Electricity](home-heating-fuel-66749.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66749>
+- [Home Heating Fuel in ZIP Code 66762 (Pittsburg, KS)](home-heating-fuel-66762.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66762>
+- [Home Heating Fuel in ZIP Code 66783 (Yates Center, KS)](home-heating-fuel-66783.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66783>
+- [Home Heating Fuel in ZIP Code 66846 (Council Grove, KS)](home-heating-fuel-66846.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66846>
+- [Home Heating Fuel in ZIP Code 66861 (Marion, KS): 19.1% Heat With Electricity](home-heating-fuel-66861.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66861>
+- [Home Heating Fuel in ZIP Code 66866 (Peabody, KS): 17.1% Heat With Electricity](home-heating-fuel-66866.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66866>
+- [Home Heating Fuel in ZIP Code 66901 (Concordia, KS)](home-heating-fuel-66901.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66901>
+- [Home Heating Fuel in ZIP Code 66935 (Belleville, KS)](home-heating-fuel-66935.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66935>
+- [Home Heating Fuel in ZIP Code 66938 (Clyde, KS): 9.8% Heat With Electricity](home-heating-fuel-66938.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/66938>
+- [Home Heating Fuel in ZIP Code 67002 (Andover, KS): 34.5% Heat With Electricity](home-heating-fuel-67002.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67002>
+- [Home Heating Fuel in ZIP Code 67003 (Anthony, KS): 16.5% Heat With Electricity](home-heating-fuel-67003.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67003>
+- [Home Heating Fuel in ZIP Code 67013 (Belle Plaine, KS)](home-heating-fuel-67013.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67013>
+- [Home Heating Fuel in ZIP Code 67031 (Conway Springs, KS)](home-heating-fuel-67031.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67031>
+- [Home Heating Fuel in ZIP Code 67039 (Douglass, KS)](home-heating-fuel-67039.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67039>
+- [Home Heating Fuel in ZIP Code 67052 (Goddard, KS): 27.9% Heat With Electricity](home-heating-fuel-67052.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67052>
+- [Home Heating Fuel in ZIP Code 67068 (Kingman, KS): 17.7% Heat With Electricity](home-heating-fuel-67068.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67068>
+- [Home Heating Fuel in ZIP Code 67074 (Leon, KS): 36.7% Heat With Electricity](home-heating-fuel-67074.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67074>
+- [Home Heating Fuel in ZIP Code 67104 (Medicine Lodge, KS)](home-heating-fuel-67104.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67104>
+- [Home Heating Fuel in ZIP Code 67114 (Newton, KS): 33.7% Heat With Electricity](home-heating-fuel-67114.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67114>
+- [Home Heating Fuel in ZIP Code 67117 (North Newton, KS)](home-heating-fuel-67117.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67117>
+- [Home Heating Fuel in ZIP Code 67119 (Oxford, KS): 17.7% Heat With Electricity](home-heating-fuel-67119.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67119>
+- [Home Heating Fuel in ZIP Code 67124 (Pratt, KS): 12.1% Heat With Electricity](home-heating-fuel-67124.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67124>
+- [Home Heating Fuel in ZIP Code 67133 (Rose Hill, KS)](home-heating-fuel-67133.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67133>
+- [Home Heating Fuel in ZIP Code 67152 (Wellington, KS)](home-heating-fuel-67152.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67152>
+- [Home Heating Fuel in ZIP Code 67206 (Wichita, KS): 40.5% Heat With Electricity](home-heating-fuel-67206.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67206>
+- [Home Heating Fuel in ZIP Code 67209 (Wichita, KS): 28.0% Heat With Electricity](home-heating-fuel-67209.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67209>
+- [Home Heating Fuel in ZIP Code 67210 (Wichita, KS): 28.9% Heat With Electricity](home-heating-fuel-67210.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67210>
+- [Home Heating Fuel in ZIP Code 67213 (Wichita, KS): 22.1% Heat With Electricity](home-heating-fuel-67213.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67213>
+- [Home Heating Fuel in ZIP Code 67219 (Wichita, KS): 20.8% Heat With Electricity](home-heating-fuel-67219.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67219>
+- [Home Heating Fuel in ZIP Code 67220 (Wichita, KS): 40.4% Heat With Electricity](home-heating-fuel-67220.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67220>
+- [Home Heating Fuel in ZIP Code 67228 (Wichita, KS): 20.6% Heat With Electricity](home-heating-fuel-67228.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67228>
+- [Home Heating Fuel in ZIP Code 67410 (Abilene, KS): 19.9% Heat With Electricity](home-heating-fuel-67410.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67410>
+- [Home Heating Fuel in ZIP Code 67420 (Beloit, KS): 18.5% Heat With Electricity](home-heating-fuel-67420.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67420>
+- [Home Heating Fuel in ZIP Code 67422 (Bennington, KS)](home-heating-fuel-67422.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67422>
+- [Home Heating Fuel in ZIP Code 67432 (Clay Center, KS)](home-heating-fuel-67432.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67432>
+- [Home Heating Fuel in ZIP Code 67449 (Herington, KS)](home-heating-fuel-67449.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67449>
+- [Home Heating Fuel in ZIP Code 67467 (Minneapolis, KS)](home-heating-fuel-67467.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67467>
+- [Home Heating Fuel in ZIP Code 67487 (Wakefield, KS)](home-heating-fuel-67487.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67487>
+- [Home Heating Fuel in ZIP Code 67505 (South Hutchinson, KS)](home-heating-fuel-67505.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67505>
+- [Home Heating Fuel in ZIP Code 67554 (Lyons, KS): 23.4% Heat With Electricity](home-heating-fuel-67554.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67554>
+- [Home Heating Fuel in ZIP Code 67560 (Ness City, KS)](home-heating-fuel-67560.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67560>
+- [Home Heating Fuel in ZIP Code 67561 (Nickerson, KS)](home-heating-fuel-67561.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67561>
+- [Home Heating Fuel in ZIP Code 67672 (Wakeeney, KS)](home-heating-fuel-67672.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67672>
+- [Home Heating Fuel in ZIP Code 67735 (Goodland, KS)](home-heating-fuel-67735.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67735>
+- [Home Heating Fuel in ZIP Code 67748 (Oakley, KS): 9.4% Heat With Electricity](home-heating-fuel-67748.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67748>
+- [Home Heating Fuel in ZIP Code 67752 (Quinter, KS): 24.5% Heat With Electricity](home-heating-fuel-67752.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67752>
+- [Home Heating Fuel in ZIP Code 67756 (Saint Francis, KS)](home-heating-fuel-67756.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67756>
+- [Home Heating Fuel in ZIP Code 67851 (Holcomb, KS): 22.7% Heat With Electricity](home-heating-fuel-67851.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67851>
+- [Home Heating Fuel in ZIP Code 67855 (Johnson, KS): 12.4% Heat With Electricity](home-heating-fuel-67855.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67855>
+- [Home Heating Fuel in ZIP Code 67860 (Lakin, KS): 17.8% Heat With Electricity](home-heating-fuel-67860.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67860>
+- [Home Heating Fuel in ZIP Code 67861 (Leoti, KS): 14.9% Heat With Electricity](home-heating-fuel-67861.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67861>
+- [Home Heating Fuel in ZIP Code 67864 (Meade, KS): 26.1% Heat With Electricity](home-heating-fuel-67864.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67864>
+- [Home Heating Fuel in ZIP Code 67867 (Montezuma, KS)](home-heating-fuel-67867.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67867>
+- [Home Heating Fuel in ZIP Code 67871 (Scott City, KS)](home-heating-fuel-67871.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67871>
+- [Home Heating Fuel in ZIP Code 67877 (Sublette, KS)](home-heating-fuel-67877.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67877>
+- [Home Heating Fuel in ZIP Code 67879 (Tribune, KS): 23.1% Heat With Electricity](home-heating-fuel-67879.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67879>
+- [Home Heating Fuel in ZIP Code 67901 (Liberal, KS): 19.2% Heat With Electricity](home-heating-fuel-67901.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/67901>
+- [Home Heating Fuel in ZIP Code 68002 (Arlington, NE)](home-heating-fuel-68002.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68002>
+- [Home Heating Fuel in ZIP Code 68005 (Bellevue, NE)](home-heating-fuel-68005.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68005>
+- [Home Heating Fuel in ZIP Code 68007 (Bennington, NE)](home-heating-fuel-68007.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68007>
+- [Home Heating Fuel in ZIP Code 68023 (Fort Calhoun, NE)](home-heating-fuel-68023.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68023>
+- [Home Heating Fuel in ZIP Code 68045 (Oakland, NE): 21.6% Heat With Electricity](home-heating-fuel-68045.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68045>
+- [Home Heating Fuel in ZIP Code 68059 (Springfield, NE)](home-heating-fuel-68059.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68059>
+- [Home Heating Fuel in ZIP Code 68069 (Waterloo, NE)](home-heating-fuel-68069.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68069>
+- [Home Heating Fuel in ZIP Code 68104 (Omaha, NE): 19.5% Heat With Electricity](home-heating-fuel-68104.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68104>
+- [Home Heating Fuel in ZIP Code 68105 (Omaha, NE): 29.6% Heat With Electricity](home-heating-fuel-68105.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68105>
+- [Home Heating Fuel in ZIP Code 68106 (Omaha, NE): 24.8% Heat With Electricity](home-heating-fuel-68106.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68106>
+- [Home Heating Fuel in ZIP Code 68108 (Omaha, NE): 24.4% Heat With Electricity](home-heating-fuel-68108.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68108>
+- [Home Heating Fuel in ZIP Code 68112 (Omaha, NE): 15.2% Heat With Electricity](home-heating-fuel-68112.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68112>
+- [Home Heating Fuel in ZIP Code 68114 (Omaha, NE): 24.5% Heat With Electricity](home-heating-fuel-68114.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68114>
+- [Home Heating Fuel in ZIP Code 68123 (Bellevue, NE)](home-heating-fuel-68123.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68123>
+- [Home Heating Fuel in ZIP Code 68132 (Omaha, NE): 21.3% Heat With Electricity](home-heating-fuel-68132.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68132>
+- [Home Heating Fuel in ZIP Code 68136 (Omaha, NE): 17.0% Heat With Electricity](home-heating-fuel-68136.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68136>
+- [Home Heating Fuel in ZIP Code 68137 (Omaha, NE): 27.0% Heat With Electricity](home-heating-fuel-68137.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68137>
+- [Home Heating Fuel in ZIP Code 68138 (Omaha, NE): 27.5% Heat With Electricity](home-heating-fuel-68138.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68138>
+- [Home Heating Fuel in ZIP Code 68301 (Adams, NE): 50.4% Heat With Electricity](home-heating-fuel-68301.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68301>
+- [Home Heating Fuel in ZIP Code 68349 (Elmwood, NE): 30.1% Heat With Electricity](home-heating-fuel-68349.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68349>
+- [Home Heating Fuel in ZIP Code 68355 (Falls City, NE)](home-heating-fuel-68355.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68355>
+- [Home Heating Fuel in ZIP Code 68358 (Firth, NE): 57.4% Heat With Electricity](home-heating-fuel-68358.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68358>
+- [Home Heating Fuel in ZIP Code 68359 (Friend, NE): 32.4% Heat With Electricity](home-heating-fuel-68359.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68359>
+- [Home Heating Fuel in ZIP Code 68376 (Humboldt, NE)](home-heating-fuel-68376.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68376>
+- [Home Heating Fuel in ZIP Code 68446 (Syracuse, NE)](home-heating-fuel-68446.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68446>
+- [Home Heating Fuel in ZIP Code 68450 (Tecumseh, NE)](home-heating-fuel-68450.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68450>
+- [Home Heating Fuel in ZIP Code 68465 (Wilber, NE): 32.3% Heat With Electricity](home-heating-fuel-68465.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68465>
+- [Home Heating Fuel in ZIP Code 68503 (Lincoln, NE): 37.4% Heat With Electricity](home-heating-fuel-68503.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68503>
+- [Home Heating Fuel in ZIP Code 68504 (Lincoln, NE): 28.6% Heat With Electricity](home-heating-fuel-68504.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68504>
+- [Home Heating Fuel in ZIP Code 68524 (Lincoln, NE): 21.3% Heat With Electricity](home-heating-fuel-68524.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68524>
+- [Home Heating Fuel in ZIP Code 68632 (David City, NE)](home-heating-fuel-68632.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68632>
+- [Home Heating Fuel in ZIP Code 68638 (Fullerton, NE)](home-heating-fuel-68638.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68638>
+- [Home Heating Fuel in ZIP Code 68649 (North Bend, NE)](home-heating-fuel-68649.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68649>
+- [Home Heating Fuel in ZIP Code 68661 (Schuyler, NE)](home-heating-fuel-68661.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68661>
+- [Home Heating Fuel in ZIP Code 68745 (Laurel, NE): 18.0% Heat With Electricity](home-heating-fuel-68745.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68745>
+- [Home Heating Fuel in ZIP Code 68756 (Neligh, NE): 32.0% Heat With Electricity](home-heating-fuel-68756.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68756>
+- [Home Heating Fuel in ZIP Code 68779 (Stanton, NE): 30.8% Heat With Electricity](home-heating-fuel-68779.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68779>
+- [Home Heating Fuel in ZIP Code 68781 (Tilden, NE): 35.6% Heat With Electricity](home-heating-fuel-68781.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68781>
+- [Home Heating Fuel in ZIP Code 68788 (West Point, NE)](home-heating-fuel-68788.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68788>
+- [Home Heating Fuel in ZIP Code 68801 (Grand Island, NE)](home-heating-fuel-68801.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68801>
+- [Home Heating Fuel in ZIP Code 68823 (Burwell, NE): 30.9% Heat With Electricity](home-heating-fuel-68823.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68823>
+- [Home Heating Fuel in ZIP Code 68824 (Cairo, NE): 42.5% Heat With Electricity](home-heating-fuel-68824.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68824>
+- [Home Heating Fuel in ZIP Code 68832 (Doniphan, NE)](home-heating-fuel-68832.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68832>
+- [Home Heating Fuel in ZIP Code 68836 (Elm Creek, NE)](home-heating-fuel-68836.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68836>
+- [Home Heating Fuel in ZIP Code 68840 (Gibbon, NE): 43.1% Heat With Electricity](home-heating-fuel-68840.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68840>
+- [Home Heating Fuel in ZIP Code 68850 (Lexington, NE)](home-heating-fuel-68850.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68850>
+- [Home Heating Fuel in ZIP Code 68862 (Ord, NE): 54.4% Heat With Electricity](home-heating-fuel-68862.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68862>
+- [Home Heating Fuel in ZIP Code 68920 (Alma, NE): 46.4% Heat With Electricity](home-heating-fuel-68920.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68920>
+- [Home Heating Fuel in ZIP Code 68924 (Axtell, NE): 38.8% Heat With Electricity](home-heating-fuel-68924.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68924>
+- [Home Heating Fuel in ZIP Code 68930 (Blue Hill, NE)](home-heating-fuel-68930.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68930>
+- [Home Heating Fuel in ZIP Code 68937 (Elwood, NE): 49.7% Heat With Electricity](home-heating-fuel-68937.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68937>
+- [Home Heating Fuel in ZIP Code 68939 (Franklin, NE)](home-heating-fuel-68939.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68939>
+- [Home Heating Fuel in ZIP Code 68959 (Minden, NE): 15.7% Heat With Electricity](home-heating-fuel-68959.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/68959>
+- [Home Heating Fuel in ZIP Code 69001 (Mc Cook, NE): 35.5% Heat With Electricity](home-heating-fuel-69001.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/69001>
+- [Home Heating Fuel in ZIP Code 69101 (North Platte, NE)](home-heating-fuel-69101.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/69101>
+- [Home Heating Fuel in ZIP Code 69140 (Grant, NE): 31.9% Heat With Electricity](home-heating-fuel-69140.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/69140>
+- [Home Heating Fuel in ZIP Code 69145 (Kimball, NE): 20.0% Heat With Electricity](home-heating-fuel-69145.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/69145>
+- [Home Heating Fuel in ZIP Code 69154 (Oshkosh, NE): 50.1% Heat With Electricity](home-heating-fuel-69154.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/69154>
+- [Home Heating Fuel in ZIP Code 69201 (Valentine, NE)](home-heating-fuel-69201.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/69201>
+- [Home Heating Fuel in ZIP Code 69210 (Ainsworth, NE)](home-heating-fuel-69210.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/69210>
+- [Home Heating Fuel in ZIP Code 69334 (Bayard, NE): 27.8% Heat With Electricity](home-heating-fuel-69334.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/69334>
+- [Home Heating Fuel in ZIP Code 69347 (Hay Springs, NE)](home-heating-fuel-69347.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/69347>
+- [Home Heating Fuel in ZIP Code 70003 (Metairie, LA)](home-heating-fuel-70003.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70003>
+- [Home Heating Fuel in ZIP Code 70006 (Metairie, LA)](home-heating-fuel-70006.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70006>
+- [Home Heating Fuel in ZIP Code 70037 (Belle Chasse, LA)](home-heating-fuel-70037.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70037>
+- [Home Heating Fuel in ZIP Code 70039 (Boutte, LA): 61.6% Heat With Electricity](home-heating-fuel-70039.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70039>
+- [Home Heating Fuel in ZIP Code 70047 (Destrehan, LA)](home-heating-fuel-70047.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70047>
+- [Home Heating Fuel in ZIP Code 70057 (Hahnville, LA)](home-heating-fuel-70057.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70057>
+- [Home Heating Fuel in ZIP Code 70058 (Harvey, LA): 69.7% Heat With Electricity](home-heating-fuel-70058.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70058>
+- [Home Heating Fuel in ZIP Code 70062 (Kenner, LA): 59.1% Heat With Electricity](home-heating-fuel-70062.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70062>
+- [Home Heating Fuel in ZIP Code 70065 (Kenner, LA): 62.5% Heat With Electricity](home-heating-fuel-70065.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70065>
+- [Home Heating Fuel in ZIP Code 70067 (Lafitte, LA): 66.8% Heat With Electricity](home-heating-fuel-70067.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70067>
+- [Home Heating Fuel in ZIP Code 70070 (Luling, LA): 56.7% Heat With Electricity](home-heating-fuel-70070.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70070>
+- [Home Heating Fuel in ZIP Code 70075 (Meraux, LA): 35.6% Heat With Electricity](home-heating-fuel-70075.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70075>
+- [Home Heating Fuel in ZIP Code 70079 (Norco, LA): 31.5% Heat With Electricity](home-heating-fuel-70079.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70079>
+- [Home Heating Fuel in ZIP Code 70084 (Reserve, LA): 68.9% Heat With Electricity](home-heating-fuel-70084.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70084>
+- [Home Heating Fuel in ZIP Code 70085 (Saint Bernard, LA)](home-heating-fuel-70085.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70085>
+- [Home Heating Fuel in ZIP Code 70087 (Saint Rose, LA)](home-heating-fuel-70087.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70087>
+- [Home Heating Fuel in ZIP Code 70090 (Vacherie, LA)](home-heating-fuel-70090.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70090>
+- [Home Heating Fuel in ZIP Code 70094 (Westwego, LA)](home-heating-fuel-70094.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70094>
+- [Home Heating Fuel in ZIP Code 70112 (New Orleans, LA)](home-heating-fuel-70112.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70112>
+- [Home Heating Fuel in ZIP Code 70119 (New Orleans, LA)](home-heating-fuel-70119.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70119>
+- [Home Heating Fuel in ZIP Code 70122 (New Orleans, LA)](home-heating-fuel-70122.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70122>
+- [Home Heating Fuel in ZIP Code 70123 (New Orleans, LA)](home-heating-fuel-70123.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70123>
+- [Home Heating Fuel in ZIP Code 70124 (New Orleans, LA)](home-heating-fuel-70124.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70124>
+- [Home Heating Fuel in ZIP Code 70127 (New Orleans, LA)](home-heating-fuel-70127.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70127>
+- [Home Heating Fuel in ZIP Code 70129 (New Orleans, LA)](home-heating-fuel-70129.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70129>
+- [Home Heating Fuel in ZIP Code 70339 (Pierre Part, LA)](home-heating-fuel-70339.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70339>
+- [Home Heating Fuel in ZIP Code 70343 (Bourg, LA): 49.1% Heat With Electricity](home-heating-fuel-70343.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70343>
+- [Home Heating Fuel in ZIP Code 70344 (Chauvin, LA): 54.3% Heat With Electricity](home-heating-fuel-70344.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70344>
+- [Home Heating Fuel in ZIP Code 70345 (Cut Off, LA): 70.6% Heat With Electricity](home-heating-fuel-70345.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70345>
+- [Home Heating Fuel in ZIP Code 70354 (Galliano, LA)](home-heating-fuel-70354.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70354>
+- [Home Heating Fuel in ZIP Code 70359 (Gray, LA): 73.2% Heat With Electricity](home-heating-fuel-70359.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70359>
+- [Home Heating Fuel in ZIP Code 70372 (Labadieville, LA)](home-heating-fuel-70372.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70372>
+- [Home Heating Fuel in ZIP Code 70392 (Patterson, LA)](home-heating-fuel-70392.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70392>
+- [Home Heating Fuel in ZIP Code 70401 (Hammond, LA): 69.1% Heat With Electricity](home-heating-fuel-70401.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70401>
+- [Home Heating Fuel in ZIP Code 70422 (Amite, LA): 80.5% Heat With Electricity](home-heating-fuel-70422.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70422>
+- [Home Heating Fuel in ZIP Code 70435 (Covington, LA)](home-heating-fuel-70435.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70435>
+- [Home Heating Fuel in ZIP Code 70445 (Lacombe, LA): 71.3% Heat With Electricity](home-heating-fuel-70445.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70445>
+- [Home Heating Fuel in ZIP Code 70449 (Maurepas, LA)](home-heating-fuel-70449.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70449>
+- [Home Heating Fuel in ZIP Code 70452 (Pearl River, LA)](home-heating-fuel-70452.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70452>
+- [Home Heating Fuel in ZIP Code 70461 (Slidell, LA): 65.7% Heat With Electricity](home-heating-fuel-70461.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70461>
+- [Home Heating Fuel in ZIP Code 70517 (Breaux Bridge, LA)](home-heating-fuel-70517.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70517>
+- [Home Heating Fuel in ZIP Code 70520 (Carencro, LA)](home-heating-fuel-70520.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70520>
+- [Home Heating Fuel in ZIP Code 70533 (Erath, LA): 76.1% Heat With Electricity](home-heating-fuel-70533.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70533>
+- [Home Heating Fuel in ZIP Code 70535 (Eunice, LA): 74.5% Heat With Electricity](home-heating-fuel-70535.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70535>
+- [Home Heating Fuel in ZIP Code 70542 (Gueydan, LA): 67.7% Heat With Electricity](home-heating-fuel-70542.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70542>
+- [Home Heating Fuel in ZIP Code 70543 (Iota, LA): 75.4% Heat With Electricity](home-heating-fuel-70543.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70543>
+- [Home Heating Fuel in ZIP Code 70546 (Jennings, LA)](home-heating-fuel-70546.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70546>
+- [Home Heating Fuel in ZIP Code 70549 (Lake Arthur, LA)](home-heating-fuel-70549.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70549>
+- [Home Heating Fuel in ZIP Code 70559 (Morse, LA): 81.9% Heat With Electricity](home-heating-fuel-70559.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70559>
+- [Home Heating Fuel in ZIP Code 70560 (New Iberia, LA)](home-heating-fuel-70560.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70560>
+- [Home Heating Fuel in ZIP Code 70570 (Opelousas, LA)](home-heating-fuel-70570.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70570>
+- [Home Heating Fuel in ZIP Code 70586 (Ville Platte, LA)](home-heating-fuel-70586.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70586>
+- [Home Heating Fuel in ZIP Code 70592 (Youngsville, LA)](home-heating-fuel-70592.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70592>
+- [Home Heating Fuel in ZIP Code 70607 (Lake Charles, LA)](home-heating-fuel-70607.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70607>
+- [Home Heating Fuel in ZIP Code 70633 (Dequincy, LA)](home-heating-fuel-70633.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70633>
+- [Home Heating Fuel in ZIP Code 70660 (Singer, LA): 97.7% Heat With Electricity](home-heating-fuel-70660.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70660>
+- [Home Heating Fuel in ZIP Code 70665 (Sulphur, LA): 75.4% Heat With Electricity](home-heating-fuel-70665.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70665>
+- [Home Heating Fuel in ZIP Code 70719 (Brusly, LA): 66.1% Heat With Electricity](home-heating-fuel-70719.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70719>
+- [Home Heating Fuel in ZIP Code 70726 (Denham Springs, LA)](home-heating-fuel-70726.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70726>
+- [Home Heating Fuel in ZIP Code 70730 (Ethel, LA): 77.9% Heat With Electricity](home-heating-fuel-70730.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70730>
+- [Home Heating Fuel in ZIP Code 70737 (Gonzales, LA)](home-heating-fuel-70737.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70737>
+- [Home Heating Fuel in ZIP Code 70739 (Greenwell Springs, LA)](home-heating-fuel-70739.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70739>
+- [Home Heating Fuel in ZIP Code 70744 (Holden, LA): 85.3% Heat With Electricity](home-heating-fuel-70744.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70744>
+- [Home Heating Fuel in ZIP Code 70748 (Jackson, LA): 55.9% Heat With Electricity](home-heating-fuel-70748.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70748>
+- [Home Heating Fuel in ZIP Code 70763 (Paulina, LA): 63.0% Heat With Electricity](home-heating-fuel-70763.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70763>
+- [Home Heating Fuel in ZIP Code 70764 (Plaquemine, LA)](home-heating-fuel-70764.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70764>
+- [Home Heating Fuel in ZIP Code 70777 (Slaughter, LA)](home-heating-fuel-70777.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70777>
+- [Home Heating Fuel in ZIP Code 70785 (Walker, LA): 72.3% Heat With Electricity](home-heating-fuel-70785.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70785>
+- [Home Heating Fuel in ZIP Code 70806 (Baton Rouge, LA)](home-heating-fuel-70806.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70806>
+- [Home Heating Fuel in ZIP Code 70807 (Baton Rouge, LA)](home-heating-fuel-70807.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70807>
+- [Home Heating Fuel in ZIP Code 70810 (Baton Rouge, LA)](home-heating-fuel-70810.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70810>
+- [Home Heating Fuel in ZIP Code 70818 (Baton Rouge, LA)](home-heating-fuel-70818.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/70818>
+- [Home Heating Fuel in ZIP Code 71007 (Bethany, LA): 98.4% Heat With Electricity](home-heating-fuel-71007.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71007>
+- [Home Heating Fuel in ZIP Code 71016 (Castor, LA): 68.0% Heat With Electricity](home-heating-fuel-71016.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71016>
+- [Home Heating Fuel in ZIP Code 71032 (Grand Cane, LA)](home-heating-fuel-71032.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71032>
+- [Home Heating Fuel in ZIP Code 71040 (Homer, LA): 52.9% Heat With Electricity](home-heating-fuel-71040.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71040>
+- [Home Heating Fuel in ZIP Code 71047 (Keithville, LA)](home-heating-fuel-71047.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71047>
+- [Home Heating Fuel in ZIP Code 71055 (Minden, LA): 47.6% Heat With Electricity](home-heating-fuel-71055.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71055>
+- [Home Heating Fuel in ZIP Code 71060 (Mooringsport, LA)](home-heating-fuel-71060.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71060>
+- [Home Heating Fuel in ZIP Code 71068 (Ringgold, LA)](home-heating-fuel-71068.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71068>
+- [Home Heating Fuel in ZIP Code 71070 (Saline, LA): 74.1% Heat With Electricity](home-heating-fuel-71070.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71070>
+- [Home Heating Fuel in ZIP Code 71071 (Sarepta, LA): 43.9% Heat With Electricity](home-heating-fuel-71071.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71071>
+- [Home Heating Fuel in ZIP Code 71104 (Shreveport, LA)](home-heating-fuel-71104.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71104>
+- [Home Heating Fuel in ZIP Code 71105 (Shreveport, LA)](home-heating-fuel-71105.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71105>
+- [Home Heating Fuel in ZIP Code 71106 (Shreveport, LA)](home-heating-fuel-71106.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71106>
+- [Home Heating Fuel in ZIP Code 71220 (Bastrop, LA): 60.2% Heat With Electricity](home-heating-fuel-71220.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71220>
+- [Home Heating Fuel in ZIP Code 71227 (Choudrant, LA)](home-heating-fuel-71227.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71227>
+- [Home Heating Fuel in ZIP Code 71232 (Delhi, LA): 53.4% Heat With Electricity](home-heating-fuel-71232.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71232>
+- [Home Heating Fuel in ZIP Code 71235 (Dubach, LA): 47.0% Heat With Electricity](home-heating-fuel-71235.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71235>
+- [Home Heating Fuel in ZIP Code 71238 (Eros, LA): 73.8% Heat With Electricity](home-heating-fuel-71238.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71238>
+- [Home Heating Fuel in ZIP Code 71245 (Grambling, LA)](home-heating-fuel-71245.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71245>
+- [Home Heating Fuel in ZIP Code 71251 (Jonesboro, LA)](home-heating-fuel-71251.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71251>
+- [Home Heating Fuel in ZIP Code 71259 (Mangham, LA): 57.0% Heat With Electricity](home-heating-fuel-71259.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71259>
+- [Home Heating Fuel in ZIP Code 71275 (Simsboro, LA)](home-heating-fuel-71275.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71275>
+- [Home Heating Fuel in ZIP Code 71282 (Tallulah, LA)](home-heating-fuel-71282.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71282>
+- [Home Heating Fuel in ZIP Code 71301 (Alexandria, LA)](home-heating-fuel-71301.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71301>
+- [Home Heating Fuel in ZIP Code 71342 (Jena, LA): 68.3% Heat With Electricity](home-heating-fuel-71342.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71342>
+- [Home Heating Fuel in ZIP Code 71351 (Marksville, LA)](home-heating-fuel-71351.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71351>
+- [Home Heating Fuel in ZIP Code 71355 (Moreauville, LA)](home-heating-fuel-71355.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71355>
+- [Home Heating Fuel in ZIP Code 71357 (Newellton, LA)](home-heating-fuel-71357.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71357>
+- [Home Heating Fuel in ZIP Code 71360 (Pineville, LA)](home-heating-fuel-71360.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71360>
+- [Home Heating Fuel in ZIP Code 71369 (Simmesport, LA)](home-heating-fuel-71369.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71369>
+- [Home Heating Fuel in ZIP Code 71403 (Anacoco, LA): 75.3% Heat With Electricity](home-heating-fuel-71403.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71403>
+- [Home Heating Fuel in ZIP Code 71417 (Colfax, LA): 75.4% Heat With Electricity](home-heating-fuel-71417.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71417>
+- [Home Heating Fuel in ZIP Code 71419 (Converse, LA)](home-heating-fuel-71419.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71419>
+- [Home Heating Fuel in ZIP Code 71422 (Dodson, LA): 70.7% Heat With Electricity](home-heating-fuel-71422.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71422>
+- [Home Heating Fuel in ZIP Code 71430 (Forest Hill, LA)](home-heating-fuel-71430.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71430>
+- [Home Heating Fuel in ZIP Code 71433 (Glenmora, LA)](home-heating-fuel-71433.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71433>
+- [Home Heating Fuel in ZIP Code 71439 (Hornbeck, LA)](home-heating-fuel-71439.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71439>
+- [Home Heating Fuel in ZIP Code 71446 (Leesville, LA)](home-heating-fuel-71446.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71446>
+- [Home Heating Fuel in ZIP Code 71454 (Montgomery, LA)](home-heating-fuel-71454.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71454>
+- [Home Heating Fuel in ZIP Code 71459 (Fort Polk, LA)](home-heating-fuel-71459.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71459>
+- [Home Heating Fuel in ZIP Code 71462 (Noble, LA): 81.8% Heat With Electricity](home-heating-fuel-71462.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71462>
+- [Home Heating Fuel in ZIP Code 71465 (Olla, LA): 80.3% Heat With Electricity](home-heating-fuel-71465.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71465>
+- [Home Heating Fuel in ZIP Code 71467 (Pollock, LA): 76.9% Heat With Electricity](home-heating-fuel-71467.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71467>
+- [Home Heating Fuel in ZIP Code 71485 (Woodworth, LA)](home-heating-fuel-71485.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71485>
+- [Home Heating Fuel in ZIP Code 71603 (Pine Bluff, AR)](home-heating-fuel-71603.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71603>
+- [Home Heating Fuel in ZIP Code 71635 (Crossett, AR)](home-heating-fuel-71635.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71635>
+- [Home Heating Fuel in ZIP Code 71638 (Dermott, AR): 41.5% Heat With Electricity](home-heating-fuel-71638.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71638>
+- [Home Heating Fuel in ZIP Code 71640 (Eudora, AR): 45.4% Heat With Electricity](home-heating-fuel-71640.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71640>
+- [Home Heating Fuel in ZIP Code 71654 (Mc Gehee, AR)](home-heating-fuel-71654.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71654>
+- [Home Heating Fuel in ZIP Code 71744 (Hampton, AR): 49.1% Heat With Electricity](home-heating-fuel-71744.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71744>
+- [Home Heating Fuel in ZIP Code 71753 (Magnolia, AR)](home-heating-fuel-71753.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71753>
+- [Home Heating Fuel in ZIP Code 71822 (Ashdown, AR): 61.0% Heat With Electricity](home-heating-fuel-71822.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71822>
+- [Home Heating Fuel in ZIP Code 71834 (Doddridge, AR)](home-heating-fuel-71834.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71834>
+- [Home Heating Fuel in ZIP Code 71836 (Foreman, AR): 64.0% Heat With Electricity](home-heating-fuel-71836.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71836>
+- [Home Heating Fuel in ZIP Code 71838 (Fulton, AR): 49.4% Heat With Electricity](home-heating-fuel-71838.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71838>
+- [Home Heating Fuel in ZIP Code 71858 (Rosston, AR): 44.5% Heat With Electricity](home-heating-fuel-71858.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71858>
+- [Home Heating Fuel in ZIP Code 71901 (Hot Springs National Park, AR)](home-heating-fuel-71901.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71901>
+- [Home Heating Fuel in ZIP Code 71921 (Amity, AR): 48.7% Heat With Electricity](home-heating-fuel-71921.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71921>
+- [Home Heating Fuel in ZIP Code 71957 (Mount Ida, AR)](home-heating-fuel-71957.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71957>
+- [Home Heating Fuel in ZIP Code 71968 (Royal, AR): 88.6% Heat With Electricity](home-heating-fuel-71968.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/71968>
+- [Home Heating Fuel in ZIP Code 72006 (Augusta, AR): 37.0% Heat With Electricity](home-heating-fuel-72006.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72006>
+- [Home Heating Fuel in ZIP Code 72010 (Bald Knob, AR)](home-heating-fuel-72010.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72010>
+- [Home Heating Fuel in ZIP Code 72011 (Bauxite, AR): 70.9% Heat With Electricity](home-heating-fuel-72011.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72011>
+- [Home Heating Fuel in ZIP Code 72013 (Bee Branch, AR)](home-heating-fuel-72013.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72013>
+- [Home Heating Fuel in ZIP Code 72021 (Brinkley, AR)](home-heating-fuel-72021.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72021>
+- [Home Heating Fuel in ZIP Code 72034 (Conway, AR): 58.2% Heat With Electricity](home-heating-fuel-72034.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72034>
+- [Home Heating Fuel in ZIP Code 72057 (Grapevine, AR)](home-heating-fuel-72057.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72057>
+- [Home Heating Fuel in ZIP Code 72058 (Greenbrier, AR)](home-heating-fuel-72058.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72058>
+- [Home Heating Fuel in ZIP Code 72067 (Higden, AR): 71.2% Heat With Electricity](home-heating-fuel-72067.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72067>
+- [Home Heating Fuel in ZIP Code 72070 (Houston, AR): 79.8% Heat With Electricity](home-heating-fuel-72070.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72070>
+- [Home Heating Fuel in ZIP Code 72101 (Mc Crory, AR)](home-heating-fuel-72101.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72101>
+- [Home Heating Fuel in ZIP Code 72104 (Malvern, AR): 53.9% Heat With Electricity](home-heating-fuel-72104.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72104>
+- [Home Heating Fuel in ZIP Code 72106 (Mayflower, AR)](home-heating-fuel-72106.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72106>
+- [Home Heating Fuel in ZIP Code 72114 (North Little Rock, AR)](home-heating-fuel-72114.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72114>
+- [Home Heating Fuel in ZIP Code 72126 (Perryville, AR)](home-heating-fuel-72126.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72126>
+- [Home Heating Fuel in ZIP Code 72127 (Plumerville, AR)](home-heating-fuel-72127.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72127>
+- [Home Heating Fuel in ZIP Code 72132 (Redfield, AR)](home-heating-fuel-72132.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72132>
+- [Home Heating Fuel in ZIP Code 72157 (Springfield, AR)](home-heating-fuel-72157.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72157>
+- [Home Heating Fuel in ZIP Code 72202 (Little Rock, AR)](home-heating-fuel-72202.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72202>
+- [Home Heating Fuel in ZIP Code 72207 (Little Rock, AR)](home-heating-fuel-72207.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72207>
+- [Home Heating Fuel in ZIP Code 72209 (Little Rock, AR)](home-heating-fuel-72209.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72209>
+- [Home Heating Fuel in ZIP Code 72227 (Little Rock, AR)](home-heating-fuel-72227.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72227>
+- [Home Heating Fuel in ZIP Code 72315 (Blytheville, AR)](home-heating-fuel-72315.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72315>
+- [Home Heating Fuel in ZIP Code 72324 (Cherry Valley, AR)](home-heating-fuel-72324.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72324>
+- [Home Heating Fuel in ZIP Code 72326 (Colt, AR): 64.0% Heat With Electricity](home-heating-fuel-72326.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72326>
+- [Home Heating Fuel in ZIP Code 72335 (Forrest City, AR)](home-heating-fuel-72335.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72335>
+- [Home Heating Fuel in ZIP Code 72342 (Helena, AR): 44.8% Heat With Electricity](home-heating-fuel-72342.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72342>
+- [Home Heating Fuel in ZIP Code 72354 (Lepanto, AR): 46.0% Heat With Electricity](home-heating-fuel-72354.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72354>
+- [Home Heating Fuel in ZIP Code 72364 (Marion, AR): 50.8% Heat With Electricity](home-heating-fuel-72364.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72364>
+- [Home Heating Fuel in ZIP Code 72365 (Marked Tree, AR)](home-heating-fuel-72365.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72365>
+- [Home Heating Fuel in ZIP Code 72366 (Marvell, AR): 32.9% Heat With Electricity](home-heating-fuel-72366.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72366>
+- [Home Heating Fuel in ZIP Code 72370 (Osceola, AR): 49.8% Heat With Electricity](home-heating-fuel-72370.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72370>
+- [Home Heating Fuel in ZIP Code 72372 (Palestine, AR)](home-heating-fuel-72372.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72372>
+- [Home Heating Fuel in ZIP Code 72376 (Proctor, AR): 48.8% Heat With Electricity](home-heating-fuel-72376.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72376>
+- [Home Heating Fuel in ZIP Code 72396 (Wynne, AR): 60.7% Heat With Electricity](home-heating-fuel-72396.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72396>
+- [Home Heating Fuel in ZIP Code 72401 (Jonesboro, AR)](home-heating-fuel-72401.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72401>
+- [Home Heating Fuel in ZIP Code 72416 (Bono, AR): 53.4% Heat With Electricity](home-heating-fuel-72416.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72416>
+- [Home Heating Fuel in ZIP Code 72432 (Harrisburg, AR)](home-heating-fuel-72432.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72432>
+- [Home Heating Fuel in ZIP Code 72433 (Hoxie, AR): 39.2% Heat With Electricity](home-heating-fuel-72433.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72433>
+- [Home Heating Fuel in ZIP Code 72434 (Imboden, AR): 24.7% Heat With Electricity](home-heating-fuel-72434.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72434>
+- [Home Heating Fuel in ZIP Code 72437 (Lake City, AR)](home-heating-fuel-72437.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72437>
+- [Home Heating Fuel in ZIP Code 72438 (Leachville, AR)](home-heating-fuel-72438.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72438>
+- [Home Heating Fuel in ZIP Code 72443 (Marmaduke, AR)](home-heating-fuel-72443.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72443>
+- [Home Heating Fuel in ZIP Code 72444 (Maynard, AR): 26.9% Heat With Electricity](home-heating-fuel-72444.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72444>
+- [Home Heating Fuel in ZIP Code 72447 (Monette, AR): 48.1% Heat With Electricity](home-heating-fuel-72447.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72447>
+- [Home Heating Fuel in ZIP Code 72450 (Paragould, AR)](home-heating-fuel-72450.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72450>
+- [Home Heating Fuel in ZIP Code 72454 (Piggott, AR): 25.7% Heat With Electricity](home-heating-fuel-72454.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72454>
+- [Home Heating Fuel in ZIP Code 72519 (Calico Rock, AR)](home-heating-fuel-72519.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72519>
+- [Home Heating Fuel in ZIP Code 72529 (Cherokee Village, AR)](home-heating-fuel-72529.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72529>
+- [Home Heating Fuel in ZIP Code 72532 (Evening Shade, AR)](home-heating-fuel-72532.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72532>
+- [Home Heating Fuel in ZIP Code 72554 (Mammoth Spring, AR)](home-heating-fuel-72554.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72554>
+- [Home Heating Fuel in ZIP Code 72556 (Melbourne, AR)](home-heating-fuel-72556.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72556>
+- [Home Heating Fuel in ZIP Code 72562 (Newark, AR): 47.3% Heat With Electricity](home-heating-fuel-72562.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72562>
+- [Home Heating Fuel in ZIP Code 72633 (Everton, AR): 62.5% Heat With Electricity](home-heating-fuel-72633.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72633>
+- [Home Heating Fuel in ZIP Code 72642 (Lakeview, AR)](home-heating-fuel-72642.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72642>
+- [Home Heating Fuel in ZIP Code 72650 (Marshall, AR)](home-heating-fuel-72650.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72650>
+- [Home Heating Fuel in ZIP Code 72685 (Western Grove, AR)](home-heating-fuel-72685.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72685>
+- [Home Heating Fuel in ZIP Code 72687 (Yellville, AR)](home-heating-fuel-72687.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72687>
+- [Home Heating Fuel in ZIP Code 72703 (Fayetteville, AR)](home-heating-fuel-72703.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72703>
+- [Home Heating Fuel in ZIP Code 72714 (Bella Vista, AR)](home-heating-fuel-72714.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72714>
+- [Home Heating Fuel in ZIP Code 72718 (Cave Springs, AR)](home-heating-fuel-72718.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72718>
+- [Home Heating Fuel in ZIP Code 72740 (Huntsville, AR)](home-heating-fuel-72740.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72740>
+- [Home Heating Fuel in ZIP Code 72756 (Rogers, AR): 36.5% Heat With Electricity](home-heating-fuel-72756.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72756>
+- [Home Heating Fuel in ZIP Code 72761 (Siloam Springs, AR)](home-heating-fuel-72761.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72761>
+- [Home Heating Fuel in ZIP Code 72762 (Springdale, AR)](home-heating-fuel-72762.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72762>
+- [Home Heating Fuel in ZIP Code 72773 (Wesley, AR): 24.0% Heat With Electricity](home-heating-fuel-72773.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72773>
+- [Home Heating Fuel in ZIP Code 72802 (Russellville, AR)](home-heating-fuel-72802.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72802>
+- [Home Heating Fuel in ZIP Code 72863 (Scranton, AR)](home-heating-fuel-72863.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72863>
+- [Home Heating Fuel in ZIP Code 72901 (Fort Smith, AR)](home-heating-fuel-72901.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72901>
+- [Home Heating Fuel in ZIP Code 72927 (Booneville, AR)](home-heating-fuel-72927.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72927>
+- [Home Heating Fuel in ZIP Code 72932 (Cedarville, AR)](home-heating-fuel-72932.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72932>
+- [Home Heating Fuel in ZIP Code 72940 (Huntington, AR)](home-heating-fuel-72940.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72940>
+- [Home Heating Fuel in ZIP Code 72946 (Mountainburg, AR)](home-heating-fuel-72946.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72946>
+- [Home Heating Fuel in ZIP Code 72947 (Mulberry, AR)](home-heating-fuel-72947.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72947>
+- [Home Heating Fuel in ZIP Code 72949 (Ozark, AR): 67.7% Heat With Electricity](home-heating-fuel-72949.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72949>
+- [Home Heating Fuel in ZIP Code 72952 (Rudy, AR): 58.8% Heat With Electricity](home-heating-fuel-72952.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72952>
+- [Home Heating Fuel in ZIP Code 72959 (Winslow, AR): 38.0% Heat With Electricity](home-heating-fuel-72959.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/72959>
+- [Home Heating Fuel in ZIP Code 73003 (Edmond, OK): 29.1% Heat With Electricity](home-heating-fuel-73003.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73003>
+- [Home Heating Fuel in ZIP Code 73006 (Apache, OK): 47.3% Heat With Electricity](home-heating-fuel-73006.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73006>
+- [Home Heating Fuel in ZIP Code 73010 (Blanchard, OK)](home-heating-fuel-73010.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73010>
+- [Home Heating Fuel in ZIP Code 73028 (Crescent, OK)](home-heating-fuel-73028.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73028>
+- [Home Heating Fuel in ZIP Code 73040 (Geary, OK): 37.9% Heat With Electricity](home-heating-fuel-73040.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73040>
+- [Home Heating Fuel in ZIP Code 73044 (Guthrie, OK): 42.5% Heat With Electricity](home-heating-fuel-73044.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73044>
+- [Home Heating Fuel in ZIP Code 73047 (Hinton, OK): 50.7% Heat With Electricity](home-heating-fuel-73047.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73047>
+- [Home Heating Fuel in ZIP Code 73048 (Hydro, OK): 55.9% Heat With Electricity](home-heating-fuel-73048.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73048>
+- [Home Heating Fuel in ZIP Code 73049 (Jones, OK): 50.0% Heat With Electricity](home-heating-fuel-73049.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73049>
+- [Home Heating Fuel in ZIP Code 73051 (Lexington, OK)](home-heating-fuel-73051.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73051>
+- [Home Heating Fuel in ZIP Code 73061 (Morrison, OK)](home-heating-fuel-73061.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73061>
+- [Home Heating Fuel in ZIP Code 73069 (Norman, OK): 37.9% Heat With Electricity](home-heating-fuel-73069.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73069>
+- [Home Heating Fuel in ZIP Code 73071 (Norman, OK): 48.2% Heat With Electricity](home-heating-fuel-73071.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73071>
+- [Home Heating Fuel in ZIP Code 73072 (Norman, OK): 40.7% Heat With Electricity](home-heating-fuel-73072.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73072>
+- [Home Heating Fuel in ZIP Code 73075 (Pauls Valley, OK)](home-heating-fuel-73075.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73075>
+- [Home Heating Fuel in ZIP Code 73077 (Perry, OK): 36.7% Heat With Electricity](home-heating-fuel-73077.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73077>
+- [Home Heating Fuel in ZIP Code 73078 (Piedmont, OK)](home-heating-fuel-73078.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73078>
+- [Home Heating Fuel in ZIP Code 73080 (Purcell, OK): 45.3% Heat With Electricity](home-heating-fuel-73080.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73080>
+- [Home Heating Fuel in ZIP Code 73084 (Spencer, OK): 36.2% Heat With Electricity](home-heating-fuel-73084.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73084>
+- [Home Heating Fuel in ZIP Code 73086 (Sulphur, OK): 57.0% Heat With Electricity](home-heating-fuel-73086.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73086>
+- [Home Heating Fuel in ZIP Code 73098 (Wynnewood, OK)](home-heating-fuel-73098.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73098>
+- [Home Heating Fuel in ZIP Code 73102 (Oklahoma City, OK)](home-heating-fuel-73102.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73102>
+- [Home Heating Fuel in ZIP Code 73103 (Oklahoma City, OK)](home-heating-fuel-73103.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73103>
+- [Home Heating Fuel in ZIP Code 73109 (Oklahoma City, OK)](home-heating-fuel-73109.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73109>
+- [Home Heating Fuel in ZIP Code 73116 (Oklahoma City, OK)](home-heating-fuel-73116.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73116>
+- [Home Heating Fuel in ZIP Code 73121 (Oklahoma City, OK)](home-heating-fuel-73121.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73121>
+- [Home Heating Fuel in ZIP Code 73127 (Oklahoma City, OK)](home-heating-fuel-73127.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73127>
+- [Home Heating Fuel in ZIP Code 73128 (Oklahoma City, OK)](home-heating-fuel-73128.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73128>
+- [Home Heating Fuel in ZIP Code 73131 (Oklahoma City, OK)](home-heating-fuel-73131.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73131>
+- [Home Heating Fuel in ZIP Code 73139 (Oklahoma City, OK)](home-heating-fuel-73139.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73139>
+- [Home Heating Fuel in ZIP Code 73149 (Oklahoma City, OK)](home-heating-fuel-73149.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73149>
+- [Home Heating Fuel in ZIP Code 73169 (Oklahoma City, OK)](home-heating-fuel-73169.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73169>
+- [Home Heating Fuel in ZIP Code 73430 (Burneyville, OK)](home-heating-fuel-73430.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73430>
+- [Home Heating Fuel in ZIP Code 73439 (Kingston, OK)](home-heating-fuel-73439.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73439>
+- [Home Heating Fuel in ZIP Code 73443 (Lone Grove, OK)](home-heating-fuel-73443.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73443>
+- [Home Heating Fuel in ZIP Code 73449 (Mead, OK): 81.1% Heat With Electricity](home-heating-fuel-73449.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73449>
+- [Home Heating Fuel in ZIP Code 73460 (Tishomingo, OK)](home-heating-fuel-73460.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73460>
+- [Home Heating Fuel in ZIP Code 73463 (Wilson, OK): 64.0% Heat With Electricity](home-heating-fuel-73463.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73463>
+- [Home Heating Fuel in ZIP Code 73501 (Lawton, OK): 62.1% Heat With Electricity](home-heating-fuel-73501.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73501>
+- [Home Heating Fuel in ZIP Code 73526 (Blair, OK): 42.8% Heat With Electricity](home-heating-fuel-73526.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73526>
+- [Home Heating Fuel in ZIP Code 73529 (Comanche, OK)](home-heating-fuel-73529.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73529>
+- [Home Heating Fuel in ZIP Code 73550 (Hollis, OK): 31.8% Heat With Electricity](home-heating-fuel-73550.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73550>
+- [Home Heating Fuel in ZIP Code 73552 (Indiahoma, OK)](home-heating-fuel-73552.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73552>
+- [Home Heating Fuel in ZIP Code 73573 (Waurika, OK): 52.7% Heat With Electricity](home-heating-fuel-73573.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73573>
+- [Home Heating Fuel in ZIP Code 73601 (Clinton, OK): 32.5% Heat With Electricity](home-heating-fuel-73601.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73601>
+- [Home Heating Fuel in ZIP Code 73632 (Cordell, OK): 27.2% Heat With Electricity](home-heating-fuel-73632.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73632>
+- [Home Heating Fuel in ZIP Code 73644 (Elk City, OK)](home-heating-fuel-73644.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73644>
+- [Home Heating Fuel in ZIP Code 73717 (Alva, OK): 30.8% Heat With Electricity](home-heating-fuel-73717.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73717>
+- [Home Heating Fuel in ZIP Code 73763 (Okeene, OK): 30.8% Heat With Electricity](home-heating-fuel-73763.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73763>
+- [Home Heating Fuel in ZIP Code 73834 (Buffalo, OK): 34.2% Heat With Electricity](home-heating-fuel-73834.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73834>
+- [Home Heating Fuel in ZIP Code 73860 (Waynoka, OK): 28.0% Heat With Electricity](home-heating-fuel-73860.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73860>
+- [Home Heating Fuel in ZIP Code 73945 (Hooker, OK): 31.1% Heat With Electricity](home-heating-fuel-73945.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73945>
+- [Home Heating Fuel in ZIP Code 73949 (Texhoma, OK): 9.9% Heat With Electricity](home-heating-fuel-73949.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/73949>
+- [Home Heating Fuel in ZIP Code 74012 (Broken Arrow, OK)](home-heating-fuel-74012.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74012>
+- [Home Heating Fuel in ZIP Code 74014 (Broken Arrow, OK)](home-heating-fuel-74014.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74014>
+- [Home Heating Fuel in ZIP Code 74015 (Catoosa, OK): 37.2% Heat With Electricity](home-heating-fuel-74015.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74015>
+- [Home Heating Fuel in ZIP Code 74016 (Chelsea, OK): 36.1% Heat With Electricity](home-heating-fuel-74016.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74016>
+- [Home Heating Fuel in ZIP Code 74020 (Cleveland, OK)](home-heating-fuel-74020.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74020>
+- [Home Heating Fuel in ZIP Code 74021 (Collinsville, OK)](home-heating-fuel-74021.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74021>
+- [Home Heating Fuel in ZIP Code 74023 (Cushing, OK): 33.8% Heat With Electricity](home-heating-fuel-74023.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74023>
+- [Home Heating Fuel in ZIP Code 74029 (Dewey, OK): 44.6% Heat With Electricity](home-heating-fuel-74029.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74029>
+- [Home Heating Fuel in ZIP Code 74036 (Inola, OK): 39.8% Heat With Electricity](home-heating-fuel-74036.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74036>
+- [Home Heating Fuel in ZIP Code 74044 (Mannford, OK)](home-heating-fuel-74044.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74044>
+- [Home Heating Fuel in ZIP Code 74047 (Mounds, OK): 49.6% Heat With Electricity](home-heating-fuel-74047.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74047>
+- [Home Heating Fuel in ZIP Code 74056 (Pawhuska, OK)](home-heating-fuel-74056.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74056>
+- [Home Heating Fuel in ZIP Code 74058 (Pawnee, OK): 26.3% Heat With Electricity](home-heating-fuel-74058.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74058>
+- [Home Heating Fuel in ZIP Code 74059 (Perkins, OK): 59.9% Heat With Electricity](home-heating-fuel-74059.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74059>
+- [Home Heating Fuel in ZIP Code 74073 (Sperry, OK): 39.2% Heat With Electricity](home-heating-fuel-74073.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74073>
+- [Home Heating Fuel in ZIP Code 74079 (Stroud, OK): 39.9% Heat With Electricity](home-heating-fuel-74079.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74079>
+- [Home Heating Fuel in ZIP Code 74110 (Tulsa, OK): 32.4% Heat With Electricity](home-heating-fuel-74110.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74110>
+- [Home Heating Fuel in ZIP Code 74115 (Tulsa, OK): 28.8% Heat With Electricity](home-heating-fuel-74115.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74115>
+- [Home Heating Fuel in ZIP Code 74126 (Tulsa, OK): 22.7% Heat With Electricity](home-heating-fuel-74126.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74126>
+- [Home Heating Fuel in ZIP Code 74129 (Tulsa, OK): 42.0% Heat With Electricity](home-heating-fuel-74129.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74129>
+- [Home Heating Fuel in ZIP Code 74131 (Tulsa, OK): 34.6% Heat With Electricity](home-heating-fuel-74131.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74131>
+- [Home Heating Fuel in ZIP Code 74132 (Tulsa, OK): 43.7% Heat With Electricity](home-heating-fuel-74132.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74132>
+- [Home Heating Fuel in ZIP Code 74134 (Tulsa, OK): 41.2% Heat With Electricity](home-heating-fuel-74134.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74134>
+- [Home Heating Fuel in ZIP Code 74330 (Adair, OK): 56.6% Heat With Electricity](home-heating-fuel-74330.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74330>
+- [Home Heating Fuel in ZIP Code 74332 (Big Cabin, OK)](home-heating-fuel-74332.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74332>
+- [Home Heating Fuel in ZIP Code 74337 (Chouteau, OK)](home-heating-fuel-74337.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74337>
+- [Home Heating Fuel in ZIP Code 74338 (Colcord, OK): 47.8% Heat With Electricity](home-heating-fuel-74338.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74338>
+- [Home Heating Fuel in ZIP Code 74343 (Fairland, OK)](home-heating-fuel-74343.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74343>
+- [Home Heating Fuel in ZIP Code 74344 (Grove, OK): 56.8% Heat With Electricity](home-heating-fuel-74344.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74344>
+- [Home Heating Fuel in ZIP Code 74347 (Kansas, OK): 48.5% Heat With Electricity](home-heating-fuel-74347.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74347>
+- [Home Heating Fuel in ZIP Code 74363 (Quapaw, OK): 47.2% Heat With Electricity](home-heating-fuel-74363.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74363>
+- [Home Heating Fuel in ZIP Code 74364 (Rose, OK): 39.5% Heat With Electricity](home-heating-fuel-74364.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74364>
+- [Home Heating Fuel in ZIP Code 74370 (Wyandotte, OK)](home-heating-fuel-74370.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74370>
+- [Home Heating Fuel in ZIP Code 74403 (Muskogee, OK)](home-heating-fuel-74403.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74403>
+- [Home Heating Fuel in ZIP Code 74421 (Beggs, OK): 50.9% Heat With Electricity](home-heating-fuel-74421.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74421>
+- [Home Heating Fuel in ZIP Code 74426 (Checotah, OK)](home-heating-fuel-74426.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74426>
+- [Home Heating Fuel in ZIP Code 74429 (Coweta, OK): 39.5% Heat With Electricity](home-heating-fuel-74429.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74429>
+- [Home Heating Fuel in ZIP Code 74432 (Eufaula, OK): 55.2% Heat With Electricity](home-heating-fuel-74432.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74432>
+- [Home Heating Fuel in ZIP Code 74436 (Haskell, OK): 50.2% Heat With Electricity](home-heating-fuel-74436.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74436>
+- [Home Heating Fuel in ZIP Code 74447 (Okmulgee, OK)](home-heating-fuel-74447.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74447>
+- [Home Heating Fuel in ZIP Code 74525 (Atoka, OK): 61.6% Heat With Electricity](home-heating-fuel-74525.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74525>
+- [Home Heating Fuel in ZIP Code 74561 (Quinton, OK): 45.7% Heat With Electricity](home-heating-fuel-74561.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74561>
+- [Home Heating Fuel in ZIP Code 74631 (Blackwell, OK)](home-heating-fuel-74631.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74631>
+- [Home Heating Fuel in ZIP Code 74653 (Tonkawa, OK): 20.7% Heat With Electricity](home-heating-fuel-74653.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74653>
+- [Home Heating Fuel in ZIP Code 74727 (Boswell, OK): 67.6% Heat With Electricity](home-heating-fuel-74727.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74727>
+- [Home Heating Fuel in ZIP Code 74729 (Caddo, OK): 68.5% Heat With Electricity](home-heating-fuel-74729.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74729>
+- [Home Heating Fuel in ZIP Code 74731 (Cartwright, OK)](home-heating-fuel-74731.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74731>
+- [Home Heating Fuel in ZIP Code 74745 (Idabel, OK): 73.0% Heat With Electricity](home-heating-fuel-74745.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74745>
+- [Home Heating Fuel in ZIP Code 74825 (Allen, OK): 36.4% Heat With Electricity](home-heating-fuel-74825.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74825>
+- [Home Heating Fuel in ZIP Code 74840 (Earlsboro, OK)](home-heating-fuel-74840.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74840>
+- [Home Heating Fuel in ZIP Code 74854 (Maud, OK): 55.4% Heat With Electricity](home-heating-fuel-74854.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74854>
+- [Home Heating Fuel in ZIP Code 74865 (Roff, OK): 58.3% Heat With Electricity](home-heating-fuel-74865.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74865>
+- [Home Heating Fuel in ZIP Code 74872 (Stratford, OK)](home-heating-fuel-74872.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74872>
+- [Home Heating Fuel in ZIP Code 74878 (Wanette, OK): 54.8% Heat With Electricity](home-heating-fuel-74878.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74878>
+- [Home Heating Fuel in ZIP Code 74881 (Wellston, OK)](home-heating-fuel-74881.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74881>
+- [Home Heating Fuel in ZIP Code 74883 (Wetumka, OK): 65.9% Heat With Electricity](home-heating-fuel-74883.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74883>
+- [Home Heating Fuel in ZIP Code 74884 (Wewoka, OK): 48.8% Heat With Electricity](home-heating-fuel-74884.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74884>
+- [Home Heating Fuel in ZIP Code 74960 (Stilwell, OK)](home-heating-fuel-74960.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74960>
+- [Home Heating Fuel in ZIP Code 74965 (Westville, OK)](home-heating-fuel-74965.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/74965>
+- [Home Heating Fuel in ZIP Code 75010 (Carrollton, TX)](home-heating-fuel-75010.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75010>
+- [Home Heating Fuel in ZIP Code 75019 (Coppell, TX): 47.8% Heat With Electricity](home-heating-fuel-75019.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75019>
+- [Home Heating Fuel in ZIP Code 75021 (Denison, TX): 53.0% Heat With Electricity](home-heating-fuel-75021.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75021>
+- [Home Heating Fuel in ZIP Code 75022 (Flower Mound, TX)](home-heating-fuel-75022.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75022>
+- [Home Heating Fuel in ZIP Code 75023 (Plano, TX): 51.8% Heat With Electricity](home-heating-fuel-75023.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75023>
+- [Home Heating Fuel in ZIP Code 75032 (Rockwall, TX)](home-heating-fuel-75032.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75032>
+- [Home Heating Fuel in ZIP Code 75033 (Frisco, TX): 41.8% Heat With Electricity](home-heating-fuel-75033.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75033>
+- [Home Heating Fuel in ZIP Code 75034 (Frisco, TX): 63.8% Heat With Electricity](home-heating-fuel-75034.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75034>
+- [Home Heating Fuel in ZIP Code 75036 (Frisco, TX): 36.9% Heat With Electricity](home-heating-fuel-75036.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75036>
+- [Home Heating Fuel in ZIP Code 75044 (Garland, TX): 61.5% Heat With Electricity](home-heating-fuel-75044.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75044>
+- [Home Heating Fuel in ZIP Code 75052 (Grand Prairie, TX)](home-heating-fuel-75052.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75052>
+- [Home Heating Fuel in ZIP Code 75057 (Lewisville, TX)](home-heating-fuel-75057.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75057>
+- [Home Heating Fuel in ZIP Code 75061 (Irving, TX): 65.5% Heat With Electricity](home-heating-fuel-75061.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75061>
+- [Home Heating Fuel in ZIP Code 75062 (Irving, TX): 53.8% Heat With Electricity](home-heating-fuel-75062.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75062>
+- [Home Heating Fuel in ZIP Code 75063 (Irving, TX): 63.6% Heat With Electricity](home-heating-fuel-75063.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75063>
+- [Home Heating Fuel in ZIP Code 75065 (Lake Dallas, TX)](home-heating-fuel-75065.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75065>
+- [Home Heating Fuel in ZIP Code 75080 (Richardson, TX)](home-heating-fuel-75080.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75080>
+- [Home Heating Fuel in ZIP Code 75093 (Plano, TX): 48.6% Heat With Electricity](home-heating-fuel-75093.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75093>
+- [Home Heating Fuel in ZIP Code 75094 (Plano, TX): 23.3% Heat With Electricity](home-heating-fuel-75094.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75094>
+- [Home Heating Fuel in ZIP Code 75098 (Wylie, TX): 50.5% Heat With Electricity](home-heating-fuel-75098.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75098>
+- [Home Heating Fuel in ZIP Code 75103 (Canton, TX): 81.0% Heat With Electricity](home-heating-fuel-75103.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75103>
+- [Home Heating Fuel in ZIP Code 75104 (Cedar Hill, TX)](home-heating-fuel-75104.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75104>
+- [Home Heating Fuel in ZIP Code 75119 (Ennis, TX): 69.5% Heat With Electricity](home-heating-fuel-75119.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75119>
+- [Home Heating Fuel in ZIP Code 75127 (Fruitvale, TX)](home-heating-fuel-75127.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75127>
+- [Home Heating Fuel in ZIP Code 75140 (Grand Saline, TX)](home-heating-fuel-75140.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75140>
+- [Home Heating Fuel in ZIP Code 75141 (Hutchins, TX)](home-heating-fuel-75141.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75141>
+- [Home Heating Fuel in ZIP Code 75142 (Kaufman, TX): 75.9% Heat With Electricity](home-heating-fuel-75142.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75142>
+- [Home Heating Fuel in ZIP Code 75149 (Mesquite, TX)](home-heating-fuel-75149.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75149>
+- [Home Heating Fuel in ZIP Code 75156 (Mabank, TX): 90.7% Heat With Electricity](home-heating-fuel-75156.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75156>
+- [Home Heating Fuel in ZIP Code 75158 (Scurry, TX): 81.7% Heat With Electricity](home-heating-fuel-75158.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75158>
+- [Home Heating Fuel in ZIP Code 75166 (Lavon, TX): 65.1% Heat With Electricity](home-heating-fuel-75166.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75166>
+- [Home Heating Fuel in ZIP Code 75189 (Royse City, TX)](home-heating-fuel-75189.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75189>
+- [Home Heating Fuel in ZIP Code 75204 (Dallas, TX): 81.6% Heat With Electricity](home-heating-fuel-75204.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75204>
+- [Home Heating Fuel in ZIP Code 75205 (Dallas, TX): 54.1% Heat With Electricity](home-heating-fuel-75205.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75205>
+- [Home Heating Fuel in ZIP Code 75208 (Dallas, TX): 50.0% Heat With Electricity](home-heating-fuel-75208.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75208>
+- [Home Heating Fuel in ZIP Code 75209 (Dallas, TX): 55.1% Heat With Electricity](home-heating-fuel-75209.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75209>
+- [Home Heating Fuel in ZIP Code 75212 (Dallas, TX): 68.3% Heat With Electricity](home-heating-fuel-75212.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75212>
+- [Home Heating Fuel in ZIP Code 75215 (Dallas, TX): 66.7% Heat With Electricity](home-heating-fuel-75215.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75215>
+- [Home Heating Fuel in ZIP Code 75216 (Dallas, TX): 57.1% Heat With Electricity](home-heating-fuel-75216.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75216>
+- [Home Heating Fuel in ZIP Code 75217 (Dallas, TX): 52.5% Heat With Electricity](home-heating-fuel-75217.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75217>
+- [Home Heating Fuel in ZIP Code 75224 (Dallas, TX): 48.6% Heat With Electricity](home-heating-fuel-75224.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75224>
+- [Home Heating Fuel in ZIP Code 75227 (Dallas, TX): 53.6% Heat With Electricity](home-heating-fuel-75227.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75227>
+- [Home Heating Fuel in ZIP Code 75233 (Dallas, TX): 53.6% Heat With Electricity](home-heating-fuel-75233.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75233>
+- [Home Heating Fuel in ZIP Code 75240 (Dallas, TX): 74.1% Heat With Electricity](home-heating-fuel-75240.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75240>
+- [Home Heating Fuel in ZIP Code 75243 (Dallas, TX): 75.3% Heat With Electricity](home-heating-fuel-75243.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75243>
+- [Home Heating Fuel in ZIP Code 75248 (Dallas, TX): 59.6% Heat With Electricity](home-heating-fuel-75248.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75248>
+- [Home Heating Fuel in ZIP Code 75249 (Dallas, TX): 83.1% Heat With Electricity](home-heating-fuel-75249.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75249>
+- [Home Heating Fuel in ZIP Code 75251 (Dallas, TX): 71.7% Heat With Electricity](home-heating-fuel-75251.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75251>
+- [Home Heating Fuel in ZIP Code 75402 (Greenville, TX)](home-heating-fuel-75402.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75402>
+- [Home Heating Fuel in ZIP Code 75422 (Campbell, TX)](home-heating-fuel-75422.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75422>
+- [Home Heating Fuel in ZIP Code 75423 (Celeste, TX): 61.4% Heat With Electricity](home-heating-fuel-75423.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75423>
+- [Home Heating Fuel in ZIP Code 75436 (Detroit, TX): 54.0% Heat With Electricity](home-heating-fuel-75436.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75436>
+- [Home Heating Fuel in ZIP Code 75440 (Emory, TX): 78.4% Heat With Electricity](home-heating-fuel-75440.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75440>
+- [Home Heating Fuel in ZIP Code 75446 (Honey Grove, TX)](home-heating-fuel-75446.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75446>
+- [Home Heating Fuel in ZIP Code 75459 (Howe, TX): 72.3% Heat With Electricity](home-heating-fuel-75459.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75459>
+- [Home Heating Fuel in ZIP Code 75474 (Quinlan, TX): 82.0% Heat With Electricity](home-heating-fuel-75474.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75474>
+- [Home Heating Fuel in ZIP Code 75482 (Sulphur Springs, TX)](home-heating-fuel-75482.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75482>
+- [Home Heating Fuel in ZIP Code 75486 (Sumner, TX): 55.8% Heat With Electricity](home-heating-fuel-75486.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75486>
+- [Home Heating Fuel in ZIP Code 75487 (Talco, TX): 66.7% Heat With Electricity](home-heating-fuel-75487.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75487>
+- [Home Heating Fuel in ZIP Code 75490 (Trenton, TX): 60.3% Heat With Electricity](home-heating-fuel-75490.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75490>
+- [Home Heating Fuel in ZIP Code 75494 (Winnsboro, TX)](home-heating-fuel-75494.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75494>
+- [Home Heating Fuel in ZIP Code 75496 (Wolfe City, TX)](home-heating-fuel-75496.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75496>
+- [Home Heating Fuel in ZIP Code 75501 (Texarkana, TX)](home-heating-fuel-75501.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75501>
+- [Home Heating Fuel in ZIP Code 75551 (Atlanta, TX): 65.3% Heat With Electricity](home-heating-fuel-75551.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75551>
+- [Home Heating Fuel in ZIP Code 75567 (Maud, TX): 80.5% Heat With Electricity](home-heating-fuel-75567.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75567>
+- [Home Heating Fuel in ZIP Code 75569 (Nash, TX): 56.5% Heat With Electricity](home-heating-fuel-75569.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75569>
+- [Home Heating Fuel in ZIP Code 75570 (New Boston, TX)](home-heating-fuel-75570.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75570>
+- [Home Heating Fuel in ZIP Code 75572 (Queen City, TX)](home-heating-fuel-75572.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75572>
+- [Home Heating Fuel in ZIP Code 75603 (Longview, TX)](home-heating-fuel-75603.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75603>
+- [Home Heating Fuel in ZIP Code 75605 (Longview, TX)](home-heating-fuel-75605.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75605>
+- [Home Heating Fuel in ZIP Code 75639 (De Berry, TX)](home-heating-fuel-75639.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75639>
+- [Home Heating Fuel in ZIP Code 75643 (Gary, TX): 67.9% Heat With Electricity](home-heating-fuel-75643.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75643>
+- [Home Heating Fuel in ZIP Code 75650 (Hallsville, TX)](home-heating-fuel-75650.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75650>
+- [Home Heating Fuel in ZIP Code 75652 (Henderson, TX)](home-heating-fuel-75652.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75652>
+- [Home Heating Fuel in ZIP Code 75656 (Hughes Springs, TX)](home-heating-fuel-75656.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75656>
+- [Home Heating Fuel in ZIP Code 75657 (Jefferson, TX)](home-heating-fuel-75657.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75657>
+- [Home Heating Fuel in ZIP Code 75683 (Ore City, TX)](home-heating-fuel-75683.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75683>
+- [Home Heating Fuel in ZIP Code 75684 (Overton, TX): 63.0% Heat With Electricity](home-heating-fuel-75684.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75684>
+- [Home Heating Fuel in ZIP Code 75693 (White Oak, TX)](home-heating-fuel-75693.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75693>
+- [Home Heating Fuel in ZIP Code 75701 (Tyler, TX): 33.9% Heat With Electricity](home-heating-fuel-75701.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75701>
+- [Home Heating Fuel in ZIP Code 75750 (Arp, TX): 64.0% Heat With Electricity](home-heating-fuel-75750.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75750>
+- [Home Heating Fuel in ZIP Code 75751 (Athens, TX): 70.0% Heat With Electricity](home-heating-fuel-75751.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75751>
+- [Home Heating Fuel in ZIP Code 75755 (Big Sandy, TX)](home-heating-fuel-75755.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75755>
+- [Home Heating Fuel in ZIP Code 75760 (Cushing, TX): 65.7% Heat With Electricity](home-heating-fuel-75760.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75760>
+- [Home Heating Fuel in ZIP Code 75762 (Flint, TX): 64.6% Heat With Electricity](home-heating-fuel-75762.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75762>
+- [Home Heating Fuel in ZIP Code 75763 (Frankston, TX)](home-heating-fuel-75763.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75763>
+- [Home Heating Fuel in ZIP Code 75765 (Hawkins, TX): 81.6% Heat With Electricity](home-heating-fuel-75765.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75765>
+- [Home Heating Fuel in ZIP Code 75778 (Murchison, TX)](home-heating-fuel-75778.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75778>
+- [Home Heating Fuel in ZIP Code 75785 (Rusk, TX): 55.1% Heat With Electricity](home-heating-fuel-75785.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75785>
+- [Home Heating Fuel in ZIP Code 75801 (Palestine, TX)](home-heating-fuel-75801.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75801>
+- [Home Heating Fuel in ZIP Code 75851 (Lovelady, TX)](home-heating-fuel-75851.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75851>
+- [Home Heating Fuel in ZIP Code 75855 (Oakwood, TX): 63.9% Heat With Electricity](home-heating-fuel-75855.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75855>
+- [Home Heating Fuel in ZIP Code 75925 (Alto, TX): 52.9% Heat With Electricity](home-heating-fuel-75925.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75925>
+- [Home Heating Fuel in ZIP Code 75935 (Center, TX): 62.2% Heat With Electricity](home-heating-fuel-75935.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75935>
+- [Home Heating Fuel in ZIP Code 75939 (Corrigan, TX)](home-heating-fuel-75939.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75939>
+- [Home Heating Fuel in ZIP Code 75943 (Douglass, TX)](home-heating-fuel-75943.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75943>
+- [Home Heating Fuel in ZIP Code 75948 (Hemphill, TX)](home-heating-fuel-75948.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75948>
+- [Home Heating Fuel in ZIP Code 75949 (Huntington, TX)](home-heating-fuel-75949.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75949>
+- [Home Heating Fuel in ZIP Code 75951 (Jasper, TX): 84.9% Heat With Electricity](home-heating-fuel-75951.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75951>
+- [Home Heating Fuel in ZIP Code 75961 (Nacogdoches, TX)](home-heating-fuel-75961.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75961>
+- [Home Heating Fuel in ZIP Code 75966 (Newton, TX): 87.7% Heat With Electricity](home-heating-fuel-75966.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75966>
+- [Home Heating Fuel in ZIP Code 75980 (Zavalla, TX): 78.4% Heat With Electricity](home-heating-fuel-75980.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/75980>
+- [Home Heating Fuel in ZIP Code 76001 (Arlington, TX)](home-heating-fuel-76001.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76001>
+- [Home Heating Fuel in ZIP Code 76005 (Arlington, TX)](home-heating-fuel-76005.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76005>
+- [Home Heating Fuel in ZIP Code 76006 (Arlington, TX)](home-heating-fuel-76006.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76006>
+- [Home Heating Fuel in ZIP Code 76008 (Aledo, TX): 66.1% Heat With Electricity](home-heating-fuel-76008.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76008>
+- [Home Heating Fuel in ZIP Code 76009 (Alvarado, TX)](home-heating-fuel-76009.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76009>
+- [Home Heating Fuel in ZIP Code 76014 (Arlington, TX)](home-heating-fuel-76014.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76014>
+- [Home Heating Fuel in ZIP Code 76016 (Arlington, TX)](home-heating-fuel-76016.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76016>
+- [Home Heating Fuel in ZIP Code 76018 (Arlington, TX)](home-heating-fuel-76018.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76018>
+- [Home Heating Fuel in ZIP Code 76028 (Burleson, TX)](home-heating-fuel-76028.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76028>
+- [Home Heating Fuel in ZIP Code 76034 (Colleyville, TX)](home-heating-fuel-76034.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76034>
+- [Home Heating Fuel in ZIP Code 76036 (Crowley, TX): 69.5% Heat With Electricity](home-heating-fuel-76036.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76036>
+- [Home Heating Fuel in ZIP Code 76053 (Hurst, TX): 60.3% Heat With Electricity](home-heating-fuel-76053.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76053>
+- [Home Heating Fuel in ZIP Code 76060 (Kennedale, TX)](home-heating-fuel-76060.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76060>
+- [Home Heating Fuel in ZIP Code 76065 (Midlothian, TX)](home-heating-fuel-76065.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76065>
+- [Home Heating Fuel in ZIP Code 76071 (Newark, TX): 84.2% Heat With Electricity](home-heating-fuel-76071.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76071>
+- [Home Heating Fuel in ZIP Code 76086 (Weatherford, TX)](home-heating-fuel-76086.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76086>
+- [Home Heating Fuel in ZIP Code 76093 (Rio Vista, TX)](home-heating-fuel-76093.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76093>
+- [Home Heating Fuel in ZIP Code 76102 (Fort Worth, TX)](home-heating-fuel-76102.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76102>
+- [Home Heating Fuel in ZIP Code 76103 (Fort Worth, TX)](home-heating-fuel-76103.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76103>
+- [Home Heating Fuel in ZIP Code 76104 (Fort Worth, TX)](home-heating-fuel-76104.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76104>
+- [Home Heating Fuel in ZIP Code 76106 (Fort Worth, TX)](home-heating-fuel-76106.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76106>
+- [Home Heating Fuel in ZIP Code 76112 (Fort Worth, TX)](home-heating-fuel-76112.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76112>
+- [Home Heating Fuel in ZIP Code 76114 (Fort Worth, TX)](home-heating-fuel-76114.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76114>
+- [Home Heating Fuel in ZIP Code 76120 (Fort Worth, TX)](home-heating-fuel-76120.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76120>
+- [Home Heating Fuel in ZIP Code 76131 (Fort Worth, TX)](home-heating-fuel-76131.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76131>
+- [Home Heating Fuel in ZIP Code 76135 (Fort Worth, TX)](home-heating-fuel-76135.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76135>
+- [Home Heating Fuel in ZIP Code 76180 (North Richland Hills, TX)](home-heating-fuel-76180.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76180>
+- [Home Heating Fuel in ZIP Code 76182 (North Richland Hills, TX)](home-heating-fuel-76182.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76182>
+- [Home Heating Fuel in ZIP Code 76205 (Denton, TX): 55.1% Heat With Electricity](home-heating-fuel-76205.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76205>
+- [Home Heating Fuel in ZIP Code 76209 (Denton, TX): 59.4% Heat With Electricity](home-heating-fuel-76209.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76209>
+- [Home Heating Fuel in ZIP Code 76227 (Aubrey, TX): 59.4% Heat With Electricity](home-heating-fuel-76227.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76227>
+- [Home Heating Fuel in ZIP Code 76247 (Justin, TX): 64.7% Heat With Electricity](home-heating-fuel-76247.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76247>
+- [Home Heating Fuel in ZIP Code 76249 (Krum, TX): 70.1% Heat With Electricity](home-heating-fuel-76249.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76249>
+- [Home Heating Fuel in ZIP Code 76259 (Ponder, TX): 79.7% Heat With Electricity](home-heating-fuel-76259.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76259>
+- [Home Heating Fuel in ZIP Code 76265 (Saint Jo, TX)](home-heating-fuel-76265.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76265>
+- [Home Heating Fuel in ZIP Code 76271 (Tioga, TX): 62.0% Heat With Electricity](home-heating-fuel-76271.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76271>
+- [Home Heating Fuel in ZIP Code 76309 (Wichita Falls, TX)](home-heating-fuel-76309.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76309>
+- [Home Heating Fuel in ZIP Code 76311 (Sheppard Afb, TX)](home-heating-fuel-76311.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76311>
+- [Home Heating Fuel in ZIP Code 76366 (Holliday, TX)](home-heating-fuel-76366.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76366>
+- [Home Heating Fuel in ZIP Code 76367 (Iowa Park, TX)](home-heating-fuel-76367.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76367>
+- [Home Heating Fuel in ZIP Code 76371 (Munday, TX): 26.2% Heat With Electricity](home-heating-fuel-76371.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76371>
+- [Home Heating Fuel in ZIP Code 76384 (Vernon, TX): 38.5% Heat With Electricity](home-heating-fuel-76384.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76384>
+- [Home Heating Fuel in ZIP Code 76401 (Stephenville, TX)](home-heating-fuel-76401.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76401>
+- [Home Heating Fuel in ZIP Code 76424 (Breckenridge, TX)](home-heating-fuel-76424.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76424>
+- [Home Heating Fuel in ZIP Code 76426 (Bridgeport, TX)](home-heating-fuel-76426.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76426>
+- [Home Heating Fuel in ZIP Code 76433 (Bluff Dale, TX)](home-heating-fuel-76433.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76433>
+- [Home Heating Fuel in ZIP Code 76442 (Comanche, TX)](home-heating-fuel-76442.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76442>
+- [Home Heating Fuel in ZIP Code 76450 (Graham, TX): 57.6% Heat With Electricity](home-heating-fuel-76450.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76450>
+- [Home Heating Fuel in ZIP Code 76453 (Gordon, TX): 64.9% Heat With Electricity](home-heating-fuel-76453.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76453>
+- [Home Heating Fuel in ZIP Code 76454 (Gorman, TX): 38.1% Heat With Electricity](home-heating-fuel-76454.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76454>
+- [Home Heating Fuel in ZIP Code 76476 (Tolar, TX): 83.0% Heat With Electricity](home-heating-fuel-76476.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76476>
+- [Home Heating Fuel in ZIP Code 76504 (Temple, TX): 76.6% Heat With Electricity](home-heating-fuel-76504.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76504>
+- [Home Heating Fuel in ZIP Code 76520 (Cameron, TX): 73.5% Heat With Electricity](home-heating-fuel-76520.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76520>
+- [Home Heating Fuel in ZIP Code 76522 (Copperas Cove, TX)](home-heating-fuel-76522.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76522>
+- [Home Heating Fuel in ZIP Code 76528 (Gatesville, TX)](home-heating-fuel-76528.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76528>
+- [Home Heating Fuel in ZIP Code 76530 (Granger, TX): 61.9% Heat With Electricity](home-heating-fuel-76530.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76530>
+- [Home Heating Fuel in ZIP Code 76534 (Holland, TX): 78.0% Heat With Electricity](home-heating-fuel-76534.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76534>
+- [Home Heating Fuel in ZIP Code 76537 (Jarrell, TX): 90.9% Heat With Electricity](home-heating-fuel-76537.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76537>
+- [Home Heating Fuel in ZIP Code 76539 (Kempner, TX): 88.3% Heat With Electricity](home-heating-fuel-76539.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/76539>
