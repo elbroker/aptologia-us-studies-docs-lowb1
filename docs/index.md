@@ -72001,3 +72001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Languages Spoken at Home in Swift County, MN: 94.4% Speak Only English](languages-spoken-at-home-swift-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/swift-county-mn>
 - [Languages Spoken at Home in Sylacauga, AL: 97.4% Speak Only English](languages-spoken-at-home-sylacauga-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/sylacauga-al>
 - [Languages Spoken at Home in Tacoma, WA: 81.3% Speak Only English](languages-spoken-at-home-tacoma-wa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tacoma-wa>
+- [Languages Spoken at Home in Tallahatchie County, MS: 98.1% Speak Only English](languages-spoken-at-home-tallahatchie-county-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tallahatchie-county-ms>
+- [Languages Spoken at Home in Tampa, FL: 71.7% Speak Only English](languages-spoken-at-home-tampa-fl.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tampa-fl>
+- [Languages Spoken at Home in Tanaina, AK: 93.8% Speak Only English](languages-spoken-at-home-tanaina-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tanaina-ak>
+- [Languages Spoken at Home in Taney County, MO: 93.5% Speak Only English](languages-spoken-at-home-taney-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/taney-county-mo>
+- [Languages Spoken at Home in Tangipahoa Parish, LA: 94.7% Speak Only English](languages-spoken-at-home-tangipahoa-parish-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tangipahoa-parish-la>
+- [Languages Spoken at Home in Taos County, NM: 66.6% Speak Only English](languages-spoken-at-home-taos-county-nm.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/taos-county-nm>
+- [Languages Spoken at Home in Taos, NM: 70.2% Speak Only English](languages-spoken-at-home-taos-nm.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/taos-nm>
+- [Languages Spoken at Home in Tattnall County, GA: 89.2% Speak Only English](languages-spoken-at-home-tattnall-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tattnall-county-ga>
+- [Languages Spoken at Home in Taunton, MA: 77.7% Speak Only English](languages-spoken-at-home-taunton-ma.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/taunton-ma>
+- [Languages Spoken at Home in Taylor, MI: 89.5% Speak Only English](languages-spoken-at-home-taylor-mi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/taylor-mi>
+- [Languages Spoken at Home in Tazewell County, IL: 97.6% Speak Only English](languages-spoken-at-home-tazewell-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tazewell-county-il>
+- [Languages Spoken at Home in Tehama County, CA: 78.8% Speak Only English](languages-spoken-at-home-tehama-county-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tehama-county-ca>
+- [Languages Spoken at Home in Telfair County, GA: 87.3% Speak Only English](languages-spoken-at-home-telfair-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/telfair-county-ga>
+- [Languages Spoken at Home in Teller County, CO: 97.0% Speak Only English](languages-spoken-at-home-teller-county-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/teller-county-co>
+- [Languages Spoken at Home in Temecula, CA: 73.7% Speak Only English](languages-spoken-at-home-temecula-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/temecula-ca>
+- [Languages Spoken at Home in Terrell County, TX: 70.8% Speak Only English](languages-spoken-at-home-terrell-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/terrell-county-tx>
+- [Languages Spoken at Home in Terry County, TX: 57.8% Speak Only English](languages-spoken-at-home-terry-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/terry-county-tx>
+- [Languages Spoken at Home in Teton County, MT: 93.2% Speak Only English](languages-spoken-at-home-teton-county-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/teton-county-mt>
+- [Languages Spoken at Home in Texarkana, AR: 96.4% Speak Only English](languages-spoken-at-home-texarkana-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/texarkana-ar>
+- [Languages Spoken at Home in The Dalles, OR: 81.6% Speak Only English](languages-spoken-at-home-the-dalles-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/the-dalles-or>
+- [Languages Spoken at Home in The Villages, FL: 95.8% Speak Only English](languages-spoken-at-home-the-villages-fl.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/the-villages-fl>
+- [Languages Spoken at Home in Thermopolis, WY: 97.1% Speak Only English](languages-spoken-at-home-thermopolis-wy.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/thermopolis-wy>
+- [Languages Spoken at Home in Thompsonville, CT: 89.8% Speak Only English](languages-spoken-at-home-thompsonville-ct.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/thompsonville-ct>
+- [Languages Spoken at Home in Throckmorton County, TX: 94.9% Speak Only English](languages-spoken-at-home-throckmorton-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/throckmorton-county-tx>
+- [Languages Spoken at Home in Thurston County, WA: 88.2% Speak Only English](languages-spoken-at-home-thurston-county-wa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/thurston-county-wa>
+- [Languages Spoken at Home in Tift County, GA: 87.5% Speak Only English](languages-spoken-at-home-tift-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tift-county-ga>
+- [Languages Spoken at Home in Tishomingo County, MS: 97.4% Speak Only English](languages-spoken-at-home-tishomingo-county-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tishomingo-county-ms>
+- [Languages Spoken at Home in Tiverton, RI: 92.9% Speak Only English](languages-spoken-at-home-tiverton-ri.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tiverton-ri>
+- [Languages Spoken at Home in Todd County, KY: 87.0% Speak Only English](languages-spoken-at-home-todd-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/todd-county-ky>
+- [Languages Spoken at Home in Toledo, OH: 93.8% Speak Only English](languages-spoken-at-home-toledo-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/toledo-oh>
+- [Languages Spoken at Home in Tom Green County, TX: 76.6% Speak Only English](languages-spoken-at-home-tom-green-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tom-green-county-tx>
+- [Languages Spoken at Home in Tonganoxie, KS: 96.0% Speak Only English](languages-spoken-at-home-tonganoxie-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tonganoxie-ks>
+- [Languages Spoken at Home in Tooele, UT: 88.8% Speak Only English](languages-spoken-at-home-tooele-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tooele-ut>
+- [Languages Spoken at Home in Topaz Ranch Estates, NV: 93.2% Speak Only English](languages-spoken-at-home-topaz-ranch-estates-nv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/topaz-ranch-estates-nv>
+- [Languages Spoken at Home in Torrington, WY: 92.0% Speak Only English](languages-spoken-at-home-torrington-wy.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/torrington-wy>
+- [Languages Spoken at Home in Transylvania County, NC: 97.1% Speak Only English](languages-spoken-at-home-transylvania-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/transylvania-county-nc>
+- [Languages Spoken at Home in Travis County, TX: 70.0% Speak Only English](languages-spoken-at-home-travis-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/travis-county-tx>
+- [Languages Spoken at Home in Trego County, KS: 99.4% Speak Only English](languages-spoken-at-home-trego-county-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/trego-county-ks>
+- [Languages Spoken at Home in Treutlen County, GA: 98.2% Speak Only English](languages-spoken-at-home-treutlen-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/treutlen-county-ga>
+- [Languages Spoken at Home in Trigg County, KY: 92.3% Speak Only English](languages-spoken-at-home-trigg-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/trigg-county-ky>
+- [Languages Spoken at Home in Trimble County, KY: 98.5% Speak Only English](languages-spoken-at-home-trimble-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/trimble-county-ky>
+- [Languages Spoken at Home in Trinity County, CA: 93.6% Speak Only English](languages-spoken-at-home-trinity-county-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/trinity-county-ca>
+- [Languages Spoken at Home in Troup County, GA: 93.7% Speak Only English](languages-spoken-at-home-troup-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/troup-county-ga>
+- [Languages Spoken at Home in Troutdale, OR: 78.2% Speak Only English](languages-spoken-at-home-troutdale-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/troutdale-or>
+- [Languages Spoken at Home in Trumbull County, OH: 95.3% Speak Only English](languages-spoken-at-home-trumbull-county-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/trumbull-county-oh>
+- [Languages Spoken at Home in Tucker, GA: 75.0% Speak Only English](languages-spoken-at-home-tucker-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tucker-ga>
+- [Languages Spoken at Home in Tulare County, CA: 49.8% Speak Only English](languages-spoken-at-home-tulare-county-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tulare-county-ca>
+- [Languages Spoken at Home in Tunica County, MS: 97.3% Speak Only English](languages-spoken-at-home-tunica-county-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tunica-county-ms>
+- [Languages Spoken at Home in Turner County, SD: 96.2% Speak Only English](languages-spoken-at-home-turner-county-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/turner-county-sd>
+- [Languages Spoken at Home in Tuscaloosa, AL: 92.6% Speak Only English](languages-spoken-at-home-tuscaloosa-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tuscaloosa-al>
+- [Languages Spoken at Home in Tuscola County, MI: 97.8% Speak Only English](languages-spoken-at-home-tuscola-county-mi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tuscola-county-mi>
+- [Languages Spoken at Home in Tuttle, OK: 96.5% Speak Only English](languages-spoken-at-home-tuttle-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tuttle-ok>
+- [Languages Spoken at Home in Tyler County, TX: 93.5% Speak Only English](languages-spoken-at-home-tyler-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tyler-county-tx>
+- [Languages Spoken at Home in Tyler County, WV: 99.0% Speak Only English](languages-spoken-at-home-tyler-county-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tyler-county-wv>
+- [Languages Spoken at Home in Tyler, TX: 78.0% Speak Only English](languages-spoken-at-home-tyler-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tyler-tx>
+- [Languages Spoken at Home in Tyrrell County, NC: 91.8% Speak Only English](languages-spoken-at-home-tyrrell-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/tyrrell-county-nc>
+- [Languages Spoken at Home in Union County, AR: 95.8% Speak Only English](languages-spoken-at-home-union-county-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/union-county-ar>
+- [Languages Spoken at Home in Union County, GA: 96.6% Speak Only English](languages-spoken-at-home-union-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/union-county-ga>
+- [Languages Spoken at Home in Union County, IL: 94.4% Speak Only English](languages-spoken-at-home-union-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/union-county-il>
+- [Languages Spoken at Home in Union County, KY: 98.7% Speak Only English](languages-spoken-at-home-union-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/union-county-ky>
+- [Languages Spoken at Home in Union County, NC: 82.6% Speak Only English](languages-spoken-at-home-union-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/union-county-nc>
+- [Languages Spoken at Home in Union County, NJ: 52.4% Speak Only English](languages-spoken-at-home-union-county-nj.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/union-county-nj>
+- [Languages Spoken at Home in Union County, OH: 92.1% Speak Only English](languages-spoken-at-home-union-county-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/union-county-oh>
+- [Languages Spoken at Home in Union County, SD: 97.0% Speak Only English](languages-spoken-at-home-union-county-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/union-county-sd>
+- [Languages Spoken at Home in Union Hill-Novelty Hill, WA](languages-spoken-at-home-union-hill-novelty-hill-wa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/union-hill-novelty-hill-wa>
+- [Languages Spoken at Home in Union, KY: 95.1% Speak Only English](languages-spoken-at-home-union-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/union-ky>
+- [Languages Spoken at Home in Union Parish, LA: 95.2% Speak Only English](languages-spoken-at-home-union-parish-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/union-parish-la>
+- [Languages Spoken at Home in Upshur County, TX: 93.6% Speak Only English](languages-spoken-at-home-upshur-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/upshur-county-tx>
+- [Languages Spoken at Home in Upshur County, WV: 98.5% Speak Only English](languages-spoken-at-home-upshur-county-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/upshur-county-wv>
+- [Languages Spoken at Home in Urbandale, IA: 87.0% Speak Only English](languages-spoken-at-home-urbandale-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/urbandale-ia>
+- [Languages Spoken at Home in Uvalde County, TX: 50.1% Speak Only English](languages-spoken-at-home-uvalde-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/uvalde-county-tx>
+- [Languages Spoken at Home in Val Verde County, TX: 36.2% Speak Only English](languages-spoken-at-home-val-verde-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/val-verde-county-tx>
+- [Languages Spoken at Home in Valdez, AK: 91.4% Speak Only English](languages-spoken-at-home-valdez-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/valdez-ak>
+- [Languages Spoken at Home in Valley Center, KS: 96.6% Speak Only English](languages-spoken-at-home-valley-center-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/valley-center-ks>
+- [Languages Spoken at Home in Valley County, MT: 98.2% Speak Only English](languages-spoken-at-home-valley-county-mt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/valley-county-mt>
+- [Languages Spoken at Home in Van Buren County, AR: 96.7% Speak Only English](languages-spoken-at-home-van-buren-county-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/van-buren-county-ar>
+- [Languages Spoken at Home in Van Buren County, IA: 84.9% Speak Only English](languages-spoken-at-home-van-buren-county-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/van-buren-county-ia>
+- [Languages Spoken at Home in Vanderburgh County, IN: 95.5% Speak Only English](languages-spoken-at-home-vanderburgh-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/vanderburgh-county-in>
+- [Languages Spoken at Home in Vermilion County, IL: 96.1% Speak Only English](languages-spoken-at-home-vermilion-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/vermilion-county-il>
+- [Languages Spoken at Home in Vermillion, SD: 95.4% Speak Only English](languages-spoken-at-home-vermillion-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/vermillion-sd>
+- [Languages Spoken at Home in Vernon Parish, LA: 92.3% Speak Only English](languages-spoken-at-home-vernon-parish-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/vernon-parish-la>
+- [Languages Spoken at Home in Victor, ID: 80.9% Speak Only English](languages-spoken-at-home-victor-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/victor-id>
+- [Languages Spoken at Home in Vigo County, IN: 95.2% Speak Only English](languages-spoken-at-home-vigo-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/vigo-county-in>
+- [Languages Spoken at Home in Vincennes, IN: 93.3% Speak Only English](languages-spoken-at-home-vincennes-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/vincennes-in>
+- [Languages Spoken at Home in Vineland, NJ: 63.6% Speak Only English](languages-spoken-at-home-vineland-nj.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/vineland-nj>
+- [Languages Spoken at Home in Visalia, CA: 67.0% Speak Only English](languages-spoken-at-home-visalia-ca.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/visalia-ca>
+- [Languages Spoken at Home in Wabash County, IL: 96.9% Speak Only English](languages-spoken-at-home-wabash-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wabash-county-il>
+- [Languages Spoken at Home in Wadena County, MN: 97.4% Speak Only English](languages-spoken-at-home-wadena-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wadena-county-mn>
+- [Languages Spoken at Home in Waggaman, LA: 97.6% Speak Only English](languages-spoken-at-home-waggaman-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/waggaman-la>
+- [Languages Spoken at Home in Wagoner County, OK: 91.6% Speak Only English](languages-spoken-at-home-wagoner-county-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wagoner-county-ok>
+- [Languages Spoken at Home in Wahiawa, HI: 72.0% Speak Only English](languages-spoken-at-home-wahiawa-hi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wahiawa-hi>
+- [Languages Spoken at Home in Wahkiakum County, WA: 98.1% Speak Only English](languages-spoken-at-home-wahkiakum-county-wa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wahkiakum-county-wa>
+- [Languages Spoken at Home in Waimanalo, HI: 87.9% Speak Only English](languages-spoken-at-home-waimanalo-hi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/waimanalo-hi>
+- [Languages Spoken at Home in Waipahu, HI: 51.0% Speak Only English](languages-spoken-at-home-waipahu-hi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/waipahu-hi>
+- [Languages Spoken at Home in Wakefield, MA: 87.4% Speak Only English](languages-spoken-at-home-wakefield-ma.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wakefield-ma>
+- [Languages Spoken at Home in Wakefield-Peace Dale, RI: 95.7% Speak Only English](languages-spoken-at-home-wakefield-peace-dale-ri.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wakefield-peace-dale-ri>
+- [Languages Spoken at Home in Wakulla County, FL: 94.8% Speak Only English](languages-spoken-at-home-wakulla-county-fl.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wakulla-county-fl>
+- [Languages Spoken at Home in Walker County, TX: 81.9% Speak Only English](languages-spoken-at-home-walker-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/walker-county-tx>
+- [Languages Spoken at Home in Walla Walla, WA: 78.4% Speak Only English](languages-spoken-at-home-walla-walla-wa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/walla-walla-wa>
+- [Languages Spoken at Home in Walthall County, MS: 97.4% Speak Only English](languages-spoken-at-home-walthall-county-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/walthall-county-ms>
+- [Languages Spoken at Home in Waltham, MA: 67.7% Speak Only English](languages-spoken-at-home-waltham-ma.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/waltham-ma>
+- [Languages Spoken at Home in Walworth County, SD: 96.1% Speak Only English](languages-spoken-at-home-walworth-county-sd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/walworth-county-sd>
+- [Languages Spoken at Home in Walworth County, WI: 89.3% Speak Only English](languages-spoken-at-home-walworth-county-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/walworth-county-wi>
+- [Languages Spoken at Home in Wapello County, IA: 84.9% Speak Only English](languages-spoken-at-home-wapello-county-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wapello-county-ia>
+- [Languages Spoken at Home in Ward County, TX: 61.4% Speak Only English](languages-spoken-at-home-ward-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ward-county-tx>
+- [Languages Spoken at Home in Warren AFB, WY: 82.4% Speak Only English](languages-spoken-at-home-warren-afb-wy.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/warren-afb-wy>
+- [Languages Spoken at Home in Warren County, IN: 97.9% Speak Only English](languages-spoken-at-home-warren-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/warren-county-in>
+- [Languages Spoken at Home in Warren County, KY: 84.7% Speak Only English](languages-spoken-at-home-warren-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/warren-county-ky>
+- [Languages Spoken at Home in Warren County, MS: 96.1% Speak Only English](languages-spoken-at-home-warren-county-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/warren-county-ms>
+- [Languages Spoken at Home in Warren County, NJ: 84.6% Speak Only English](languages-spoken-at-home-warren-county-nj.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/warren-county-nj>
+- [Languages Spoken at Home in Warren County, NY: 96.0% Speak Only English](languages-spoken-at-home-warren-county-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/warren-county-ny>
+- [Languages Spoken at Home in Warren County, PA: 97.1% Speak Only English](languages-spoken-at-home-warren-county-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/warren-county-pa>
+- [Languages Spoken at Home in Warren County, VA: 93.1% Speak Only English](languages-spoken-at-home-warren-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/warren-county-va>
+- [Languages Spoken at Home in Warren, OH: 96.6% Speak Only English](languages-spoken-at-home-warren-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/warren-oh>
+- [Languages Spoken at Home in Warrensburg, MO: 94.1% Speak Only English](languages-spoken-at-home-warrensburg-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/warrensburg-mo>
+- [Languages Spoken at Home in Washburn County, WI: 97.3% Speak Only English](languages-spoken-at-home-washburn-county-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washburn-county-wi>
+- [Languages Spoken at Home in Washington County, AL: 98.7% Speak Only English](languages-spoken-at-home-washington-county-al.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washington-county-al>
+- [Languages Spoken at Home in Washington County, AR: 82.5% Speak Only English](languages-spoken-at-home-washington-county-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washington-county-ar>
+- [Languages Spoken at Home in Washington County, ME: 94.4% Speak Only English](languages-spoken-at-home-washington-county-me.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washington-county-me>
+- [Languages Spoken at Home in Washington County, MN: 87.5% Speak Only English](languages-spoken-at-home-washington-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washington-county-mn>
+- [Languages Spoken at Home in Washington County, NC: 97.1% Speak Only English](languages-spoken-at-home-washington-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washington-county-nc>
+- [Languages Spoken at Home in Washington County, NY: 95.5% Speak Only English](languages-spoken-at-home-washington-county-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washington-county-ny>
+- [Languages Spoken at Home in Washington County, OH: 97.8% Speak Only English](languages-spoken-at-home-washington-county-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washington-county-oh>
+- [Languages Spoken at Home in Washington County, OK: 93.5% Speak Only English](languages-spoken-at-home-washington-county-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washington-county-ok>
+- [Languages Spoken at Home in Washington County, OR: 74.2% Speak Only English](languages-spoken-at-home-washington-county-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washington-county-or>
+- [Languages Spoken at Home in Washington County, RI: 93.8% Speak Only English](languages-spoken-at-home-washington-county-ri.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washington-county-ri>
+- [Languages Spoken at Home in Washington County, VA: 96.8% Speak Only English](languages-spoken-at-home-washington-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washington-county-va>
+- [Languages Spoken at Home in Washington County, WI: 95.8% Speak Only English](languages-spoken-at-home-washington-county-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washington-county-wi>
+- [Languages Spoken at Home in Washington, IA: 92.1% Speak Only English](languages-spoken-at-home-washington-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washington-ia>
+- [Languages Spoken at Home in Washington, PA: 93.5% Speak Only English](languages-spoken-at-home-washington-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/washington-pa>
+- [Languages Spoken at Home in Waterbury, CT: 60.7% Speak Only English](languages-spoken-at-home-waterbury-ct.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/waterbury-ct>
+- [Languages Spoken at Home in Watertown, WI: 93.2% Speak Only English](languages-spoken-at-home-watertown-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/watertown-wi>
+- [Languages Spoken at Home in Watonwan County, MN: 75.2% Speak Only English](languages-spoken-at-home-watonwan-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/watonwan-county-mn>
+- [Languages Spoken at Home in Wausau, WI: 87.8% Speak Only English](languages-spoken-at-home-wausau-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wausau-wi>
+- [Languages Spoken at Home in Wauwatosa, WI: 92.0% Speak Only English](languages-spoken-at-home-wauwatosa-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wauwatosa-wi>
+- [Languages Spoken at Home in Waverly, MI: 86.7% Speak Only English](languages-spoken-at-home-waverly-mi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/waverly-mi>
+- [Languages Spoken at Home in Waxhaw, NC: 79.9% Speak Only English](languages-spoken-at-home-waxhaw-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/waxhaw-nc>
+- [Languages Spoken at Home in Wayne County, GA: 94.1% Speak Only English](languages-spoken-at-home-wayne-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wayne-county-ga>
+- [Languages Spoken at Home in Wayne County, IN: 94.1% Speak Only English](languages-spoken-at-home-wayne-county-in.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wayne-county-in>
+- [Languages Spoken at Home in Wayne County, MS: 97.2% Speak Only English](languages-spoken-at-home-wayne-county-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wayne-county-ms>
+- [Languages Spoken at Home in Wayne County, NE: 90.3% Speak Only English](languages-spoken-at-home-wayne-county-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wayne-county-ne>
+- [Languages Spoken at Home in Wayne County, NY: 94.1% Speak Only English](languages-spoken-at-home-wayne-county-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wayne-county-ny>
+- [Languages Spoken at Home in Wayne County, OH: 85.9% Speak Only English](languages-spoken-at-home-wayne-county-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wayne-county-oh>
+- [Languages Spoken at Home in Wayne, NE: 86.7% Speak Only English](languages-spoken-at-home-wayne-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wayne-ne>
+- [Languages Spoken at Home in Waynesboro city, VA: 90.2% Speak Only English](languages-spoken-at-home-waynesboro-city-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/waynesboro-city-va>
+- [Languages Spoken at Home in Waynesboro, VA: 90.2% Speak Only English](languages-spoken-at-home-waynesboro-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/waynesboro-va>
+- [Languages Spoken at Home in Weatherford, OK: 93.5% Speak Only English](languages-spoken-at-home-weatherford-ok.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/weatherford-ok>
+- [Languages Spoken at Home in Webb County, TX: 13.1% Speak Only English](languages-spoken-at-home-webb-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/webb-county-tx>
+- [Languages Spoken at Home in Weber County, UT: 85.3% Speak Only English](languages-spoken-at-home-weber-county-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/weber-county-ut>
+- [Languages Spoken at Home in Webster County, GA: 96.0% Speak Only English](languages-spoken-at-home-webster-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/webster-county-ga>
+- [Languages Spoken at Home in Webster County, KY: 93.8% Speak Only English](languages-spoken-at-home-webster-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/webster-county-ky>
+- [Languages Spoken at Home in Webster County, MO: 91.9% Speak Only English](languages-spoken-at-home-webster-county-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/webster-county-mo>
+- [Languages Spoken at Home in Webster County, MS: 98.8% Speak Only English](languages-spoken-at-home-webster-county-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/webster-county-ms>
+- [Languages Spoken at Home in Webster County, NE: 96.5% Speak Only English](languages-spoken-at-home-webster-county-ne.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/webster-county-ne>
+- [Languages Spoken at Home in Webster County, WV: 99.6% Speak Only English](languages-spoken-at-home-webster-county-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/webster-county-wv>
+- [Languages Spoken at Home in Webster Groves, MO: 93.6% Speak Only English](languages-spoken-at-home-webster-groves-mo.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/webster-groves-mo>
+- [Languages Spoken at Home in Weigelstown, PA: 90.6% Speak Only English](languages-spoken-at-home-weigelstown-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/weigelstown-pa>
+- [Languages Spoken at Home in Weirton, WV: 97.4% Speak Only English](languages-spoken-at-home-weirton-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/weirton-wv>
+- [Languages Spoken at Home in Weiser, ID: 76.6% Speak Only English](languages-spoken-at-home-weiser-id.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/weiser-id>
+- [Languages Spoken at Home in West Brattleboro, VT: 98.4% Speak Only English](languages-spoken-at-home-west-brattleboro-vt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/west-brattleboro-vt>
+- [Languages Spoken at Home in West Columbia, SC: 85.0% Speak Only English](languages-spoken-at-home-west-columbia-sc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/west-columbia-sc>
+- [Languages Spoken at Home in West Falls Church, VA: 51.8% Speak Only English](languages-spoken-at-home-west-falls-church-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/west-falls-church-va>
+- [Languages Spoken at Home in West Haven, UT: 88.1% Speak Only English](languages-spoken-at-home-west-haven-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/west-haven-ut>
+- [Languages Spoken at Home in West Jordan, UT: 78.3% Speak Only English](languages-spoken-at-home-west-jordan-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/west-jordan-ut>
+- [Languages Spoken at Home in West Linn, OR: 89.9% Speak Only English](languages-spoken-at-home-west-linn-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/west-linn-or>
+- [Languages Spoken at Home in West Memphis, AR: 97.1% Speak Only English](languages-spoken-at-home-west-memphis-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/west-memphis-ar>
+- [Languages Spoken at Home in West Monroe, LA: 92.2% Speak Only English](languages-spoken-at-home-west-monroe-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/west-monroe-la>
+- [Languages Spoken at Home in West Point, MS: 99.5% Speak Only English](languages-spoken-at-home-west-point-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/west-point-ms>
+- [Languages Spoken at Home in West Rutland, VT: 99.0% Speak Only English](languages-spoken-at-home-west-rutland-vt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/west-rutland-vt>
+- [Languages Spoken at Home in West Seneca, NY: 94.8% Speak Only English](languages-spoken-at-home-west-seneca-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/west-seneca-ny>
+- [Languages Spoken at Home in West Valley City, UT: 57.2% Speak Only English](languages-spoken-at-home-west-valley-city-ut.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/west-valley-city-ut>
+- [Languages Spoken at Home in Westland, MI: 87.8% Speak Only English](languages-spoken-at-home-westland-mi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/westland-mi>
+- [Languages Spoken at Home in Westmoreland County, VA: 92.9% Speak Only English](languages-spoken-at-home-westmoreland-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/westmoreland-county-va>
+- [Languages Spoken at Home in Weston, FL: 31.7% Speak Only English](languages-spoken-at-home-weston-fl.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/weston-fl>
+- [Languages Spoken at Home in Weston, WI: 92.0% Speak Only English](languages-spoken-at-home-weston-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/weston-wi>
+- [Languages Spoken at Home in Wharton County, TX: 72.8% Speak Only English](languages-spoken-at-home-wharton-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wharton-county-tx>
+- [Languages Spoken at Home in Wheatland, WY: 85.3% Speak Only English](languages-spoken-at-home-wheatland-wy.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wheatland-wy>
+- [Languages Spoken at Home in Wheeler County, OR: 95.5% Speak Only English](languages-spoken-at-home-wheeler-county-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wheeler-county-or>
+- [Languages Spoken at Home in Wheeling, WV: 96.7% Speak Only English](languages-spoken-at-home-wheeling-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wheeling-wv>
+- [Languages Spoken at Home in White County, AR: 96.4% Speak Only English](languages-spoken-at-home-white-county-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/white-county-ar>
+- [Languages Spoken at Home in White County, GA: 96.0% Speak Only English](languages-spoken-at-home-white-county-ga.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/white-county-ga>
+- [Languages Spoken at Home in White County, IL: 98.4% Speak Only English](languages-spoken-at-home-white-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/white-county-il>
+- [Languages Spoken at Home in White County, TN: 97.2% Speak Only English](languages-spoken-at-home-white-county-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/white-county-tn>
+- [Languages Spoken at Home in White Plains, NY: 59.5% Speak Only English](languages-spoken-at-home-white-plains-ny.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/white-plains-ny>
+- [Languages Spoken at Home in White River Junction, VT: 99.1% Speak Only English](languages-spoken-at-home-white-river-junction-vt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/white-river-junction-vt>
+- [Languages Spoken at Home in Whiteside County, IL: 92.8% Speak Only English](languages-spoken-at-home-whiteside-county-il.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/whiteside-county-il>
+- [Languages Spoken at Home in Wichita, KS: 81.6% Speak Only English](languages-spoken-at-home-wichita-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wichita-ks>
+- [Languages Spoken at Home in Wicomico County, MD: 86.1% Speak Only English](languages-spoken-at-home-wicomico-county-md.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wicomico-county-md>
+- [Languages Spoken at Home in Wilkes-Barre, PA: 72.2% Speak Only English](languages-spoken-at-home-wilkes-barre-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wilkes-barre-pa>
+- [Languages Spoken at Home in Wilkes County, NC: 92.5% Speak Only English](languages-spoken-at-home-wilkes-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wilkes-county-nc>
+- [Languages Spoken at Home in Wilkinson County, MS: 99.2% Speak Only English](languages-spoken-at-home-wilkinson-county-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wilkinson-county-ms>
+- [Languages Spoken at Home in Williams County, ND: 88.5% Speak Only English](languages-spoken-at-home-williams-county-nd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/williams-county-nd>
+- [Languages Spoken at Home in Williams County, OH: 96.5% Speak Only English](languages-spoken-at-home-williams-county-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/williams-county-oh>
+- [Languages Spoken at Home in Williamsburg city, VA: 85.2% Speak Only English](languages-spoken-at-home-williamsburg-city-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/williamsburg-city-va>
+- [Languages Spoken at Home in Williamson County, TN: 90.2% Speak Only English](languages-spoken-at-home-williamson-county-tn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/williamson-county-tn>
+- [Languages Spoken at Home in Williamson, WV: 100.0% Speak Only English](languages-spoken-at-home-williamson-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/williamson-wv>
+- [Languages Spoken at Home in Willimantic, CT: 58.7% Speak Only English](languages-spoken-at-home-willimantic-ct.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/willimantic-ct>
+- [Languages Spoken at Home in Williston, ND: 86.6% Speak Only English](languages-spoken-at-home-williston-nd.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/williston-nd>
+- [Languages Spoken at Home in Willow, AK: 93.5% Speak Only English](languages-spoken-at-home-willow-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/willow-ak>
+- [Languages Spoken at Home in Wilson, NC: 86.6% Speak Only English](languages-spoken-at-home-wilson-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wilson-nc>
+- [Languages Spoken at Home in Wilson, WY: 97.5% Speak Only English](languages-spoken-at-home-wilson-wy.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wilson-wy>
+- [Languages Spoken at Home in Winchester city, VA: 80.4% Speak Only English](languages-spoken-at-home-winchester-city-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/winchester-city-va>
+- [Languages Spoken at Home in Winchester, NH: 94.7% Speak Only English](languages-spoken-at-home-winchester-nh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/winchester-nh>
+- [Languages Spoken at Home in Winchester, VA: 80.4% Speak Only English](languages-spoken-at-home-winchester-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/winchester-va>
+- [Languages Spoken at Home in Windsor, CO: 92.6% Speak Only English](languages-spoken-at-home-windsor-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/windsor-co>
+- [Languages Spoken at Home in Windsor County, VT: 96.0% Speak Only English](languages-spoken-at-home-windsor-county-vt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/windsor-county-vt>
+- [Languages Spoken at Home in Windsor Locks, CT: 86.1% Speak Only English](languages-spoken-at-home-windsor-locks-ct.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/windsor-locks-ct>
+- [Languages Spoken at Home in Windsor, VT: 98.0% Speak Only English](languages-spoken-at-home-windsor-vt.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/windsor-vt>
+- [Languages Spoken at Home in Winnebago County, IA: 93.7% Speak Only English](languages-spoken-at-home-winnebago-county-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/winnebago-county-ia>
+- [Languages Spoken at Home in Winnebago County, WI: 94.1% Speak Only English](languages-spoken-at-home-winnebago-county-wi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/winnebago-county-wi>
+- [Languages Spoken at Home in Winona, MN: 95.7% Speak Only English](languages-spoken-at-home-winona-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/winona-mn>
+- [Languages Spoken at Home in Winslow, ME: 93.6% Speak Only English](languages-spoken-at-home-winslow-me.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/winslow-me>
+- [Languages Spoken at Home in Wirt County, WV: 98.6% Speak Only English](languages-spoken-at-home-wirt-county-wv.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wirt-county-wv>
+- [Languages Spoken at Home in Wise County, VA: 98.1% Speak Only English](languages-spoken-at-home-wise-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wise-county-va>
+- [Languages Spoken at Home in Woburn, MA: 74.2% Speak Only English](languages-spoken-at-home-woburn-ma.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/woburn-ma>
+- [Languages Spoken at Home in Wolfe County, KY: 98.0% Speak Only English](languages-spoken-at-home-wolfe-county-ky.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wolfe-county-ky>
+- [Languages Spoken at Home in Wolfeboro, NH: 98.4% Speak Only English](languages-spoken-at-home-wolfeboro-nh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wolfeboro-nh>
+- [Languages Spoken at Home in Woodbridge, VA: 47.6% Speak Only English](languages-spoken-at-home-woodbridge-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/woodbridge-va>
+- [Languages Spoken at Home in Woodburn, OR: 41.4% Speak Only English](languages-spoken-at-home-woodburn-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/woodburn-or>
+- [Languages Spoken at Home in Woodbury County, IA: 81.5% Speak Only English](languages-spoken-at-home-woodbury-county-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/woodbury-county-ia>
+- [Languages Spoken at Home in Woodbury, MN: 81.4% Speak Only English](languages-spoken-at-home-woodbury-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/woodbury-mn>
+- [Languages Spoken at Home in Woodlawn CDP (Fairfax County), VA](languages-spoken-at-home-woodlawn-cdp-fairfax-county-va.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/woodlawn-cdp-fairfax-county-va>
+- [Languages Spoken at Home in Woodmere, LA: 89.4% Speak Only English](languages-spoken-at-home-woodmere-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/woodmere-la>
+- [Languages Spoken at Home in Woodruff County, AR: 98.4% Speak Only English](languages-spoken-at-home-woodruff-county-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/woodruff-county-ar>
+- [Languages Spoken at Home in Woonsocket, RI: 69.0% Speak Only English](languages-spoken-at-home-woonsocket-ri.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/woonsocket-ri>
+- [Languages Spoken at Home in Worland, WY: 88.7% Speak Only English](languages-spoken-at-home-worland-wy.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/worland-wy>
+- [Languages Spoken at Home in Worth County, IA: 97.1% Speak Only English](languages-spoken-at-home-worth-county-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/worth-county-ia>
+- [Languages Spoken at Home in Wrangell, AK: 92.9% Speak Only English](languages-spoken-at-home-wrangell-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wrangell-ak>
+- [Languages Spoken at Home in Wrangell City and Borough, AK](languages-spoken-at-home-wrangell-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wrangell-city-and-borough-ak>
+- [Languages Spoken at Home in Wright County, IA: 85.5% Speak Only English](languages-spoken-at-home-wright-county-ia.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wright-county-ia>
+- [Languages Spoken at Home in Wright County, MN: 94.0% Speak Only English](languages-spoken-at-home-wright-county-mn.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wright-county-mn>
+- [Languages Spoken at Home in Wyandotte County, KS: 68.2% Speak Only English](languages-spoken-at-home-wyandotte-county-ks.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/wyandotte-county-ks>
+- [Languages Spoken at Home in Xenia, OH: 95.8% Speak Only English](languages-spoken-at-home-xenia-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/xenia-oh>
+- [Languages Spoken at Home in Yakima County, WA: 57.7% Speak Only English](languages-spoken-at-home-yakima-county-wa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/yakima-county-wa>
+- [Languages Spoken at Home in Yakutat City and Borough, AK](languages-spoken-at-home-yakutat-city-and-borough-ak.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/yakutat-city-and-borough-ak>
+- [Languages Spoken at Home in Yamhill County, OR: 86.1% Speak Only English](languages-spoken-at-home-yamhill-county-or.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/yamhill-county-or>
+- [Languages Spoken at Home in Yancey County, NC: 94.2% Speak Only English](languages-spoken-at-home-yancey-county-nc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/yancey-county-nc>
+- [Languages Spoken at Home in Yarmouth, ME: 97.0% Speak Only English](languages-spoken-at-home-yarmouth-me.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/yarmouth-me>
+- [Languages Spoken at Home in Yazoo City, MS: 99.2% Speak Only English](languages-spoken-at-home-yazoo-city-ms.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/yazoo-city-ms>
+- [Languages Spoken at Home in Yell County, AR: 80.4% Speak Only English](languages-spoken-at-home-yell-county-ar.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/yell-county-ar>
+- [Languages Spoken at Home in Yoakum County, TX: 46.2% Speak Only English](languages-spoken-at-home-yoakum-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/yoakum-county-tx>
+- [Languages Spoken at Home in York County, PA: 91.7% Speak Only English](languages-spoken-at-home-york-county-pa.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/york-county-pa>
+- [Languages Spoken at Home in York County, SC: 91.2% Speak Only English](languages-spoken-at-home-york-county-sc.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/york-county-sc>
+- [Languages Spoken at Home in Youngstown, OH: 90.2% Speak Only English](languages-spoken-at-home-youngstown-oh.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/youngstown-oh>
+- [Languages Spoken at Home in Youngsville, LA: 95.8% Speak Only English](languages-spoken-at-home-youngsville-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/youngsville-la>
+- [Languages Spoken at Home in Ypsilanti, MI: 83.8% Speak Only English](languages-spoken-at-home-ypsilanti-mi.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/ypsilanti-mi>
+- [Languages Spoken at Home in Yuma, AZ: 52.8% Speak Only English](languages-spoken-at-home-yuma-az.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/yuma-az>
+- [Languages Spoken at Home in Yuma County, CO: 73.2% Speak Only English](languages-spoken-at-home-yuma-county-co.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/yuma-county-co>
+- [Languages Spoken at Home in Zachary, LA: 96.1% Speak Only English](languages-spoken-at-home-zachary-la.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/zachary-la>
+- [Languages Spoken at Home in Zapata County, TX: 17.1% Speak Only English](languages-spoken-at-home-zapata-county-tx.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/zapata-county-tx>
+- [Languages Spoken at Home in Zuni Pueblo, NM: 16.2% Speak Only English](languages-spoken-at-home-zuni-pueblo-nm.md) — source: <https://www.aptologia.com/us/studies/languages-spoken-at-home/zuni-pueblo-nm>
+- [Median Age in ZIP Code 01085 (Westfield, MA): 40.1 years](median-age-01085.md) — source: <https://www.aptologia.com/us/studies/median-age/01085>
+- [Median Age in ZIP Code 01089 (West Springfield, MA): 40.1 years](median-age-01089.md) — source: <https://www.aptologia.com/us/studies/median-age/01089>
+- [Median Age in ZIP Code 01201 (Pittsfield, MA): 42.8 years](median-age-01201.md) — source: <https://www.aptologia.com/us/studies/median-age/01201>
+- [Median Age in ZIP Code 01420 (Fitchburg, MA): 36.3 years](median-age-01420.md) — source: <https://www.aptologia.com/us/studies/median-age/01420>
+- [Median Age in ZIP Code 01701 (Framingham, MA): 42.7 years](median-age-01701.md) — source: <https://www.aptologia.com/us/studies/median-age/01701>
+- [Median Age in ZIP Code 01821 (Billerica, MA): 44.3 years](median-age-01821.md) — source: <https://www.aptologia.com/us/studies/median-age/01821>
+- [Median Age in ZIP Code 01841 (Lawrence, MA): 31.8 years](median-age-01841.md) — source: <https://www.aptologia.com/us/studies/median-age/01841>
+- [Median Age in ZIP Code 01843 (Lawrence, MA): 34.0 years](median-age-01843.md) — source: <https://www.aptologia.com/us/studies/median-age/01843>
+- [Median Age in ZIP Code 01844 (Methuen, MA): 39.9 years](median-age-01844.md) — source: <https://www.aptologia.com/us/studies/median-age/01844>
+- [Median Age in ZIP Code 01845 (North Andover, MA): 38.5 years](median-age-01845.md) — source: <https://www.aptologia.com/us/studies/median-age/01845>
+- [Median Age in ZIP Code 01854 (Lowell, MA): 32.8 years](median-age-01854.md) — source: <https://www.aptologia.com/us/studies/median-age/01854>
+- [Median Age in ZIP Code 01876 (Tewksbury, MA): 45.9 years](median-age-01876.md) — source: <https://www.aptologia.com/us/studies/median-age/01876>
+- [Median Age in ZIP Code 01902 (Lynn, MA): 35.8 years](median-age-01902.md) — source: <https://www.aptologia.com/us/studies/median-age/01902>
+- [Median Age in ZIP Code 01923 (Danvers, MA): 45.4 years](median-age-01923.md) — source: <https://www.aptologia.com/us/studies/median-age/01923>
+- [Median Age in ZIP Code 01960 (Peabody, MA): 45.2 years](median-age-01960.md) — source: <https://www.aptologia.com/us/studies/median-age/01960>
+- [Median Age in ZIP Code 01970 (Salem, MA): 39.3 years](median-age-01970.md) — source: <https://www.aptologia.com/us/studies/median-age/01970>
+- [Median Age in ZIP Code 02119 (Roxbury, MA): 36.3 years](median-age-02119.md) — source: <https://www.aptologia.com/us/studies/median-age/02119>
+- [Median Age in ZIP Code 02124 (Dorchester Center, MA): 36.9 years](median-age-02124.md) — source: <https://www.aptologia.com/us/studies/median-age/02124>
+- [Median Age in ZIP Code 02125 (Dorchester, MA): 34.4 years](median-age-02125.md) — source: <https://www.aptologia.com/us/studies/median-age/02125>
+- [Median Age in ZIP Code 02127 (Boston, MA): 32.3 years](median-age-02127.md) — source: <https://www.aptologia.com/us/studies/median-age/02127>
+- [Median Age in ZIP Code 02131 (Roslindale, MA): 39.1 years](median-age-02131.md) — source: <https://www.aptologia.com/us/studies/median-age/02131>
+- [Median Age in ZIP Code 02150 (Chelsea, MA): 34.4 years](median-age-02150.md) — source: <https://www.aptologia.com/us/studies/median-age/02150>
+- [Median Age in ZIP Code 02151 (Revere, MA): 39.2 years](median-age-02151.md) — source: <https://www.aptologia.com/us/studies/median-age/02151>
+- [Median Age in ZIP Code 02169 (Quincy, MA): 38.1 years](median-age-02169.md) — source: <https://www.aptologia.com/us/studies/median-age/02169>
+- [Median Age in ZIP Code 02184 (Braintree, MA): 41.3 years](median-age-02184.md) — source: <https://www.aptologia.com/us/studies/median-age/02184>
+- [Median Age in ZIP Code 02302 (Brockton, MA): 38.5 years](median-age-02302.md) — source: <https://www.aptologia.com/us/studies/median-age/02302>
+- [Median Age in ZIP Code 02368 (Randolph, MA): 41.3 years](median-age-02368.md) — source: <https://www.aptologia.com/us/studies/median-age/02368>
+- [Median Age in ZIP Code 02474 (Arlington, MA): 38.9 years](median-age-02474.md) — source: <https://www.aptologia.com/us/studies/median-age/02474>
+- [Median Age in ZIP Code 02703 (Attleboro, MA): 39.7 years](median-age-02703.md) — source: <https://www.aptologia.com/us/studies/median-age/02703>
+- [Median Age in ZIP Code 02760 (North Attleboro, MA): 42.6 years](median-age-02760.md) — source: <https://www.aptologia.com/us/studies/median-age/02760>
+- [Median Age in ZIP Code 02780 (Taunton, MA): 38.7 years](median-age-02780.md) — source: <https://www.aptologia.com/us/studies/median-age/02780>
+- [Median Age in ZIP Code 02806 (Barrington, RI): 43.8 years](median-age-02806.md) — source: <https://www.aptologia.com/us/studies/median-age/02806>
+- [Median Age in ZIP Code 02807 (Block Island, RI): 56.8 years](median-age-02807.md) — source: <https://www.aptologia.com/us/studies/median-age/02807>
+- [Median Age in ZIP Code 02808 (Bradford, RI): 37.7 years](median-age-02808.md) — source: <https://www.aptologia.com/us/studies/median-age/02808>
+- [Median Age in ZIP Code 02813 (Charlestown, RI): 53.3 years](median-age-02813.md) — source: <https://www.aptologia.com/us/studies/median-age/02813>
+- [Median Age in ZIP Code 02822 (Exeter, RI): 37.3 years](median-age-02822.md) — source: <https://www.aptologia.com/us/studies/median-age/02822>
+- [Median Age in ZIP Code 02825 (Foster, RI): 42.9 years](median-age-02825.md) — source: <https://www.aptologia.com/us/studies/median-age/02825>
+- [Median Age in ZIP Code 02830 (Harrisville, RI): 48.4 years](median-age-02830.md) — source: <https://www.aptologia.com/us/studies/median-age/02830>
+- [Median Age in ZIP Code 02835 (Jamestown, RI): 58.2 years](median-age-02835.md) — source: <https://www.aptologia.com/us/studies/median-age/02835>
+- [Median Age in ZIP Code 02837 (Little Compton, RI): 60.3 years](median-age-02837.md) — source: <https://www.aptologia.com/us/studies/median-age/02837>
+- [Median Age in ZIP Code 02859 (Pascoag, RI): 42.8 years](median-age-02859.md) — source: <https://www.aptologia.com/us/studies/median-age/02859>
+- [Median Age in ZIP Code 02865 (Lincoln, RI): 45.3 years](median-age-02865.md) — source: <https://www.aptologia.com/us/studies/median-age/02865>
+- [Median Age in ZIP Code 02871 (Portsmouth, RI): 47.7 years](median-age-02871.md) — source: <https://www.aptologia.com/us/studies/median-age/02871>
+- [Median Age in ZIP Code 02878 (Tiverton, RI): 51.1 years](median-age-02878.md) — source: <https://www.aptologia.com/us/studies/median-age/02878>
+- [Median Age in ZIP Code 02881 (Kingston, RI): 19.7 years](median-age-02881.md) — source: <https://www.aptologia.com/us/studies/median-age/02881>
+- [Median Age in ZIP Code 02885 (Warren, RI): 49.0 years](median-age-02885.md) — source: <https://www.aptologia.com/us/studies/median-age/02885>
+- [Median Age in ZIP Code 02889 (Warwick, RI): 45.4 years](median-age-02889.md) — source: <https://www.aptologia.com/us/studies/median-age/02889>
+- [Median Age in ZIP Code 02903 (Providence, RI): 35.5 years](median-age-02903.md) — source: <https://www.aptologia.com/us/studies/median-age/02903>
+- [Median Age in ZIP Code 02904 (Providence, RI): 38.9 years](median-age-02904.md) — source: <https://www.aptologia.com/us/studies/median-age/02904>
+- [Median Age in ZIP Code 02906 (Providence, RI): 35.8 years](median-age-02906.md) — source: <https://www.aptologia.com/us/studies/median-age/02906>
+- [Median Age in ZIP Code 02910 (Cranston, RI): 36.6 years](median-age-02910.md) — source: <https://www.aptologia.com/us/studies/median-age/02910>
+- [Median Age in ZIP Code 02911 (North Providence, RI): 39.9 years](median-age-02911.md) — source: <https://www.aptologia.com/us/studies/median-age/02911>
+- [Median Age in ZIP Code 02917 (Smithfield, RI): 36.5 years](median-age-02917.md) — source: <https://www.aptologia.com/us/studies/median-age/02917>
+- [Median Age in ZIP Code 02920 (Cranston, RI): 40.0 years](median-age-02920.md) — source: <https://www.aptologia.com/us/studies/median-age/02920>
+- [Median Age in ZIP Code 03033 (Brookline, NH): 41.2 years](median-age-03033.md) — source: <https://www.aptologia.com/us/studies/median-age/03033>
+- [Median Age in ZIP Code 03036 (Chester, NH): 47.2 years](median-age-03036.md) — source: <https://www.aptologia.com/us/studies/median-age/03036>
+- [Median Age in ZIP Code 03038 (Derry, NH): 40.3 years](median-age-03038.md) — source: <https://www.aptologia.com/us/studies/median-age/03038>
+- [Median Age in ZIP Code 03042 (Epping, NH): 45.1 years](median-age-03042.md) — source: <https://www.aptologia.com/us/studies/median-age/03042>
+- [Median Age in ZIP Code 03054 (Merrimack, NH): 41.5 years](median-age-03054.md) — source: <https://www.aptologia.com/us/studies/median-age/03054>
+- [Median Age in ZIP Code 03062 (Nashua, NH): 42.3 years](median-age-03062.md) — source: <https://www.aptologia.com/us/studies/median-age/03062>
+- [Median Age in ZIP Code 03064 (Nashua, NH): 43.8 years](median-age-03064.md) — source: <https://www.aptologia.com/us/studies/median-age/03064>
+- [Median Age in ZIP Code 03070 (New Boston, NH): 38.8 years](median-age-03070.md) — source: <https://www.aptologia.com/us/studies/median-age/03070>
+- [Median Age in ZIP Code 03071 (New Ipswich, NH): 36.9 years](median-age-03071.md) — source: <https://www.aptologia.com/us/studies/median-age/03071>
+- [Median Age in ZIP Code 03077 (Raymond, NH): 43.4 years](median-age-03077.md) — source: <https://www.aptologia.com/us/studies/median-age/03077>
+- [Median Age in ZIP Code 03079 (Salem, NH): 44.6 years](median-age-03079.md) — source: <https://www.aptologia.com/us/studies/median-age/03079>
+- [Median Age in ZIP Code 03103 (Manchester, NH): 38.3 years](median-age-03103.md) — source: <https://www.aptologia.com/us/studies/median-age/03103>
+- [Median Age in ZIP Code 03104 (Manchester, NH): 37.8 years](median-age-03104.md) — source: <https://www.aptologia.com/us/studies/median-age/03104>
+- [Median Age in ZIP Code 03110 (Bedford, NH): 45.0 years](median-age-03110.md) — source: <https://www.aptologia.com/us/studies/median-age/03110>
+- [Median Age in ZIP Code 03222 (Bristol, NH): 49.6 years](median-age-03222.md) — source: <https://www.aptologia.com/us/studies/median-age/03222>
+- [Median Age in ZIP Code 03235 (Franklin, NH): 42.6 years](median-age-03235.md) — source: <https://www.aptologia.com/us/studies/median-age/03235>
+- [Median Age in ZIP Code 03246 (Laconia, NH): 45.3 years](median-age-03246.md) — source: <https://www.aptologia.com/us/studies/median-age/03246>
+- [Median Age in ZIP Code 03264 (Plymouth, NH): 26.3 years](median-age-03264.md) — source: <https://www.aptologia.com/us/studies/median-age/03264>
+- [Median Age in ZIP Code 03290 (Nottingham, NH): 38.8 years](median-age-03290.md) — source: <https://www.aptologia.com/us/studies/median-age/03290>
+- [Median Age in ZIP Code 03301 (Concord, NH): 40.4 years](median-age-03301.md) — source: <https://www.aptologia.com/us/studies/median-age/03301>
+- [Median Age in ZIP Code 03307 (Loudon, NH): 49.4 years](median-age-03307.md) — source: <https://www.aptologia.com/us/studies/median-age/03307>
+- [Median Age in ZIP Code 03452 (Jaffrey, NH): 42.9 years](median-age-03452.md) — source: <https://www.aptologia.com/us/studies/median-age/03452>
+- [Median Age in ZIP Code 03603 (Charlestown, NH): 44.8 years](median-age-03603.md) — source: <https://www.aptologia.com/us/studies/median-age/03603>
+- [Median Age in ZIP Code 03755 (Hanover, NH): 23.5 years](median-age-03755.md) — source: <https://www.aptologia.com/us/studies/median-age/03755>
+- [Median Age in ZIP Code 03801 (Portsmouth, NH): 43.3 years](median-age-03801.md) — source: <https://www.aptologia.com/us/studies/median-age/03801>
+- [Median Age in ZIP Code 03842 (Hampton, NH): 55.9 years](median-age-03842.md) — source: <https://www.aptologia.com/us/studies/median-age/03842>
+- [Median Age in ZIP Code 03865 (Plaistow, NH): 40.1 years](median-age-03865.md) — source: <https://www.aptologia.com/us/studies/median-age/03865>
+- [Median Age in ZIP Code 03870 (Rye, NH): 54.9 years](median-age-03870.md) — source: <https://www.aptologia.com/us/studies/median-age/03870>
+- [Median Age in ZIP Code 03894 (Wolfeboro, NH): 56.9 years](median-age-03894.md) — source: <https://www.aptologia.com/us/studies/median-age/03894>
+- [Median Age in ZIP Code 03901 (Berwick, ME): 40.7 years](median-age-03901.md) — source: <https://www.aptologia.com/us/studies/median-age/03901>
+- [Median Age in ZIP Code 04038 (Gorham, ME): 39.4 years](median-age-04038.md) — source: <https://www.aptologia.com/us/studies/median-age/04038>
+- [Median Age in ZIP Code 04039 (Gray, ME): 42.7 years](median-age-04039.md) — source: <https://www.aptologia.com/us/studies/median-age/04039>
+- [Median Age in ZIP Code 04046 (Kennebunkport, ME): 50.0 years](median-age-04046.md) — source: <https://www.aptologia.com/us/studies/median-age/04046>
+- [Median Age in ZIP Code 04071 (Raymond, ME): 48.0 years](median-age-04071.md) — source: <https://www.aptologia.com/us/studies/median-age/04071>
+- [Median Age in ZIP Code 04074 (Scarborough, ME): 48.5 years](median-age-04074.md) — source: <https://www.aptologia.com/us/studies/median-age/04074>
+- [Median Age in ZIP Code 04083 (Springvale, ME): 40.0 years](median-age-04083.md) — source: <https://www.aptologia.com/us/studies/median-age/04083>
+- [Median Age in ZIP Code 04090 (Wells, ME): 53.6 years](median-age-04090.md) — source: <https://www.aptologia.com/us/studies/median-age/04090>
+- [Median Age in ZIP Code 04092 (Westbrook, ME): 37.4 years](median-age-04092.md) — source: <https://www.aptologia.com/us/studies/median-age/04092>
+- [Median Age in ZIP Code 04093 (Buxton, ME): 45.5 years](median-age-04093.md) — source: <https://www.aptologia.com/us/studies/median-age/04093>
+- [Median Age in ZIP Code 04096 (Yarmouth, ME): 43.4 years](median-age-04096.md) — source: <https://www.aptologia.com/us/studies/median-age/04096>
+- [Median Age in ZIP Code 04101 (Portland, ME): 35.8 years](median-age-04101.md) — source: <https://www.aptologia.com/us/studies/median-age/04101>
+- [Median Age in ZIP Code 04103 (Portland, ME): 38.1 years](median-age-04103.md) — source: <https://www.aptologia.com/us/studies/median-age/04103>
+- [Median Age in ZIP Code 04250 (Lisbon, ME): 37.6 years](median-age-04250.md) — source: <https://www.aptologia.com/us/studies/median-age/04250>
+- [Median Age in ZIP Code 04252 (Lisbon Falls, ME): 40.8 years](median-age-04252.md) — source: <https://www.aptologia.com/us/studies/median-age/04252>
+- [Median Age in ZIP Code 04260 (New Gloucester, ME): 40.1 years](median-age-04260.md) — source: <https://www.aptologia.com/us/studies/median-age/04260>
+- [Median Age in ZIP Code 04274 (Poland, ME): 44.2 years](median-age-04274.md) — source: <https://www.aptologia.com/us/studies/median-age/04274>
+- [Median Age in ZIP Code 04276 (Rumford, ME): 50.4 years](median-age-04276.md) — source: <https://www.aptologia.com/us/studies/median-age/04276>
+- [Median Age in ZIP Code 04280 (Sabattus, ME): 45.9 years](median-age-04280.md) — source: <https://www.aptologia.com/us/studies/median-age/04280>
+- [Median Age in ZIP Code 04281 (South Paris, ME): 48.2 years](median-age-04281.md) — source: <https://www.aptologia.com/us/studies/median-age/04281>
+- [Median Age in ZIP Code 04345 (Gardiner, ME): 41.9 years](median-age-04345.md) — source: <https://www.aptologia.com/us/studies/median-age/04345>
+- [Median Age in ZIP Code 04412 (Brewer, ME): 40.1 years](median-age-04412.md) — source: <https://www.aptologia.com/us/studies/median-age/04412>
+- [Median Age in ZIP Code 04444 (Hampden, ME): 41.6 years](median-age-04444.md) — source: <https://www.aptologia.com/us/studies/median-age/04444>
+- [Median Age in ZIP Code 04457 (Lincoln, ME): 52.0 years](median-age-04457.md) — source: <https://www.aptologia.com/us/studies/median-age/04457>
+- [Median Age in ZIP Code 04605 (Ellsworth, ME): 44.0 years](median-age-04605.md) — source: <https://www.aptologia.com/us/studies/median-age/04605>
+- [Median Age in ZIP Code 04609 (Bar Harbor, ME): 49.2 years](median-age-04609.md) — source: <https://www.aptologia.com/us/studies/median-age/04609>
+- [Median Age in ZIP Code 04730 (Houlton, ME): 45.0 years](median-age-04730.md) — source: <https://www.aptologia.com/us/studies/median-age/04730>
+- [Median Age in ZIP Code 04736 (Caribou, ME): 50.4 years](median-age-04736.md) — source: <https://www.aptologia.com/us/studies/median-age/04736>
+- [Median Age in ZIP Code 04743 (Fort Kent, ME): 45.6 years](median-age-04743.md) — source: <https://www.aptologia.com/us/studies/median-age/04743>
+- [Median Age in ZIP Code 04841 (Rockland, ME): 49.3 years](median-age-04841.md) — source: <https://www.aptologia.com/us/studies/median-age/04841>
+- [Median Age in ZIP Code 04864 (Warren, ME): 42.2 years](median-age-04864.md) — source: <https://www.aptologia.com/us/studies/median-age/04864>
+- [Median Age in ZIP Code 04950 (Madison, ME): 49.6 years](median-age-04950.md) — source: <https://www.aptologia.com/us/studies/median-age/04950>
+- [Median Age in ZIP Code 05055 (Norwich, VT): 42.0 years](median-age-05055.md) — source: <https://www.aptologia.com/us/studies/median-age/05055>
+- [Median Age in ZIP Code 05060 (Randolph, VT): 51.7 years](median-age-05060.md) — source: <https://www.aptologia.com/us/studies/median-age/05060>
+- [Median Age in ZIP Code 05143 (Chester, VT): 49.0 years](median-age-05143.md) — source: <https://www.aptologia.com/us/studies/median-age/05143>
+- [Median Age in ZIP Code 05201 (Bennington, VT): 45.4 years](median-age-05201.md) — source: <https://www.aptologia.com/us/studies/median-age/05201>
+- [Median Age in ZIP Code 05346 (Putney, VT): 50.5 years](median-age-05346.md) — source: <https://www.aptologia.com/us/studies/median-age/05346>
+- [Median Age in ZIP Code 05403 (South Burlington, VT): 38.1 years](median-age-05403.md) — source: <https://www.aptologia.com/us/studies/median-age/05403>
+- [Median Age in ZIP Code 05404 (Winooski, VT): 33.3 years](median-age-05404.md) — source: <https://www.aptologia.com/us/studies/median-age/05404>
+- [Median Age in ZIP Code 05405 (Burlington, VT): 19.1 years](median-age-05405.md) — source: <https://www.aptologia.com/us/studies/median-age/05405>
+- [Median Age in ZIP Code 05443 (Bristol, VT): 47.2 years](median-age-05443.md) — source: <https://www.aptologia.com/us/studies/median-age/05443>
+- [Median Age in ZIP Code 05446 (Colchester, VT): 41.3 years](median-age-05446.md) — source: <https://www.aptologia.com/us/studies/median-age/05446>
+- [Median Age in ZIP Code 05450 (Enosburg Falls, VT): 40.7 years](median-age-05450.md) — source: <https://www.aptologia.com/us/studies/median-age/05450>
+- [Median Age in ZIP Code 05454 (Fairfax, VT): 37.4 years](median-age-05454.md) — source: <https://www.aptologia.com/us/studies/median-age/05454>
+- [Median Age in ZIP Code 05459 (Highgate Center, VT): 43.2 years](median-age-05459.md) — source: <https://www.aptologia.com/us/studies/median-age/05459>
+- [Median Age in ZIP Code 05465 (Jericho, VT): 47.9 years](median-age-05465.md) — source: <https://www.aptologia.com/us/studies/median-age/05465>
+- [Median Age in ZIP Code 05488 (Swanton, VT): 42.1 years](median-age-05488.md) — source: <https://www.aptologia.com/us/studies/median-age/05488>
+- [Median Age in ZIP Code 05489 (Underhill, VT): 39.4 years](median-age-05489.md) — source: <https://www.aptologia.com/us/studies/median-age/05489>
+- [Median Age in ZIP Code 05679 (Williamstown, VT): 43.0 years](median-age-05679.md) — source: <https://www.aptologia.com/us/studies/median-age/05679>
+- [Median Age in ZIP Code 05753 (Middlebury, VT): 37.1 years](median-age-05753.md) — source: <https://www.aptologia.com/us/studies/median-age/05753>
+- [Median Age in ZIP Code 05763 (Pittsford, VT): 50.8 years](median-age-05763.md) — source: <https://www.aptologia.com/us/studies/median-age/05763>
+- [Median Age in ZIP Code 05773 (Wallingford, VT): 44.4 years](median-age-05773.md) — source: <https://www.aptologia.com/us/studies/median-age/05773>
+- [Median Age in ZIP Code 05819 (Saint Johnsbury, VT): 43.1 years](median-age-05819.md) — source: <https://www.aptologia.com/us/studies/median-age/05819>
+- [Median Age in ZIP Code 06002 (Bloomfield, CT): 48.1 years](median-age-06002.md) — source: <https://www.aptologia.com/us/studies/median-age/06002>
+- [Median Age in ZIP Code 06010 (Bristol, CT): 37.9 years](median-age-06010.md) — source: <https://www.aptologia.com/us/studies/median-age/06010>
+- [Median Age in ZIP Code 06066 (Vernon Rockville, CT): 39.4 years](median-age-06066.md) — source: <https://www.aptologia.com/us/studies/median-age/06066>
+- [Median Age in ZIP Code 06108 (East Hartford, CT): 36.0 years](median-age-06108.md) — source: <https://www.aptologia.com/us/studies/median-age/06108>
+- [Median Age in ZIP Code 06112 (Hartford, CT): 30.3 years](median-age-06112.md) — source: <https://www.aptologia.com/us/studies/median-age/06112>
+- [Median Age in ZIP Code 06114 (Hartford, CT): 35.4 years](median-age-06114.md) — source: <https://www.aptologia.com/us/studies/median-age/06114>
+- [Median Age in ZIP Code 06340 (Groton, CT): 33.7 years](median-age-06340.md) — source: <https://www.aptologia.com/us/studies/median-age/06340>
+- [Median Age in ZIP Code 06401 (Ansonia, CT): 40.0 years](median-age-06401.md) — source: <https://www.aptologia.com/us/studies/median-age/06401>
+- [Median Age in ZIP Code 06405 (Branford, CT): 54.2 years](median-age-06405.md) — source: <https://www.aptologia.com/us/studies/median-age/06405>
+- [Median Age in ZIP Code 06443 (Madison, CT): 51.8 years](median-age-06443.md) — source: <https://www.aptologia.com/us/studies/median-age/06443>
+- [Median Age in ZIP Code 06457 (Middletown, CT): 39.0 years](median-age-06457.md) — source: <https://www.aptologia.com/us/studies/median-age/06457>
+- [Median Age in ZIP Code 06484 (Shelton, CT): 44.5 years](median-age-06484.md) — source: <https://www.aptologia.com/us/studies/median-age/06484>
+- [Median Age in ZIP Code 06492 (Wallingford, CT): 42.7 years](median-age-06492.md) — source: <https://www.aptologia.com/us/studies/median-age/06492>
+- [Median Age in ZIP Code 06513 (New Haven, CT): 38.1 years](median-age-06513.md) — source: <https://www.aptologia.com/us/studies/median-age/06513>
+- [Median Age in ZIP Code 06518 (Hamden, CT): 31.9 years](median-age-06518.md) — source: <https://www.aptologia.com/us/studies/median-age/06518>
+- [Median Age in ZIP Code 06604 (Bridgeport, CT): 37.0 years](median-age-06604.md) — source: <https://www.aptologia.com/us/studies/median-age/06604>
+- [Median Age in ZIP Code 06610 (Bridgeport, CT): 41.3 years](median-age-06610.md) — source: <https://www.aptologia.com/us/studies/median-age/06610>
+- [Median Age in ZIP Code 06614 (Stratford, CT): 46.6 years](median-age-06614.md) — source: <https://www.aptologia.com/us/studies/median-age/06614>
+- [Median Age in ZIP Code 06705 (Waterbury, CT): 39.7 years](median-age-06705.md) — source: <https://www.aptologia.com/us/studies/median-age/06705>
+- [Median Age in ZIP Code 06810 (Danbury, CT): 38.8 years](median-age-06810.md) — source: <https://www.aptologia.com/us/studies/median-age/06810>
+- [Median Age in ZIP Code 06830 (Greenwich, CT): 43.6 years](median-age-06830.md) — source: <https://www.aptologia.com/us/studies/median-age/06830>
+- [Median Age in ZIP Code 06850 (Norwalk, CT): 40.0 years](median-age-06850.md) — source: <https://www.aptologia.com/us/studies/median-age/06850>
+- [Median Age in ZIP Code 06851 (Norwalk, CT): 43.2 years](median-age-06851.md) — source: <https://www.aptologia.com/us/studies/median-age/06851>
+- [Median Age in ZIP Code 06854 (Norwalk, CT): 37.7 years](median-age-06854.md) — source: <https://www.aptologia.com/us/studies/median-age/06854>
+- [Median Age in ZIP Code 06902 (Stamford, CT): 37.7 years](median-age-06902.md) — source: <https://www.aptologia.com/us/studies/median-age/06902>
+- [Median Age in ZIP Code 07017 (East Orange, NJ): 36.9 years](median-age-07017.md) — source: <https://www.aptologia.com/us/studies/median-age/07017>
+- [Median Age in ZIP Code 07024 (Fort Lee, NJ): 46.7 years](median-age-07024.md) — source: <https://www.aptologia.com/us/studies/median-age/07024>
+- [Median Age in ZIP Code 07026 (Garfield, NJ): 38.8 years](median-age-07026.md) — source: <https://www.aptologia.com/us/studies/median-age/07026>
+- [Median Age in ZIP Code 07030 (Hoboken, NJ): 31.9 years](median-age-07030.md) — source: <https://www.aptologia.com/us/studies/median-age/07030>
+- [Median Age in ZIP Code 07032 (Kearny, NJ): 40.0 years](median-age-07032.md) — source: <https://www.aptologia.com/us/studies/median-age/07032>
+- [Median Age in ZIP Code 07047 (North Bergen, NJ): 40.7 years](median-age-07047.md) — source: <https://www.aptologia.com/us/studies/median-age/07047>
+- [Median Age in ZIP Code 07052 (West Orange, NJ): 41.0 years](median-age-07052.md) — source: <https://www.aptologia.com/us/studies/median-age/07052>
+- [Median Age in ZIP Code 07055 (Passaic, NJ): 31.9 years](median-age-07055.md) — source: <https://www.aptologia.com/us/studies/median-age/07055>
+- [Median Age in ZIP Code 07087 (Union City, NJ): 37.4 years](median-age-07087.md) — source: <https://www.aptologia.com/us/studies/median-age/07087>
+- [Median Age in ZIP Code 07103 (Newark, NJ): 32.4 years](median-age-07103.md) — source: <https://www.aptologia.com/us/studies/median-age/07103>
+- [Median Age in ZIP Code 07109 (Belleville, NJ): 42.3 years](median-age-07109.md) — source: <https://www.aptologia.com/us/studies/median-age/07109>
+- [Median Age in ZIP Code 07111 (Irvington, NJ): 35.9 years](median-age-07111.md) — source: <https://www.aptologia.com/us/studies/median-age/07111>
+- [Median Age in ZIP Code 07302 (Jersey City, NJ): 34.2 years](median-age-07302.md) — source: <https://www.aptologia.com/us/studies/median-age/07302>
+- [Median Age in ZIP Code 07307 (Jersey City, NJ): 36.6 years](median-age-07307.md) — source: <https://www.aptologia.com/us/studies/median-age/07307>
+- [Median Age in ZIP Code 07666 (Teaneck, NJ): 38.2 years](median-age-07666.md) — source: <https://www.aptologia.com/us/studies/median-age/07666>
+- [Median Age in ZIP Code 07726 (Englishtown, NJ): 44.8 years](median-age-07726.md) — source: <https://www.aptologia.com/us/studies/median-age/07726>
+- [Median Age in ZIP Code 07731 (Howell, NJ): 38.4 years](median-age-07731.md) — source: <https://www.aptologia.com/us/studies/median-age/07731>
+- [Median Age in ZIP Code 08021 (Clementon, NJ): 35.4 years](median-age-08021.md) — source: <https://www.aptologia.com/us/studies/median-age/08021>
+- [Median Age in ZIP Code 08053 (Marlton, NJ): 41.9 years](median-age-08053.md) — source: <https://www.aptologia.com/us/studies/median-age/08053>
+- [Median Age in ZIP Code 08234 (Egg Harbor Township, NJ): 41.3 years](median-age-08234.md) — source: <https://www.aptologia.com/us/studies/median-age/08234>
+- [Median Age in ZIP Code 08302 (Bridgeton, NJ): 32.2 years](median-age-08302.md) — source: <https://www.aptologia.com/us/studies/median-age/08302>
+- [Median Age in ZIP Code 08401 (Atlantic City, NJ): 37.8 years](median-age-08401.md) — source: <https://www.aptologia.com/us/studies/median-age/08401>
+- [Median Age in ZIP Code 08610 (Trenton, NJ): 38.9 years](median-age-08610.md) — source: <https://www.aptologia.com/us/studies/median-age/08610>
+- [Median Age in ZIP Code 08753 (Toms River, NJ): 42.2 years](median-age-08753.md) — source: <https://www.aptologia.com/us/studies/median-age/08753>
+- [Median Age in ZIP Code 08757 (Toms River, NJ): 62.9 years](median-age-08757.md) — source: <https://www.aptologia.com/us/studies/median-age/08757>
+- [Median Age in ZIP Code 08820 (Edison, NJ): 42.9 years](median-age-08820.md) — source: <https://www.aptologia.com/us/studies/median-age/08820>
+- [Median Age in ZIP Code 08822 (Flemington, NJ): 42.5 years](median-age-08822.md) — source: <https://www.aptologia.com/us/studies/median-age/08822>
+- [Median Age in ZIP Code 08854 (Piscataway, NJ): 33.4 years](median-age-08854.md) — source: <https://www.aptologia.com/us/studies/median-age/08854>
+- [Median Age in ZIP Code 08901 (New Brunswick, NJ): 24.4 years](median-age-08901.md) — source: <https://www.aptologia.com/us/studies/median-age/08901>
+- [Median Age in ZIP Code 10003 (New York, NY): 31.0 years](median-age-10003.md) — source: <https://www.aptologia.com/us/studies/median-age/10003>
+- [Median Age in ZIP Code 10306 (Staten Island, NY): 42.4 years](median-age-10306.md) — source: <https://www.aptologia.com/us/studies/median-age/10306>
+- [Median Age in ZIP Code 10314 (Staten Island, NY): 41.0 years](median-age-10314.md) — source: <https://www.aptologia.com/us/studies/median-age/10314>
+- [Median Age in ZIP Code 10456 (Bronx, NY): 33.2 years](median-age-10456.md) — source: <https://www.aptologia.com/us/studies/median-age/10456>
+- [Median Age in ZIP Code 10472 (Bronx, NY): 33.2 years](median-age-10472.md) — source: <https://www.aptologia.com/us/studies/median-age/10472>
+- [Median Age in ZIP Code 11206 (Brooklyn, NY): 30.4 years](median-age-11206.md) — source: <https://www.aptologia.com/us/studies/median-age/11206>
+- [Median Age in ZIP Code 11207 (Brooklyn, NY): 36.6 years](median-age-11207.md) — source: <https://www.aptologia.com/us/studies/median-age/11207>
+- [Median Age in ZIP Code 11209 (Brooklyn, NY): 41.4 years](median-age-11209.md) — source: <https://www.aptologia.com/us/studies/median-age/11209>
+- [Median Age in ZIP Code 11215 (Brooklyn, NY): 37.6 years](median-age-11215.md) — source: <https://www.aptologia.com/us/studies/median-age/11215>
+- [Median Age in ZIP Code 11218 (Brooklyn, NY): 37.2 years](median-age-11218.md) — source: <https://www.aptologia.com/us/studies/median-age/11218>
+- [Median Age in ZIP Code 11225 (Brooklyn, NY): 37.0 years](median-age-11225.md) — source: <https://www.aptologia.com/us/studies/median-age/11225>
+- [Median Age in ZIP Code 11226 (Brooklyn, NY): 36.9 years](median-age-11226.md) — source: <https://www.aptologia.com/us/studies/median-age/11226>
+- [Median Age in ZIP Code 11229 (Brooklyn, NY): 42.5 years](median-age-11229.md) — source: <https://www.aptologia.com/us/studies/median-age/11229>
+- [Median Age in ZIP Code 11235 (Brooklyn, NY): 48.3 years](median-age-11235.md) — source: <https://www.aptologia.com/us/studies/median-age/11235>
+- [Median Age in ZIP Code 11373 (Elmhurst, NY): 38.7 years](median-age-11373.md) — source: <https://www.aptologia.com/us/studies/median-age/11373>
+- [Median Age in ZIP Code 11385 (Ridgewood, NY): 36.5 years](median-age-11385.md) — source: <https://www.aptologia.com/us/studies/median-age/11385>
+- [Median Age in ZIP Code 11432 (Jamaica, NY): 39.6 years](median-age-11432.md) — source: <https://www.aptologia.com/us/studies/median-age/11432>
+- [Median Age in ZIP Code 11435 (Jamaica, NY): 38.6 years](median-age-11435.md) — source: <https://www.aptologia.com/us/studies/median-age/11435>
+- [Median Age in ZIP Code 12550 (Newburgh, NY): 39.3 years](median-age-12550.md) — source: <https://www.aptologia.com/us/studies/median-age/12550>
+- [Median Age in ZIP Code 15068 (New Kensington, PA): 46.2 years](median-age-15068.md) — source: <https://www.aptologia.com/us/studies/median-age/15068>
+- [Median Age in ZIP Code 15237 (Pittsburgh, PA): 42.8 years](median-age-15237.md) — source: <https://www.aptologia.com/us/studies/median-age/15237>
+- [Median Age in ZIP Code 15642 (Irwin, PA): 45.0 years](median-age-15642.md) — source: <https://www.aptologia.com/us/studies/median-age/15642>
+- [Median Age in ZIP Code 16001 (Butler, PA): 44.9 years](median-age-16001.md) — source: <https://www.aptologia.com/us/studies/median-age/16001>
+- [Median Age in ZIP Code 17013 (Carlisle, PA): 41.0 years](median-age-17013.md) — source: <https://www.aptologia.com/us/studies/median-age/17013>
+- [Median Age in ZIP Code 17111 (Harrisburg, PA): 38.5 years](median-age-17111.md) — source: <https://www.aptologia.com/us/studies/median-age/17111>
+- [Median Age in ZIP Code 17331 (Hanover, PA): 42.0 years](median-age-17331.md) — source: <https://www.aptologia.com/us/studies/median-age/17331>
+- [Median Age in ZIP Code 17402 (York, PA): 39.5 years](median-age-17402.md) — source: <https://www.aptologia.com/us/studies/median-age/17402>
+- [Median Age in ZIP Code 17403 (York, PA): 38.6 years](median-age-17403.md) — source: <https://www.aptologia.com/us/studies/median-age/17403>
+- [Median Age in ZIP Code 17522 (Ephrata, PA): 38.3 years](median-age-17522.md) — source: <https://www.aptologia.com/us/studies/median-age/17522>
+- [Median Age in ZIP Code 17602 (Lancaster, PA): 37.7 years](median-age-17602.md) — source: <https://www.aptologia.com/us/studies/median-age/17602>
+- [Median Age in ZIP Code 18102 (Allentown, PA): 31.9 years](median-age-18102.md) — source: <https://www.aptologia.com/us/studies/median-age/18102>
+- [Median Age in ZIP Code 18103 (Allentown, PA): 39.1 years](median-age-18103.md) — source: <https://www.aptologia.com/us/studies/median-age/18103>
+- [Median Age in ZIP Code 18951 (Quakertown, PA): 44.2 years](median-age-18951.md) — source: <https://www.aptologia.com/us/studies/median-age/18951>
+- [Median Age in ZIP Code 18966 (Southampton, PA): 47.3 years](median-age-18966.md) — source: <https://www.aptologia.com/us/studies/median-age/18966>
+- [Median Age in ZIP Code 19013 (Chester, PA): 33.0 years](median-age-19013.md) — source: <https://www.aptologia.com/us/studies/median-age/19013>
+- [Median Age in ZIP Code 19047 (Langhorne, PA): 44.4 years](median-age-19047.md) — source: <https://www.aptologia.com/us/studies/median-age/19047>
+- [Median Age in ZIP Code 19063 (Media, PA): 44.7 years](median-age-19063.md) — source: <https://www.aptologia.com/us/studies/median-age/19063>
+- [Median Age in ZIP Code 19083 (Havertown, PA): 39.9 years](median-age-19083.md) — source: <https://www.aptologia.com/us/studies/median-age/19083>
+- [Median Age in ZIP Code 19120 (Philadelphia, PA): 36.8 years](median-age-19120.md) — source: <https://www.aptologia.com/us/studies/median-age/19120>
+- [Median Age in ZIP Code 19121 (Philadelphia, PA): 27.4 years](median-age-19121.md) — source: <https://www.aptologia.com/us/studies/median-age/19121>
+- [Median Age in ZIP Code 19128 (Philadelphia, PA): 36.6 years](median-age-19128.md) — source: <https://www.aptologia.com/us/studies/median-age/19128>
+- [Median Age in ZIP Code 19134 (Philadelphia, PA): 34.5 years](median-age-19134.md) — source: <https://www.aptologia.com/us/studies/median-age/19134>
+- [Median Age in ZIP Code 19135 (Philadelphia, PA): 34.0 years](median-age-19135.md) — source: <https://www.aptologia.com/us/studies/median-age/19135>
+- [Median Age in ZIP Code 19136 (Philadelphia, PA): 36.9 years](median-age-19136.md) — source: <https://www.aptologia.com/us/studies/median-age/19136>
+- [Median Age in ZIP Code 19140 (Philadelphia, PA): 37.4 years](median-age-19140.md) — source: <https://www.aptologia.com/us/studies/median-age/19140>
+- [Median Age in ZIP Code 19144 (Philadelphia, PA): 34.7 years](median-age-19144.md) — source: <https://www.aptologia.com/us/studies/median-age/19144>
+- [Median Age in ZIP Code 19148 (Philadelphia, PA): 37.1 years](median-age-19148.md) — source: <https://www.aptologia.com/us/studies/median-age/19148>
+- [Median Age in ZIP Code 19152 (Philadelphia, PA): 40.7 years](median-age-19152.md) — source: <https://www.aptologia.com/us/studies/median-age/19152>
+- [Median Age in ZIP Code 19320 (Coatesville, PA): 41.2 years](median-age-19320.md) — source: <https://www.aptologia.com/us/studies/median-age/19320>
+- [Median Age in ZIP Code 19382 (West Chester, PA): 40.9 years](median-age-19382.md) — source: <https://www.aptologia.com/us/studies/median-age/19382>
+- [Median Age in ZIP Code 19401 (Norristown, PA): 35.7 years](median-age-19401.md) — source: <https://www.aptologia.com/us/studies/median-age/19401>
+- [Median Age in ZIP Code 19426 (Collegeville, PA): 41.5 years](median-age-19426.md) — source: <https://www.aptologia.com/us/studies/median-age/19426>
+- [Median Age in ZIP Code 19446 (Lansdale, PA): 42.8 years](median-age-19446.md) — source: <https://www.aptologia.com/us/studies/median-age/19446>
+- [Median Age in ZIP Code 19707 (Hockessin, DE): 46.0 years](median-age-19707.md) — source: <https://www.aptologia.com/us/studies/median-age/19707>
+- [Median Age in ZIP Code 19805 (Wilmington, DE): 35.5 years](median-age-19805.md) — source: <https://www.aptologia.com/us/studies/median-age/19805>
+- [Median Age in ZIP Code 19808 (Wilmington, DE): 42.6 years](median-age-19808.md) — source: <https://www.aptologia.com/us/studies/median-age/19808>
+- [Median Age in ZIP Code 19810 (Wilmington, DE): 45.3 years](median-age-19810.md) — source: <https://www.aptologia.com/us/studies/median-age/19810>
+- [Median Age in ZIP Code 19934 (Camden Wyoming, DE): 39.2 years](median-age-19934.md) — source: <https://www.aptologia.com/us/studies/median-age/19934>
+- [Median Age in ZIP Code 19945 (Frankford, DE): 58.9 years](median-age-19945.md) — source: <https://www.aptologia.com/us/studies/median-age/19945>
+- [Median Age in ZIP Code 19951 (Harbeson, DE): 54.1 years](median-age-19951.md) — source: <https://www.aptologia.com/us/studies/median-age/19951>
+- [Median Age in ZIP Code 19958 (Lewes, DE): 62.1 years](median-age-19958.md) — source: <https://www.aptologia.com/us/studies/median-age/19958>
+- [Median Age in ZIP Code 19973 (Seaford, DE): 41.3 years](median-age-19973.md) — source: <https://www.aptologia.com/us/studies/median-age/19973>
+- [Median Age in ZIP Code 20009 (Washington, DC): 34.4 years](median-age-20009.md) — source: <https://www.aptologia.com/us/studies/median-age/20009>
+- [Median Age in ZIP Code 20016 (Washington, DC): 42.7 years](median-age-20016.md) — source: <https://www.aptologia.com/us/studies/median-age/20016>
+- [Median Age in ZIP Code 20017 (Washington, DC): 36.9 years](median-age-20017.md) — source: <https://www.aptologia.com/us/studies/median-age/20017>
+- [Median Age in ZIP Code 20019 (Washington, DC): 34.4 years](median-age-20019.md) — source: <https://www.aptologia.com/us/studies/median-age/20019>
+- [Median Age in ZIP Code 20037 (Washington, DC): 30.4 years](median-age-20037.md) — source: <https://www.aptologia.com/us/studies/median-age/20037>
+- [Median Age in ZIP Code 20059 (Washington, DC): 19.0 years](median-age-20059.md) — source: <https://www.aptologia.com/us/studies/median-age/20059>
+- [Median Age in ZIP Code 20064 (Washington, DC): 19.7 years](median-age-20064.md) — source: <https://www.aptologia.com/us/studies/median-age/20064>
+- [Median Age in ZIP Code 20120 (Centreville, VA): 38.4 years](median-age-20120.md) — source: <https://www.aptologia.com/us/studies/median-age/20120>
+- [Median Age in ZIP Code 20147 (Ashburn, VA): 39.6 years](median-age-20147.md) — source: <https://www.aptologia.com/us/studies/median-age/20147>
+- [Median Age in ZIP Code 20164 (Sterling, VA): 35.6 years](median-age-20164.md) — source: <https://www.aptologia.com/us/studies/median-age/20164>
+- [Median Age in ZIP Code 20171 (Herndon, VA): 36.2 years](median-age-20171.md) — source: <https://www.aptologia.com/us/studies/median-age/20171>
+- [Median Age in ZIP Code 20175 (Leesburg, VA): 38.1 years](median-age-20175.md) — source: <https://www.aptologia.com/us/studies/median-age/20175>
+- [Median Age in ZIP Code 20723 (Laurel, MD): 37.2 years](median-age-20723.md) — source: <https://www.aptologia.com/us/studies/median-age/20723>
+- [Median Age in ZIP Code 20744 (Fort Washington, MD): 44.9 years](median-age-20744.md) — source: <https://www.aptologia.com/us/studies/median-age/20744>
+- [Median Age in ZIP Code 20747 (District Heights, MD): 39.5 years](median-age-20747.md) — source: <https://www.aptologia.com/us/studies/median-age/20747>
+- [Median Age in ZIP Code 20814 (Bethesda, MD): 39.9 years](median-age-20814.md) — source: <https://www.aptologia.com/us/studies/median-age/20814>
+- [Median Age in ZIP Code 20852 (Rockville, MD): 38.5 years](median-age-20852.md) — source: <https://www.aptologia.com/us/studies/median-age/20852>
+- [Median Age in ZIP Code 20853 (Rockville, MD): 41.8 years](median-age-20853.md) — source: <https://www.aptologia.com/us/studies/median-age/20853>
+- [Median Age in ZIP Code 20886 (Montgomery Village, MD): 37.9 years](median-age-20886.md) — source: <https://www.aptologia.com/us/studies/median-age/20886>
+- [Median Age in ZIP Code 20901 (Silver Spring, MD): 39.5 years](median-age-20901.md) — source: <https://www.aptologia.com/us/studies/median-age/20901>
+- [Median Age in ZIP Code 20904 (Silver Spring, MD): 40.6 years](median-age-20904.md) — source: <https://www.aptologia.com/us/studies/median-age/20904>
+- [Median Age in ZIP Code 20906 (Silver Spring, MD): 41.2 years](median-age-20906.md) — source: <https://www.aptologia.com/us/studies/median-age/20906>
+- [Median Age in ZIP Code 21042 (Ellicott City, MD): 45.1 years](median-age-21042.md) — source: <https://www.aptologia.com/us/studies/median-age/21042>
+- [Median Age in ZIP Code 21060 (Glen Burnie, MD): 37.7 years](median-age-21060.md) — source: <https://www.aptologia.com/us/studies/median-age/21060>
+- [Median Age in ZIP Code 21061 (Glen Burnie, MD): 35.9 years](median-age-21061.md) — source: <https://www.aptologia.com/us/studies/median-age/21061>
+- [Median Age in ZIP Code 21075 (Elkridge, MD): 34.1 years](median-age-21075.md) — source: <https://www.aptologia.com/us/studies/median-age/21075>
+- [Median Age in ZIP Code 21122 (Pasadena, MD): 40.2 years](median-age-21122.md) — source: <https://www.aptologia.com/us/studies/median-age/21122>
+- [Median Age in ZIP Code 21133 (Randallstown, MD): 47.1 years](median-age-21133.md) — source: <https://www.aptologia.com/us/studies/median-age/21133>
+- [Median Age in ZIP Code 21144 (Severn, MD): 37.7 years](median-age-21144.md) — source: <https://www.aptologia.com/us/studies/median-age/21144>
+- [Median Age in ZIP Code 21212 (Baltimore, MD): 38.5 years](median-age-21212.md) — source: <https://www.aptologia.com/us/studies/median-age/21212>
+- [Median Age in ZIP Code 21215 (Baltimore, MD): 41.2 years](median-age-21215.md) — source: <https://www.aptologia.com/us/studies/median-age/21215>
+- [Median Age in ZIP Code 21220 (Middle River, MD): 37.7 years](median-age-21220.md) — source: <https://www.aptologia.com/us/studies/median-age/21220>
+- [Median Age in ZIP Code 21221 (Essex, MD): 42.4 years](median-age-21221.md) — source: <https://www.aptologia.com/us/studies/median-age/21221>
+- [Median Age in ZIP Code 21222 (Dundalk, MD): 36.4 years](median-age-21222.md) — source: <https://www.aptologia.com/us/studies/median-age/21222>
+- [Median Age in ZIP Code 21225 (Brooklyn, MD): 34.2 years](median-age-21225.md) — source: <https://www.aptologia.com/us/studies/median-age/21225>
+- [Median Age in ZIP Code 21236 (Nottingham, MD): 38.4 years](median-age-21236.md) — source: <https://www.aptologia.com/us/studies/median-age/21236>
+- [Median Age in ZIP Code 21701 (Frederick, MD): 39.6 years](median-age-21701.md) — source: <https://www.aptologia.com/us/studies/median-age/21701>
+- [Median Age in ZIP Code 21784 (Sykesville, MD): 38.9 years](median-age-21784.md) — source: <https://www.aptologia.com/us/studies/median-age/21784>
+- [Median Age in ZIP Code 21921 (Elkton, MD): 39.4 years](median-age-21921.md) — source: <https://www.aptologia.com/us/studies/median-age/21921>
+- [Median Age in ZIP Code 22003 (Annandale, VA): 41.1 years](median-age-22003.md) — source: <https://www.aptologia.com/us/studies/median-age/22003>
+- [Median Age in ZIP Code 22191 (Woodbridge, VA): 34.6 years](median-age-22191.md) — source: <https://www.aptologia.com/us/studies/median-age/22191>
+- [Median Age in ZIP Code 22207 (Arlington, VA): 42.2 years](median-age-22207.md) — source: <https://www.aptologia.com/us/studies/median-age/22207>
+- [Median Age in ZIP Code 22309 (Alexandria, VA): 39.9 years](median-age-22309.md) — source: <https://www.aptologia.com/us/studies/median-age/22309>
+- [Median Age in ZIP Code 22407 (Fredericksburg, VA): 39.1 years](median-age-22407.md) — source: <https://www.aptologia.com/us/studies/median-age/22407>
+- [Median Age in ZIP Code 22554 (Stafford, VA): 35.2 years](median-age-22554.md) — source: <https://www.aptologia.com/us/studies/median-age/22554>
+- [Median Age in ZIP Code 22701 (Culpeper, VA): 38.1 years](median-age-22701.md) — source: <https://www.aptologia.com/us/studies/median-age/22701>
+- [Median Age in ZIP Code 22903 (Charlottesville, VA): 29.2 years](median-age-22903.md) — source: <https://www.aptologia.com/us/studies/median-age/22903>
+- [Median Age in ZIP Code 23060 (Glen Allen, VA): 41.6 years](median-age-23060.md) — source: <https://www.aptologia.com/us/studies/median-age/23060>
+- [Median Age in ZIP Code 23111 (Mechanicsville, VA): 43.1 years](median-age-23111.md) — source: <https://www.aptologia.com/us/studies/median-age/23111>
+- [Median Age in ZIP Code 23112 (Midlothian, VA): 39.6 years](median-age-23112.md) — source: <https://www.aptologia.com/us/studies/median-age/23112>
+- [Median Age in ZIP Code 23224 (Richmond, VA): 33.9 years](median-age-23224.md) — source: <https://www.aptologia.com/us/studies/median-age/23224>
+- [Median Age in ZIP Code 23225 (Richmond, VA): 36.4 years](median-age-23225.md) — source: <https://www.aptologia.com/us/studies/median-age/23225>
+- [Median Age in ZIP Code 23321 (Chesapeake, VA): 37.1 years](median-age-23321.md) — source: <https://www.aptologia.com/us/studies/median-age/23321>
+- [Median Age in ZIP Code 23322 (Chesapeake, VA): 41.0 years](median-age-23322.md) — source: <https://www.aptologia.com/us/studies/median-age/23322>
+- [Median Age in ZIP Code 23323 (Chesapeake, VA): 36.6 years](median-age-23323.md) — source: <https://www.aptologia.com/us/studies/median-age/23323>
+- [Median Age in ZIP Code 23434 (Suffolk, VA): 38.1 years](median-age-23434.md) — source: <https://www.aptologia.com/us/studies/median-age/23434>
+- [Median Age in ZIP Code 23451 (Virginia Beach, VA): 39.6 years](median-age-23451.md) — source: <https://www.aptologia.com/us/studies/median-age/23451>
+- [Median Age in ZIP Code 24018 (Roanoke, VA): 44.3 years](median-age-24018.md) — source: <https://www.aptologia.com/us/studies/median-age/24018>
+- [Median Age in ZIP Code 24060 (Blacksburg, VA): 27.1 years](median-age-24060.md) — source: <https://www.aptologia.com/us/studies/median-age/24060>
+- [Median Age in ZIP Code 25177 (Saint Albans, WV): 43.0 years](median-age-25177.md) — source: <https://www.aptologia.com/us/studies/median-age/25177>
+- [Median Age in ZIP Code 25303 (South Charleston, WV): 40.9 years](median-age-25303.md) — source: <https://www.aptologia.com/us/studies/median-age/25303>
+- [Median Age in ZIP Code 25313 (Charleston, WV): 43.5 years](median-age-25313.md) — source: <https://www.aptologia.com/us/studies/median-age/25313>
+- [Median Age in ZIP Code 25403 (Martinsburg, WV): 37.5 years](median-age-25403.md) — source: <https://www.aptologia.com/us/studies/median-age/25403>
+- [Median Age in ZIP Code 25413 (Bunker Hill, WV): 37.2 years](median-age-25413.md) — source: <https://www.aptologia.com/us/studies/median-age/25413>
+- [Median Age in ZIP Code 25414 (Charles Town, WV): 40.2 years](median-age-25414.md) — source: <https://www.aptologia.com/us/studies/median-age/25414>
+- [Median Age in ZIP Code 25425 (Harpers Ferry, WV): 42.5 years](median-age-25425.md) — source: <https://www.aptologia.com/us/studies/median-age/25425>
+- [Median Age in ZIP Code 25428 (Inwood, WV): 33.9 years](median-age-25428.md) — source: <https://www.aptologia.com/us/studies/median-age/25428>
+- [Median Age in ZIP Code 25541 (Milton, WV): 45.0 years](median-age-25541.md) — source: <https://www.aptologia.com/us/studies/median-age/25541>
+- [Median Age in ZIP Code 25701 (Huntington, WV): 43.3 years](median-age-25701.md) — source: <https://www.aptologia.com/us/studies/median-age/25701>
+- [Median Age in ZIP Code 25705 (Huntington, WV): 37.3 years](median-age-25705.md) — source: <https://www.aptologia.com/us/studies/median-age/25705>
+- [Median Age in ZIP Code 25801 (Beckley, WV): 42.6 years](median-age-25801.md) — source: <https://www.aptologia.com/us/studies/median-age/25801>
+- [Median Age in ZIP Code 25813 (Beaver, WV): 40.4 years](median-age-25813.md) — source: <https://www.aptologia.com/us/studies/median-age/25813>
+- [Median Age in ZIP Code 26041 (Moundsville, WV): 44.3 years](median-age-26041.md) — source: <https://www.aptologia.com/us/studies/median-age/26041>
+- [Median Age in ZIP Code 26101 (Parkersburg, WV): 41.2 years](median-age-26101.md) — source: <https://www.aptologia.com/us/studies/median-age/26101>
+- [Median Age in ZIP Code 26241 (Elkins, WV): 45.9 years](median-age-26241.md) — source: <https://www.aptologia.com/us/studies/median-age/26241>
+- [Median Age in ZIP Code 26301 (Clarksburg, WV): 40.9 years](median-age-26301.md) — source: <https://www.aptologia.com/us/studies/median-age/26301>
+- [Median Age in ZIP Code 26416 (Philippi, WV): 40.6 years](median-age-26416.md) — source: <https://www.aptologia.com/us/studies/median-age/26416>
+- [Median Age in ZIP Code 26431 (Shinnston, WV): 38.0 years](median-age-26431.md) — source: <https://www.aptologia.com/us/studies/median-age/26431>
+- [Median Age in ZIP Code 27217 (Burlington, NC): 35.5 years](median-age-27217.md) — source: <https://www.aptologia.com/us/studies/median-age/27217>
+- [Median Age in ZIP Code 27284 (Kernersville, NC): 42.5 years](median-age-27284.md) — source: <https://www.aptologia.com/us/studies/median-age/27284>
+- [Median Age in ZIP Code 27330 (Sanford, NC): 37.8 years](median-age-27330.md) — source: <https://www.aptologia.com/us/studies/median-age/27330>
+- [Median Age in ZIP Code 27405 (Greensboro, NC): 32.1 years](median-age-27405.md) — source: <https://www.aptologia.com/us/studies/median-age/27405>
+- [Median Age in ZIP Code 27406 (Greensboro, NC): 36.4 years](median-age-27406.md) — source: <https://www.aptologia.com/us/studies/median-age/27406>
+- [Median Age in ZIP Code 27513 (Cary, NC): 41.1 years](median-age-27513.md) — source: <https://www.aptologia.com/us/studies/median-age/27513>
+- [Median Age in ZIP Code 27516 (Chapel Hill, NC): 36.9 years](median-age-27516.md) — source: <https://www.aptologia.com/us/studies/median-age/27516>
+- [Median Age in ZIP Code 27540 (Holly Springs, NC): 36.8 years](median-age-27540.md) — source: <https://www.aptologia.com/us/studies/median-age/27540>
+- [Median Age in ZIP Code 27560 (Morrisville, NC): 34.3 years](median-age-27560.md) — source: <https://www.aptologia.com/us/studies/median-age/27560>
+- [Median Age in ZIP Code 27603 (Raleigh, NC): 35.6 years](median-age-27603.md) — source: <https://www.aptologia.com/us/studies/median-age/27603>
+- [Median Age in ZIP Code 27612 (Raleigh, NC): 38.3 years](median-age-27612.md) — source: <https://www.aptologia.com/us/studies/median-age/27612>
+- [Median Age in ZIP Code 27616 (Raleigh, NC): 34.6 years](median-age-27616.md) — source: <https://www.aptologia.com/us/studies/median-age/27616>
+- [Median Age in ZIP Code 27707 (Durham, NC): 35.0 years](median-age-27707.md) — source: <https://www.aptologia.com/us/studies/median-age/27707>
+- [Median Age in ZIP Code 27713 (Durham, NC): 34.8 years](median-age-27713.md) — source: <https://www.aptologia.com/us/studies/median-age/27713>
+- [Median Age in ZIP Code 27834 (Greenville, NC): 32.6 years](median-age-27834.md) — source: <https://www.aptologia.com/us/studies/median-age/27834>
+- [Median Age in ZIP Code 28025 (Concord, NC): 36.6 years](median-age-28025.md) — source: <https://www.aptologia.com/us/studies/median-age/28025>
+- [Median Age in ZIP Code 28027 (Concord, NC): 36.3 years](median-age-28027.md) — source: <https://www.aptologia.com/us/studies/median-age/28027>
+- [Median Age in ZIP Code 28079 (Indian Trail, NC): 37.0 years](median-age-28079.md) — source: <https://www.aptologia.com/us/studies/median-age/28079>
+- [Median Age in ZIP Code 28092 (Lincolnton, NC): 42.3 years](median-age-28092.md) — source: <https://www.aptologia.com/us/studies/median-age/28092>
+- [Median Age in ZIP Code 28105 (Matthews, NC): 39.2 years](median-age-28105.md) — source: <https://www.aptologia.com/us/studies/median-age/28105>
+- [Median Age in ZIP Code 28205 (Charlotte, NC): 34.2 years](median-age-28205.md) — source: <https://www.aptologia.com/us/studies/median-age/28205>
+- [Median Age in ZIP Code 28210 (Charlotte, NC): 36.9 years](median-age-28210.md) — source: <https://www.aptologia.com/us/studies/median-age/28210>
+- [Median Age in ZIP Code 28212 (Charlotte, NC): 32.3 years](median-age-28212.md) — source: <https://www.aptologia.com/us/studies/median-age/28212>
+- [Median Age in ZIP Code 28277 (Charlotte, NC): 39.8 years](median-age-28277.md) — source: <https://www.aptologia.com/us/studies/median-age/28277>
+- [Median Age in ZIP Code 28376 (Raeford, NC): 33.5 years](median-age-28376.md) — source: <https://www.aptologia.com/us/studies/median-age/28376>
+- [Median Age in ZIP Code 28625 (Statesville, NC): 42.0 years](median-age-28625.md) — source: <https://www.aptologia.com/us/studies/median-age/28625>
+- [Median Age in ZIP Code 29016 (Blythewood, SC): 39.6 years](median-age-29016.md) — source: <https://www.aptologia.com/us/studies/median-age/29016>
+- [Median Age in ZIP Code 29073 (Lexington, SC): 36.7 years](median-age-29073.md) — source: <https://www.aptologia.com/us/studies/median-age/29073>
+- [Median Age in ZIP Code 29223 (Columbia, SC): 37.7 years](median-age-29223.md) — source: <https://www.aptologia.com/us/studies/median-age/29223>
+- [Median Age in ZIP Code 29229 (Columbia, SC): 35.2 years](median-age-29229.md) — source: <https://www.aptologia.com/us/studies/median-age/29229>
+- [Median Age in ZIP Code 29301 (Spartanburg, SC): 38.3 years](median-age-29301.md) — source: <https://www.aptologia.com/us/studies/median-age/29301>
+- [Median Age in ZIP Code 29303 (Spartanburg, SC): 30.9 years](median-age-29303.md) — source: <https://www.aptologia.com/us/studies/median-age/29303>
+- [Median Age in ZIP Code 29406 (Charleston, SC): 32.9 years](median-age-29406.md) — source: <https://www.aptologia.com/us/studies/median-age/29406>
+- [Median Age in ZIP Code 29418 (North Charleston, SC): 38.0 years](median-age-29418.md) — source: <https://www.aptologia.com/us/studies/median-age/29418>
+- [Median Age in ZIP Code 29455 (Johns Island, SC): 49.8 years](median-age-29455.md) — source: <https://www.aptologia.com/us/studies/median-age/29455>
+- [Median Age in ZIP Code 29466 (Mount Pleasant, SC): 44.2 years](median-age-29466.md) — source: <https://www.aptologia.com/us/studies/median-age/29466>
+- [Median Age in ZIP Code 29486 (Summerville, SC): 35.6 years](median-age-29486.md) — source: <https://www.aptologia.com/us/studies/median-age/29486>
+- [Median Age in ZIP Code 29526 (Conway, SC): 41.3 years](median-age-29526.md) — source: <https://www.aptologia.com/us/studies/median-age/29526>
+- [Median Age in ZIP Code 29550 (Hartsville, SC): 40.8 years](median-age-29550.md) — source: <https://www.aptologia.com/us/studies/median-age/29550>
+- [Median Age in ZIP Code 29576 (Murrells Inlet, SC): 62.7 years](median-age-29576.md) — source: <https://www.aptologia.com/us/studies/median-age/29576>
+- [Median Age in ZIP Code 29611 (Greenville, SC): 34.8 years](median-age-29611.md) — source: <https://www.aptologia.com/us/studies/median-age/29611>
+- [Median Age in ZIP Code 29615 (Greenville, SC): 39.5 years](median-age-29615.md) — source: <https://www.aptologia.com/us/studies/median-age/29615>
+- [Median Age in ZIP Code 29646 (Greenwood, SC): 39.9 years](median-age-29646.md) — source: <https://www.aptologia.com/us/studies/median-age/29646>
+- [Median Age in ZIP Code 29673 (Piedmont, SC): 42.2 years](median-age-29673.md) — source: <https://www.aptologia.com/us/studies/median-age/29673>
+- [Median Age in ZIP Code 29680 (Simpsonville, SC): 36.6 years](median-age-29680.md) — source: <https://www.aptologia.com/us/studies/median-age/29680>
+- [Median Age in ZIP Code 29690 (Travelers Rest, SC): 40.5 years](median-age-29690.md) — source: <https://www.aptologia.com/us/studies/median-age/29690>
+- [Median Age in ZIP Code 29708 (Fort Mill, SC): 39.7 years](median-age-29708.md) — source: <https://www.aptologia.com/us/studies/median-age/29708>
+- [Median Age in ZIP Code 29710 (Clover, SC): 40.3 years](median-age-29710.md) — source: <https://www.aptologia.com/us/studies/median-age/29710>
+- [Median Age in ZIP Code 29715 (Fort Mill, SC): 38.3 years](median-age-29715.md) — source: <https://www.aptologia.com/us/studies/median-age/29715>
+- [Median Age in ZIP Code 29732 (Rock Hill, SC): 41.2 years](median-age-29732.md) — source: <https://www.aptologia.com/us/studies/median-age/29732>
+- [Median Age in ZIP Code 29745 (York, SC): 42.6 years](median-age-29745.md) — source: <https://www.aptologia.com/us/studies/median-age/29745>
+- [Median Age in ZIP Code 29909 (Okatie, SC): 69.0 years](median-age-29909.md) — source: <https://www.aptologia.com/us/studies/median-age/29909>
+- [Median Age in ZIP Code 30016 (Covington, GA): 35.2 years](median-age-30016.md) — source: <https://www.aptologia.com/us/studies/median-age/30016>
+- [Median Age in ZIP Code 30022 (Alpharetta, GA): 43.9 years](median-age-30022.md) — source: <https://www.aptologia.com/us/studies/median-age/30022>
+- [Median Age in ZIP Code 30024 (Suwanee, GA): 39.9 years](median-age-30024.md) — source: <https://www.aptologia.com/us/studies/median-age/30024>
+- [Median Age in ZIP Code 30032 (Decatur, GA): 38.4 years](median-age-30032.md) — source: <https://www.aptologia.com/us/studies/median-age/30032>
+- [Median Age in ZIP Code 30040 (Cumming, GA): 39.6 years](median-age-30040.md) — source: <https://www.aptologia.com/us/studies/median-age/30040>
+- [Median Age in ZIP Code 30044 (Lawrenceville, GA): 32.7 years](median-age-30044.md) — source: <https://www.aptologia.com/us/studies/median-age/30044>
+- [Median Age in ZIP Code 30045 (Lawrenceville, GA): 36.1 years](median-age-30045.md) — source: <https://www.aptologia.com/us/studies/median-age/30045>
+- [Median Age in ZIP Code 30046 (Lawrenceville, GA): 33.3 years](median-age-30046.md) — source: <https://www.aptologia.com/us/studies/median-age/30046>
+- [Median Age in ZIP Code 30052 (Loganville, GA): 37.0 years](median-age-30052.md) — source: <https://www.aptologia.com/us/studies/median-age/30052>
+- [Median Age in ZIP Code 30067 (Marietta, GA): 33.1 years](median-age-30067.md) — source: <https://www.aptologia.com/us/studies/median-age/30067>
+- [Median Age in ZIP Code 30076 (Roswell, GA): 37.9 years](median-age-30076.md) — source: <https://www.aptologia.com/us/studies/median-age/30076>
+- [Median Age in ZIP Code 30080 (Smyrna, GA): 35.1 years](median-age-30080.md) — source: <https://www.aptologia.com/us/studies/median-age/30080>
+- [Median Age in ZIP Code 30127 (Powder Springs, GA): 41.9 years](median-age-30127.md) — source: <https://www.aptologia.com/us/studies/median-age/30127>
+- [Median Age in ZIP Code 30144 (Kennesaw, GA): 32.6 years](median-age-30144.md) — source: <https://www.aptologia.com/us/studies/median-age/30144>
+- [Median Age in ZIP Code 30180 (Villa Rica, GA): 35.5 years](median-age-30180.md) — source: <https://www.aptologia.com/us/studies/median-age/30180>
+- [Median Age in ZIP Code 30188 (Woodstock, GA): 39.3 years](median-age-30188.md) — source: <https://www.aptologia.com/us/studies/median-age/30188>
+- [Median Age in ZIP Code 30252 (Mcdonough, GA): 38.8 years](median-age-30252.md) — source: <https://www.aptologia.com/us/studies/median-age/30252>
+- [Median Age in ZIP Code 30253 (Mcdonough, GA): 34.1 years](median-age-30253.md) — source: <https://www.aptologia.com/us/studies/median-age/30253>
+- [Median Age in ZIP Code 30294 (Ellenwood, GA): 40.4 years](median-age-30294.md) — source: <https://www.aptologia.com/us/studies/median-age/30294>
+- [Median Age in ZIP Code 30318 (Atlanta, GA): 32.1 years](median-age-30318.md) — source: <https://www.aptologia.com/us/studies/median-age/30318>
+- [Median Age in ZIP Code 30721 (Dalton, GA): 35.7 years](median-age-30721.md) — source: <https://www.aptologia.com/us/studies/median-age/30721>
+- [Median Age in ZIP Code 30809 (Evans, GA): 39.6 years](median-age-30809.md) — source: <https://www.aptologia.com/us/studies/median-age/30809>
+- [Median Age in ZIP Code 30909 (Augusta, GA): 36.7 years](median-age-30909.md) — source: <https://www.aptologia.com/us/studies/median-age/30909>
+- [Median Age in ZIP Code 31907 (Columbus, GA): 35.7 years](median-age-31907.md) — source: <https://www.aptologia.com/us/studies/median-age/31907>
+- [Median Age in ZIP Code 32218 (Jacksonville, FL): 36.4 years](median-age-32218.md) — source: <https://www.aptologia.com/us/studies/median-age/32218>
+- [Median Age in ZIP Code 32256 (Jacksonville, FL): 34.4 years](median-age-32256.md) — source: <https://www.aptologia.com/us/studies/median-age/32256>
+- [Median Age in ZIP Code 32303 (Tallahassee, FL): 32.3 years](median-age-32303.md) — source: <https://www.aptologia.com/us/studies/median-age/32303>
+- [Median Age in ZIP Code 32703 (Apopka, FL): 38.6 years](median-age-32703.md) — source: <https://www.aptologia.com/us/studies/median-age/32703>
+- [Median Age in ZIP Code 32712 (Apopka, FL): 41.4 years](median-age-32712.md) — source: <https://www.aptologia.com/us/studies/median-age/32712>
+- [Median Age in ZIP Code 32822 (Orlando, FL): 37.6 years](median-age-32822.md) — source: <https://www.aptologia.com/us/studies/median-age/32822>
+- [Median Age in ZIP Code 32824 (Orlando, FL): 38.4 years](median-age-32824.md) — source: <https://www.aptologia.com/us/studies/median-age/32824>
+- [Median Age in ZIP Code 33012 (Hialeah, FL): 47.9 years](median-age-33012.md) — source: <https://www.aptologia.com/us/studies/median-age/33012>
+- [Median Age in ZIP Code 33018 (Hialeah, FL): 41.5 years](median-age-33018.md) — source: <https://www.aptologia.com/us/studies/median-age/33018>
+- [Median Age in ZIP Code 33068 (Pompano Beach, FL): 37.9 years](median-age-33068.md) — source: <https://www.aptologia.com/us/studies/median-age/33068>
+- [Median Age in ZIP Code 33142 (Miami, FL): 39.5 years](median-age-33142.md) — source: <https://www.aptologia.com/us/studies/median-age/33142>
+- [Median Age in ZIP Code 33147 (Miami, FL): 38.5 years](median-age-33147.md) — source: <https://www.aptologia.com/us/studies/median-age/33147>
+- [Median Age in ZIP Code 33161 (Miami, FL): 38.1 years](median-age-33161.md) — source: <https://www.aptologia.com/us/studies/median-age/33161>
+- [Median Age in ZIP Code 33196 (Miami, FL): 40.9 years](median-age-33196.md) — source: <https://www.aptologia.com/us/studies/median-age/33196>
+- [Median Age in ZIP Code 33324 (Fort Lauderdale, FL): 40.0 years](median-age-33324.md) — source: <https://www.aptologia.com/us/studies/median-age/33324>
+- [Median Age in ZIP Code 33411 (West Palm Beach, FL): 43.9 years](median-age-33411.md) — source: <https://www.aptologia.com/us/studies/median-age/33411>
+- [Median Age in ZIP Code 33415 (West Palm Beach, FL): 38.2 years](median-age-33415.md) — source: <https://www.aptologia.com/us/studies/median-age/33415>
+- [Median Age in ZIP Code 33511 (Brandon, FL): 37.7 years](median-age-33511.md) — source: <https://www.aptologia.com/us/studies/median-age/33511>
+- [Median Age in ZIP Code 33578 (Riverview, FL): 34.5 years](median-age-33578.md) — source: <https://www.aptologia.com/us/studies/median-age/33578>
+- [Median Age in ZIP Code 33810 (Lakeland, FL): 40.9 years](median-age-33810.md) — source: <https://www.aptologia.com/us/studies/median-age/33810>
+- [Median Age in ZIP Code 33844 (Haines City, FL): 39.4 years](median-age-33844.md) — source: <https://www.aptologia.com/us/studies/median-age/33844>
+- [Median Age in ZIP Code 34293 (Venice, FL): 62.3 years](median-age-34293.md) — source: <https://www.aptologia.com/us/studies/median-age/34293>
+- [Median Age in ZIP Code 34711 (Clermont, FL): 43.7 years](median-age-34711.md) — source: <https://www.aptologia.com/us/studies/median-age/34711>
+- [Median Age in ZIP Code 34746 (Kissimmee, FL): 37.2 years](median-age-34746.md) — source: <https://www.aptologia.com/us/studies/median-age/34746>
+- [Median Age in ZIP Code 35020 (Bessemer, AL): 40.6 years](median-age-35020.md) — source: <https://www.aptologia.com/us/studies/median-age/35020>
+- [Median Age in ZIP Code 35023 (Bessemer, AL): 40.3 years](median-age-35023.md) — source: <https://www.aptologia.com/us/studies/median-age/35023>
+- [Median Age in ZIP Code 35055 (Cullman, AL): 41.2 years](median-age-35055.md) — source: <https://www.aptologia.com/us/studies/median-age/35055>
+- [Median Age in ZIP Code 35080 (Helena, AL): 35.7 years](median-age-35080.md) — source: <https://www.aptologia.com/us/studies/median-age/35080>
+- [Median Age in ZIP Code 35160 (Talladega, AL): 44.7 years](median-age-35160.md) — source: <https://www.aptologia.com/us/studies/median-age/35160>
+- [Median Age in ZIP Code 35211 (Birmingham, AL): 36.7 years](median-age-35211.md) — source: <https://www.aptologia.com/us/studies/median-age/35211>
+- [Median Age in ZIP Code 35215 (Birmingham, AL): 35.6 years](median-age-35215.md) — source: <https://www.aptologia.com/us/studies/median-age/35215>
+- [Median Age in ZIP Code 35216 (Birmingham, AL): 34.4 years](median-age-35216.md) — source: <https://www.aptologia.com/us/studies/median-age/35216>
+- [Median Age in ZIP Code 35226 (Birmingham, AL): 37.7 years](median-age-35226.md) — source: <https://www.aptologia.com/us/studies/median-age/35226>
+- [Median Age in ZIP Code 35244 (Birmingham, AL): 38.2 years](median-age-35244.md) — source: <https://www.aptologia.com/us/studies/median-age/35244>
+- [Median Age in ZIP Code 35405 (Tuscaloosa, AL): 35.3 years](median-age-35405.md) — source: <https://www.aptologia.com/us/studies/median-age/35405>
+- [Median Age in ZIP Code 35601 (Decatur, AL): 36.6 years](median-age-35601.md) — source: <https://www.aptologia.com/us/studies/median-age/35601>
+- [Median Age in ZIP Code 35640 (Hartselle, AL): 40.4 years](median-age-35640.md) — source: <https://www.aptologia.com/us/studies/median-age/35640>
+- [Median Age in ZIP Code 35661 (Muscle Shoals, AL): 41.2 years](median-age-35661.md) — source: <https://www.aptologia.com/us/studies/median-age/35661>
+- [Median Age in ZIP Code 35803 (Huntsville, AL): 44.6 years](median-age-35803.md) — source: <https://www.aptologia.com/us/studies/median-age/35803>
+- [Median Age in ZIP Code 35805 (Huntsville, AL): 33.3 years](median-age-35805.md) — source: <https://www.aptologia.com/us/studies/median-age/35805>
+- [Median Age in ZIP Code 35810 (Huntsville, AL): 37.7 years](median-age-35810.md) — source: <https://www.aptologia.com/us/studies/median-age/35810>
+- [Median Age in ZIP Code 35811 (Huntsville, AL): 36.7 years](median-age-35811.md) — source: <https://www.aptologia.com/us/studies/median-age/35811>
+- [Median Age in ZIP Code 36066 (Prattville, AL): 38.2 years](median-age-36066.md) — source: <https://www.aptologia.com/us/studies/median-age/36066>
+- [Median Age in ZIP Code 36109 (Montgomery, AL): 38.0 years](median-age-36109.md) — source: <https://www.aptologia.com/us/studies/median-age/36109>
+- [Median Age in ZIP Code 36116 (Montgomery, AL): 33.3 years](median-age-36116.md) — source: <https://www.aptologia.com/us/studies/median-age/36116>
+- [Median Age in ZIP Code 36301 (Dothan, AL): 39.0 years](median-age-36301.md) — source: <https://www.aptologia.com/us/studies/median-age/36301>
+- [Median Age in ZIP Code 36526 (Daphne, AL): 38.4 years](median-age-36526.md) — source: <https://www.aptologia.com/us/studies/median-age/36526>
+- [Median Age in ZIP Code 36527 (Spanish Fort, AL): 36.7 years](median-age-36527.md) — source: <https://www.aptologia.com/us/studies/median-age/36527>
+- [Median Age in ZIP Code 36605 (Mobile, AL): 37.5 years](median-age-36605.md) — source: <https://www.aptologia.com/us/studies/median-age/36605>
+- [Median Age in ZIP Code 36608 (Mobile, AL): 33.3 years](median-age-36608.md) — source: <https://www.aptologia.com/us/studies/median-age/36608>
+- [Median Age in ZIP Code 36701 (Selma, AL): 37.7 years](median-age-36701.md) — source: <https://www.aptologia.com/us/studies/median-age/36701>
+- [Median Age in ZIP Code 37043 (Clarksville, TN): 36.4 years](median-age-37043.md) — source: <https://www.aptologia.com/us/studies/median-age/37043>
+- [Median Age in ZIP Code 37066 (Gallatin, TN): 38.3 years](median-age-37066.md) — source: <https://www.aptologia.com/us/studies/median-age/37066>
+- [Median Age in ZIP Code 37110 (Mcminnville, TN): 39.5 years](median-age-37110.md) — source: <https://www.aptologia.com/us/studies/median-age/37110>
+- [Median Age in ZIP Code 37115 (Madison, TN): 38.4 years](median-age-37115.md) — source: <https://www.aptologia.com/us/studies/median-age/37115>
+- [Median Age in ZIP Code 37122 (Mount Juliet, TN): 40.4 years](median-age-37122.md) — source: <https://www.aptologia.com/us/studies/median-age/37122>
+- [Median Age in ZIP Code 37172 (Springfield, TN): 37.9 years](median-age-37172.md) — source: <https://www.aptologia.com/us/studies/median-age/37172>
+- [Median Age in ZIP Code 37207 (Nashville, TN): 33.0 years](median-age-37207.md) — source: <https://www.aptologia.com/us/studies/median-age/37207>
+- [Median Age in ZIP Code 37211 (Nashville, TN): 32.5 years](median-age-37211.md) — source: <https://www.aptologia.com/us/studies/median-age/37211>
+- [Median Age in ZIP Code 37312 (Cleveland, TN): 41.5 years](median-age-37312.md) — source: <https://www.aptologia.com/us/studies/median-age/37312>
+- [Median Age in ZIP Code 37620 (Bristol, TN): 43.8 years](median-age-37620.md) — source: <https://www.aptologia.com/us/studies/median-age/37620>
+- [Median Age in ZIP Code 37660 (Kingsport, TN): 44.0 years](median-age-37660.md) — source: <https://www.aptologia.com/us/studies/median-age/37660>
+- [Median Age in ZIP Code 37803 (Maryville, TN): 47.0 years](median-age-37803.md) — source: <https://www.aptologia.com/us/studies/median-age/37803>
+- [Median Age in ZIP Code 37876 (Sevierville, TN): 47.5 years](median-age-37876.md) — source: <https://www.aptologia.com/us/studies/median-age/37876>
+- [Median Age in ZIP Code 37922 (Knoxville, TN): 41.7 years](median-age-37922.md) — source: <https://www.aptologia.com/us/studies/median-age/37922>
+- [Median Age in ZIP Code 37934 (Knoxville, TN): 44.9 years](median-age-37934.md) — source: <https://www.aptologia.com/us/studies/median-age/37934>
+- [Median Age in ZIP Code 38002 (Arlington, TN): 40.1 years](median-age-38002.md) — source: <https://www.aptologia.com/us/studies/median-age/38002>
+- [Median Age in ZIP Code 38111 (Memphis, TN): 32.2 years](median-age-38111.md) — source: <https://www.aptologia.com/us/studies/median-age/38111>
+- [Median Age in ZIP Code 38127 (Memphis, TN): 30.9 years](median-age-38127.md) — source: <https://www.aptologia.com/us/studies/median-age/38127>
+- [Median Age in ZIP Code 38128 (Memphis, TN): 31.5 years](median-age-38128.md) — source: <https://www.aptologia.com/us/studies/median-age/38128>
+- [Median Age in ZIP Code 38134 (Memphis, TN): 32.6 years](median-age-38134.md) — source: <https://www.aptologia.com/us/studies/median-age/38134>
+- [Median Age in ZIP Code 38301 (Jackson, TN): 35.9 years](median-age-38301.md) — source: <https://www.aptologia.com/us/studies/median-age/38301>
+- [Median Age in ZIP Code 38672 (Southaven, MS): 38.9 years](median-age-38672.md) — source: <https://www.aptologia.com/us/studies/median-age/38672>
+- [Median Age in ZIP Code 38701 (Greenville, MS): 38.5 years](median-age-38701.md) — source: <https://www.aptologia.com/us/studies/median-age/38701>
+- [Median Age in ZIP Code 38863 (Pontotoc, MS): 37.9 years](median-age-38863.md) — source: <https://www.aptologia.com/us/studies/median-age/38863>
+- [Median Age in ZIP Code 39046 (Canton, MS): 38.3 years](median-age-39046.md) — source: <https://www.aptologia.com/us/studies/median-age/39046>
+- [Median Age in ZIP Code 39047 (Brandon, MS): 39.6 years](median-age-39047.md) — source: <https://www.aptologia.com/us/studies/median-age/39047>
+- [Median Age in ZIP Code 39110 (Madison, MS): 40.4 years](median-age-39110.md) — source: <https://www.aptologia.com/us/studies/median-age/39110>
+- [Median Age in ZIP Code 39180 (Vicksburg, MS): 40.8 years](median-age-39180.md) — source: <https://www.aptologia.com/us/studies/median-age/39180>
+- [Median Age in ZIP Code 39204 (Jackson, MS): 31.5 years](median-age-39204.md) — source: <https://www.aptologia.com/us/studies/median-age/39204>
+- [Median Age in ZIP Code 39208 (Pearl, MS): 36.5 years](median-age-39208.md) — source: <https://www.aptologia.com/us/studies/median-age/39208>
+- [Median Age in ZIP Code 39426 (Carriere, MS): 41.7 years](median-age-39426.md) — source: <https://www.aptologia.com/us/studies/median-age/39426>
+- [Median Age in ZIP Code 39440 (Laurel, MS): 33.3 years](median-age-39440.md) — source: <https://www.aptologia.com/us/studies/median-age/39440>
+- [Median Age in ZIP Code 39443 (Laurel, MS): 39.9 years](median-age-39443.md) — source: <https://www.aptologia.com/us/studies/median-age/39443>
+- [Median Age in ZIP Code 39470 (Poplarville, MS): 37.2 years](median-age-39470.md) — source: <https://www.aptologia.com/us/studies/median-age/39470>
+- [Median Age in ZIP Code 39482 (Sumrall, MS): 41.4 years](median-age-39482.md) — source: <https://www.aptologia.com/us/studies/median-age/39482>
+- [Median Age in ZIP Code 39503 (Gulfport, MS): 38.3 years](median-age-39503.md) — source: <https://www.aptologia.com/us/studies/median-age/39503>
+- [Median Age in ZIP Code 39507 (Gulfport, MS): 39.3 years](median-age-39507.md) — source: <https://www.aptologia.com/us/studies/median-age/39507>
+- [Median Age in ZIP Code 39531 (Biloxi, MS): 35.5 years](median-age-39531.md) — source: <https://www.aptologia.com/us/studies/median-age/39531>
+- [Median Age in ZIP Code 39532 (Biloxi, MS): 38.6 years](median-age-39532.md) — source: <https://www.aptologia.com/us/studies/median-age/39532>
+- [Median Age in ZIP Code 39560 (Long Beach, MS): 39.8 years](median-age-39560.md) — source: <https://www.aptologia.com/us/studies/median-age/39560>
+- [Median Age in ZIP Code 39571 (Pass Christian, MS): 43.0 years](median-age-39571.md) — source: <https://www.aptologia.com/us/studies/median-age/39571>
+- [Median Age in ZIP Code 39574 (Saucier, MS): 39.2 years](median-age-39574.md) — source: <https://www.aptologia.com/us/studies/median-age/39574>
+- [Median Age in ZIP Code 39702 (Columbus, MS): 38.3 years](median-age-39702.md) — source: <https://www.aptologia.com/us/studies/median-age/39702>
+- [Median Age in ZIP Code 40004 (Bardstown, KY): 39.6 years](median-age-40004.md) — source: <https://www.aptologia.com/us/studies/median-age/40004>
+- [Median Age in ZIP Code 40031 (La Grange, KY): 39.4 years](median-age-40031.md) — source: <https://www.aptologia.com/us/studies/median-age/40031>
+- [Median Age in ZIP Code 40059 (Prospect, KY): 47.2 years](median-age-40059.md) — source: <https://www.aptologia.com/us/studies/median-age/40059>
+- [Median Age in ZIP Code 40211 (Louisville, KY): 39.1 years](median-age-40211.md) — source: <https://www.aptologia.com/us/studies/median-age/40211>
+- [Median Age in ZIP Code 40229 (Louisville, KY): 36.2 years](median-age-40229.md) — source: <https://www.aptologia.com/us/studies/median-age/40229>
+- [Median Age in ZIP Code 40241 (Louisville, KY): 42.1 years](median-age-40241.md) — source: <https://www.aptologia.com/us/studies/median-age/40241>
+- [Median Age in ZIP Code 40245 (Louisville, KY): 40.8 years](median-age-40245.md) — source: <https://www.aptologia.com/us/studies/median-age/40245>
+- [Median Age in ZIP Code 40324 (Georgetown, KY): 35.3 years](median-age-40324.md) — source: <https://www.aptologia.com/us/studies/median-age/40324>
+- [Median Age in ZIP Code 40342 (Lawrenceburg, KY): 41.6 years](median-age-40342.md) — source: <https://www.aptologia.com/us/studies/median-age/40342>
+- [Median Age in ZIP Code 40351 (Morehead, KY): 30.8 years](median-age-40351.md) — source: <https://www.aptologia.com/us/studies/median-age/40351>
+- [Median Age in ZIP Code 40356 (Nicholasville, KY): 39.8 years](median-age-40356.md) — source: <https://www.aptologia.com/us/studies/median-age/40356>
+- [Median Age in ZIP Code 40383 (Versailles, KY): 42.9 years](median-age-40383.md) — source: <https://www.aptologia.com/us/studies/median-age/40383>
+- [Median Age in ZIP Code 40391 (Winchester, KY): 40.4 years](median-age-40391.md) — source: <https://www.aptologia.com/us/studies/median-age/40391>
+- [Median Age in ZIP Code 40422 (Danville, KY): 39.3 years](median-age-40422.md) — source: <https://www.aptologia.com/us/studies/median-age/40422>
+- [Median Age in ZIP Code 40475 (Richmond, KY): 33.7 years](median-age-40475.md) — source: <https://www.aptologia.com/us/studies/median-age/40475>
+- [Median Age in ZIP Code 40511 (Lexington, KY): 35.1 years](median-age-40511.md) — source: <https://www.aptologia.com/us/studies/median-age/40511>
+- [Median Age in ZIP Code 40601 (Frankfort, KY): 41.0 years](median-age-40601.md) — source: <https://www.aptologia.com/us/studies/median-age/40601>
+- [Median Age in ZIP Code 40701 (Corbin, KY): 40.8 years](median-age-40701.md) — source: <https://www.aptologia.com/us/studies/median-age/40701>
+- [Median Age in ZIP Code 41005 (Burlington, KY): 36.9 years](median-age-41005.md) — source: <https://www.aptologia.com/us/studies/median-age/41005>
+- [Median Age in ZIP Code 41018 (Erlanger, KY): 35.3 years](median-age-41018.md) — source: <https://www.aptologia.com/us/studies/median-age/41018>
+- [Median Age in ZIP Code 41071 (Newport, KY): 39.0 years](median-age-41071.md) — source: <https://www.aptologia.com/us/studies/median-age/41071>
+- [Median Age in ZIP Code 42001 (Paducah, KY): 42.1 years](median-age-42001.md) — source: <https://www.aptologia.com/us/studies/median-age/42001>
+- [Median Age in ZIP Code 42103 (Bowling Green, KY): 41.8 years](median-age-42103.md) — source: <https://www.aptologia.com/us/studies/median-age/42103>
+- [Median Age in ZIP Code 42134 (Franklin, KY): 38.7 years](median-age-42134.md) — source: <https://www.aptologia.com/us/studies/median-age/42134>
+- [Median Age in ZIP Code 42240 (Hopkinsville, KY): 35.1 years](median-age-42240.md) — source: <https://www.aptologia.com/us/studies/median-age/42240>
+- [Median Age in ZIP Code 42701 (Elizabethtown, KY): 38.1 years](median-age-42701.md) — source: <https://www.aptologia.com/us/studies/median-age/42701>
+- [Median Age in ZIP Code 43016 (Dublin, OH): 36.1 years](median-age-43016.md) — source: <https://www.aptologia.com/us/studies/median-age/43016>
+- [Median Age in ZIP Code 43017 (Dublin, OH): 39.6 years](median-age-43017.md) — source: <https://www.aptologia.com/us/studies/median-age/43017>
+- [Median Age in ZIP Code 43055 (Newark, OH): 39.2 years](median-age-43055.md) — source: <https://www.aptologia.com/us/studies/median-age/43055>
+- [Median Age in ZIP Code 43068 (Reynoldsburg, OH): 35.4 years](median-age-43068.md) — source: <https://www.aptologia.com/us/studies/median-age/43068>
+- [Median Age in ZIP Code 43081 (Westerville, OH): 36.3 years](median-age-43081.md) — source: <https://www.aptologia.com/us/studies/median-age/43081>
+- [Median Age in ZIP Code 43147 (Pickerington, OH): 37.8 years](median-age-43147.md) — source: <https://www.aptologia.com/us/studies/median-age/43147>
+- [Median Age in ZIP Code 43204 (Columbus, OH): 34.0 years](median-age-43204.md) — source: <https://www.aptologia.com/us/studies/median-age/43204>
+- [Median Age in ZIP Code 43213 (Columbus, OH): 37.6 years](median-age-43213.md) — source: <https://www.aptologia.com/us/studies/median-age/43213>
+- [Median Age in ZIP Code 43228 (Columbus, OH): 32.7 years](median-age-43228.md) — source: <https://www.aptologia.com/us/studies/median-age/43228>
+- [Median Age in ZIP Code 44102 (Cleveland, OH): 34.7 years](median-age-44102.md) — source: <https://www.aptologia.com/us/studies/median-age/44102>
+- [Median Age in ZIP Code 44107 (Lakewood, OH): 35.5 years](median-age-44107.md) — source: <https://www.aptologia.com/us/studies/median-age/44107>
+- [Median Age in ZIP Code 44118 (Cleveland, OH): 33.2 years](median-age-44118.md) — source: <https://www.aptologia.com/us/studies/median-age/44118>
+- [Median Age in ZIP Code 44120 (Cleveland, OH): 43.6 years](median-age-44120.md) — source: <https://www.aptologia.com/us/studies/median-age/44120>
+- [Median Age in ZIP Code 44122 (Beachwood, OH): 45.5 years](median-age-44122.md) — source: <https://www.aptologia.com/us/studies/median-age/44122>
+- [Median Age in ZIP Code 44124 (Cleveland, OH): 43.8 years](median-age-44124.md) — source: <https://www.aptologia.com/us/studies/median-age/44124>
+- [Median Age in ZIP Code 44130 (Cleveland, OH): 43.9 years](median-age-44130.md) — source: <https://www.aptologia.com/us/studies/median-age/44130>
+- [Median Age in ZIP Code 44145 (Westlake, OH): 46.9 years](median-age-44145.md) — source: <https://www.aptologia.com/us/studies/median-age/44145>
+- [Median Age in ZIP Code 44203 (Barberton, OH): 43.5 years](median-age-44203.md) — source: <https://www.aptologia.com/us/studies/median-age/44203>
+- [Median Age in ZIP Code 44720 (North Canton, OH): 43.6 years](median-age-44720.md) — source: <https://www.aptologia.com/us/studies/median-age/44720>
+- [Median Age in ZIP Code 45011 (Hamilton, OH): 39.2 years](median-age-45011.md) — source: <https://www.aptologia.com/us/studies/median-age/45011>
+- [Median Age in ZIP Code 45103 (Batavia, OH): 37.8 years](median-age-45103.md) — source: <https://www.aptologia.com/us/studies/median-age/45103>
+- [Median Age in ZIP Code 45150 (Milford, OH): 44.5 years](median-age-45150.md) — source: <https://www.aptologia.com/us/studies/median-age/45150>
+- [Median Age in ZIP Code 45238 (Cincinnati, OH): 36.7 years](median-age-45238.md) — source: <https://www.aptologia.com/us/studies/median-age/45238>
+- [Median Age in ZIP Code 45385 (Xenia, OH): 41.9 years](median-age-45385.md) — source: <https://www.aptologia.com/us/studies/median-age/45385>
+- [Median Age in ZIP Code 45601 (Chillicothe, OH): 41.5 years](median-age-45601.md) — source: <https://www.aptologia.com/us/studies/median-age/45601>
+- [Median Age in ZIP Code 46032 (Carmel, IN): 39.9 years](median-age-46032.md) — source: <https://www.aptologia.com/us/studies/median-age/46032>
+- [Median Age in ZIP Code 46038 (Fishers, IN): 36.3 years](median-age-46038.md) — source: <https://www.aptologia.com/us/studies/median-age/46038>
+- [Median Age in ZIP Code 46074 (Westfield, IN): 37.1 years](median-age-46074.md) — source: <https://www.aptologia.com/us/studies/median-age/46074>
+- [Median Age in ZIP Code 46077 (Zionsville, IN): 40.6 years](median-age-46077.md) — source: <https://www.aptologia.com/us/studies/median-age/46077>
+- [Median Age in ZIP Code 46176 (Shelbyville, IN): 39.8 years](median-age-46176.md) — source: <https://www.aptologia.com/us/studies/median-age/46176>
+- [Median Age in ZIP Code 46217 (Indianapolis, IN): 36.7 years](median-age-46217.md) — source: <https://www.aptologia.com/us/studies/median-age/46217>
+- [Median Age in ZIP Code 46218 (Indianapolis, IN): 34.5 years](median-age-46218.md) — source: <https://www.aptologia.com/us/studies/median-age/46218>
+- [Median Age in ZIP Code 46219 (Indianapolis, IN): 34.8 years](median-age-46219.md) — source: <https://www.aptologia.com/us/studies/median-age/46219>
+- [Median Age in ZIP Code 46222 (Indianapolis, IN): 31.4 years](median-age-46222.md) — source: <https://www.aptologia.com/us/studies/median-age/46222>
+- [Median Age in ZIP Code 46224 (Indianapolis, IN): 32.1 years](median-age-46224.md) — source: <https://www.aptologia.com/us/studies/median-age/46224>
+- [Median Age in ZIP Code 46229 (Indianapolis, IN): 36.6 years](median-age-46229.md) — source: <https://www.aptologia.com/us/studies/median-age/46229>
+- [Median Age in ZIP Code 46234 (Indianapolis, IN): 37.9 years](median-age-46234.md) — source: <https://www.aptologia.com/us/studies/median-age/46234>
+- [Median Age in ZIP Code 46239 (Indianapolis, IN): 33.9 years](median-age-46239.md) — source: <https://www.aptologia.com/us/studies/median-age/46239>
+- [Median Age in ZIP Code 46260 (Indianapolis, IN): 36.5 years](median-age-46260.md) — source: <https://www.aptologia.com/us/studies/median-age/46260>
+- [Median Age in ZIP Code 46307 (Crown Point, IN): 40.3 years](median-age-46307.md) — source: <https://www.aptologia.com/us/studies/median-age/46307>
+- [Median Age in ZIP Code 46342 (Hobart, IN): 39.4 years](median-age-46342.md) — source: <https://www.aptologia.com/us/studies/median-age/46342>
+- [Median Age in ZIP Code 46368 (Portage, IN): 39.7 years](median-age-46368.md) — source: <https://www.aptologia.com/us/studies/median-age/46368>
+- [Median Age in ZIP Code 46383 (Valparaiso, IN): 37.6 years](median-age-46383.md) — source: <https://www.aptologia.com/us/studies/median-age/46383>
+- [Median Age in ZIP Code 46902 (Kokomo, IN): 40.1 years](median-age-46902.md) — source: <https://www.aptologia.com/us/studies/median-age/46902>
+- [Median Age in ZIP Code 47130 (Jeffersonville, IN): 39.6 years](median-age-47130.md) — source: <https://www.aptologia.com/us/studies/median-age/47130>
+- [Median Age in ZIP Code 47150 (New Albany, IN): 40.1 years](median-age-47150.md) — source: <https://www.aptologia.com/us/studies/median-age/47150>
+- [Median Age in ZIP Code 47362 (New Castle, IN): 42.3 years](median-age-47362.md) — source: <https://www.aptologia.com/us/studies/median-age/47362>
+- [Median Age in ZIP Code 47401 (Bloomington, IN): 37.3 years](median-age-47401.md) — source: <https://www.aptologia.com/us/studies/median-age/47401>
+- [Median Age in ZIP Code 47403 (Bloomington, IN): 35.4 years](median-age-47403.md) — source: <https://www.aptologia.com/us/studies/median-age/47403>
+- [Median Age in ZIP Code 47715 (Evansville, IN): 39.1 years](median-age-47715.md) — source: <https://www.aptologia.com/us/studies/median-age/47715>
+- [Median Age in ZIP Code 47906 (West Lafayette, IN): 22.3 years](median-age-47906.md) — source: <https://www.aptologia.com/us/studies/median-age/47906>
+- [Median Age in ZIP Code 47909 (Lafayette, IN): 34.3 years](median-age-47909.md) — source: <https://www.aptologia.com/us/studies/median-age/47909>
+- [Median Age in ZIP Code 47933 (Crawfordsville, IN): 40.2 years](median-age-47933.md) — source: <https://www.aptologia.com/us/studies/median-age/47933>
+- [Median Age in ZIP Code 48038 (Clinton Township, MI): 41.6 years](median-age-48038.md) — source: <https://www.aptologia.com/us/studies/median-age/48038>
+- [Median Age in ZIP Code 48103 (Ann Arbor, MI): 39.7 years](median-age-48103.md) — source: <https://www.aptologia.com/us/studies/median-age/48103>
+- [Median Age in ZIP Code 48124 (Dearborn, MI): 38.6 years](median-age-48124.md) — source: <https://www.aptologia.com/us/studies/median-age/48124>
+- [Median Age in ZIP Code 48174 (Romulus, MI): 37.4 years](median-age-48174.md) — source: <https://www.aptologia.com/us/studies/median-age/48174>
+- [Median Age in ZIP Code 48178 (South Lyon, MI): 42.9 years](median-age-48178.md) — source: <https://www.aptologia.com/us/studies/median-age/48178>
+- [Median Age in ZIP Code 48183 (Trenton, MI): 44.9 years](median-age-48183.md) — source: <https://www.aptologia.com/us/studies/median-age/48183>
+- [Median Age in ZIP Code 48186 (Westland, MI): 37.4 years](median-age-48186.md) — source: <https://www.aptologia.com/us/studies/median-age/48186>
+- [Median Age in ZIP Code 48219 (Detroit, MI): 35.6 years](median-age-48219.md) — source: <https://www.aptologia.com/us/studies/median-age/48219>
+- [Median Age in ZIP Code 48423 (Davison, MI): 42.9 years](median-age-48423.md) — source: <https://www.aptologia.com/us/studies/median-age/48423>
+- [Median Age in ZIP Code 48642 (Midland, MI): 40.6 years](median-age-48642.md) — source: <https://www.aptologia.com/us/studies/median-age/48642>
+- [Median Age in ZIP Code 48706 (Bay City, MI): 44.7 years](median-age-48706.md) — source: <https://www.aptologia.com/us/studies/median-age/48706>
+- [Median Age in ZIP Code 48823 (East Lansing, MI): 24.1 years](median-age-48823.md) — source: <https://www.aptologia.com/us/studies/median-age/48823>
+- [Median Age in ZIP Code 49009 (Kalamazoo, MI): 35.7 years](median-age-49009.md) — source: <https://www.aptologia.com/us/studies/median-age/49009>
+- [Median Age in ZIP Code 49120 (Niles, MI): 42.6 years](median-age-49120.md) — source: <https://www.aptologia.com/us/studies/median-age/49120>
+- [Median Age in ZIP Code 49341 (Rockford, MI): 40.4 years](median-age-49341.md) — source: <https://www.aptologia.com/us/studies/median-age/49341>
+- [Median Age in ZIP Code 49426 (Hudsonville, MI): 35.5 years](median-age-49426.md) — source: <https://www.aptologia.com/us/studies/median-age/49426>
+- [Median Age in ZIP Code 49506 (Grand Rapids, MI): 33.2 years](median-age-49506.md) — source: <https://www.aptologia.com/us/studies/median-age/49506>
+- [Median Age in ZIP Code 49508 (Grand Rapids, MI): 35.3 years](median-age-49508.md) — source: <https://www.aptologia.com/us/studies/median-age/49508>
+- [Median Age in ZIP Code 49546 (Grand Rapids, MI): 39.3 years](median-age-49546.md) — source: <https://www.aptologia.com/us/studies/median-age/49546>
+- [Median Age in ZIP Code 50009 (Altoona, IA): 37.0 years](median-age-50009.md) — source: <https://www.aptologia.com/us/studies/median-age/50009>
+- [Median Age in ZIP Code 50023 (Ankeny, IA): 33.2 years](median-age-50023.md) — source: <https://www.aptologia.com/us/studies/median-age/50023>
+- [Median Age in ZIP Code 50035 (Bondurant, IA): 33.7 years](median-age-50035.md) — source: <https://www.aptologia.com/us/studies/median-age/50035>
+- [Median Age in ZIP Code 50138 (Knoxville, IA): 42.9 years](median-age-50138.md) — source: <https://www.aptologia.com/us/studies/median-age/50138>
+- [Median Age in ZIP Code 50263 (Waukee, IA): 35.0 years](median-age-50263.md) — source: <https://www.aptologia.com/us/studies/median-age/50263>
+- [Median Age in ZIP Code 50266 (West Des Moines, IA): 34.9 years](median-age-50266.md) — source: <https://www.aptologia.com/us/studies/median-age/50266>
+- [Median Age in ZIP Code 50310 (Des Moines, IA): 37.1 years](median-age-50310.md) — source: <https://www.aptologia.com/us/studies/median-age/50310>
+- [Median Age in ZIP Code 50311 (Des Moines, IA): 30.8 years](median-age-50311.md) — source: <https://www.aptologia.com/us/studies/median-age/50311>
+- [Median Age in ZIP Code 50314 (Des Moines, IA): 30.9 years](median-age-50314.md) — source: <https://www.aptologia.com/us/studies/median-age/50314>
+- [Median Age in ZIP Code 50316 (Des Moines, IA): 31.9 years](median-age-50316.md) — source: <https://www.aptologia.com/us/studies/median-age/50316>
+- [Median Age in ZIP Code 50588 (Storm Lake, IA): 32.2 years](median-age-50588.md) — source: <https://www.aptologia.com/us/studies/median-age/50588>
+- [Median Age in ZIP Code 51105 (Sioux City, IA): 29.6 years](median-age-51105.md) — source: <https://www.aptologia.com/us/studies/median-age/51105>
+- [Median Age in ZIP Code 51301 (Spencer, IA): 41.8 years](median-age-51301.md) — source: <https://www.aptologia.com/us/studies/median-age/51301>
+- [Median Age in ZIP Code 51503 (Council Bluffs, IA): 40.6 years](median-age-51503.md) — source: <https://www.aptologia.com/us/studies/median-age/51503>
+- [Median Age in ZIP Code 52003 (Dubuque, IA): 43.1 years](median-age-52003.md) — source: <https://www.aptologia.com/us/studies/median-age/52003>
+- [Median Age in ZIP Code 52101 (Decorah, IA): 44.0 years](median-age-52101.md) — source: <https://www.aptologia.com/us/studies/median-age/52101>
+- [Median Age in ZIP Code 52240 (Iowa City, IA): 28.6 years](median-age-52240.md) — source: <https://www.aptologia.com/us/studies/median-age/52240>
+- [Median Age in ZIP Code 52556 (Fairfield, IA): 45.2 years](median-age-52556.md) — source: <https://www.aptologia.com/us/studies/median-age/52556>
+- [Median Age in ZIP Code 53066 (Oconomowoc, WI): 46.1 years](median-age-53066.md) — source: <https://www.aptologia.com/us/studies/median-age/53066>
+- [Median Age in ZIP Code 53095 (West Bend, WI): 45.9 years](median-age-53095.md) — source: <https://www.aptologia.com/us/studies/median-age/53095>
+- [Median Age in ZIP Code 53105 (Burlington, WI): 45.1 years](median-age-53105.md) — source: <https://www.aptologia.com/us/studies/median-age/53105>
+- [Median Age in ZIP Code 53132 (Franklin, WI): 42.9 years](median-age-53132.md) — source: <https://www.aptologia.com/us/studies/median-age/53132>
+- [Median Age in ZIP Code 53150 (Muskego, WI): 46.5 years](median-age-53150.md) — source: <https://www.aptologia.com/us/studies/median-age/53150>
+- [Median Age in ZIP Code 53186 (Waukesha, WI): 37.0 years](median-age-53186.md) — source: <https://www.aptologia.com/us/studies/median-age/53186>
+- [Median Age in ZIP Code 53202 (Milwaukee, WI): 32.5 years](median-age-53202.md) — source: <https://www.aptologia.com/us/studies/median-age/53202>
+- [Median Age in ZIP Code 53204 (Milwaukee, WI): 29.8 years](median-age-53204.md) — source: <https://www.aptologia.com/us/studies/median-age/53204>
+- [Median Age in ZIP Code 53213 (Milwaukee, WI): 36.5 years](median-age-53213.md) — source: <https://www.aptologia.com/us/studies/median-age/53213>
+- [Median Age in ZIP Code 53216 (Milwaukee, WI): 33.2 years](median-age-53216.md) — source: <https://www.aptologia.com/us/studies/median-age/53216>
+- [Median Age in ZIP Code 53218 (Milwaukee, WI): 30.6 years](median-age-53218.md) — source: <https://www.aptologia.com/us/studies/median-age/53218>
+- [Median Age in ZIP Code 53220 (Milwaukee, WI): 39.0 years](median-age-53220.md) — source: <https://www.aptologia.com/us/studies/median-age/53220>
+- [Median Age in ZIP Code 53222 (Milwaukee, WI): 35.5 years](median-age-53222.md) — source: <https://www.aptologia.com/us/studies/median-age/53222>
+- [Median Age in ZIP Code 53545 (Janesville, WI): 40.8 years](median-age-53545.md) — source: <https://www.aptologia.com/us/studies/median-age/53545>
+- [Median Age in ZIP Code 53562 (Middleton, WI): 39.4 years](median-age-53562.md) — source: <https://www.aptologia.com/us/studies/median-age/53562>
+- [Median Age in ZIP Code 53590 (Sun Prairie, WI): 37.8 years](median-age-53590.md) — source: <https://www.aptologia.com/us/studies/median-age/53590>
+- [Median Age in ZIP Code 54220 (Manitowoc, WI): 44.2 years](median-age-54220.md) — source: <https://www.aptologia.com/us/studies/median-age/54220>
+- [Median Age in ZIP Code 54302 (Green Bay, WI): 33.8 years](median-age-54302.md) — source: <https://www.aptologia.com/us/studies/median-age/54302>
+- [Median Age in ZIP Code 54303 (Green Bay, WI): 35.6 years](median-age-54303.md) — source: <https://www.aptologia.com/us/studies/median-age/54303>
+- [Median Age in ZIP Code 54401 (Wausau, WI): 40.6 years](median-age-54401.md) — source: <https://www.aptologia.com/us/studies/median-age/54401>
+- [Median Age in ZIP Code 54403 (Wausau, WI): 39.6 years](median-age-54403.md) — source: <https://www.aptologia.com/us/studies/median-age/54403>
+- [Median Age in ZIP Code 54449 (Marshfield, WI): 43.7 years](median-age-54449.md) — source: <https://www.aptologia.com/us/studies/median-age/54449>
+- [Median Age in ZIP Code 54601 (La Crosse, WI): 32.7 years](median-age-54601.md) — source: <https://www.aptologia.com/us/studies/median-age/54601>
+- [Median Age in ZIP Code 54703 (Eau Claire, WI): 35.4 years](median-age-54703.md) — source: <https://www.aptologia.com/us/studies/median-age/54703>
+- [Median Age in ZIP Code 54729 (Chippewa Falls, WI): 43.5 years](median-age-54729.md) — source: <https://www.aptologia.com/us/studies/median-age/54729>
+- [Median Age in ZIP Code 54880 (Superior, WI): 40.1 years](median-age-54880.md) — source: <https://www.aptologia.com/us/studies/median-age/54880>
+- [Median Age in ZIP Code 54901 (Oshkosh, WI): 31.0 years](median-age-54901.md) — source: <https://www.aptologia.com/us/studies/median-age/54901>
+- [Median Age in ZIP Code 54935 (Fond Du Lac, WI): 37.3 years](median-age-54935.md) — source: <https://www.aptologia.com/us/studies/median-age/54935>
+- [Median Age in ZIP Code 55014 (Circle Pines, MN): 41.1 years](median-age-55014.md) — source: <https://www.aptologia.com/us/studies/median-age/55014>
+- [Median Age in ZIP Code 55016 (Cottage Grove, MN): 36.4 years](median-age-55016.md) — source: <https://www.aptologia.com/us/studies/median-age/55016>
+- [Median Age in ZIP Code 55033 (Hastings, MN): 41.9 years](median-age-55033.md) — source: <https://www.aptologia.com/us/studies/median-age/55033>
+- [Median Age in ZIP Code 55038 (Hugo, MN): 38.9 years](median-age-55038.md) — source: <https://www.aptologia.com/us/studies/median-age/55038>
+- [Median Age in ZIP Code 55057 (Northfield, MN): 32.2 years](median-age-55057.md) — source: <https://www.aptologia.com/us/studies/median-age/55057>
+- [Median Age in ZIP Code 55104 (Saint Paul, MN): 33.4 years](median-age-55104.md) — source: <https://www.aptologia.com/us/studies/median-age/55104>
+- [Median Age in ZIP Code 55117 (Saint Paul, MN): 32.1 years](median-age-55117.md) — source: <https://www.aptologia.com/us/studies/median-age/55117>
+- [Median Age in ZIP Code 55118 (Saint Paul, MN): 42.4 years](median-age-55118.md) — source: <https://www.aptologia.com/us/studies/median-age/55118>
+- [Median Age in ZIP Code 55119 (Saint Paul, MN): 34.4 years](median-age-55119.md) — source: <https://www.aptologia.com/us/studies/median-age/55119>
+- [Median Age in ZIP Code 55125 (Saint Paul, MN): 39.1 years](median-age-55125.md) — source: <https://www.aptologia.com/us/studies/median-age/55125>
+- [Median Age in ZIP Code 55318 (Chaska, MN): 37.8 years](median-age-55318.md) — source: <https://www.aptologia.com/us/studies/median-age/55318>
+- [Median Age in ZIP Code 55330 (Elk River, MN): 37.7 years](median-age-55330.md) — source: <https://www.aptologia.com/us/studies/median-age/55330>
+- [Median Age in ZIP Code 55378 (Savage, MN): 37.4 years](median-age-55378.md) — source: <https://www.aptologia.com/us/studies/median-age/55378>
+- [Median Age in ZIP Code 55411 (Minneapolis, MN): 31.2 years](median-age-55411.md) — source: <https://www.aptologia.com/us/studies/median-age/55411>
+- [Median Age in ZIP Code 55414 (Minneapolis, MN): 22.8 years](median-age-55414.md) — source: <https://www.aptologia.com/us/studies/median-age/55414>
+- [Median Age in ZIP Code 55417 (Minneapolis, MN): 41.1 years](median-age-55417.md) — source: <https://www.aptologia.com/us/studies/median-age/55417>
+- [Median Age in ZIP Code 55418 (Minneapolis, MN): 37.2 years](median-age-55418.md) — source: <https://www.aptologia.com/us/studies/median-age/55418>
+- [Median Age in ZIP Code 55421 (Minneapolis, MN): 37.4 years](median-age-55421.md) — source: <https://www.aptologia.com/us/studies/median-age/55421>
+- [Median Age in ZIP Code 55429 (Minneapolis, MN): 34.0 years](median-age-55429.md) — source: <https://www.aptologia.com/us/studies/median-age/55429>
+- [Median Age in ZIP Code 55432 (Minneapolis, MN): 34.9 years](median-age-55432.md) — source: <https://www.aptologia.com/us/studies/median-age/55432>
+- [Median Age in ZIP Code 55433 (Minneapolis, MN): 37.9 years](median-age-55433.md) — source: <https://www.aptologia.com/us/studies/median-age/55433>
+- [Median Age in ZIP Code 55443 (Minneapolis, MN): 36.4 years](median-age-55443.md) — source: <https://www.aptologia.com/us/studies/median-age/55443>
+- [Median Age in ZIP Code 55448 (Minneapolis, MN): 40.3 years](median-age-55448.md) — source: <https://www.aptologia.com/us/studies/median-age/55448>
+- [Median Age in ZIP Code 55449 (Minneapolis, MN): 38.0 years](median-age-55449.md) — source: <https://www.aptologia.com/us/studies/median-age/55449>
+- [Median Age in ZIP Code 55811 (Duluth, MN): 38.0 years](median-age-55811.md) — source: <https://www.aptologia.com/us/studies/median-age/55811>
+- [Median Age in ZIP Code 55902 (Rochester, MN): 41.0 years](median-age-55902.md) — source: <https://www.aptologia.com/us/studies/median-age/55902>
+- [Median Age in ZIP Code 56001 (Mankato, MN): 28.5 years](median-age-56001.md) — source: <https://www.aptologia.com/us/studies/median-age/56001>
+- [Median Age in ZIP Code 56201 (Willmar, MN): 36.5 years](median-age-56201.md) — source: <https://www.aptologia.com/us/studies/median-age/56201>
+- [Median Age in ZIP Code 56301 (Saint Cloud, MN): 27.1 years](median-age-56301.md) — source: <https://www.aptologia.com/us/studies/median-age/56301>
+- [Median Age in ZIP Code 56308 (Alexandria, MN): 44.3 years](median-age-56308.md) — source: <https://www.aptologia.com/us/studies/median-age/56308>
+- [Median Age in ZIP Code 56560 (Moorhead, MN): 32.9 years](median-age-56560.md) — source: <https://www.aptologia.com/us/studies/median-age/56560>
+- [Median Age in ZIP Code 56601 (Bemidji, MN): 35.9 years](median-age-56601.md) — source: <https://www.aptologia.com/us/studies/median-age/56601>
+- [Median Age in ZIP Code 57007 (Brookings, SD): 19.3 years](median-age-57007.md) — source: <https://www.aptologia.com/us/studies/median-age/57007>
+- [Median Age in ZIP Code 57030 (Garretson, SD): 48.1 years](median-age-57030.md) — source: <https://www.aptologia.com/us/studies/median-age/57030>
+- [Median Age in ZIP Code 57039 (Lennox, SD): 40.9 years](median-age-57039.md) — source: <https://www.aptologia.com/us/studies/median-age/57039>
+- [Median Age in ZIP Code 57053 (Parker, SD): 36.4 years](median-age-57053.md) — source: <https://www.aptologia.com/us/studies/median-age/57053>
+- [Median Age in ZIP Code 57064 (Tea, SD): 32.6 years](median-age-57064.md) — source: <https://www.aptologia.com/us/studies/median-age/57064>
+- [Median Age in ZIP Code 57071 (Volga, SD): 30.3 years](median-age-57071.md) — source: <https://www.aptologia.com/us/studies/median-age/57071>
+- [Median Age in ZIP Code 57103 (Sioux Falls, SD): 37.9 years](median-age-57103.md) — source: <https://www.aptologia.com/us/studies/median-age/57103>
+- [Median Age in ZIP Code 57104 (Sioux Falls, SD): 34.4 years](median-age-57104.md) — source: <https://www.aptologia.com/us/studies/median-age/57104>
+- [Median Age in ZIP Code 57226 (Clear Lake, SD): 42.9 years](median-age-57226.md) — source: <https://www.aptologia.com/us/studies/median-age/57226>
+- [Median Age in ZIP Code 57369 (Platte, SD): 35.7 years](median-age-57369.md) — source: <https://www.aptologia.com/us/studies/median-age/57369>
+- [Median Age in ZIP Code 57401 (Aberdeen, SD): 37.2 years](median-age-57401.md) — source: <https://www.aptologia.com/us/studies/median-age/57401>
+- [Median Age in ZIP Code 57469 (Redfield, SD): 48.6 years](median-age-57469.md) — source: <https://www.aptologia.com/us/studies/median-age/57469>
+- [Median Age in ZIP Code 57501 (Pierre, SD): 39.6 years](median-age-57501.md) — source: <https://www.aptologia.com/us/studies/median-age/57501>
+- [Median Age in ZIP Code 57551 (Martin, SD): 36.0 years](median-age-57551.md) — source: <https://www.aptologia.com/us/studies/median-age/57551>
+- [Median Age in ZIP Code 57601 (Mobridge, SD): 41.4 years](median-age-57601.md) — source: <https://www.aptologia.com/us/studies/median-age/57601>
+- [Median Age in ZIP Code 57638 (Lemmon, SD): 47.1 years](median-age-57638.md) — source: <https://www.aptologia.com/us/studies/median-age/57638>
+- [Median Age in ZIP Code 57717 (Belle Fourche, SD): 39.2 years](median-age-57717.md) — source: <https://www.aptologia.com/us/studies/median-age/57717>
+- [Median Age in ZIP Code 57719 (Box Elder, SD): 32.1 years](median-age-57719.md) — source: <https://www.aptologia.com/us/studies/median-age/57719>
+- [Median Age in ZIP Code 57747 (Hot Springs, SD): 60.1 years](median-age-57747.md) — source: <https://www.aptologia.com/us/studies/median-age/57747>
+- [Median Age in ZIP Code 57754 (Lead, SD): 54.5 years](median-age-57754.md) — source: <https://www.aptologia.com/us/studies/median-age/57754>
+- [Median Age in ZIP Code 57769 (Piedmont, SD): 44.5 years](median-age-57769.md) — source: <https://www.aptologia.com/us/studies/median-age/57769>
+- [Median Age in ZIP Code 57770 (Pine Ridge, SD): 29.2 years](median-age-57770.md) — source: <https://www.aptologia.com/us/studies/median-age/57770>
+- [Median Age in ZIP Code 58045 (Hillsboro, ND): 40.9 years](median-age-58045.md) — source: <https://www.aptologia.com/us/studies/median-age/58045>
+- [Median Age in ZIP Code 58075 (Wahpeton, ND): 38.0 years](median-age-58075.md) — source: <https://www.aptologia.com/us/studies/median-age/58075>
+- [Median Age in ZIP Code 58102 (Fargo, ND): 30.1 years](median-age-58102.md) — source: <https://www.aptologia.com/us/studies/median-age/58102>
+- [Median Age in ZIP Code 58201 (Grand Forks, ND): 33.1 years](median-age-58201.md) — source: <https://www.aptologia.com/us/studies/median-age/58201>
+- [Median Age in ZIP Code 58220 (Cavalier, ND): 43.6 years](median-age-58220.md) — source: <https://www.aptologia.com/us/studies/median-age/58220>
+- [Median Age in ZIP Code 58237 (Grafton, ND): 42.2 years](median-age-58237.md) — source: <https://www.aptologia.com/us/studies/median-age/58237>
+- [Median Age in ZIP Code 58261 (Minto, ND): 39.7 years](median-age-58261.md) — source: <https://www.aptologia.com/us/studies/median-age/58261>
+- [Median Age in ZIP Code 58278 (Thompson, ND): 45.0 years](median-age-58278.md) — source: <https://www.aptologia.com/us/studies/median-age/58278>
+- [Median Age in ZIP Code 58301 (Devils Lake, ND): 39.7 years](median-age-58301.md) — source: <https://www.aptologia.com/us/studies/median-age/58301>
+- [Median Age in ZIP Code 58335 (Fort Totten, ND): 14.8 years](median-age-58335.md) — source: <https://www.aptologia.com/us/studies/median-age/58335>
+- [Median Age in ZIP Code 58341 (Harvey, ND): 43.4 years](median-age-58341.md) — source: <https://www.aptologia.com/us/studies/median-age/58341>
+- [Median Age in ZIP Code 58356 (New Rockford, ND): 47.5 years](median-age-58356.md) — source: <https://www.aptologia.com/us/studies/median-age/58356>
+- [Median Age in ZIP Code 58421 (Carrington, ND): 41.5 years](median-age-58421.md) — source: <https://www.aptologia.com/us/studies/median-age/58421>
+- [Median Age in ZIP Code 58474 (Oakes, ND): 40.0 years](median-age-58474.md) — source: <https://www.aptologia.com/us/studies/median-age/58474>
+- [Median Age in ZIP Code 58503 (Bismarck, ND): 39.8 years](median-age-58503.md) — source: <https://www.aptologia.com/us/studies/median-age/58503>
+- [Median Age in ZIP Code 58545 (Hazen, ND): 49.5 years](median-age-58545.md) — source: <https://www.aptologia.com/us/studies/median-age/58545>
+- [Median Age in ZIP Code 58554 (Mandan, ND): 37.0 years](median-age-58554.md) — source: <https://www.aptologia.com/us/studies/median-age/58554>
+- [Median Age in ZIP Code 58563 (New Salem, ND): 48.1 years](median-age-58563.md) — source: <https://www.aptologia.com/us/studies/median-age/58563>
+- [Median Age in ZIP Code 58621 (Beach, ND): 47.5 years](median-age-58621.md) — source: <https://www.aptologia.com/us/studies/median-age/58621>
+- [Median Age in ZIP Code 58623 (Bowman, ND): 45.2 years](median-age-58623.md) — source: <https://www.aptologia.com/us/studies/median-age/58623>
+- [Median Age in ZIP Code 58640 (Killdeer, ND): 38.6 years](median-age-58640.md) — source: <https://www.aptologia.com/us/studies/median-age/58640>
+- [Median Age in ZIP Code 58652 (Richardton, ND): 38.4 years](median-age-58652.md) — source: <https://www.aptologia.com/us/studies/median-age/58652>
+- [Median Age in ZIP Code 58701 (Minot, ND): 35.9 years](median-age-58701.md) — source: <https://www.aptologia.com/us/studies/median-age/58701>
+- [Median Age in ZIP Code 58703 (Minot, ND): 33.3 years](median-age-58703.md) — source: <https://www.aptologia.com/us/studies/median-age/58703>
+- [Median Age in ZIP Code 58704 (Minot Afb, ND): 23.1 years](median-age-58704.md) — source: <https://www.aptologia.com/us/studies/median-age/58704>
+- [Median Age in ZIP Code 58746 (Kenmare, ND): 53.0 years](median-age-58746.md) — source: <https://www.aptologia.com/us/studies/median-age/58746>
+- [Median Age in ZIP Code 58784 (Stanley, ND): 34.4 years](median-age-58784.md) — source: <https://www.aptologia.com/us/studies/median-age/58784>
+- [Median Age in ZIP Code 58854 (Watford City, ND): 29.7 years](median-age-58854.md) — source: <https://www.aptologia.com/us/studies/median-age/58854>
+- [Median Age in ZIP Code 59037 (Huntley, MT): 39.2 years](median-age-59037.md) — source: <https://www.aptologia.com/us/studies/median-age/59037>
+- [Median Age in ZIP Code 59044 (Laurel, MT): 38.4 years](median-age-59044.md) — source: <https://www.aptologia.com/us/studies/median-age/59044>
+- [Median Age in ZIP Code 59047 (Livingston, MT): 43.8 years](median-age-59047.md) — source: <https://www.aptologia.com/us/studies/median-age/59047>
+- [Median Age in ZIP Code 59072 (Roundup, MT): 48.9 years](median-age-59072.md) — source: <https://www.aptologia.com/us/studies/median-age/59072>
+- [Median Age in ZIP Code 59101 (Billings, MT): 37.0 years](median-age-59101.md) — source: <https://www.aptologia.com/us/studies/median-age/59101>
+- [Median Age in ZIP Code 59201 (Wolf Point, MT): 33.5 years](median-age-59201.md) — source: <https://www.aptologia.com/us/studies/median-age/59201>
+- [Median Age in ZIP Code 59404 (Great Falls, MT): 40.3 years](median-age-59404.md) — source: <https://www.aptologia.com/us/studies/median-age/59404>
+- [Median Age in ZIP Code 59427 (Cut Bank, MT): 41.0 years](median-age-59427.md) — source: <https://www.aptologia.com/us/studies/median-age/59427>
+- [Median Age in ZIP Code 59457 (Lewistown, MT): 43.8 years](median-age-59457.md) — source: <https://www.aptologia.com/us/studies/median-age/59457>
+- [Median Age in ZIP Code 59601 (Helena, MT): 41.6 years](median-age-59601.md) — source: <https://www.aptologia.com/us/studies/median-age/59601>
+- [Median Age in ZIP Code 59644 (Townsend, MT): 51.4 years](median-age-59644.md) — source: <https://www.aptologia.com/us/studies/median-age/59644>
+- [Median Age in ZIP Code 59701 (Butte, MT): 40.3 years](median-age-59701.md) — source: <https://www.aptologia.com/us/studies/median-age/59701>
+- [Median Age in ZIP Code 59722 (Deer Lodge, MT): 45.5 years](median-age-59722.md) — source: <https://www.aptologia.com/us/studies/median-age/59722>
+- [Median Age in ZIP Code 59725 (Dillon, MT): 40.6 years](median-age-59725.md) — source: <https://www.aptologia.com/us/studies/median-age/59725>
+- [Median Age in ZIP Code 59741 (Manhattan, MT): 42.1 years](median-age-59741.md) — source: <https://www.aptologia.com/us/studies/median-age/59741>
+- [Median Age in ZIP Code 59759 (Whitehall, MT): 56.4 years](median-age-59759.md) — source: <https://www.aptologia.com/us/studies/median-age/59759>
+- [Median Age in ZIP Code 59802 (Missoula, MT): 37.3 years](median-age-59802.md) — source: <https://www.aptologia.com/us/studies/median-age/59802>
+- [Median Age in ZIP Code 59803 (Missoula, MT): 41.3 years](median-age-59803.md) — source: <https://www.aptologia.com/us/studies/median-age/59803>
+- [Median Age in ZIP Code 59808 (Missoula, MT): 34.5 years](median-age-59808.md) — source: <https://www.aptologia.com/us/studies/median-age/59808>
+- [Median Age in ZIP Code 59859 (Plains, MT): 55.2 years](median-age-59859.md) — source: <https://www.aptologia.com/us/studies/median-age/59859>
+- [Median Age in ZIP Code 59872 (Superior, MT): 54.0 years](median-age-59872.md) — source: <https://www.aptologia.com/us/studies/median-age/59872>
+- [Median Age in ZIP Code 59875 (Victor, MT): 53.4 years](median-age-59875.md) — source: <https://www.aptologia.com/us/studies/median-age/59875>
+- [Median Age in ZIP Code 59911 (Bigfork, MT): 55.6 years](median-age-59911.md) — source: <https://www.aptologia.com/us/studies/median-age/59911>
