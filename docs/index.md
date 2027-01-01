@@ -48001,3 +48001,1003 @@ Local data studies for U.S. cities, counties and ZIP codes from [Aptologia](http
 - [Home Heating Fuel in ZIP Code 46580 (Warsaw, IN): 20.1% Heat With Electricity](home-heating-fuel-46580.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46580>
 - [Home Heating Fuel in ZIP Code 46637 (South Bend, IN)](home-heating-fuel-46637.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46637>
 - [Home Heating Fuel in ZIP Code 46706 (Auburn, IN): 22.3% Heat With Electricity](home-heating-fuel-46706.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46706>
+- [Home Heating Fuel in ZIP Code 46737 (Fremont, IN): 8.2% Heat With Electricity](home-heating-fuel-46737.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46737>
+- [Home Heating Fuel in ZIP Code 46743 (Harlan, IN): 18.3% Heat With Electricity](home-heating-fuel-46743.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46743>
+- [Home Heating Fuel in ZIP Code 46745 (Hoagland, IN)](home-heating-fuel-46745.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46745>
+- [Home Heating Fuel in ZIP Code 46746 (Howe, IN): 20.2% Heat With Electricity](home-heating-fuel-46746.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46746>
+- [Home Heating Fuel in ZIP Code 46763 (Laotto, IN): 17.3% Heat With Electricity](home-heating-fuel-46763.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46763>
+- [Home Heating Fuel in ZIP Code 46767 (Ligonier, IN)](home-heating-fuel-46767.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46767>
+- [Home Heating Fuel in ZIP Code 46770 (Markle, IN): 30.0% Heat With Electricity](home-heating-fuel-46770.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46770>
+- [Home Heating Fuel in ZIP Code 46773 (Monroeville, IN)](home-heating-fuel-46773.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46773>
+- [Home Heating Fuel in ZIP Code 46795 (Wolcottville, IN)](home-heating-fuel-46795.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46795>
+- [Home Heating Fuel in ZIP Code 46802 (Fort Wayne, IN)](home-heating-fuel-46802.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46802>
+- [Home Heating Fuel in ZIP Code 46805 (Fort Wayne, IN)](home-heating-fuel-46805.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46805>
+- [Home Heating Fuel in ZIP Code 46814 (Fort Wayne, IN)](home-heating-fuel-46814.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46814>
+- [Home Heating Fuel in ZIP Code 46825 (Fort Wayne, IN)](home-heating-fuel-46825.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46825>
+- [Home Heating Fuel in ZIP Code 46910 (Akron, IN): 25.3% Heat With Electricity](home-heating-fuel-46910.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46910>
+- [Home Heating Fuel in ZIP Code 46911 (Amboy, IN): 64.4% Heat With Electricity](home-heating-fuel-46911.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46911>
+- [Home Heating Fuel in ZIP Code 46914 (Bunker Hill, IN)](home-heating-fuel-46914.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46914>
+- [Home Heating Fuel in ZIP Code 46923 (Delphi, IN): 23.1% Heat With Electricity](home-heating-fuel-46923.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46923>
+- [Home Heating Fuel in ZIP Code 46932 (Galveston, IN)](home-heating-fuel-46932.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46932>
+- [Home Heating Fuel in ZIP Code 46947 (Logansport, IN)](home-heating-fuel-46947.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46947>
+- [Home Heating Fuel in ZIP Code 46979 (Russiaville, IN)](home-heating-fuel-46979.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46979>
+- [Home Heating Fuel in ZIP Code 46986 (Swayzee, IN): 31.7% Heat With Electricity](home-heating-fuel-46986.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46986>
+- [Home Heating Fuel in ZIP Code 46991 (Van Buren, IN)](home-heating-fuel-46991.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46991>
+- [Home Heating Fuel in ZIP Code 46994 (Walton, IN): 27.3% Heat With Electricity](home-heating-fuel-46994.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46994>
+- [Home Heating Fuel in ZIP Code 46996 (Winamac, IN): 15.7% Heat With Electricity](home-heating-fuel-46996.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/46996>
+- [Home Heating Fuel in ZIP Code 47011 (Bennington, IN)](home-heating-fuel-47011.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47011>
+- [Home Heating Fuel in ZIP Code 47031 (Milan, IN): 42.9% Heat With Electricity](home-heating-fuel-47031.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47031>
+- [Home Heating Fuel in ZIP Code 47032 (Moores Hill, IN)](home-heating-fuel-47032.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47032>
+- [Home Heating Fuel in ZIP Code 47037 (Osgood, IN): 47.3% Heat With Electricity](home-heating-fuel-47037.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47037>
+- [Home Heating Fuel in ZIP Code 47041 (Sunman, IN): 26.8% Heat With Electricity](home-heating-fuel-47041.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47041>
+- [Home Heating Fuel in ZIP Code 47042 (Versailles, IN)](home-heating-fuel-47042.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47042>
+- [Home Heating Fuel in ZIP Code 47102 (Austin, IN): 63.8% Heat With Electricity](home-heating-fuel-47102.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47102>
+- [Home Heating Fuel in ZIP Code 47112 (Corydon, IN): 50.7% Heat With Electricity](home-heating-fuel-47112.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47112>
+- [Home Heating Fuel in ZIP Code 47119 (Floyds Knobs, IN)](home-heating-fuel-47119.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47119>
+- [Home Heating Fuel in ZIP Code 47122 (Georgetown, IN)](home-heating-fuel-47122.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47122>
+- [Home Heating Fuel in ZIP Code 47136 (Lanesville, IN)](home-heating-fuel-47136.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47136>
+- [Home Heating Fuel in ZIP Code 47140 (Marengo, IN): 50.0% Heat With Electricity](home-heating-fuel-47140.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47140>
+- [Home Heating Fuel in ZIP Code 47143 (Memphis, IN): 60.9% Heat With Electricity](home-heating-fuel-47143.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47143>
+- [Home Heating Fuel in ZIP Code 47166 (Ramsey, IN): 48.0% Heat With Electricity](home-heating-fuel-47166.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47166>
+- [Home Heating Fuel in ZIP Code 47170 (Scottsburg, IN)](home-heating-fuel-47170.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47170>
+- [Home Heating Fuel in ZIP Code 47229 (Crothersville, IN)](home-heating-fuel-47229.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47229>
+- [Home Heating Fuel in ZIP Code 47230 (Deputy, IN): 69.6% Heat With Electricity](home-heating-fuel-47230.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47230>
+- [Home Heating Fuel in ZIP Code 47240 (Greensburg, IN)](home-heating-fuel-47240.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47240>
+- [Home Heating Fuel in ZIP Code 47260 (Medora, IN): 39.1% Heat With Electricity](home-heating-fuel-47260.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47260>
+- [Home Heating Fuel in ZIP Code 47264 (Norman, IN): 60.6% Heat With Electricity](home-heating-fuel-47264.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47264>
+- [Home Heating Fuel in ZIP Code 47272 (Saint Paul, IN)](home-heating-fuel-47272.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47272>
+- [Home Heating Fuel in ZIP Code 47273 (Scipio, IN): 58.4% Heat With Electricity](home-heating-fuel-47273.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47273>
+- [Home Heating Fuel in ZIP Code 47274 (Seymour, IN): 58.3% Heat With Electricity](home-heating-fuel-47274.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47274>
+- [Home Heating Fuel in ZIP Code 47283 (Westport, IN)](home-heating-fuel-47283.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47283>
+- [Home Heating Fuel in ZIP Code 47303 (Muncie, IN): 33.0% Heat With Electricity](home-heating-fuel-47303.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47303>
+- [Home Heating Fuel in ZIP Code 47304 (Muncie, IN): 36.3% Heat With Electricity](home-heating-fuel-47304.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47304>
+- [Home Heating Fuel in ZIP Code 47320 (Albany, IN): 35.0% Heat With Electricity](home-heating-fuel-47320.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47320>
+- [Home Heating Fuel in ZIP Code 47334 (Daleville, IN)](home-heating-fuel-47334.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47334>
+- [Home Heating Fuel in ZIP Code 47338 (Eaton, IN): 30.3% Heat With Electricity](home-heating-fuel-47338.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47338>
+- [Home Heating Fuel in ZIP Code 47346 (Hagerstown, IN)](home-heating-fuel-47346.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47346>
+- [Home Heating Fuel in ZIP Code 47355 (Lynn, IN): 27.1% Heat With Electricity](home-heating-fuel-47355.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47355>
+- [Home Heating Fuel in ZIP Code 47356 (Middletown, IN)](home-heating-fuel-47356.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47356>
+- [Home Heating Fuel in ZIP Code 47368 (Parker City, IN)](home-heating-fuel-47368.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47368>
+- [Home Heating Fuel in ZIP Code 47369 (Pennville, IN)](home-heating-fuel-47369.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47369>
+- [Home Heating Fuel in ZIP Code 47371 (Portland, IN)](home-heating-fuel-47371.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47371>
+- [Home Heating Fuel in ZIP Code 47383 (Selma, IN): 32.2% Heat With Electricity](home-heating-fuel-47383.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47383>
+- [Home Heating Fuel in ZIP Code 47384 (Shirley, IN): 26.4% Heat With Electricity](home-heating-fuel-47384.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47384>
+- [Home Heating Fuel in ZIP Code 47385 (Spiceland, IN)](home-heating-fuel-47385.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47385>
+- [Home Heating Fuel in ZIP Code 47386 (Springport, IN)](home-heating-fuel-47386.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47386>
+- [Home Heating Fuel in ZIP Code 47390 (Union City, IN)](home-heating-fuel-47390.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47390>
+- [Home Heating Fuel in ZIP Code 47393 (Williamsburg, IN)](home-heating-fuel-47393.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47393>
+- [Home Heating Fuel in ZIP Code 47401 (Bloomington, IN)](home-heating-fuel-47401.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47401>
+- [Home Heating Fuel in ZIP Code 47404 (Bloomington, IN)](home-heating-fuel-47404.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47404>
+- [Home Heating Fuel in ZIP Code 47431 (Freedom, IN): 29.0% Heat With Electricity](home-heating-fuel-47431.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47431>
+- [Home Heating Fuel in ZIP Code 47436 (Heltonville, IN)](home-heating-fuel-47436.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47436>
+- [Home Heating Fuel in ZIP Code 47438 (Jasonville, IN)](home-heating-fuel-47438.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47438>
+- [Home Heating Fuel in ZIP Code 47446 (Mitchell, IN)](home-heating-fuel-47446.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47446>
+- [Home Heating Fuel in ZIP Code 47462 (Springville, IN)](home-heating-fuel-47462.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47462>
+- [Home Heating Fuel in ZIP Code 47468 (Unionville, IN)](home-heating-fuel-47468.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47468>
+- [Home Heating Fuel in ZIP Code 47471 (Worthington, IN)](home-heating-fuel-47471.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47471>
+- [Home Heating Fuel in ZIP Code 47561 (Oaktown, IN): 35.4% Heat With Electricity](home-heating-fuel-47561.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47561>
+- [Home Heating Fuel in ZIP Code 47586 (Tell City, IN)](home-heating-fuel-47586.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47586>
+- [Home Heating Fuel in ZIP Code 47610 (Chandler, IN)](home-heating-fuel-47610.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47610>
+- [Home Heating Fuel in ZIP Code 47613 (Elberfeld, IN)](home-heating-fuel-47613.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47613>
+- [Home Heating Fuel in ZIP Code 47615 (Grandview, IN)](home-heating-fuel-47615.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47615>
+- [Home Heating Fuel in ZIP Code 47619 (Lynnville, IN)](home-heating-fuel-47619.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47619>
+- [Home Heating Fuel in ZIP Code 47648 (Fort Branch, IN)](home-heating-fuel-47648.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47648>
+- [Home Heating Fuel in ZIP Code 47660 (Oakland City, IN)](home-heating-fuel-47660.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47660>
+- [Home Heating Fuel in ZIP Code 47665 (Owensville, IN)](home-heating-fuel-47665.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47665>
+- [Home Heating Fuel in ZIP Code 47666 (Patoka, IN): 32.6% Heat With Electricity](home-heating-fuel-47666.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47666>
+- [Home Heating Fuel in ZIP Code 47712 (Evansville, IN)](home-heating-fuel-47712.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47712>
+- [Home Heating Fuel in ZIP Code 47713 (Evansville, IN)](home-heating-fuel-47713.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47713>
+- [Home Heating Fuel in ZIP Code 47714 (Evansville, IN)](home-heating-fuel-47714.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47714>
+- [Home Heating Fuel in ZIP Code 47715 (Evansville, IN)](home-heating-fuel-47715.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47715>
+- [Home Heating Fuel in ZIP Code 47725 (Evansville, IN)](home-heating-fuel-47725.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47725>
+- [Home Heating Fuel in ZIP Code 47802 (Terre Haute, IN)](home-heating-fuel-47802.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47802>
+- [Home Heating Fuel in ZIP Code 47848 (Dugger, IN): 51.4% Heat With Electricity](home-heating-fuel-47848.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47848>
+- [Home Heating Fuel in ZIP Code 47862 (Montezuma, IN)](home-heating-fuel-47862.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47862>
+- [Home Heating Fuel in ZIP Code 47872 (Rockville, IN)](home-heating-fuel-47872.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47872>
+- [Home Heating Fuel in ZIP Code 47882 (Sullivan, IN)](home-heating-fuel-47882.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47882>
+- [Home Heating Fuel in ZIP Code 47885 (West Terre Haute, IN)](home-heating-fuel-47885.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47885>
+- [Home Heating Fuel in ZIP Code 47918 (Attica, IN): 29.8% Heat With Electricity](home-heating-fuel-47918.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47918>
+- [Home Heating Fuel in ZIP Code 47921 (Boswell, IN): 10.8% Heat With Electricity](home-heating-fuel-47921.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47921>
+- [Home Heating Fuel in ZIP Code 47928 (Cayuga, IN): 40.6% Heat With Electricity](home-heating-fuel-47928.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47928>
+- [Home Heating Fuel in ZIP Code 47933 (Crawfordsville, IN)](home-heating-fuel-47933.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47933>
+- [Home Heating Fuel in ZIP Code 47944 (Fowler, IN): 11.6% Heat With Electricity](home-heating-fuel-47944.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47944>
+- [Home Heating Fuel in ZIP Code 47946 (Francesville, IN)](home-heating-fuel-47946.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47946>
+- [Home Heating Fuel in ZIP Code 47949 (Hillsboro, IN)](home-heating-fuel-47949.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47949>
+- [Home Heating Fuel in ZIP Code 47952 (Kingman, IN): 21.8% Heat With Electricity](home-heating-fuel-47952.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47952>
+- [Home Heating Fuel in ZIP Code 47957 (Medaryville, IN)](home-heating-fuel-47957.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47957>
+- [Home Heating Fuel in ZIP Code 47987 (Veedersburg, IN)](home-heating-fuel-47987.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47987>
+- [Home Heating Fuel in ZIP Code 47990 (Waynetown, IN)](home-heating-fuel-47990.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/47990>
+- [Home Heating Fuel in ZIP Code 48001 (Algonac, MI): 6.4% Heat With Electricity](home-heating-fuel-48001.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48001>
+- [Home Heating Fuel in ZIP Code 48005 (Armada, MI): 7.4% Heat With Electricity](home-heating-fuel-48005.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48005>
+- [Home Heating Fuel in ZIP Code 48009 (Birmingham, MI)](home-heating-fuel-48009.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48009>
+- [Home Heating Fuel in ZIP Code 48015 (Center Line, MI)](home-heating-fuel-48015.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48015>
+- [Home Heating Fuel in ZIP Code 48021 (Eastpointe, MI)](home-heating-fuel-48021.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48021>
+- [Home Heating Fuel in ZIP Code 48027 (Goodells, MI)](home-heating-fuel-48027.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48027>
+- [Home Heating Fuel in ZIP Code 48030 (Hazel Park, MI)](home-heating-fuel-48030.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48030>
+- [Home Heating Fuel in ZIP Code 48039 (Marine City, MI)](home-heating-fuel-48039.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48039>
+- [Home Heating Fuel in ZIP Code 48043 (Mount Clemens, MI)](home-heating-fuel-48043.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48043>
+- [Home Heating Fuel in ZIP Code 48045 (Harrison Township, MI)](home-heating-fuel-48045.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48045>
+- [Home Heating Fuel in ZIP Code 48050 (New Haven, MI)](home-heating-fuel-48050.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48050>
+- [Home Heating Fuel in ZIP Code 48062 (Richmond, MI): 8.8% Heat With Electricity](home-heating-fuel-48062.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48062>
+- [Home Heating Fuel in ZIP Code 48064 (Casco, MI): 4.4% Heat With Electricity](home-heating-fuel-48064.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48064>
+- [Home Heating Fuel in ZIP Code 48065 (Romeo, MI): 5.5% Heat With Electricity](home-heating-fuel-48065.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48065>
+- [Home Heating Fuel in ZIP Code 48073 (Royal Oak, MI)](home-heating-fuel-48073.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48073>
+- [Home Heating Fuel in ZIP Code 48076 (Southfield, MI)](home-heating-fuel-48076.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48076>
+- [Home Heating Fuel in ZIP Code 48084 (Troy, MI): 16.1% Heat With Electricity](home-heating-fuel-48084.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48084>
+- [Home Heating Fuel in ZIP Code 48088 (Warren, MI): 7.2% Heat With Electricity](home-heating-fuel-48088.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48088>
+- [Home Heating Fuel in ZIP Code 48095 (Washington, MI)](home-heating-fuel-48095.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48095>
+- [Home Heating Fuel in ZIP Code 48108 (Ann Arbor, MI)](home-heating-fuel-48108.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48108>
+- [Home Heating Fuel in ZIP Code 48114 (Brighton, MI)](home-heating-fuel-48114.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48114>
+- [Home Heating Fuel in ZIP Code 48117 (Carleton, MI): 6.2% Heat With Electricity](home-heating-fuel-48117.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48117>
+- [Home Heating Fuel in ZIP Code 48118 (Chelsea, MI): 10.7% Heat With Electricity](home-heating-fuel-48118.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48118>
+- [Home Heating Fuel in ZIP Code 48120 (Dearborn, MI)](home-heating-fuel-48120.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48120>
+- [Home Heating Fuel in ZIP Code 48125 (Dearborn Heights, MI)](home-heating-fuel-48125.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48125>
+- [Home Heating Fuel in ZIP Code 48128 (Dearborn, MI): 8.2% Heat With Electricity](home-heating-fuel-48128.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48128>
+- [Home Heating Fuel in ZIP Code 48144 (Lambertville, MI)](home-heating-fuel-48144.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48144>
+- [Home Heating Fuel in ZIP Code 48145 (La Salle, MI): 3.2% Heat With Electricity](home-heating-fuel-48145.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48145>
+- [Home Heating Fuel in ZIP Code 48150 (Livonia, MI): 8.4% Heat With Electricity](home-heating-fuel-48150.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48150>
+- [Home Heating Fuel in ZIP Code 48158 (Manchester, MI)](home-heating-fuel-48158.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48158>
+- [Home Heating Fuel in ZIP Code 48161 (Monroe, MI): 6.6% Heat With Electricity](home-heating-fuel-48161.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48161>
+- [Home Heating Fuel in ZIP Code 48166 (Newport, MI): 6.2% Heat With Electricity](home-heating-fuel-48166.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48166>
+- [Home Heating Fuel in ZIP Code 48170 (Plymouth, MI): 8.0% Heat With Electricity](home-heating-fuel-48170.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48170>
+- [Home Heating Fuel in ZIP Code 48174 (Romulus, MI): 10.5% Heat With Electricity](home-heating-fuel-48174.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48174>
+- [Home Heating Fuel in ZIP Code 48178 (South Lyon, MI)](home-heating-fuel-48178.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48178>
+- [Home Heating Fuel in ZIP Code 48183 (Trenton, MI): 10.3% Heat With Electricity](home-heating-fuel-48183.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48183>
+- [Home Heating Fuel in ZIP Code 48191 (Willis, MI): 7.6% Heat With Electricity](home-heating-fuel-48191.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48191>
+- [Home Heating Fuel in ZIP Code 48193 (Riverview, MI)](home-heating-fuel-48193.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48193>
+- [Home Heating Fuel in ZIP Code 48195 (Southgate, MI)](home-heating-fuel-48195.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48195>
+- [Home Heating Fuel in ZIP Code 48198 (Ypsilanti, MI)](home-heating-fuel-48198.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48198>
+- [Home Heating Fuel in ZIP Code 48201 (Detroit, MI): 33.2% Heat With Electricity](home-heating-fuel-48201.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48201>
+- [Home Heating Fuel in ZIP Code 48203 (Highland Park, MI)](home-heating-fuel-48203.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48203>
+- [Home Heating Fuel in ZIP Code 48204 (Detroit, MI): 10.2% Heat With Electricity](home-heating-fuel-48204.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48204>
+- [Home Heating Fuel in ZIP Code 48205 (Detroit, MI): 7.9% Heat With Electricity](home-heating-fuel-48205.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48205>
+- [Home Heating Fuel in ZIP Code 48211 (Detroit, MI): 10.8% Heat With Electricity](home-heating-fuel-48211.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48211>
+- [Home Heating Fuel in ZIP Code 48212 (Hamtramck, MI)](home-heating-fuel-48212.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48212>
+- [Home Heating Fuel in ZIP Code 48214 (Detroit, MI): 23.5% Heat With Electricity](home-heating-fuel-48214.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48214>
+- [Home Heating Fuel in ZIP Code 48216 (Detroit, MI): 18.3% Heat With Electricity](home-heating-fuel-48216.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48216>
+- [Home Heating Fuel in ZIP Code 48217 (Detroit, MI): 7.7% Heat With Electricity](home-heating-fuel-48217.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48217>
+- [Home Heating Fuel in ZIP Code 48218 (River Rouge, MI)](home-heating-fuel-48218.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48218>
+- [Home Heating Fuel in ZIP Code 48220 (Ferndale, MI)](home-heating-fuel-48220.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48220>
+- [Home Heating Fuel in ZIP Code 48221 (Detroit, MI): 8.4% Heat With Electricity](home-heating-fuel-48221.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48221>
+- [Home Heating Fuel in ZIP Code 48225 (Harper Woods, MI)](home-heating-fuel-48225.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48225>
+- [Home Heating Fuel in ZIP Code 48226 (Detroit, MI): 51.1% Heat With Electricity](home-heating-fuel-48226.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48226>
+- [Home Heating Fuel in ZIP Code 48238 (Detroit, MI): 10.5% Heat With Electricity](home-heating-fuel-48238.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48238>
+- [Home Heating Fuel in ZIP Code 48301 (Bloomfield Hills, MI)](home-heating-fuel-48301.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48301>
+- [Home Heating Fuel in ZIP Code 48314 (Sterling Heights, MI)](home-heating-fuel-48314.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48314>
+- [Home Heating Fuel in ZIP Code 48320 (Keego Harbor, MI)](home-heating-fuel-48320.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48320>
+- [Home Heating Fuel in ZIP Code 48324 (West Bloomfield, MI)](home-heating-fuel-48324.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48324>
+- [Home Heating Fuel in ZIP Code 48328 (Waterford, MI)](home-heating-fuel-48328.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48328>
+- [Home Heating Fuel in ZIP Code 48329 (Waterford, MI)](home-heating-fuel-48329.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48329>
+- [Home Heating Fuel in ZIP Code 48335 (Farmington, MI)](home-heating-fuel-48335.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48335>
+- [Home Heating Fuel in ZIP Code 48356 (Highland, MI): 7.5% Heat With Electricity](home-heating-fuel-48356.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48356>
+- [Home Heating Fuel in ZIP Code 48359 (Lake Orion, MI)](home-heating-fuel-48359.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48359>
+- [Home Heating Fuel in ZIP Code 48371 (Oxford, MI): 7.9% Heat With Electricity](home-heating-fuel-48371.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48371>
+- [Home Heating Fuel in ZIP Code 48375 (Novi, MI): 9.3% Heat With Electricity](home-heating-fuel-48375.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48375>
+- [Home Heating Fuel in ZIP Code 48381 (Milford, MI): 5.8% Heat With Electricity](home-heating-fuel-48381.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48381>
+- [Home Heating Fuel in ZIP Code 48393 (Wixom, MI): 11.9% Heat With Electricity](home-heating-fuel-48393.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48393>
+- [Home Heating Fuel in ZIP Code 48413 (Bad Axe, MI): 13.8% Heat With Electricity](home-heating-fuel-48413.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48413>
+- [Home Heating Fuel in ZIP Code 48414 (Bancroft, MI): 1.7% Heat With Electricity](home-heating-fuel-48414.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48414>
+- [Home Heating Fuel in ZIP Code 48415 (Birch Run, MI)](home-heating-fuel-48415.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48415>
+- [Home Heating Fuel in ZIP Code 48438 (Goodrich, MI): 7.9% Heat With Electricity](home-heating-fuel-48438.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48438>
+- [Home Heating Fuel in ZIP Code 48439 (Grand Blanc, MI)](home-heating-fuel-48439.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48439>
+- [Home Heating Fuel in ZIP Code 48444 (Imlay City, MI)](home-heating-fuel-48444.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48444>
+- [Home Heating Fuel in ZIP Code 48450 (Lexington, MI)](home-heating-fuel-48450.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48450>
+- [Home Heating Fuel in ZIP Code 48458 (Mount Morris, MI)](home-heating-fuel-48458.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48458>
+- [Home Heating Fuel in ZIP Code 48460 (New Lothrop, MI)](home-heating-fuel-48460.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48460>
+- [Home Heating Fuel in ZIP Code 48464 (Otter Lake, MI)](home-heating-fuel-48464.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48464>
+- [Home Heating Fuel in ZIP Code 48466 (Peck, MI): 5.2% Heat With Electricity](home-heating-fuel-48466.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48466>
+- [Home Heating Fuel in ZIP Code 48467 (Port Austin, MI)](home-heating-fuel-48467.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48467>
+- [Home Heating Fuel in ZIP Code 48469 (Port Sanilac, MI)](home-heating-fuel-48469.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48469>
+- [Home Heating Fuel in ZIP Code 48472 (Snover, MI): 17.2% Heat With Electricity](home-heating-fuel-48472.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48472>
+- [Home Heating Fuel in ZIP Code 48473 (Swartz Creek, MI)](home-heating-fuel-48473.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48473>
+- [Home Heating Fuel in ZIP Code 48505 (Flint, MI): 10.4% Heat With Electricity](home-heating-fuel-48505.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48505>
+- [Home Heating Fuel in ZIP Code 48506 (Flint, MI): 8.3% Heat With Electricity](home-heating-fuel-48506.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48506>
+- [Home Heating Fuel in ZIP Code 48507 (Flint, MI): 12.0% Heat With Electricity](home-heating-fuel-48507.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48507>
+- [Home Heating Fuel in ZIP Code 48509 (Burton, MI): 9.2% Heat With Electricity](home-heating-fuel-48509.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48509>
+- [Home Heating Fuel in ZIP Code 48603 (Saginaw, MI): 18.7% Heat With Electricity](home-heating-fuel-48603.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48603>
+- [Home Heating Fuel in ZIP Code 48604 (Saginaw, MI): 11.6% Heat With Electricity](home-heating-fuel-48604.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48604>
+- [Home Heating Fuel in ZIP Code 48610 (Alger, MI): 4.7% Heat With Electricity](home-heating-fuel-48610.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48610>
+- [Home Heating Fuel in ZIP Code 48617 (Clare, MI): 7.6% Heat With Electricity](home-heating-fuel-48617.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48617>
+- [Home Heating Fuel in ZIP Code 48622 (Farwell, MI): 10.2% Heat With Electricity](home-heating-fuel-48622.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48622>
+- [Home Heating Fuel in ZIP Code 48624 (Gladwin, MI): 9.0% Heat With Electricity](home-heating-fuel-48624.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48624>
+- [Home Heating Fuel in ZIP Code 48635 (Lupton, MI): 5.6% Heat With Electricity](home-heating-fuel-48635.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48635>
+- [Home Heating Fuel in ZIP Code 48638 (Saginaw, MI): 15.3% Heat With Electricity](home-heating-fuel-48638.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48638>
+- [Home Heating Fuel in ZIP Code 48653 (Roscommon, MI)](home-heating-fuel-48653.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48653>
+- [Home Heating Fuel in ZIP Code 48657 (Sanford, MI): 4.8% Heat With Electricity](home-heating-fuel-48657.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48657>
+- [Home Heating Fuel in ZIP Code 48703 (Au Gres, MI): 9.0% Heat With Electricity](home-heating-fuel-48703.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48703>
+- [Home Heating Fuel in ZIP Code 48722 (Bridgeport, MI)](home-heating-fuel-48722.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48722>
+- [Home Heating Fuel in ZIP Code 48725 (Caseville, MI)](home-heating-fuel-48725.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48725>
+- [Home Heating Fuel in ZIP Code 48732 (Essexville, MI)](home-heating-fuel-48732.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48732>
+- [Home Heating Fuel in ZIP Code 48747 (Munger, MI): 2.4% Heat With Electricity](home-heating-fuel-48747.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48747>
+- [Home Heating Fuel in ZIP Code 48749 (Omer, MI): 6.2% Heat With Electricity](home-heating-fuel-48749.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48749>
+- [Home Heating Fuel in ZIP Code 48750 (Oscoda, MI): 9.7% Heat With Electricity](home-heating-fuel-48750.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48750>
+- [Home Heating Fuel in ZIP Code 48760 (Silverwood, MI)](home-heating-fuel-48760.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48760>
+- [Home Heating Fuel in ZIP Code 48770 (Whittemore, MI)](home-heating-fuel-48770.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48770>
+- [Home Heating Fuel in ZIP Code 48801 (Alma, MI): 17.4% Heat With Electricity](home-heating-fuel-48801.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48801>
+- [Home Heating Fuel in ZIP Code 48806 (Ashley, MI): 2.7% Heat With Electricity](home-heating-fuel-48806.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48806>
+- [Home Heating Fuel in ZIP Code 48815 (Clarksville, MI)](home-heating-fuel-48815.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48815>
+- [Home Heating Fuel in ZIP Code 48827 (Eaton Rapids, MI)](home-heating-fuel-48827.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48827>
+- [Home Heating Fuel in ZIP Code 48829 (Edmore, MI): 4.4% Heat With Electricity](home-heating-fuel-48829.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48829>
+- [Home Heating Fuel in ZIP Code 48837 (Grand Ledge, MI)](home-heating-fuel-48837.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48837>
+- [Home Heating Fuel in ZIP Code 48838 (Greenville, MI)](home-heating-fuel-48838.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48838>
+- [Home Heating Fuel in ZIP Code 48842 (Holt, MI): 18.4% Heat With Electricity](home-heating-fuel-48842.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48842>
+- [Home Heating Fuel in ZIP Code 48848 (Laingsburg, MI)](home-heating-fuel-48848.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48848>
+- [Home Heating Fuel in ZIP Code 48854 (Mason, MI): 11.7% Heat With Electricity](home-heating-fuel-48854.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48854>
+- [Home Heating Fuel in ZIP Code 48855 (Howell, MI): 9.0% Heat With Electricity](home-heating-fuel-48855.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48855>
+- [Home Heating Fuel in ZIP Code 48858 (Mount Pleasant, MI)](home-heating-fuel-48858.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48858>
+- [Home Heating Fuel in ZIP Code 48860 (Muir, MI): 10.5% Heat With Electricity](home-heating-fuel-48860.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48860>
+- [Home Heating Fuel in ZIP Code 48867 (Owosso, MI): 13.2% Heat With Electricity](home-heating-fuel-48867.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48867>
+- [Home Heating Fuel in ZIP Code 48872 (Perry, MI): 10.8% Heat With Electricity](home-heating-fuel-48872.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48872>
+- [Home Heating Fuel in ZIP Code 48877 (Riverdale, MI)](home-heating-fuel-48877.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48877>
+- [Home Heating Fuel in ZIP Code 48880 (Saint Louis, MI)](home-heating-fuel-48880.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48880>
+- [Home Heating Fuel in ZIP Code 48883 (Shepherd, MI): 5.0% Heat With Electricity](home-heating-fuel-48883.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48883>
+- [Home Heating Fuel in ZIP Code 48884 (Sheridan, MI): 6.2% Heat With Electricity](home-heating-fuel-48884.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48884>
+- [Home Heating Fuel in ZIP Code 48888 (Stanton, MI): 5.6% Heat With Electricity](home-heating-fuel-48888.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48888>
+- [Home Heating Fuel in ZIP Code 48891 (Vestaburg, MI)](home-heating-fuel-48891.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48891>
+- [Home Heating Fuel in ZIP Code 48897 (Woodland, MI): 7.6% Heat With Electricity](home-heating-fuel-48897.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48897>
+- [Home Heating Fuel in ZIP Code 48910 (Lansing, MI): 18.1% Heat With Electricity](home-heating-fuel-48910.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48910>
+- [Home Heating Fuel in ZIP Code 48917 (Lansing, MI): 20.0% Heat With Electricity](home-heating-fuel-48917.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/48917>
+- [Home Heating Fuel in ZIP Code 49007 (Kalamazoo, MI)](home-heating-fuel-49007.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49007>
+- [Home Heating Fuel in ZIP Code 49008 (Kalamazoo, MI)](home-heating-fuel-49008.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49008>
+- [Home Heating Fuel in ZIP Code 49010 (Allegan, MI): 5.7% Heat With Electricity](home-heating-fuel-49010.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49010>
+- [Home Heating Fuel in ZIP Code 49026 (Bloomingdale, MI)](home-heating-fuel-49026.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49026>
+- [Home Heating Fuel in ZIP Code 49029 (Burlington, MI)](home-heating-fuel-49029.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49029>
+- [Home Heating Fuel in ZIP Code 49037 (Battle Creek, MI)](home-heating-fuel-49037.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49037>
+- [Home Heating Fuel in ZIP Code 49043 (Covert, MI): 9.7% Heat With Electricity](home-heating-fuel-49043.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49043>
+- [Home Heating Fuel in ZIP Code 49046 (Delton, MI): 3.7% Heat With Electricity](home-heating-fuel-49046.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49046>
+- [Home Heating Fuel in ZIP Code 49048 (Kalamazoo, MI)](home-heating-fuel-49048.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49048>
+- [Home Heating Fuel in ZIP Code 49055 (Gobles, MI): 9.0% Heat With Electricity](home-heating-fuel-49055.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49055>
+- [Home Heating Fuel in ZIP Code 49061 (Jones, MI): 13.1% Heat With Electricity](home-heating-fuel-49061.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49061>
+- [Home Heating Fuel in ZIP Code 49064 (Lawrence, MI)](home-heating-fuel-49064.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49064>
+- [Home Heating Fuel in ZIP Code 49067 (Marcellus, MI)](home-heating-fuel-49067.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49067>
+- [Home Heating Fuel in ZIP Code 49068 (Marshall, MI): 9.0% Heat With Electricity](home-heating-fuel-49068.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49068>
+- [Home Heating Fuel in ZIP Code 49078 (Otsego, MI): 4.3% Heat With Electricity](home-heating-fuel-49078.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49078>
+- [Home Heating Fuel in ZIP Code 49080 (Plainwell, MI)](home-heating-fuel-49080.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49080>
+- [Home Heating Fuel in ZIP Code 49083 (Richland, MI): 7.0% Heat With Electricity](home-heating-fuel-49083.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49083>
+- [Home Heating Fuel in ZIP Code 49085 (Saint Joseph, MI)](home-heating-fuel-49085.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49085>
+- [Home Heating Fuel in ZIP Code 49092 (Tekonsha, MI): 8.1% Heat With Electricity](home-heating-fuel-49092.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49092>
+- [Home Heating Fuel in ZIP Code 49093 (Three Rivers, MI)](home-heating-fuel-49093.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49093>
+- [Home Heating Fuel in ZIP Code 49103 (Berrien Springs, MI)](home-heating-fuel-49103.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49103>
+- [Home Heating Fuel in ZIP Code 49106 (Bridgman, MI)](home-heating-fuel-49106.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49106>
+- [Home Heating Fuel in ZIP Code 49107 (Buchanan, MI)](home-heating-fuel-49107.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49107>
+- [Home Heating Fuel in ZIP Code 49112 (Edwardsburg, MI)](home-heating-fuel-49112.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49112>
+- [Home Heating Fuel in ZIP Code 49117 (New Buffalo, MI)](home-heating-fuel-49117.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49117>
+- [Home Heating Fuel in ZIP Code 49125 (Sawyer, MI): 14.0% Heat With Electricity](home-heating-fuel-49125.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49125>
+- [Home Heating Fuel in ZIP Code 49127 (Stevensville, MI)](home-heating-fuel-49127.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49127>
+- [Home Heating Fuel in ZIP Code 49130 (Union, MI): 19.4% Heat With Electricity](home-heating-fuel-49130.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49130>
+- [Home Heating Fuel in ZIP Code 49201 (Jackson, MI): 13.9% Heat With Electricity](home-heating-fuel-49201.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49201>
+- [Home Heating Fuel in ZIP Code 49228 (Blissfield, MI)](home-heating-fuel-49228.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49228>
+- [Home Heating Fuel in ZIP Code 49235 (Clayton, MI): 6.5% Heat With Electricity](home-heating-fuel-49235.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49235>
+- [Home Heating Fuel in ZIP Code 49238 (Deerfield, MI)](home-heating-fuel-49238.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49238>
+- [Home Heating Fuel in ZIP Code 49240 (Grass Lake, MI)](home-heating-fuel-49240.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49240>
+- [Home Heating Fuel in ZIP Code 49241 (Hanover, MI): 3.9% Heat With Electricity](home-heating-fuel-49241.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49241>
+- [Home Heating Fuel in ZIP Code 49245 (Homer, MI): 8.8% Heat With Electricity](home-heating-fuel-49245.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49245>
+- [Home Heating Fuel in ZIP Code 49247 (Hudson, MI): 6.3% Heat With Electricity](home-heating-fuel-49247.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49247>
+- [Home Heating Fuel in ZIP Code 49249 (Jerome, MI): 6.8% Heat With Electricity](home-heating-fuel-49249.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49249>
+- [Home Heating Fuel in ZIP Code 49250 (Jonesville, MI)](home-heating-fuel-49250.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49250>
+- [Home Heating Fuel in ZIP Code 49252 (Litchfield, MI)](home-heating-fuel-49252.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49252>
+- [Home Heating Fuel in ZIP Code 49259 (Munith, MI): 5.7% Heat With Electricity](home-heating-fuel-49259.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49259>
+- [Home Heating Fuel in ZIP Code 49265 (Onsted, MI): 7.4% Heat With Electricity](home-heating-fuel-49265.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49265>
+- [Home Heating Fuel in ZIP Code 49266 (Osseo, MI): 2.3% Heat With Electricity](home-heating-fuel-49266.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49266>
+- [Home Heating Fuel in ZIP Code 49269 (Parma, MI): 3.6% Heat With Electricity](home-heating-fuel-49269.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49269>
+- [Home Heating Fuel in ZIP Code 49272 (Pleasant Lake, MI)](home-heating-fuel-49272.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49272>
+- [Home Heating Fuel in ZIP Code 49274 (Reading, MI): 5.7% Heat With Electricity](home-heating-fuel-49274.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49274>
+- [Home Heating Fuel in ZIP Code 49285 (Stockbridge, MI)](home-heating-fuel-49285.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49285>
+- [Home Heating Fuel in ZIP Code 49286 (Tecumseh, MI)](home-heating-fuel-49286.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49286>
+- [Home Heating Fuel in ZIP Code 49287 (Tipton, MI): 3.1% Heat With Electricity](home-heating-fuel-49287.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49287>
+- [Home Heating Fuel in ZIP Code 49288 (Waldron, MI): 5.6% Heat With Electricity](home-heating-fuel-49288.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49288>
+- [Home Heating Fuel in ZIP Code 49302 (Alto, MI): 4.3% Heat With Electricity](home-heating-fuel-49302.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49302>
+- [Home Heating Fuel in ZIP Code 49305 (Barryton, MI): 8.9% Heat With Electricity](home-heating-fuel-49305.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49305>
+- [Home Heating Fuel in ZIP Code 49307 (Big Rapids, MI)](home-heating-fuel-49307.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49307>
+- [Home Heating Fuel in ZIP Code 49309 (Bitely, MI): 7.1% Heat With Electricity](home-heating-fuel-49309.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49309>
+- [Home Heating Fuel in ZIP Code 49310 (Blanchard, MI)](home-heating-fuel-49310.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49310>
+- [Home Heating Fuel in ZIP Code 49315 (Byron Center, MI)](home-heating-fuel-49315.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49315>
+- [Home Heating Fuel in ZIP Code 49316 (Caledonia, MI)](home-heating-fuel-49316.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49316>
+- [Home Heating Fuel in ZIP Code 49321 (Comstock Park, MI)](home-heating-fuel-49321.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49321>
+- [Home Heating Fuel in ZIP Code 49332 (Mecosta, MI): 8.1% Heat With Electricity](home-heating-fuel-49332.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49332>
+- [Home Heating Fuel in ZIP Code 49342 (Rodney, MI): 4.6% Heat With Electricity](home-heating-fuel-49342.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49342>
+- [Home Heating Fuel in ZIP Code 49344 (Shelbyville, MI)](home-heating-fuel-49344.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49344>
+- [Home Heating Fuel in ZIP Code 49346 (Stanwood, MI): 5.9% Heat With Electricity](home-heating-fuel-49346.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49346>
+- [Home Heating Fuel in ZIP Code 49348 (Wayland, MI): 6.7% Heat With Electricity](home-heating-fuel-49348.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49348>
+- [Home Heating Fuel in ZIP Code 49401 (Allendale, MI)](home-heating-fuel-49401.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49401>
+- [Home Heating Fuel in ZIP Code 49402 (Branch, MI): 10.1% Heat With Electricity](home-heating-fuel-49402.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49402>
+- [Home Heating Fuel in ZIP Code 49404 (Coopersville, MI)](home-heating-fuel-49404.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49404>
+- [Home Heating Fuel in ZIP Code 49405 (Custer, MI): 4.7% Heat With Electricity](home-heating-fuel-49405.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49405>
+- [Home Heating Fuel in ZIP Code 49406 (Douglas, MI): 11.7% Heat With Electricity](home-heating-fuel-49406.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49406>
+- [Home Heating Fuel in ZIP Code 49408 (Fennville, MI)](home-heating-fuel-49408.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49408>
+- [Home Heating Fuel in ZIP Code 49411 (Free Soil, MI)](home-heating-fuel-49411.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49411>
+- [Home Heating Fuel in ZIP Code 49418 (Grandville, MI)](home-heating-fuel-49418.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49418>
+- [Home Heating Fuel in ZIP Code 49420 (Hart, MI): 12.4% Heat With Electricity](home-heating-fuel-49420.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49420>
+- [Home Heating Fuel in ZIP Code 49431 (Ludington, MI)](home-heating-fuel-49431.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49431>
+- [Home Heating Fuel in ZIP Code 49436 (Mears, MI): 16.7% Heat With Electricity](home-heating-fuel-49436.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49436>
+- [Home Heating Fuel in ZIP Code 49445 (Muskegon, MI): 8.3% Heat With Electricity](home-heating-fuel-49445.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49445>
+- [Home Heating Fuel in ZIP Code 49450 (Pullman, MI): 1.3% Heat With Electricity](home-heating-fuel-49450.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49450>
+- [Home Heating Fuel in ZIP Code 49451 (Ravenna, MI): 9.9% Heat With Electricity](home-heating-fuel-49451.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49451>
+- [Home Heating Fuel in ZIP Code 49453 (Saugatuck, MI)](home-heating-fuel-49453.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49453>
+- [Home Heating Fuel in ZIP Code 49454 (Scottville, MI)](home-heating-fuel-49454.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49454>
+- [Home Heating Fuel in ZIP Code 49457 (Twin Lake, MI)](home-heating-fuel-49457.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49457>
+- [Home Heating Fuel in ZIP Code 49459 (Walkerville, MI)](home-heating-fuel-49459.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49459>
+- [Home Heating Fuel in ZIP Code 49503 (Grand Rapids, MI)](home-heating-fuel-49503.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49503>
+- [Home Heating Fuel in ZIP Code 49504 (Grand Rapids, MI)](home-heating-fuel-49504.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49504>
+- [Home Heating Fuel in ZIP Code 49519 (Wyoming, MI): 13.6% Heat With Electricity](home-heating-fuel-49519.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49519>
+- [Home Heating Fuel in ZIP Code 49601 (Cadillac, MI): 8.5% Heat With Electricity](home-heating-fuel-49601.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49601>
+- [Home Heating Fuel in ZIP Code 49620 (Buckley, MI): 6.8% Heat With Electricity](home-heating-fuel-49620.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49620>
+- [Home Heating Fuel in ZIP Code 49629 (Elk Rapids, MI)](home-heating-fuel-49629.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49629>
+- [Home Heating Fuel in ZIP Code 49631 (Evart, MI): 8.1% Heat With Electricity](home-heating-fuel-49631.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49631>
+- [Home Heating Fuel in ZIP Code 49635 (Frankfort, MI)](home-heating-fuel-49635.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49635>
+- [Home Heating Fuel in ZIP Code 49637 (Grawn, MI): 12.5% Heat With Electricity](home-heating-fuel-49637.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49637>
+- [Home Heating Fuel in ZIP Code 49639 (Hersey, MI): 6.9% Heat With Electricity](home-heating-fuel-49639.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49639>
+- [Home Heating Fuel in ZIP Code 49644 (Irons, MI): 4.3% Heat With Electricity](home-heating-fuel-49644.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49644>
+- [Home Heating Fuel in ZIP Code 49645 (Kaleva, MI): 5.7% Heat With Electricity](home-heating-fuel-49645.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49645>
+- [Home Heating Fuel in ZIP Code 49648 (Kewadin, MI): 10.4% Heat With Electricity](home-heating-fuel-49648.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49648>
+- [Home Heating Fuel in ZIP Code 49650 (Lake Ann, MI): 7.4% Heat With Electricity](home-heating-fuel-49650.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49650>
+- [Home Heating Fuel in ZIP Code 49656 (Luther, MI): 4.5% Heat With Electricity](home-heating-fuel-49656.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49656>
+- [Home Heating Fuel in ZIP Code 49659 (Mancelona, MI)](home-heating-fuel-49659.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49659>
+- [Home Heating Fuel in ZIP Code 49660 (Manistee, MI)](home-heating-fuel-49660.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49660>
+- [Home Heating Fuel in ZIP Code 49663 (Manton, MI): 7.4% Heat With Electricity](home-heating-fuel-49663.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49663>
+- [Home Heating Fuel in ZIP Code 49676 (Rapid City, MI)](home-heating-fuel-49676.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49676>
+- [Home Heating Fuel in ZIP Code 49677 (Reed City, MI)](home-heating-fuel-49677.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49677>
+- [Home Heating Fuel in ZIP Code 49679 (Sears, MI): 7.3% Heat With Electricity](home-heating-fuel-49679.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49679>
+- [Home Heating Fuel in ZIP Code 49685 (Traverse City, MI)](home-heating-fuel-49685.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49685>
+- [Home Heating Fuel in ZIP Code 49689 (Wellston, MI): 6.9% Heat With Electricity](home-heating-fuel-49689.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49689>
+- [Home Heating Fuel in ZIP Code 49713 (Boyne Falls, MI)](home-heating-fuel-49713.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49713>
+- [Home Heating Fuel in ZIP Code 49729 (Ellsworth, MI)](home-heating-fuel-49729.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49729>
+- [Home Heating Fuel in ZIP Code 49740 (Harbor Springs, MI)](home-heating-fuel-49740.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49740>
+- [Home Heating Fuel in ZIP Code 49753 (Lachine, MI): 5.2% Heat With Electricity](home-heating-fuel-49753.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49753>
+- [Home Heating Fuel in ZIP Code 49755 (Levering, MI): 6.8% Heat With Electricity](home-heating-fuel-49755.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49755>
+- [Home Heating Fuel in ZIP Code 49765 (Onaway, MI): 7.3% Heat With Electricity](home-heating-fuel-49765.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49765>
+- [Home Heating Fuel in ZIP Code 49770 (Petoskey, MI)](home-heating-fuel-49770.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49770>
+- [Home Heating Fuel in ZIP Code 49774 (Pickford, MI)](home-heating-fuel-49774.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49774>
+- [Home Heating Fuel in ZIP Code 49777 (Presque Isle, MI)](home-heating-fuel-49777.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49777>
+- [Home Heating Fuel in ZIP Code 49779 (Rogers City, MI)](home-heating-fuel-49779.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49779>
+- [Home Heating Fuel in ZIP Code 49781 (Saint Ignace, MI)](home-heating-fuel-49781.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49781>
+- [Home Heating Fuel in ZIP Code 49801 (Iron Mountain, MI)](home-heating-fuel-49801.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49801>
+- [Home Heating Fuel in ZIP Code 49829 (Escanaba, MI)](home-heating-fuel-49829.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49829>
+- [Home Heating Fuel in ZIP Code 49837 (Gladstone, MI)](home-heating-fuel-49837.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49837>
+- [Home Heating Fuel in ZIP Code 49847 (Hermansville, MI)](home-heating-fuel-49847.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49847>
+- [Home Heating Fuel in ZIP Code 49853 (Mc Millan, MI)](home-heating-fuel-49853.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49853>
+- [Home Heating Fuel in ZIP Code 49855 (Marquette, MI)](home-heating-fuel-49855.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49855>
+- [Home Heating Fuel in ZIP Code 49858 (Menominee, MI)](home-heating-fuel-49858.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49858>
+- [Home Heating Fuel in ZIP Code 49870 (Norway, MI): 7.6% Heat With Electricity](home-heating-fuel-49870.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49870>
+- [Home Heating Fuel in ZIP Code 49876 (Quinnesec, MI)](home-heating-fuel-49876.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49876>
+- [Home Heating Fuel in ZIP Code 49887 (Stephenson, MI)](home-heating-fuel-49887.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49887>
+- [Home Heating Fuel in ZIP Code 49908 (Baraga, MI): 6.2% Heat With Electricity](home-heating-fuel-49908.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49908>
+- [Home Heating Fuel in ZIP Code 49911 (Bessemer, MI)](home-heating-fuel-49911.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49911>
+- [Home Heating Fuel in ZIP Code 49931 (Houghton, MI)](home-heating-fuel-49931.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49931>
+- [Home Heating Fuel in ZIP Code 49938 (Ironwood, MI): 6.8% Heat With Electricity](home-heating-fuel-49938.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49938>
+- [Home Heating Fuel in ZIP Code 49945 (Lake Linden, MI)](home-heating-fuel-49945.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49945>
+- [Home Heating Fuel in ZIP Code 49969 (Watersmeet, MI)](home-heating-fuel-49969.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/49969>
+- [Home Heating Fuel in ZIP Code 50014 (Ames, IA): 36.9% Heat With Electricity](home-heating-fuel-50014.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50014>
+- [Home Heating Fuel in ZIP Code 50021 (Ankeny, IA): 31.4% Heat With Electricity](home-heating-fuel-50021.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50021>
+- [Home Heating Fuel in ZIP Code 50047 (Carlisle, IA)](home-heating-fuel-50047.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50047>
+- [Home Heating Fuel in ZIP Code 50049 (Chariton, IA)](home-heating-fuel-50049.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50049>
+- [Home Heating Fuel in ZIP Code 50058 (Coon Rapids, IA)](home-heating-fuel-50058.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50058>
+- [Home Heating Fuel in ZIP Code 50060 (Corydon, IA): 31.5% Heat With Electricity](home-heating-fuel-50060.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50060>
+- [Home Heating Fuel in ZIP Code 50063 (Dallas Center, IA)](home-heating-fuel-50063.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50063>
+- [Home Heating Fuel in ZIP Code 50070 (Dexter, IA): 21.3% Heat With Electricity](home-heating-fuel-50070.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50070>
+- [Home Heating Fuel in ZIP Code 50076 (Exira, IA): 25.6% Heat With Electricity](home-heating-fuel-50076.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50076>
+- [Home Heating Fuel in ZIP Code 50109 (Granger, IA): 17.7% Heat With Electricity](home-heating-fuel-50109.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50109>
+- [Home Heating Fuel in ZIP Code 50112 (Grinnell, IA)](home-heating-fuel-50112.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50112>
+- [Home Heating Fuel in ZIP Code 50115 (Guthrie Center, IA)](home-heating-fuel-50115.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50115>
+- [Home Heating Fuel in ZIP Code 50129 (Jefferson, IA)](home-heating-fuel-50129.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50129>
+- [Home Heating Fuel in ZIP Code 50130 (Jewell, IA): 15.6% Heat With Electricity](home-heating-fuel-50130.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50130>
+- [Home Heating Fuel in ZIP Code 50138 (Knoxville, IA)](home-heating-fuel-50138.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50138>
+- [Home Heating Fuel in ZIP Code 50140 (Lamoni, IA): 31.9% Heat With Electricity](home-heating-fuel-50140.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50140>
+- [Home Heating Fuel in ZIP Code 50161 (Maxwell, IA): 10.2% Heat With Electricity](home-heating-fuel-50161.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50161>
+- [Home Heating Fuel in ZIP Code 50169 (Mitchellville, IA)](home-heating-fuel-50169.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50169>
+- [Home Heating Fuel in ZIP Code 50213 (Osceola, IA): 33.1% Heat With Electricity](home-heating-fuel-50213.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50213>
+- [Home Heating Fuel in ZIP Code 50219 (Pella, IA): 21.9% Heat With Electricity](home-heating-fuel-50219.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50219>
+- [Home Heating Fuel in ZIP Code 50220 (Perry, IA): 16.1% Heat With Electricity](home-heating-fuel-50220.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50220>
+- [Home Heating Fuel in ZIP Code 50236 (Roland, IA): 7.7% Heat With Electricity](home-heating-fuel-50236.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50236>
+- [Home Heating Fuel in ZIP Code 50237 (Runnells, IA)](home-heating-fuel-50237.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50237>
+- [Home Heating Fuel in ZIP Code 50244 (Slater, IA): 17.4% Heat With Electricity](home-heating-fuel-50244.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50244>
+- [Home Heating Fuel in ZIP Code 50247 (State Center, IA)](home-heating-fuel-50247.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50247>
+- [Home Heating Fuel in ZIP Code 50248 (Story City, IA)](home-heating-fuel-50248.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50248>
+- [Home Heating Fuel in ZIP Code 50313 (Des Moines, IA)](home-heating-fuel-50313.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50313>
+- [Home Heating Fuel in ZIP Code 50421 (Belmond, IA): 21.1% Heat With Electricity](home-heating-fuel-50421.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50421>
+- [Home Heating Fuel in ZIP Code 50438 (Garner, IA): 20.2% Heat With Electricity](home-heating-fuel-50438.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50438>
+- [Home Heating Fuel in ZIP Code 50447 (Kanawha, IA): 22.4% Heat With Electricity](home-heating-fuel-50447.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50447>
+- [Home Heating Fuel in ZIP Code 50466 (Riceville, IA)](home-heating-fuel-50466.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50466>
+- [Home Heating Fuel in ZIP Code 50469 (Rockwell, IA)](home-heating-fuel-50469.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50469>
+- [Home Heating Fuel in ZIP Code 50511 (Algona, IA): 16.0% Heat With Electricity](home-heating-fuel-50511.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50511>
+- [Home Heating Fuel in ZIP Code 50548 (Humboldt, IA)](home-heating-fuel-50548.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50548>
+- [Home Heating Fuel in ZIP Code 50554 (Laurens, IA): 28.5% Heat With Electricity](home-heating-fuel-50554.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50554>
+- [Home Heating Fuel in ZIP Code 50583 (Sac City, IA)](home-heating-fuel-50583.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50583>
+- [Home Heating Fuel in ZIP Code 50588 (Storm Lake, IA)](home-heating-fuel-50588.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50588>
+- [Home Heating Fuel in ZIP Code 50616 (Charles City, IA)](home-heating-fuel-50616.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50616>
+- [Home Heating Fuel in ZIP Code 50624 (Dike, IA): 12.7% Heat With Electricity](home-heating-fuel-50624.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50624>
+- [Home Heating Fuel in ZIP Code 50626 (Dunkerton, IA)](home-heating-fuel-50626.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50626>
+- [Home Heating Fuel in ZIP Code 50632 (Garwin, IA): 13.8% Heat With Electricity](home-heating-fuel-50632.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50632>
+- [Home Heating Fuel in ZIP Code 50643 (Hudson, IA): 27.2% Heat With Electricity](home-heating-fuel-50643.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50643>
+- [Home Heating Fuel in ZIP Code 50644 (Independence, IA)](home-heating-fuel-50644.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50644>
+- [Home Heating Fuel in ZIP Code 50651 (La Porte City, IA)](home-heating-fuel-50651.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50651>
+- [Home Heating Fuel in ZIP Code 50662 (Oelwein, IA): 17.5% Heat With Electricity](home-heating-fuel-50662.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50662>
+- [Home Heating Fuel in ZIP Code 50665 (Parkersburg, IA)](home-heating-fuel-50665.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50665>
+- [Home Heating Fuel in ZIP Code 50674 (Sumner, IA): 15.1% Heat With Electricity](home-heating-fuel-50674.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50674>
+- [Home Heating Fuel in ZIP Code 50676 (Tripoli, IA): 10.2% Heat With Electricity](home-heating-fuel-50676.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50676>
+- [Home Heating Fuel in ZIP Code 50701 (Waterloo, IA)](home-heating-fuel-50701.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50701>
+- [Home Heating Fuel in ZIP Code 50833 (Bedford, IA): 24.4% Heat With Electricity](home-heating-fuel-50833.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50833>
+- [Home Heating Fuel in ZIP Code 50841 (Corning, IA): 34.7% Heat With Electricity](home-heating-fuel-50841.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50841>
+- [Home Heating Fuel in ZIP Code 50854 (Mount Ayr, IA)](home-heating-fuel-50854.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50854>
+- [Home Heating Fuel in ZIP Code 50864 (Villisca, IA)](home-heating-fuel-50864.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/50864>
+- [Home Heating Fuel in ZIP Code 51005 (Aurelia, IA): 22.6% Heat With Electricity](home-heating-fuel-51005.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51005>
+- [Home Heating Fuel in ZIP Code 51012 (Cherokee, IA)](home-heating-fuel-51012.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51012>
+- [Home Heating Fuel in ZIP Code 51028 (Kingsley, IA)](home-heating-fuel-51028.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51028>
+- [Home Heating Fuel in ZIP Code 51034 (Mapleton, IA)](home-heating-fuel-51034.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51034>
+- [Home Heating Fuel in ZIP Code 51035 (Marcus, IA): 27.5% Heat With Electricity](home-heating-fuel-51035.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51035>
+- [Home Heating Fuel in ZIP Code 51040 (Onawa, IA): 34.0% Heat With Electricity](home-heating-fuel-51040.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51040>
+- [Home Heating Fuel in ZIP Code 51041 (Orange City, IA)](home-heating-fuel-51041.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51041>
+- [Home Heating Fuel in ZIP Code 51104 (Sioux City, IA)](home-heating-fuel-51104.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51104>
+- [Home Heating Fuel in ZIP Code 51201 (Sheldon, IA): 41.2% Heat With Electricity](home-heating-fuel-51201.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51201>
+- [Home Heating Fuel in ZIP Code 51238 (Hospers, IA): 55.9% Heat With Electricity](home-heating-fuel-51238.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51238>
+- [Home Heating Fuel in ZIP Code 51239 (Hull, IA): 51.9% Heat With Electricity](home-heating-fuel-51239.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51239>
+- [Home Heating Fuel in ZIP Code 51241 (Larchwood, IA)](home-heating-fuel-51241.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51241>
+- [Home Heating Fuel in ZIP Code 51247 (Rock Valley, IA)](home-heating-fuel-51247.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51247>
+- [Home Heating Fuel in ZIP Code 51249 (Sibley, IA): 19.5% Heat With Electricity](home-heating-fuel-51249.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51249>
+- [Home Heating Fuel in ZIP Code 51250 (Sioux Center, IA)](home-heating-fuel-51250.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51250>
+- [Home Heating Fuel in ZIP Code 51347 (Lake Park, IA)](home-heating-fuel-51347.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51347>
+- [Home Heating Fuel in ZIP Code 51355 (Okoboji, IA): 29.2% Heat With Electricity](home-heating-fuel-51355.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51355>
+- [Home Heating Fuel in ZIP Code 51358 (Ruthven, IA): 30.1% Heat With Electricity](home-heating-fuel-51358.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51358>
+- [Home Heating Fuel in ZIP Code 51442 (Denison, IA): 42.7% Heat With Electricity](home-heating-fuel-51442.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51442>
+- [Home Heating Fuel in ZIP Code 51449 (Lake City, IA)](home-heating-fuel-51449.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51449>
+- [Home Heating Fuel in ZIP Code 51503 (Council Bluffs, IA)](home-heating-fuel-51503.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51503>
+- [Home Heating Fuel in ZIP Code 51526 (Crescent, IA)](home-heating-fuel-51526.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51526>
+- [Home Heating Fuel in ZIP Code 51529 (Dunlap, IA): 43.5% Heat With Electricity](home-heating-fuel-51529.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51529>
+- [Home Heating Fuel in ZIP Code 51535 (Griswold, IA)](home-heating-fuel-51535.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51535>
+- [Home Heating Fuel in ZIP Code 51551 (Malvern, IA): 28.1% Heat With Electricity](home-heating-fuel-51551.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51551>
+- [Home Heating Fuel in ZIP Code 51555 (Missouri Valley, IA)](home-heating-fuel-51555.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51555>
+- [Home Heating Fuel in ZIP Code 51566 (Red Oak, IA): 29.9% Heat With Electricity](home-heating-fuel-51566.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51566>
+- [Home Heating Fuel in ZIP Code 51601 (Shenandoah, IA)](home-heating-fuel-51601.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51601>
+- [Home Heating Fuel in ZIP Code 51638 (Essex, IA): 25.8% Heat With Electricity](home-heating-fuel-51638.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51638>
+- [Home Heating Fuel in ZIP Code 51652 (Sidney, IA): 17.7% Heat With Electricity](home-heating-fuel-51652.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/51652>
+- [Home Heating Fuel in ZIP Code 52001 (Dubuque, IA): 15.8% Heat With Electricity](home-heating-fuel-52001.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52001>
+- [Home Heating Fuel in ZIP Code 52033 (Cascade, IA): 14.8% Heat With Electricity](home-heating-fuel-52033.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52033>
+- [Home Heating Fuel in ZIP Code 52045 (Epworth, IA): 18.5% Heat With Electricity](home-heating-fuel-52045.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52045>
+- [Home Heating Fuel in ZIP Code 52076 (Strawberry Point, IA)](home-heating-fuel-52076.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52076>
+- [Home Heating Fuel in ZIP Code 52141 (Elgin, IA): 16.2% Heat With Electricity](home-heating-fuel-52141.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52141>
+- [Home Heating Fuel in ZIP Code 52162 (Postville, IA)](home-heating-fuel-52162.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52162>
+- [Home Heating Fuel in ZIP Code 52172 (Waukon, IA): 16.4% Heat With Electricity](home-heating-fuel-52172.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52172>
+- [Home Heating Fuel in ZIP Code 52175 (West Union, IA)](home-heating-fuel-52175.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52175>
+- [Home Heating Fuel in ZIP Code 52214 (Central City, IA)](home-heating-fuel-52214.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52214>
+- [Home Heating Fuel in ZIP Code 52218 (Coggon, IA): 10.2% Heat With Electricity](home-heating-fuel-52218.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52218>
+- [Home Heating Fuel in ZIP Code 52224 (Dysart, IA): 11.8% Heat With Electricity](home-heating-fuel-52224.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52224>
+- [Home Heating Fuel in ZIP Code 52228 (Fairfax, IA): 14.1% Heat With Electricity](home-heating-fuel-52228.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52228>
+- [Home Heating Fuel in ZIP Code 52246 (Iowa City, IA)](home-heating-fuel-52246.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52246>
+- [Home Heating Fuel in ZIP Code 52247 (Kalona, IA): 31.4% Heat With Electricity](home-heating-fuel-52247.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52247>
+- [Home Heating Fuel in ZIP Code 52301 (Marengo, IA): 20.9% Heat With Electricity](home-heating-fuel-52301.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52301>
+- [Home Heating Fuel in ZIP Code 52306 (Mechanicsville, IA)](home-heating-fuel-52306.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52306>
+- [Home Heating Fuel in ZIP Code 52310 (Monticello, IA)](home-heating-fuel-52310.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52310>
+- [Home Heating Fuel in ZIP Code 52317 (North Liberty, IA)](home-heating-fuel-52317.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52317>
+- [Home Heating Fuel in ZIP Code 52322 (Oxford, IA): 13.5% Heat With Electricity](home-heating-fuel-52322.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52322>
+- [Home Heating Fuel in ZIP Code 52324 (Palo, IA): 23.4% Heat With Electricity](home-heating-fuel-52324.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52324>
+- [Home Heating Fuel in ZIP Code 52327 (Riverside, IA)](home-heating-fuel-52327.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52327>
+- [Home Heating Fuel in ZIP Code 52333 (Solon, IA): 19.9% Heat With Electricity](home-heating-fuel-52333.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52333>
+- [Home Heating Fuel in ZIP Code 52340 (Tiffin, IA): 32.0% Heat With Electricity](home-heating-fuel-52340.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52340>
+- [Home Heating Fuel in ZIP Code 52345 (Urbana, IA): 23.2% Heat With Electricity](home-heating-fuel-52345.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52345>
+- [Home Heating Fuel in ZIP Code 52347 (Victor, IA): 18.8% Heat With Electricity](home-heating-fuel-52347.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52347>
+- [Home Heating Fuel in ZIP Code 52349 (Vinton, IA): 17.7% Heat With Electricity](home-heating-fuel-52349.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52349>
+- [Home Heating Fuel in ZIP Code 52358 (West Branch, IA)](home-heating-fuel-52358.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52358>
+- [Home Heating Fuel in ZIP Code 52361 (Williamsburg, IA)](home-heating-fuel-52361.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52361>
+- [Home Heating Fuel in ZIP Code 52404 (Cedar Rapids, IA)](home-heating-fuel-52404.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52404>
+- [Home Heating Fuel in ZIP Code 52411 (Cedar Rapids, IA)](home-heating-fuel-52411.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52411>
+- [Home Heating Fuel in ZIP Code 52531 (Albia, IA): 15.5% Heat With Electricity](home-heating-fuel-52531.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52531>
+- [Home Heating Fuel in ZIP Code 52563 (Hedrick, IA): 25.8% Heat With Electricity](home-heating-fuel-52563.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52563>
+- [Home Heating Fuel in ZIP Code 52623 (Danville, IA)](home-heating-fuel-52623.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52623>
+- [Home Heating Fuel in ZIP Code 52625 (Donnellson, IA)](home-heating-fuel-52625.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52625>
+- [Home Heating Fuel in ZIP Code 52627 (Fort Madison, IA)](home-heating-fuel-52627.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52627>
+- [Home Heating Fuel in ZIP Code 52654 (Wayland, IA): 16.6% Heat With Electricity](home-heating-fuel-52654.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52654>
+- [Home Heating Fuel in ZIP Code 52656 (West Point, IA)](home-heating-fuel-52656.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52656>
+- [Home Heating Fuel in ZIP Code 52755 (Lone Tree, IA)](home-heating-fuel-52755.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52755>
+- [Home Heating Fuel in ZIP Code 52768 (Princeton, IA)](home-heating-fuel-52768.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52768>
+- [Home Heating Fuel in ZIP Code 52803 (Davenport, IA)](home-heating-fuel-52803.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/52803>
+- [Home Heating Fuel in ZIP Code 53002 (Allenton, WI)](home-heating-fuel-53002.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53002>
+- [Home Heating Fuel in ZIP Code 53005 (Brookfield, WI)](home-heating-fuel-53005.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53005>
+- [Home Heating Fuel in ZIP Code 53006 (Brownsville, WI)](home-heating-fuel-53006.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53006>
+- [Home Heating Fuel in ZIP Code 53014 (Chilton, WI): 8.7% Heat With Electricity](home-heating-fuel-53014.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53014>
+- [Home Heating Fuel in ZIP Code 53015 (Cleveland, WI)](home-heating-fuel-53015.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53015>
+- [Home Heating Fuel in ZIP Code 53017 (Colgate, WI): 13.7% Heat With Electricity](home-heating-fuel-53017.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53017>
+- [Home Heating Fuel in ZIP Code 53018 (Delafield, WI)](home-heating-fuel-53018.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53018>
+- [Home Heating Fuel in ZIP Code 53021 (Fredonia, WI): 9.9% Heat With Electricity](home-heating-fuel-53021.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53021>
+- [Home Heating Fuel in ZIP Code 53023 (Glenbeulah, WI)](home-heating-fuel-53023.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53023>
+- [Home Heating Fuel in ZIP Code 53033 (Hubertus, WI)](home-heating-fuel-53033.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53033>
+- [Home Heating Fuel in ZIP Code 53040 (Kewaskum, WI)](home-heating-fuel-53040.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53040>
+- [Home Heating Fuel in ZIP Code 53042 (Kiel, WI): 10.2% Heat With Electricity](home-heating-fuel-53042.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53042>
+- [Home Heating Fuel in ZIP Code 53048 (Lomira, WI): 18.7% Heat With Electricity](home-heating-fuel-53048.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53048>
+- [Home Heating Fuel in ZIP Code 53058 (Nashotah, WI)](home-heating-fuel-53058.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53058>
+- [Home Heating Fuel in ZIP Code 53059 (Neosho, WI): 9.3% Heat With Electricity](home-heating-fuel-53059.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53059>
+- [Home Heating Fuel in ZIP Code 53065 (Oakfield, WI)](home-heating-fuel-53065.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53065>
+- [Home Heating Fuel in ZIP Code 53072 (Pewaukee, WI)](home-heating-fuel-53072.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53072>
+- [Home Heating Fuel in ZIP Code 53074 (Port Washington, WI)](home-heating-fuel-53074.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53074>
+- [Home Heating Fuel in ZIP Code 53075 (Random Lake, WI)](home-heating-fuel-53075.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53075>
+- [Home Heating Fuel in ZIP Code 53079 (Saint Cloud, WI)](home-heating-fuel-53079.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53079>
+- [Home Heating Fuel in ZIP Code 53081 (Sheboygan, WI)](home-heating-fuel-53081.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53081>
+- [Home Heating Fuel in ZIP Code 53083 (Sheboygan, WI)](home-heating-fuel-53083.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53083>
+- [Home Heating Fuel in ZIP Code 53085 (Sheboygan Falls, WI)](home-heating-fuel-53085.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53085>
+- [Home Heating Fuel in ZIP Code 53089 (Sussex, WI): 21.5% Heat With Electricity](home-heating-fuel-53089.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53089>
+- [Home Heating Fuel in ZIP Code 53090 (West Bend, WI)](home-heating-fuel-53090.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53090>
+- [Home Heating Fuel in ZIP Code 53097 (Mequon, WI): 15.0% Heat With Electricity](home-heating-fuel-53097.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53097>
+- [Home Heating Fuel in ZIP Code 53104 (Bristol, WI): 11.6% Heat With Electricity](home-heating-fuel-53104.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53104>
+- [Home Heating Fuel in ZIP Code 53115 (Delavan, WI): 13.6% Heat With Electricity](home-heating-fuel-53115.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53115>
+- [Home Heating Fuel in ZIP Code 53126 (Franksville, WI)](home-heating-fuel-53126.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53126>
+- [Home Heating Fuel in ZIP Code 53128 (Genoa City, WI)](home-heating-fuel-53128.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53128>
+- [Home Heating Fuel in ZIP Code 53129 (Greendale, WI)](home-heating-fuel-53129.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53129>
+- [Home Heating Fuel in ZIP Code 53130 (Hales Corners, WI)](home-heating-fuel-53130.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53130>
+- [Home Heating Fuel in ZIP Code 53137 (Helenville, WI)](home-heating-fuel-53137.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53137>
+- [Home Heating Fuel in ZIP Code 53139 (Kansasville, WI)](home-heating-fuel-53139.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53139>
+- [Home Heating Fuel in ZIP Code 53140 (Kenosha, WI): 24.8% Heat With Electricity](home-heating-fuel-53140.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53140>
+- [Home Heating Fuel in ZIP Code 53146 (New Berlin, WI)](home-heating-fuel-53146.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53146>
+- [Home Heating Fuel in ZIP Code 53153 (North Prairie, WI)](home-heating-fuel-53153.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53153>
+- [Home Heating Fuel in ZIP Code 53158 (Pleasant Prairie, WI)](home-heating-fuel-53158.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53158>
+- [Home Heating Fuel in ZIP Code 53172 (South Milwaukee, WI)](home-heating-fuel-53172.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53172>
+- [Home Heating Fuel in ZIP Code 53182 (Union Grove, WI)](home-heating-fuel-53182.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53182>
+- [Home Heating Fuel in ZIP Code 53184 (Walworth, WI)](home-heating-fuel-53184.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53184>
+- [Home Heating Fuel in ZIP Code 53185 (Waterford, WI)](home-heating-fuel-53185.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53185>
+- [Home Heating Fuel in ZIP Code 53188 (Waukesha, WI)](home-heating-fuel-53188.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53188>
+- [Home Heating Fuel in ZIP Code 53203 (Milwaukee, WI)](home-heating-fuel-53203.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53203>
+- [Home Heating Fuel in ZIP Code 53209 (Milwaukee, WI)](home-heating-fuel-53209.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53209>
+- [Home Heating Fuel in ZIP Code 53210 (Milwaukee, WI)](home-heating-fuel-53210.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53210>
+- [Home Heating Fuel in ZIP Code 53215 (Milwaukee, WI)](home-heating-fuel-53215.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53215>
+- [Home Heating Fuel in ZIP Code 53218 (Milwaukee, WI)](home-heating-fuel-53218.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53218>
+- [Home Heating Fuel in ZIP Code 53224 (Milwaukee, WI)](home-heating-fuel-53224.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53224>
+- [Home Heating Fuel in ZIP Code 53233 (Milwaukee, WI)](home-heating-fuel-53233.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53233>
+- [Home Heating Fuel in ZIP Code 53403 (Racine, WI): 23.1% Heat With Electricity](home-heating-fuel-53403.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53403>
+- [Home Heating Fuel in ZIP Code 53406 (Racine, WI): 29.9% Heat With Electricity](home-heating-fuel-53406.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53406>
+- [Home Heating Fuel in ZIP Code 53504 (Argyle, WI): 9.7% Heat With Electricity](home-heating-fuel-53504.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53504>
+- [Home Heating Fuel in ZIP Code 53508 (Belleville, WI)](home-heating-fuel-53508.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53508>
+- [Home Heating Fuel in ZIP Code 53510 (Belmont, WI): 15.8% Heat With Electricity](home-heating-fuel-53510.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53510>
+- [Home Heating Fuel in ZIP Code 53511 (Beloit, WI): 16.9% Heat With Electricity](home-heating-fuel-53511.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53511>
+- [Home Heating Fuel in ZIP Code 53517 (Blue Mounds, WI)](home-heating-fuel-53517.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53517>
+- [Home Heating Fuel in ZIP Code 53518 (Blue River, WI)](home-heating-fuel-53518.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53518>
+- [Home Heating Fuel in ZIP Code 53520 (Brodhead, WI)](home-heating-fuel-53520.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53520>
+- [Home Heating Fuel in ZIP Code 53521 (Brooklyn, WI)](home-heating-fuel-53521.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53521>
+- [Home Heating Fuel in ZIP Code 53529 (Dane, WI): 8.3% Heat With Electricity](home-heating-fuel-53529.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53529>
+- [Home Heating Fuel in ZIP Code 53532 (Deforest, WI)](home-heating-fuel-53532.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53532>
+- [Home Heating Fuel in ZIP Code 53534 (Edgerton, WI)](home-heating-fuel-53534.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53534>
+- [Home Heating Fuel in ZIP Code 53546 (Janesville, WI)](home-heating-fuel-53546.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53546>
+- [Home Heating Fuel in ZIP Code 53548 (Janesville, WI)](home-heating-fuel-53548.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53548>
+- [Home Heating Fuel in ZIP Code 53551 (Lake Mills, WI)](home-heating-fuel-53551.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53551>
+- [Home Heating Fuel in ZIP Code 53558 (Mc Farland, WI)](home-heating-fuel-53558.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53558>
+- [Home Heating Fuel in ZIP Code 53559 (Marshall, WI)](home-heating-fuel-53559.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53559>
+- [Home Heating Fuel in ZIP Code 53561 (Merrimac, WI)](home-heating-fuel-53561.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53561>
+- [Home Heating Fuel in ZIP Code 53578 (Prairie Du Sac, WI)](home-heating-fuel-53578.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53578>
+- [Home Heating Fuel in ZIP Code 53583 (Sauk City, WI)](home-heating-fuel-53583.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53583>
+- [Home Heating Fuel in ZIP Code 53719 (Madison, WI): 32.8% Heat With Electricity](home-heating-fuel-53719.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53719>
+- [Home Heating Fuel in ZIP Code 53813 (Lancaster, WI)](home-heating-fuel-53813.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53813>
+- [Home Heating Fuel in ZIP Code 53826 (Wauzeka, WI): 9.8% Heat With Electricity](home-heating-fuel-53826.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53826>
+- [Home Heating Fuel in ZIP Code 53910 (Adams, WI): 13.3% Heat With Electricity](home-heating-fuel-53910.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53910>
+- [Home Heating Fuel in ZIP Code 53913 (Baraboo, WI): 21.7% Heat With Electricity](home-heating-fuel-53913.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53913>
+- [Home Heating Fuel in ZIP Code 53916 (Beaver Dam, WI)](home-heating-fuel-53916.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53916>
+- [Home Heating Fuel in ZIP Code 53919 (Brandon, WI): 14.8% Heat With Electricity](home-heating-fuel-53919.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53919>
+- [Home Heating Fuel in ZIP Code 53924 (Cazenovia, WI)](home-heating-fuel-53924.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53924>
+- [Home Heating Fuel in ZIP Code 53925 (Columbus, WI)](home-heating-fuel-53925.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53925>
+- [Home Heating Fuel in ZIP Code 53933 (Fox Lake, WI)](home-heating-fuel-53933.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53933>
+- [Home Heating Fuel in ZIP Code 53936 (Grand Marsh, WI)](home-heating-fuel-53936.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53936>
+- [Home Heating Fuel in ZIP Code 53941 (La Valle, WI): 5.0% Heat With Electricity](home-heating-fuel-53941.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53941>
+- [Home Heating Fuel in ZIP Code 53944 (Lyndon Station, WI)](home-heating-fuel-53944.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53944>
+- [Home Heating Fuel in ZIP Code 53949 (Montello, WI)](home-heating-fuel-53949.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53949>
+- [Home Heating Fuel in ZIP Code 53955 (Poynette, WI)](home-heating-fuel-53955.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53955>
+- [Home Heating Fuel in ZIP Code 53960 (Rio, WI): 11.7% Heat With Electricity](home-heating-fuel-53960.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/53960>
+- [Home Heating Fuel in ZIP Code 54001 (Amery, WI): 14.9% Heat With Electricity](home-heating-fuel-54001.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54001>
+- [Home Heating Fuel in ZIP Code 54009 (Dresser, WI): 11.7% Heat With Electricity](home-heating-fuel-54009.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54009>
+- [Home Heating Fuel in ZIP Code 54023 (Roberts, WI): 12.2% Heat With Electricity](home-heating-fuel-54023.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54023>
+- [Home Heating Fuel in ZIP Code 54026 (Star Prairie, WI)](home-heating-fuel-54026.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54026>
+- [Home Heating Fuel in ZIP Code 54104 (Athelstane, WI)](home-heating-fuel-54104.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54104>
+- [Home Heating Fuel in ZIP Code 54106 (Black Creek, WI)](home-heating-fuel-54106.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54106>
+- [Home Heating Fuel in ZIP Code 54113 (Combined Locks, WI)](home-heating-fuel-54113.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54113>
+- [Home Heating Fuel in ZIP Code 54115 (De Pere, WI): 23.1% Heat With Electricity](home-heating-fuel-54115.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54115>
+- [Home Heating Fuel in ZIP Code 54121 (Florence, WI): 4.3% Heat With Electricity](home-heating-fuel-54121.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54121>
+- [Home Heating Fuel in ZIP Code 54128 (Gresham, WI): 0.6% Heat With Electricity](home-heating-fuel-54128.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54128>
+- [Home Heating Fuel in ZIP Code 54135 (Keshena, WI): 4.4% Heat With Electricity](home-heating-fuel-54135.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54135>
+- [Home Heating Fuel in ZIP Code 54140 (Little Chute, WI)](home-heating-fuel-54140.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54140>
+- [Home Heating Fuel in ZIP Code 54155 (Oneida, WI): 21.5% Heat With Electricity](home-heating-fuel-54155.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54155>
+- [Home Heating Fuel in ZIP Code 54169 (Sherwood, WI): 6.5% Heat With Electricity](home-heating-fuel-54169.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54169>
+- [Home Heating Fuel in ZIP Code 54173 (Suamico, WI): 14.2% Heat With Electricity](home-heating-fuel-54173.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54173>
+- [Home Heating Fuel in ZIP Code 54180 (Wrightstown, WI)](home-heating-fuel-54180.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54180>
+- [Home Heating Fuel in ZIP Code 54204 (Brussels, WI): 5.2% Heat With Electricity](home-heating-fuel-54204.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54204>
+- [Home Heating Fuel in ZIP Code 54228 (Mishicot, WI): 8.2% Heat With Electricity](home-heating-fuel-54228.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54228>
+- [Home Heating Fuel in ZIP Code 54229 (New Franken, WI)](home-heating-fuel-54229.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54229>
+- [Home Heating Fuel in ZIP Code 54230 (Reedsville, WI)](home-heating-fuel-54230.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54230>
+- [Home Heating Fuel in ZIP Code 54232 (Saint Nazianz, WI)](home-heating-fuel-54232.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54232>
+- [Home Heating Fuel in ZIP Code 54241 (Two Rivers, WI)](home-heating-fuel-54241.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54241>
+- [Home Heating Fuel in ZIP Code 54247 (Whitelaw, WI): 3.8% Heat With Electricity](home-heating-fuel-54247.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54247>
+- [Home Heating Fuel in ZIP Code 54302 (Green Bay, WI)](home-heating-fuel-54302.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54302>
+- [Home Heating Fuel in ZIP Code 54303 (Green Bay, WI)](home-heating-fuel-54303.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54303>
+- [Home Heating Fuel in ZIP Code 54407 (Amherst Junction, WI)](home-heating-fuel-54407.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54407>
+- [Home Heating Fuel in ZIP Code 54435 (Gleason, WI): 1.6% Heat With Electricity](home-heating-fuel-54435.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54435>
+- [Home Heating Fuel in ZIP Code 54455 (Mosinee, WI): 11.9% Heat With Electricity](home-heating-fuel-54455.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54455>
+- [Home Heating Fuel in ZIP Code 54475 (Rudolph, WI): 6.2% Heat With Electricity](home-heating-fuel-54475.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54475>
+- [Home Heating Fuel in ZIP Code 54479 (Spencer, WI): 11.7% Heat With Electricity](home-heating-fuel-54479.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54479>
+- [Home Heating Fuel in ZIP Code 54482 (Stevens Point, WI)](home-heating-fuel-54482.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54482>
+- [Home Heating Fuel in ZIP Code 54487 (Tomahawk, WI): 8.2% Heat With Electricity](home-heating-fuel-54487.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54487>
+- [Home Heating Fuel in ZIP Code 54498 (Withee, WI): 2.5% Heat With Electricity](home-heating-fuel-54498.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54498>
+- [Home Heating Fuel in ZIP Code 54511 (Argonne, WI): 1.0% Heat With Electricity](home-heating-fuel-54511.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54511>
+- [Home Heating Fuel in ZIP Code 54514 (Butternut, WI)](home-heating-fuel-54514.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54514>
+- [Home Heating Fuel in ZIP Code 54521 (Eagle River, WI)](home-heating-fuel-54521.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54521>
+- [Home Heating Fuel in ZIP Code 54531 (Hazelhurst, WI)](home-heating-fuel-54531.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54531>
+- [Home Heating Fuel in ZIP Code 54545 (Manitowish Waters, WI)](home-heating-fuel-54545.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54545>
+- [Home Heating Fuel in ZIP Code 54547 (Mercer, WI): 8.9% Heat With Electricity](home-heating-fuel-54547.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54547>
+- [Home Heating Fuel in ZIP Code 54548 (Minocqua, WI)](home-heating-fuel-54548.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54548>
+- [Home Heating Fuel in ZIP Code 54554 (Phelps, WI): 5.8% Heat With Electricity](home-heating-fuel-54554.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54554>
+- [Home Heating Fuel in ZIP Code 54555 (Phillips, WI)](home-heating-fuel-54555.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54555>
+- [Home Heating Fuel in ZIP Code 54613 (Arkdale, WI): 9.2% Heat With Electricity](home-heating-fuel-54613.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54613>
+- [Home Heating Fuel in ZIP Code 54616 (Blair, WI): 12.3% Heat With Electricity](home-heating-fuel-54616.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54616>
+- [Home Heating Fuel in ZIP Code 54619 (Cashton, WI): 10.4% Heat With Electricity](home-heating-fuel-54619.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54619>
+- [Home Heating Fuel in ZIP Code 54623 (Coon Valley, WI)](home-heating-fuel-54623.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54623>
+- [Home Heating Fuel in ZIP Code 54624 (De Soto, WI): 8.6% Heat With Electricity](home-heating-fuel-54624.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54624>
+- [Home Heating Fuel in ZIP Code 54630 (Galesville, WI)](home-heating-fuel-54630.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54630>
+- [Home Heating Fuel in ZIP Code 54632 (Genoa, WI): 6.6% Heat With Electricity](home-heating-fuel-54632.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54632>
+- [Home Heating Fuel in ZIP Code 54638 (Kendall, WI): 9.1% Heat With Electricity](home-heating-fuel-54638.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54638>
+- [Home Heating Fuel in ZIP Code 54664 (Viola, WI): 5.1% Heat With Electricity](home-heating-fuel-54664.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54664>
+- [Home Heating Fuel in ZIP Code 54670 (Wilton, WI): 7.5% Heat With Electricity](home-heating-fuel-54670.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54670>
+- [Home Heating Fuel in ZIP Code 54725 (Boyceville, WI)](home-heating-fuel-54725.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54725>
+- [Home Heating Fuel in ZIP Code 54727 (Cadott, WI): 11.5% Heat With Electricity](home-heating-fuel-54727.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54727>
+- [Home Heating Fuel in ZIP Code 54730 (Colfax, WI): 11.2% Heat With Electricity](home-heating-fuel-54730.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54730>
+- [Home Heating Fuel in ZIP Code 54733 (Dallas, WI): 8.0% Heat With Electricity](home-heating-fuel-54733.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54733>
+- [Home Heating Fuel in ZIP Code 54738 (Eleva, WI): 9.7% Heat With Electricity](home-heating-fuel-54738.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54738>
+- [Home Heating Fuel in ZIP Code 54742 (Fall Creek, WI)](home-heating-fuel-54742.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54742>
+- [Home Heating Fuel in ZIP Code 54747 (Independence, WI)](home-heating-fuel-54747.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54747>
+- [Home Heating Fuel in ZIP Code 54754 (Merrillan, WI)](home-heating-fuel-54754.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54754>
+- [Home Heating Fuel in ZIP Code 54755 (Mondovi, WI): 11.6% Heat With Electricity](home-heating-fuel-54755.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54755>
+- [Home Heating Fuel in ZIP Code 54763 (Ridgeland, WI)](home-heating-fuel-54763.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54763>
+- [Home Heating Fuel in ZIP Code 54767 (Spring Valley, WI)](home-heating-fuel-54767.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54767>
+- [Home Heating Fuel in ZIP Code 54773 (Whitehall, WI)](home-heating-fuel-54773.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54773>
+- [Home Heating Fuel in ZIP Code 54801 (Spooner, WI): 14.1% Heat With Electricity](home-heating-fuel-54801.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54801>
+- [Home Heating Fuel in ZIP Code 54812 (Barron, WI): 13.2% Heat With Electricity](home-heating-fuel-54812.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54812>
+- [Home Heating Fuel in ZIP Code 54814 (Bayfield, WI)](home-heating-fuel-54814.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54814>
+- [Home Heating Fuel in ZIP Code 54830 (Danbury, WI): 9.4% Heat With Electricity](home-heating-fuel-54830.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54830>
+- [Home Heating Fuel in ZIP Code 54837 (Frederic, WI): 8.5% Heat With Electricity](home-heating-fuel-54837.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54837>
+- [Home Heating Fuel in ZIP Code 54838 (Gordon, WI): 12.1% Heat With Electricity](home-heating-fuel-54838.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54838>
+- [Home Heating Fuel in ZIP Code 54840 (Grantsburg, WI)](home-heating-fuel-54840.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54840>
+- [Home Heating Fuel in ZIP Code 54848 (Ladysmith, WI)](home-heating-fuel-54848.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54848>
+- [Home Heating Fuel in ZIP Code 54872 (Siren, WI): 12.6% Heat With Electricity](home-heating-fuel-54872.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54872>
+- [Home Heating Fuel in ZIP Code 54874 (South Range, WI)](home-heating-fuel-54874.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54874>
+- [Home Heating Fuel in ZIP Code 54896 (Winter, WI): 5.1% Heat With Electricity](home-heating-fuel-54896.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54896>
+- [Home Heating Fuel in ZIP Code 54901 (Oshkosh, WI): 24.2% Heat With Electricity](home-heating-fuel-54901.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54901>
+- [Home Heating Fuel in ZIP Code 54911 (Appleton, WI)](home-heating-fuel-54911.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54911>
+- [Home Heating Fuel in ZIP Code 54913 (Appleton, WI)](home-heating-fuel-54913.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54913>
+- [Home Heating Fuel in ZIP Code 54914 (Appleton, WI)](home-heating-fuel-54914.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54914>
+- [Home Heating Fuel in ZIP Code 54915 (Appleton, WI)](home-heating-fuel-54915.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54915>
+- [Home Heating Fuel in ZIP Code 54935 (Fond Du Lac, WI)](home-heating-fuel-54935.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54935>
+- [Home Heating Fuel in ZIP Code 54937 (Fond Du Lac, WI)](home-heating-fuel-54937.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54937>
+- [Home Heating Fuel in ZIP Code 54940 (Fremont, WI): 4.6% Heat With Electricity](home-heating-fuel-54940.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54940>
+- [Home Heating Fuel in ZIP Code 54942 (Greenville, WI)](home-heating-fuel-54942.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54942>
+- [Home Heating Fuel in ZIP Code 54943 (Hancock, WI): 4.4% Heat With Electricity](home-heating-fuel-54943.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54943>
+- [Home Heating Fuel in ZIP Code 54944 (Hortonville, WI)](home-heating-fuel-54944.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54944>
+- [Home Heating Fuel in ZIP Code 54945 (Iola, WI): 14.1% Heat With Electricity](home-heating-fuel-54945.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54945>
+- [Home Heating Fuel in ZIP Code 54960 (Neshkoro, WI): 9.7% Heat With Electricity](home-heating-fuel-54960.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54960>
+- [Home Heating Fuel in ZIP Code 54965 (Pine River, WI)](home-heating-fuel-54965.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54965>
+- [Home Heating Fuel in ZIP Code 54966 (Plainfield, WI)](home-heating-fuel-54966.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54966>
+- [Home Heating Fuel in ZIP Code 54968 (Princeton, WI)](home-heating-fuel-54968.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54968>
+- [Home Heating Fuel in ZIP Code 54971 (Ripon, WI): 18.4% Heat With Electricity](home-heating-fuel-54971.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54971>
+- [Home Heating Fuel in ZIP Code 54974 (Rosendale, WI)](home-heating-fuel-54974.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54974>
+- [Home Heating Fuel in ZIP Code 54977 (Scandinavia, WI)](home-heating-fuel-54977.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54977>
+- [Home Heating Fuel in ZIP Code 54979 (Van Dyne, WI): 0.8% Heat With Electricity](home-heating-fuel-54979.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54979>
+- [Home Heating Fuel in ZIP Code 54982 (Wautoma, WI): 14.9% Heat With Electricity](home-heating-fuel-54982.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54982>
+- [Home Heating Fuel in ZIP Code 54984 (Wild Rose, WI)](home-heating-fuel-54984.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/54984>
+- [Home Heating Fuel in ZIP Code 55001 (Afton, MN): 8.5% Heat With Electricity](home-heating-fuel-55001.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55001>
+- [Home Heating Fuel in ZIP Code 55005 (Bethel, MN): 5.3% Heat With Electricity](home-heating-fuel-55005.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55005>
+- [Home Heating Fuel in ZIP Code 55006 (Braham, MN): 11.0% Heat With Electricity](home-heating-fuel-55006.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55006>
+- [Home Heating Fuel in ZIP Code 55007 (Brook Park, MN)](home-heating-fuel-55007.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55007>
+- [Home Heating Fuel in ZIP Code 55019 (Dundas, MN): 17.9% Heat With Electricity](home-heating-fuel-55019.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55019>
+- [Home Heating Fuel in ZIP Code 55020 (Elko New Market, MN)](home-heating-fuel-55020.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55020>
+- [Home Heating Fuel in ZIP Code 55025 (Forest Lake, MN)](home-heating-fuel-55025.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55025>
+- [Home Heating Fuel in ZIP Code 55030 (Grasston, MN): 9.2% Heat With Electricity](home-heating-fuel-55030.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55030>
+- [Home Heating Fuel in ZIP Code 55042 (Lake Elmo, MN)](home-heating-fuel-55042.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55042>
+- [Home Heating Fuel in ZIP Code 55044 (Lakeville, MN)](home-heating-fuel-55044.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55044>
+- [Home Heating Fuel in ZIP Code 55049 (Medford, MN): 14.2% Heat With Electricity](home-heating-fuel-55049.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55049>
+- [Home Heating Fuel in ZIP Code 55054 (Elko New Market, MN)](home-heating-fuel-55054.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55054>
+- [Home Heating Fuel in ZIP Code 55055 (Newport, MN): 21.9% Heat With Electricity](home-heating-fuel-55055.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55055>
+- [Home Heating Fuel in ZIP Code 55073 (Scandia, MN): 12.4% Heat With Electricity](home-heating-fuel-55073.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55073>
+- [Home Heating Fuel in ZIP Code 55074 (Shafer, MN): 10.8% Heat With Electricity](home-heating-fuel-55074.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55074>
+- [Home Heating Fuel in ZIP Code 55088 (Webster, MN): 4.8% Heat With Electricity](home-heating-fuel-55088.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55088>
+- [Home Heating Fuel in ZIP Code 55089 (Welch, MN): 7.9% Heat With Electricity](home-heating-fuel-55089.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55089>
+- [Home Heating Fuel in ZIP Code 55092 (Wyoming, MN): 10.3% Heat With Electricity](home-heating-fuel-55092.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55092>
+- [Home Heating Fuel in ZIP Code 55101 (Saint Paul, MN)](home-heating-fuel-55101.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55101>
+- [Home Heating Fuel in ZIP Code 55102 (Saint Paul, MN)](home-heating-fuel-55102.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55102>
+- [Home Heating Fuel in ZIP Code 55107 (Saint Paul, MN)](home-heating-fuel-55107.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55107>
+- [Home Heating Fuel in ZIP Code 55109 (Saint Paul, MN)](home-heating-fuel-55109.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55109>
+- [Home Heating Fuel in ZIP Code 55113 (Saint Paul, MN)](home-heating-fuel-55113.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55113>
+- [Home Heating Fuel in ZIP Code 55114 (Saint Paul, MN)](home-heating-fuel-55114.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55114>
+- [Home Heating Fuel in ZIP Code 55115 (Saint Paul, MN)](home-heating-fuel-55115.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55115>
+- [Home Heating Fuel in ZIP Code 55117 (Saint Paul, MN)](home-heating-fuel-55117.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55117>
+- [Home Heating Fuel in ZIP Code 55120 (Saint Paul, MN)](home-heating-fuel-55120.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55120>
+- [Home Heating Fuel in ZIP Code 55122 (Saint Paul, MN)](home-heating-fuel-55122.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55122>
+- [Home Heating Fuel in ZIP Code 55123 (Saint Paul, MN)](home-heating-fuel-55123.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55123>
+- [Home Heating Fuel in ZIP Code 55126 (Saint Paul, MN)](home-heating-fuel-55126.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55126>
+- [Home Heating Fuel in ZIP Code 55128 (Saint Paul, MN)](home-heating-fuel-55128.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55128>
+- [Home Heating Fuel in ZIP Code 55130 (Saint Paul, MN)](home-heating-fuel-55130.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55130>
+- [Home Heating Fuel in ZIP Code 55302 (Annandale, MN)](home-heating-fuel-55302.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55302>
+- [Home Heating Fuel in ZIP Code 55306 (Burnsville, MN)](home-heating-fuel-55306.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55306>
+- [Home Heating Fuel in ZIP Code 55309 (Big Lake, MN)](home-heating-fuel-55309.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55309>
+- [Home Heating Fuel in ZIP Code 55311 (Maple Grove, MN)](home-heating-fuel-55311.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55311>
+- [Home Heating Fuel in ZIP Code 55312 (Brownton, MN)](home-heating-fuel-55312.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55312>
+- [Home Heating Fuel in ZIP Code 55321 (Cokato, MN): 22.1% Heat With Electricity](home-heating-fuel-55321.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55321>
+- [Home Heating Fuel in ZIP Code 55327 (Dayton, MN): 8.9% Heat With Electricity](home-heating-fuel-55327.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55327>
+- [Home Heating Fuel in ZIP Code 55335 (Gibbon, MN): 7.4% Heat With Electricity](home-heating-fuel-55335.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55335>
+- [Home Heating Fuel in ZIP Code 55337 (Burnsville, MN)](home-heating-fuel-55337.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55337>
+- [Home Heating Fuel in ZIP Code 55344 (Eden Prairie, MN)](home-heating-fuel-55344.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55344>
+- [Home Heating Fuel in ZIP Code 55346 (Eden Prairie, MN)](home-heating-fuel-55346.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55346>
+- [Home Heating Fuel in ZIP Code 55349 (Howard Lake, MN)](home-heating-fuel-55349.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55349>
+- [Home Heating Fuel in ZIP Code 55350 (Hutchinson, MN)](home-heating-fuel-55350.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55350>
+- [Home Heating Fuel in ZIP Code 55353 (Kimball, MN): 19.1% Heat With Electricity](home-heating-fuel-55353.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55353>
+- [Home Heating Fuel in ZIP Code 55354 (Lester Prairie, MN)](home-heating-fuel-55354.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55354>
+- [Home Heating Fuel in ZIP Code 55356 (Long Lake, MN)](home-heating-fuel-55356.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55356>
+- [Home Heating Fuel in ZIP Code 55359 (Maple Plain, MN)](home-heating-fuel-55359.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55359>
+- [Home Heating Fuel in ZIP Code 55360 (Mayer, MN): 9.2% Heat With Electricity](home-heating-fuel-55360.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55360>
+- [Home Heating Fuel in ZIP Code 55362 (Monticello, MN)](home-heating-fuel-55362.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55362>
+- [Home Heating Fuel in ZIP Code 55363 (Montrose, MN)](home-heating-fuel-55363.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55363>
+- [Home Heating Fuel in ZIP Code 55368 (Norwood Young America, MN)](home-heating-fuel-55368.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55368>
+- [Home Heating Fuel in ZIP Code 55372 (Prior Lake, MN)](home-heating-fuel-55372.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55372>
+- [Home Heating Fuel in ZIP Code 55375 (Saint Bonifacius, MN)](home-heating-fuel-55375.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55375>
+- [Home Heating Fuel in ZIP Code 55378 (Savage, MN): 11.3% Heat With Electricity](home-heating-fuel-55378.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55378>
+- [Home Heating Fuel in ZIP Code 55387 (Waconia, MN): 15.8% Heat With Electricity](home-heating-fuel-55387.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55387>
+- [Home Heating Fuel in ZIP Code 55389 (Watkins, MN): 26.6% Heat With Electricity](home-heating-fuel-55389.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55389>
+- [Home Heating Fuel in ZIP Code 55397 (Young America, MN)](home-heating-fuel-55397.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55397>
+- [Home Heating Fuel in ZIP Code 55398 (Zimmerman, MN)](home-heating-fuel-55398.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55398>
+- [Home Heating Fuel in ZIP Code 55404 (Minneapolis, MN)](home-heating-fuel-55404.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55404>
+- [Home Heating Fuel in ZIP Code 55405 (Minneapolis, MN)](home-heating-fuel-55405.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55405>
+- [Home Heating Fuel in ZIP Code 55407 (Minneapolis, MN)](home-heating-fuel-55407.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55407>
+- [Home Heating Fuel in ZIP Code 55410 (Minneapolis, MN)](home-heating-fuel-55410.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55410>
+- [Home Heating Fuel in ZIP Code 55412 (Minneapolis, MN)](home-heating-fuel-55412.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55412>
+- [Home Heating Fuel in ZIP Code 55422 (Minneapolis, MN)](home-heating-fuel-55422.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55422>
+- [Home Heating Fuel in ZIP Code 55427 (Minneapolis, MN)](home-heating-fuel-55427.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55427>
+- [Home Heating Fuel in ZIP Code 55430 (Minneapolis, MN)](home-heating-fuel-55430.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55430>
+- [Home Heating Fuel in ZIP Code 55431 (Minneapolis, MN)](home-heating-fuel-55431.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55431>
+- [Home Heating Fuel in ZIP Code 55438 (Minneapolis, MN)](home-heating-fuel-55438.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55438>
+- [Home Heating Fuel in ZIP Code 55445 (Minneapolis, MN)](home-heating-fuel-55445.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55445>
+- [Home Heating Fuel in ZIP Code 55446 (Minneapolis, MN)](home-heating-fuel-55446.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55446>
+- [Home Heating Fuel in ZIP Code 55448 (Minneapolis, MN)](home-heating-fuel-55448.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55448>
+- [Home Heating Fuel in ZIP Code 55616 (Two Harbors, MN)](home-heating-fuel-55616.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55616>
+- [Home Heating Fuel in ZIP Code 55706 (Babbitt, MN): 10.9% Heat With Electricity](home-heating-fuel-55706.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55706>
+- [Home Heating Fuel in ZIP Code 55731 (Ely, MN): 17.2% Heat With Electricity](home-heating-fuel-55731.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55731>
+- [Home Heating Fuel in ZIP Code 55732 (Embarrass, MN)](home-heating-fuel-55732.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55732>
+- [Home Heating Fuel in ZIP Code 55733 (Esko, MN): 17.4% Heat With Electricity](home-heating-fuel-55733.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55733>
+- [Home Heating Fuel in ZIP Code 55751 (Iron, MN): 18.8% Heat With Electricity](home-heating-fuel-55751.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55751>
+- [Home Heating Fuel in ZIP Code 55771 (Orr, MN): 17.6% Heat With Electricity](home-heating-fuel-55771.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55771>
+- [Home Heating Fuel in ZIP Code 55806 (Duluth, MN): 23.7% Heat With Electricity](home-heating-fuel-55806.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55806>
+- [Home Heating Fuel in ZIP Code 55807 (Duluth, MN): 11.5% Heat With Electricity](home-heating-fuel-55807.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55807>
+- [Home Heating Fuel in ZIP Code 55812 (Duluth, MN): 19.7% Heat With Electricity](home-heating-fuel-55812.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55812>
+- [Home Heating Fuel in ZIP Code 55902 (Rochester, MN)](home-heating-fuel-55902.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55902>
+- [Home Heating Fuel in ZIP Code 55939 (Harmony, MN): 5.5% Heat With Electricity](home-heating-fuel-55939.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55939>
+- [Home Heating Fuel in ZIP Code 55943 (Houston, MN): 10.4% Heat With Electricity](home-heating-fuel-55943.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55943>
+- [Home Heating Fuel in ZIP Code 55946 (Kenyon, MN): 11.0% Heat With Electricity](home-heating-fuel-55946.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55946>
+- [Home Heating Fuel in ZIP Code 55951 (Le Roy, MN): 16.7% Heat With Electricity](home-heating-fuel-55951.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55951>
+- [Home Heating Fuel in ZIP Code 55971 (Rushford, MN)](home-heating-fuel-55971.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55971>
+- [Home Heating Fuel in ZIP Code 55981 (Wabasha, MN): 18.2% Heat With Electricity](home-heating-fuel-55981.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55981>
+- [Home Heating Fuel in ZIP Code 55985 (West Concord, MN)](home-heating-fuel-55985.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55985>
+- [Home Heating Fuel in ZIP Code 55992 (Zumbrota, MN)](home-heating-fuel-55992.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/55992>
+- [Home Heating Fuel in ZIP Code 56001 (Mankato, MN): 23.4% Heat With Electricity](home-heating-fuel-56001.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56001>
+- [Home Heating Fuel in ZIP Code 56007 (Albert Lea, MN)](home-heating-fuel-56007.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56007>
+- [Home Heating Fuel in ZIP Code 56036 (Glenville, MN)](home-heating-fuel-56036.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56036>
+- [Home Heating Fuel in ZIP Code 56048 (Janesville, MN)](home-heating-fuel-56048.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56048>
+- [Home Heating Fuel in ZIP Code 56055 (Lake Crystal, MN)](home-heating-fuel-56055.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56055>
+- [Home Heating Fuel in ZIP Code 56069 (Montgomery, MN)](home-heating-fuel-56069.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56069>
+- [Home Heating Fuel in ZIP Code 56071 (New Prague, MN)](home-heating-fuel-56071.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56071>
+- [Home Heating Fuel in ZIP Code 56081 (Saint James, MN)](home-heating-fuel-56081.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56081>
+- [Home Heating Fuel in ZIP Code 56082 (Saint Peter, MN)](home-heating-fuel-56082.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56082>
+- [Home Heating Fuel in ZIP Code 56087 (Springfield, MN)](home-heating-fuel-56087.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56087>
+- [Home Heating Fuel in ZIP Code 56093 (Waseca, MN): 13.6% Heat With Electricity](home-heating-fuel-56093.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56093>
+- [Home Heating Fuel in ZIP Code 56096 (Waterville, MN)](home-heating-fuel-56096.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56096>
+- [Home Heating Fuel in ZIP Code 56098 (Winnebago, MN)](home-heating-fuel-56098.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56098>
+- [Home Heating Fuel in ZIP Code 56131 (Fulda, MN): 9.4% Heat With Electricity](home-heating-fuel-56131.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56131>
+- [Home Heating Fuel in ZIP Code 56156 (Luverne, MN): 26.3% Heat With Electricity](home-heating-fuel-56156.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56156>
+- [Home Heating Fuel in ZIP Code 56159 (Mountain Lake, MN)](home-heating-fuel-56159.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56159>
+- [Home Heating Fuel in ZIP Code 56164 (Pipestone, MN)](home-heating-fuel-56164.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56164>
+- [Home Heating Fuel in ZIP Code 56172 (Slayton, MN): 13.4% Heat With Electricity](home-heating-fuel-56172.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56172>
+- [Home Heating Fuel in ZIP Code 56175 (Tracy, MN): 9.8% Heat With Electricity](home-heating-fuel-56175.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56175>
+- [Home Heating Fuel in ZIP Code 56187 (Worthington, MN)](home-heating-fuel-56187.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56187>
+- [Home Heating Fuel in ZIP Code 56220 (Canby, MN): 23.2% Heat With Electricity](home-heating-fuel-56220.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56220>
+- [Home Heating Fuel in ZIP Code 56222 (Clara City, MN)](home-heating-fuel-56222.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56222>
+- [Home Heating Fuel in ZIP Code 56229 (Cottonwood, MN)](home-heating-fuel-56229.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56229>
+- [Home Heating Fuel in ZIP Code 56232 (Dawson, MN): 27.9% Heat With Electricity](home-heating-fuel-56232.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56232>
+- [Home Heating Fuel in ZIP Code 56243 (Grove City, MN)](home-heating-fuel-56243.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56243>
+- [Home Heating Fuel in ZIP Code 56244 (Hancock, MN): 23.5% Heat With Electricity](home-heating-fuel-56244.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56244>
+- [Home Heating Fuel in ZIP Code 56283 (Redwood Falls, MN)](home-heating-fuel-56283.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56283>
+- [Home Heating Fuel in ZIP Code 56284 (Renville, MN)](home-heating-fuel-56284.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56284>
+- [Home Heating Fuel in ZIP Code 56288 (Spicer, MN): 19.6% Heat With Electricity](home-heating-fuel-56288.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56288>
+- [Home Heating Fuel in ZIP Code 56307 (Albany, MN): 16.7% Heat With Electricity](home-heating-fuel-56307.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56307>
+- [Home Heating Fuel in ZIP Code 56308 (Alexandria, MN)](home-heating-fuel-56308.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56308>
+- [Home Heating Fuel in ZIP Code 56310 (Avon, MN): 18.7% Heat With Electricity](home-heating-fuel-56310.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56310>
+- [Home Heating Fuel in ZIP Code 56316 (Brooten, MN): 11.9% Heat With Electricity](home-heating-fuel-56316.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56316>
+- [Home Heating Fuel in ZIP Code 56318 (Burtrum, MN): 13.1% Heat With Electricity](home-heating-fuel-56318.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56318>
+- [Home Heating Fuel in ZIP Code 56319 (Carlos, MN): 11.4% Heat With Electricity](home-heating-fuel-56319.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56319>
+- [Home Heating Fuel in ZIP Code 56330 (Foreston, MN): 8.8% Heat With Electricity](home-heating-fuel-56330.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56330>
+- [Home Heating Fuel in ZIP Code 56334 (Glenwood, MN)](home-heating-fuel-56334.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56334>
+- [Home Heating Fuel in ZIP Code 56342 (Isle, MN): 10.7% Heat With Electricity](home-heating-fuel-56342.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56342>
+- [Home Heating Fuel in ZIP Code 56352 (Melrose, MN): 42.8% Heat With Electricity](home-heating-fuel-56352.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56352>
+- [Home Heating Fuel in ZIP Code 56359 (Onamia, MN): 11.5% Heat With Electricity](home-heating-fuel-56359.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56359>
+- [Home Heating Fuel in ZIP Code 56360 (Osakis, MN): 22.7% Heat With Electricity](home-heating-fuel-56360.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56360>
+- [Home Heating Fuel in ZIP Code 56362 (Paynesville, MN)](home-heating-fuel-56362.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56362>
+- [Home Heating Fuel in ZIP Code 56364 (Pierz, MN): 7.9% Heat With Electricity](home-heating-fuel-56364.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56364>
+- [Home Heating Fuel in ZIP Code 56367 (Rice, MN): 14.8% Heat With Electricity](home-heating-fuel-56367.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56367>
+- [Home Heating Fuel in ZIP Code 56373 (Royalton, MN)](home-heating-fuel-56373.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56373>
+- [Home Heating Fuel in ZIP Code 56374 (Saint Joseph, MN)](home-heating-fuel-56374.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56374>
+- [Home Heating Fuel in ZIP Code 56377 (Sartell, MN): 27.6% Heat With Electricity](home-heating-fuel-56377.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56377>
+- [Home Heating Fuel in ZIP Code 56381 (Starbuck, MN)](home-heating-fuel-56381.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56381>
+- [Home Heating Fuel in ZIP Code 56401 (Brainerd, MN)](home-heating-fuel-56401.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56401>
+- [Home Heating Fuel in ZIP Code 56438 (Browerville, MN)](home-heating-fuel-56438.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56438>
+- [Home Heating Fuel in ZIP Code 56443 (Cushing, MN): 22.1% Heat With Electricity](home-heating-fuel-56443.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56443>
+- [Home Heating Fuel in ZIP Code 56444 (Deerwood, MN)](home-heating-fuel-56444.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56444>
+- [Home Heating Fuel in ZIP Code 56446 (Eagle Bend, MN)](home-heating-fuel-56446.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56446>
+- [Home Heating Fuel in ZIP Code 56449 (Fort Ripley, MN)](home-heating-fuel-56449.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56449>
+- [Home Heating Fuel in ZIP Code 56461 (Laporte, MN): 20.7% Heat With Electricity](home-heating-fuel-56461.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56461>
+- [Home Heating Fuel in ZIP Code 56466 (Motley, MN): 17.2% Heat With Electricity](home-heating-fuel-56466.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56466>
+- [Home Heating Fuel in ZIP Code 56470 (Park Rapids, MN)](home-heating-fuel-56470.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56470>
+- [Home Heating Fuel in ZIP Code 56472 (Pequot Lakes, MN)](home-heating-fuel-56472.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56472>
+- [Home Heating Fuel in ZIP Code 56484 (Walker, MN): 28.2% Heat With Electricity](home-heating-fuel-56484.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56484>
+- [Home Heating Fuel in ZIP Code 56514 (Barnesville, MN)](home-heating-fuel-56514.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56514>
+- [Home Heating Fuel in ZIP Code 56529 (Dilworth, MN)](home-heating-fuel-56529.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56529>
+- [Home Heating Fuel in ZIP Code 56535 (Erskine, MN): 24.7% Heat With Electricity](home-heating-fuel-56535.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56535>
+- [Home Heating Fuel in ZIP Code 56551 (Henning, MN): 17.6% Heat With Electricity](home-heating-fuel-56551.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56551>
+- [Home Heating Fuel in ZIP Code 56567 (New York Mills, MN)](home-heating-fuel-56567.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56567>
+- [Home Heating Fuel in ZIP Code 56586 (Underwood, MN)](home-heating-fuel-56586.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56586>
+- [Home Heating Fuel in ZIP Code 56628 (Bigfork, MN): 23.7% Heat With Electricity](home-heating-fuel-56628.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56628>
+- [Home Heating Fuel in ZIP Code 56633 (Cass Lake, MN)](home-heating-fuel-56633.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56633>
+- [Home Heating Fuel in ZIP Code 56634 (Clearbrook, MN)](home-heating-fuel-56634.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56634>
+- [Home Heating Fuel in ZIP Code 56636 (Deer River, MN)](home-heating-fuel-56636.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56636>
+- [Home Heating Fuel in ZIP Code 56671 (Redlake, MN): 16.9% Heat With Electricity](home-heating-fuel-56671.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56671>
+- [Home Heating Fuel in ZIP Code 56716 (Crookston, MN)](home-heating-fuel-56716.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56716>
+- [Home Heating Fuel in ZIP Code 56751 (Roseau, MN): 27.4% Heat With Electricity](home-heating-fuel-56751.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/56751>
+- [Home Heating Fuel in ZIP Code 57002 (Aurora, SD): 24.9% Heat With Electricity](home-heating-fuel-57002.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57002>
+- [Home Heating Fuel in ZIP Code 57017 (Colman, SD): 34.8% Heat With Electricity](home-heating-fuel-57017.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57017>
+- [Home Heating Fuel in ZIP Code 57026 (Elkton, SD): 22.4% Heat With Electricity](home-heating-fuel-57026.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57026>
+- [Home Heating Fuel in ZIP Code 57028 (Flandreau, SD)](home-heating-fuel-57028.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57028>
+- [Home Heating Fuel in ZIP Code 57030 (Garretson, SD)](home-heating-fuel-57030.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57030>
+- [Home Heating Fuel in ZIP Code 57035 (Humboldt, SD)](home-heating-fuel-57035.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57035>
+- [Home Heating Fuel in ZIP Code 57053 (Parker, SD): 32.0% Heat With Electricity](home-heating-fuel-57053.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57053>
+- [Home Heating Fuel in ZIP Code 57059 (Scotland, SD)](home-heating-fuel-57059.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57059>
+- [Home Heating Fuel in ZIP Code 57071 (Volga, SD): 23.5% Heat With Electricity](home-heating-fuel-57071.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57071>
+- [Home Heating Fuel in ZIP Code 57075 (Wentworth, SD)](home-heating-fuel-57075.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57075>
+- [Home Heating Fuel in ZIP Code 57103 (Sioux Falls, SD)](home-heating-fuel-57103.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57103>
+- [Home Heating Fuel in ZIP Code 57107 (Sioux Falls, SD)](home-heating-fuel-57107.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57107>
+- [Home Heating Fuel in ZIP Code 57216 (Big Stone City, SD)](home-heating-fuel-57216.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57216>
+- [Home Heating Fuel in ZIP Code 57223 (Castlewood, SD)](home-heating-fuel-57223.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57223>
+- [Home Heating Fuel in ZIP Code 57226 (Clear Lake, SD)](home-heating-fuel-57226.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57226>
+- [Home Heating Fuel in ZIP Code 57252 (Milbank, SD): 35.5% Heat With Electricity](home-heating-fuel-57252.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57252>
+- [Home Heating Fuel in ZIP Code 57349 (Howard, SD): 33.3% Heat With Electricity](home-heating-fuel-57349.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57349>
+- [Home Heating Fuel in ZIP Code 57366 (Parkston, SD)](home-heating-fuel-57366.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57366>
+- [Home Heating Fuel in ZIP Code 57380 (Wagner, SD): 40.6% Heat With Electricity](home-heating-fuel-57380.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57380>
+- [Home Heating Fuel in ZIP Code 57501 (Pierre, SD): 42.0% Heat With Electricity](home-heating-fuel-57501.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57501>
+- [Home Heating Fuel in ZIP Code 57533 (Gregory, SD): 64.6% Heat With Electricity](home-heating-fuel-57533.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57533>
+- [Home Heating Fuel in ZIP Code 57555 (Mission, SD): 53.2% Heat With Electricity](home-heating-fuel-57555.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57555>
+- [Home Heating Fuel in ZIP Code 57601 (Mobridge, SD)](home-heating-fuel-57601.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57601>
+- [Home Heating Fuel in ZIP Code 57747 (Hot Springs, SD)](home-heating-fuel-57747.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57747>
+- [Home Heating Fuel in ZIP Code 57770 (Pine Ridge, SD)](home-heating-fuel-57770.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/57770>
+- [Home Heating Fuel in ZIP Code 58054 (Lisbon, ND): 53.6% Heat With Electricity](home-heating-fuel-58054.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58054>
+- [Home Heating Fuel in ZIP Code 58104 (Fargo, ND): 54.3% Heat With Electricity](home-heating-fuel-58104.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58104>
+- [Home Heating Fuel in ZIP Code 58201 (Grand Forks, ND)](home-heating-fuel-58201.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58201>
+- [Home Heating Fuel in ZIP Code 58204 (Grand Forks Afb, ND)](home-heating-fuel-58204.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58204>
+- [Home Heating Fuel in ZIP Code 58220 (Cavalier, ND)](home-heating-fuel-58220.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58220>
+- [Home Heating Fuel in ZIP Code 58267 (Northwood, ND)](home-heating-fuel-58267.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58267>
+- [Home Heating Fuel in ZIP Code 58270 (Park River, ND)](home-heating-fuel-58270.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58270>
+- [Home Heating Fuel in ZIP Code 58413 (Ashley, ND): 33.5% Heat With Electricity](home-heating-fuel-58413.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58413>
+- [Home Heating Fuel in ZIP Code 58436 (Ellendale, ND)](home-heating-fuel-58436.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58436>
+- [Home Heating Fuel in ZIP Code 58503 (Bismarck, ND)](home-heating-fuel-58503.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58503>
+- [Home Heating Fuel in ZIP Code 58540 (Garrison, ND)](home-heating-fuel-58540.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58540>
+- [Home Heating Fuel in ZIP Code 58552 (Linton, ND): 40.8% Heat With Electricity](home-heating-fuel-58552.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58552>
+- [Home Heating Fuel in ZIP Code 58563 (New Salem, ND)](home-heating-fuel-58563.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58563>
+- [Home Heating Fuel in ZIP Code 58577 (Washburn, ND)](home-heating-fuel-58577.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58577>
+- [Home Heating Fuel in ZIP Code 58639 (Hettinger, ND)](home-heating-fuel-58639.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58639>
+- [Home Heating Fuel in ZIP Code 58646 (Mott, ND): 26.6% Heat With Electricity](home-heating-fuel-58646.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58646>
+- [Home Heating Fuel in ZIP Code 58703 (Minot, ND): 36.8% Heat With Electricity](home-heating-fuel-58703.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58703>
+- [Home Heating Fuel in ZIP Code 58722 (Burlington, ND)](home-heating-fuel-58722.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58722>
+- [Home Heating Fuel in ZIP Code 58770 (Parshall, ND)](home-heating-fuel-58770.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58770>
+- [Home Heating Fuel in ZIP Code 58784 (Stanley, ND): 34.8% Heat With Electricity](home-heating-fuel-58784.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58784>
+- [Home Heating Fuel in ZIP Code 58790 (Velva, ND): 43.7% Heat With Electricity](home-heating-fuel-58790.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58790>
+- [Home Heating Fuel in ZIP Code 58801 (Williston, ND)](home-heating-fuel-58801.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/58801>
+- [Home Heating Fuel in ZIP Code 59034 (Hardin, MT): 25.4% Heat With Electricity](home-heating-fuel-59034.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59034>
+- [Home Heating Fuel in ZIP Code 59041 (Joliet, MT): 13.2% Heat With Electricity](home-heating-fuel-59041.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59041>
+- [Home Heating Fuel in ZIP Code 59063 (Park City, MT)](home-heating-fuel-59063.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59063>
+- [Home Heating Fuel in ZIP Code 59068 (Red Lodge, MT)](home-heating-fuel-59068.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59068>
+- [Home Heating Fuel in ZIP Code 59072 (Roundup, MT): 8.6% Heat With Electricity](home-heating-fuel-59072.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59072>
+- [Home Heating Fuel in ZIP Code 59101 (Billings, MT)](home-heating-fuel-59101.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59101>
+- [Home Heating Fuel in ZIP Code 59102 (Billings, MT)](home-heating-fuel-59102.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59102>
+- [Home Heating Fuel in ZIP Code 59221 (Fairview, MT)](home-heating-fuel-59221.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59221>
+- [Home Heating Fuel in ZIP Code 59254 (Plentywood, MT)](home-heating-fuel-59254.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59254>
+- [Home Heating Fuel in ZIP Code 59263 (Scobey, MT): 22.9% Heat With Electricity](home-heating-fuel-59263.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59263>
+- [Home Heating Fuel in ZIP Code 59313 (Baker, MT): 17.1% Heat With Electricity](home-heating-fuel-59313.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59313>
+- [Home Heating Fuel in ZIP Code 59327 (Forsyth, MT): 21.2% Heat With Electricity](home-heating-fuel-59327.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59327>
+- [Home Heating Fuel in ZIP Code 59330 (Glendive, MT)](home-heating-fuel-59330.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59330>
+- [Home Heating Fuel in ZIP Code 59412 (Belt, MT): 7.1% Heat With Electricity](home-heating-fuel-59412.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59412>
+- [Home Heating Fuel in ZIP Code 59436 (Fairfield, MT)](home-heating-fuel-59436.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59436>
+- [Home Heating Fuel in ZIP Code 59442 (Fort Benton, MT)](home-heating-fuel-59442.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59442>
+- [Home Heating Fuel in ZIP Code 59526 (Harlem, MT): 31.1% Heat With Electricity](home-heating-fuel-59526.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59526>
+- [Home Heating Fuel in ZIP Code 59601 (Helena, MT): 31.9% Heat With Electricity](home-heating-fuel-59601.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59601>
+- [Home Heating Fuel in ZIP Code 59711 (Anaconda, MT)](home-heating-fuel-59711.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59711>
+- [Home Heating Fuel in ZIP Code 59714 (Belgrade, MT)](home-heating-fuel-59714.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59714>
+- [Home Heating Fuel in ZIP Code 59715 (Bozeman, MT): 31.3% Heat With Electricity](home-heating-fuel-59715.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59715>
+- [Home Heating Fuel in ZIP Code 59716 (Big Sky, MT): 41.2% Heat With Electricity](home-heating-fuel-59716.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59716>
+- [Home Heating Fuel in ZIP Code 59749 (Sheridan, MT)](home-heating-fuel-59749.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59749>
+- [Home Heating Fuel in ZIP Code 59803 (Missoula, MT)](home-heating-fuel-59803.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59803>
+- [Home Heating Fuel in ZIP Code 59820 (Alberton, MT)](home-heating-fuel-59820.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59820>
+- [Home Heating Fuel in ZIP Code 59824 (Charlo, MT): 37.1% Heat With Electricity](home-heating-fuel-59824.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59824>
+- [Home Heating Fuel in ZIP Code 59846 (Huson, MT): 21.1% Heat With Electricity](home-heating-fuel-59846.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59846>
+- [Home Heating Fuel in ZIP Code 59860 (Polson, MT): 66.6% Heat With Electricity](home-heating-fuel-59860.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59860>
+- [Home Heating Fuel in ZIP Code 59865 (Saint Ignatius, MT)](home-heating-fuel-59865.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59865>
+- [Home Heating Fuel in ZIP Code 59872 (Superior, MT)](home-heating-fuel-59872.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59872>
+- [Home Heating Fuel in ZIP Code 59873 (Thompson Falls, MT)](home-heating-fuel-59873.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59873>
+- [Home Heating Fuel in ZIP Code 59911 (Bigfork, MT): 41.5% Heat With Electricity](home-heating-fuel-59911.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59911>
+- [Home Heating Fuel in ZIP Code 59923 (Libby, MT): 64.2% Heat With Electricity](home-heating-fuel-59923.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/59923>
+- [Home Heating Fuel in ZIP Code 60008 (Rolling Meadows, IL)](home-heating-fuel-60008.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60008>
+- [Home Heating Fuel in ZIP Code 60012 (Crystal Lake, IL)](home-heating-fuel-60012.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60012>
+- [Home Heating Fuel in ZIP Code 60014 (Crystal Lake, IL)](home-heating-fuel-60014.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60014>
+- [Home Heating Fuel in ZIP Code 60015 (Deerfield, IL)](home-heating-fuel-60015.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60015>
+- [Home Heating Fuel in ZIP Code 60018 (Des Plaines, IL)](home-heating-fuel-60018.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60018>
+- [Home Heating Fuel in ZIP Code 60021 (Fox River Grove, IL)](home-heating-fuel-60021.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60021>
+- [Home Heating Fuel in ZIP Code 60043 (Kenilworth, IL)](home-heating-fuel-60043.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60043>
+- [Home Heating Fuel in ZIP Code 60045 (Lake Forest, IL)](home-heating-fuel-60045.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60045>
+- [Home Heating Fuel in ZIP Code 60046 (Lake Villa, IL)](home-heating-fuel-60046.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60046>
+- [Home Heating Fuel in ZIP Code 60056 (Mount Prospect, IL)](home-heating-fuel-60056.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60056>
+- [Home Heating Fuel in ZIP Code 60069 (Lincolnshire, IL)](home-heating-fuel-60069.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60069>
+- [Home Heating Fuel in ZIP Code 60074 (Palatine, IL)](home-heating-fuel-60074.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60074>
+- [Home Heating Fuel in ZIP Code 60077 (Skokie, IL): 21.7% Heat With Electricity](home-heating-fuel-60077.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60077>
+- [Home Heating Fuel in ZIP Code 60081 (Spring Grove, IL)](home-heating-fuel-60081.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60081>
+- [Home Heating Fuel in ZIP Code 60083 (Wadsworth, IL)](home-heating-fuel-60083.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60083>
+- [Home Heating Fuel in ZIP Code 60088 (Great Lakes, IL)](home-heating-fuel-60088.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60088>
+- [Home Heating Fuel in ZIP Code 60089 (Buffalo Grove, IL)](home-heating-fuel-60089.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60089>
+- [Home Heating Fuel in ZIP Code 60090 (Wheeling, IL)](home-heating-fuel-60090.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60090>
+- [Home Heating Fuel in ZIP Code 60091 (Wilmette, IL)](home-heating-fuel-60091.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60091>
+- [Home Heating Fuel in ZIP Code 60098 (Woodstock, IL)](home-heating-fuel-60098.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60098>
+- [Home Heating Fuel in ZIP Code 60099 (Zion, IL): 24.7% Heat With Electricity](home-heating-fuel-60099.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60099>
+- [Home Heating Fuel in ZIP Code 60101 (Addison, IL): 14.6% Heat With Electricity](home-heating-fuel-60101.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60101>
+- [Home Heating Fuel in ZIP Code 60108 (Bloomingdale, IL)](home-heating-fuel-60108.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60108>
+- [Home Heating Fuel in ZIP Code 60118 (Dundee, IL): 12.2% Heat With Electricity](home-heating-fuel-60118.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60118>
+- [Home Heating Fuel in ZIP Code 60119 (Elburn, IL): 8.4% Heat With Electricity](home-heating-fuel-60119.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60119>
+- [Home Heating Fuel in ZIP Code 60120 (Elgin, IL): 11.4% Heat With Electricity](home-heating-fuel-60120.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60120>
+- [Home Heating Fuel in ZIP Code 60135 (Genoa, IL): 15.8% Heat With Electricity](home-heating-fuel-60135.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60135>
+- [Home Heating Fuel in ZIP Code 60136 (Gilberts, IL): 4.6% Heat With Electricity](home-heating-fuel-60136.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60136>
+- [Home Heating Fuel in ZIP Code 60137 (Glen Ellyn, IL)](home-heating-fuel-60137.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60137>
+- [Home Heating Fuel in ZIP Code 60145 (Kingston, IL)](home-heating-fuel-60145.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60145>
+- [Home Heating Fuel in ZIP Code 60146 (Kirkland, IL)](home-heating-fuel-60146.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60146>
+- [Home Heating Fuel in ZIP Code 60151 (Maple Park, IL)](home-heating-fuel-60151.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60151>
+- [Home Heating Fuel in ZIP Code 60152 (Marengo, IL): 20.2% Heat With Electricity](home-heating-fuel-60152.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60152>
+- [Home Heating Fuel in ZIP Code 60157 (Medinah, IL): 4.7% Heat With Electricity](home-heating-fuel-60157.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60157>
+- [Home Heating Fuel in ZIP Code 60160 (Melrose Park, IL)](home-heating-fuel-60160.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60160>
+- [Home Heating Fuel in ZIP Code 60162 (Hillside, IL): 9.9% Heat With Electricity](home-heating-fuel-60162.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60162>
+- [Home Heating Fuel in ZIP Code 60164 (Melrose Park, IL)](home-heating-fuel-60164.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60164>
+- [Home Heating Fuel in ZIP Code 60172 (Roselle, IL): 11.7% Heat With Electricity](home-heating-fuel-60172.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60172>
+- [Home Heating Fuel in ZIP Code 60173 (Schaumburg, IL)](home-heating-fuel-60173.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60173>
+- [Home Heating Fuel in ZIP Code 60175 (Saint Charles, IL)](home-heating-fuel-60175.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60175>
+- [Home Heating Fuel in ZIP Code 60189 (Wheaton, IL): 10.1% Heat With Electricity](home-heating-fuel-60189.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60189>
+- [Home Heating Fuel in ZIP Code 60191 (Wood Dale, IL)](home-heating-fuel-60191.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60191>
+- [Home Heating Fuel in ZIP Code 60195 (Schaumburg, IL)](home-heating-fuel-60195.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60195>
+- [Home Heating Fuel in ZIP Code 60202 (Evanston, IL)](home-heating-fuel-60202.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60202>
+- [Home Heating Fuel in ZIP Code 60203 (Evanston, IL)](home-heating-fuel-60203.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60203>
+- [Home Heating Fuel in ZIP Code 60301 (Oak Park, IL)](home-heating-fuel-60301.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60301>
+- [Home Heating Fuel in ZIP Code 60410 (Channahon, IL)](home-heating-fuel-60410.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60410>
+- [Home Heating Fuel in ZIP Code 60415 (Chicago Ridge, IL)](home-heating-fuel-60415.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60415>
+- [Home Heating Fuel in ZIP Code 60418 (Crestwood, IL)](home-heating-fuel-60418.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60418>
+- [Home Heating Fuel in ZIP Code 60421 (Elwood, IL): 13.9% Heat With Electricity](home-heating-fuel-60421.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60421>
+- [Home Heating Fuel in ZIP Code 60425 (Glenwood, IL)](home-heating-fuel-60425.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60425>
+- [Home Heating Fuel in ZIP Code 60428 (Markham, IL): 2.5% Heat With Electricity](home-heating-fuel-60428.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60428>
+- [Home Heating Fuel in ZIP Code 60432 (Joliet, IL): 15.1% Heat With Electricity](home-heating-fuel-60432.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60432>
+- [Home Heating Fuel in ZIP Code 60433 (Joliet, IL): 12.5% Heat With Electricity](home-heating-fuel-60433.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60433>
+- [Home Heating Fuel in ZIP Code 60435 (Joliet, IL): 15.7% Heat With Electricity](home-heating-fuel-60435.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60435>
+- [Home Heating Fuel in ZIP Code 60436 (Joliet, IL): 17.2% Heat With Electricity](home-heating-fuel-60436.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60436>
+- [Home Heating Fuel in ZIP Code 60438 (Lansing, IL): 19.2% Heat With Electricity](home-heating-fuel-60438.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60438>
+- [Home Heating Fuel in ZIP Code 60443 (Matteson, IL): 9.5% Heat With Electricity](home-heating-fuel-60443.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60443>
+- [Home Heating Fuel in ZIP Code 60447 (Minooka, IL): 12.1% Heat With Electricity](home-heating-fuel-60447.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60447>
+- [Home Heating Fuel in ZIP Code 60457 (Hickory Hills, IL)](home-heating-fuel-60457.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60457>
+- [Home Heating Fuel in ZIP Code 60459 (Burbank, IL): 6.5% Heat With Electricity](home-heating-fuel-60459.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60459>
+- [Home Heating Fuel in ZIP Code 60466 (Park Forest, IL)](home-heating-fuel-60466.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60466>
+- [Home Heating Fuel in ZIP Code 60472 (Robbins, IL): 12.5% Heat With Electricity](home-heating-fuel-60472.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60472>
+- [Home Heating Fuel in ZIP Code 60475 (Steger, IL): 11.3% Heat With Electricity](home-heating-fuel-60475.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60475>
+- [Home Heating Fuel in ZIP Code 60476 (Thornton, IL)](home-heating-fuel-60476.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60476>
+- [Home Heating Fuel in ZIP Code 60477 (Tinley Park, IL)](home-heating-fuel-60477.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60477>
+- [Home Heating Fuel in ZIP Code 60487 (Tinley Park, IL)](home-heating-fuel-60487.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60487>
+- [Home Heating Fuel in ZIP Code 60491 (Homer Glen, IL)](home-heating-fuel-60491.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60491>
+- [Home Heating Fuel in ZIP Code 60501 (Summit Argo, IL)](home-heating-fuel-60501.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60501>
+- [Home Heating Fuel in ZIP Code 60510 (Batavia, IL): 13.1% Heat With Electricity](home-heating-fuel-60510.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60510>
+- [Home Heating Fuel in ZIP Code 60511 (Big Rock, IL): 6.6% Heat With Electricity](home-heating-fuel-60511.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60511>
+- [Home Heating Fuel in ZIP Code 60513 (Brookfield, IL)](home-heating-fuel-60513.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60513>
+- [Home Heating Fuel in ZIP Code 60514 (Clarendon Hills, IL)](home-heating-fuel-60514.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60514>
+- [Home Heating Fuel in ZIP Code 60516 (Downers Grove, IL)](home-heating-fuel-60516.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60516>
+- [Home Heating Fuel in ZIP Code 60517 (Woodridge, IL)](home-heating-fuel-60517.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60517>
+- [Home Heating Fuel in ZIP Code 60518 (Earlville, IL)](home-heating-fuel-60518.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60518>
+- [Home Heating Fuel in ZIP Code 60520 (Hinckley, IL): 9.7% Heat With Electricity](home-heating-fuel-60520.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60520>
+- [Home Heating Fuel in ZIP Code 60521 (Hinsdale, IL)](home-heating-fuel-60521.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60521>
+- [Home Heating Fuel in ZIP Code 60525 (La Grange, IL)](home-heating-fuel-60525.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60525>
+- [Home Heating Fuel in ZIP Code 60541 (Newark, IL): 9.7% Heat With Electricity](home-heating-fuel-60541.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60541>
+- [Home Heating Fuel in ZIP Code 60542 (North Aurora, IL)](home-heating-fuel-60542.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60542>
+- [Home Heating Fuel in ZIP Code 60544 (Plainfield, IL)](home-heating-fuel-60544.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60544>
+- [Home Heating Fuel in ZIP Code 60546 (Riverside, IL)](home-heating-fuel-60546.md) — source: <https://www.aptologia.com/us/studies/home-heating-fuel/60546>
