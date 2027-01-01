@@ -1,0 +1,56 @@
+---
+title: "Languages Spoken at Home in Sunrise Manor, NV: 49.7% Speak Only English"
+description: "In Sunrise Manor, NV, 49.7% of residents speak only English at home. That is 28.1 percentage points below the U.S. share (77.7%). It also stands out o"
+---
+
+# Languages Spoken at Home in Sunrise Manor, NV: 49.7% Speak Only English
+
+In Sunrise Manor, NV, 49.7% of residents speak only English at home. That is 28.1 percentage points below the U.S. share (77.7%). It also stands out on…
+
+## Languages Spoken at Home in Sunrise Manor, NV
+
+In Sunrise Manor, NV, 49.7% of residents speak only English at home. That is 28.1 percentage points below the U.S. share (77.7%).
+
+It also stands out on “Spanish”: 44.9%, against 13.6% nationwide.
+
+## How it compares
+
+Sunrise Manor 49.7% Clark County 66.4% Nevada 70.5% United States 77.7%
+
+## The full picture in Sunrise Manor
+
+The dark line marks the U.S. share.
+
+English only 49.7% Spanish 44.9% French, Haitian or Cajun 0.1% German or West Germanic 0.2% Russian, Polish or Slavic 0.2% Other Indo-European 0.5% Korean 0.1% Chinese 0.1% Vietnamese under 0.1% Tagalog 2.8% Other Asian and Pacific 0.8% Arabic 0.2% Other languages 0.2% Group Residents Share Nevada U.S.
+
+English only 92,528 49.7% 70.5% 77.7%
+
+Spanish 83,714 44.9% 19.9% 13.6%
+
+French, Haitian or Cajun 118 0.1% 0.3% 0.7%
+
+German or West Germanic 392 0.2% 0.3% 0.5%
+
+Russian, Polish or Slavic 369 0.2% 0.5% 0.7%
+
+Other Indo-European 912 0.5% 1.3% 2.0%
+
+Korean 263 0.1% 0.4% 0.3%
+
+Chinese 263 0.1% 1.2% 1.1%
+
+Vietnamese 91 under 0.1% 0.4% 0.5%
+
+Tagalog 5,231 2.8% 3.0% 0.6%
+
+Other Asian and Pacific 1,542 0.8% 1.1% 1.1%
+
+Arabic 438 0.2% 0.2% 0.5%
+
+Other languages 411 0.2% 0.8% 0.8%
+
+## Source
+
+Full study with charts and downloadable data: [https://www.aptologia.com/us/studies/languages-spoken-at-home/sunrise-manor-nv](https://www.aptologia.com/us/studies/languages-spoken-at-home/sunrise-manor-nv)
+
+More: [Aptologia U.S. Local Data Studies](https://www.aptologia.com/us/studies)
